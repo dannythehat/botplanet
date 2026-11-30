@@ -6,6 +6,6 @@
   "ownerPreferredUrl": "https://link.amazon/B0jajrIkA",
   "fallbackAffiliateUrl": "https://www.amazon.com/dp/B0GPHNLWP3?tag=botplanet-20",
   "availability": "in_stock",
-  "status": "owner_confirmed_product_detail_page",
-  "affiliateTracking": "short URL unverified; do not activate until confirmed"
+  "status": "owner_confirmed_product_detail_page_and_affiliate_tracking",
+  "affiliateTracking": "Owner confirms botplanet-20 is retained; independent redirect verification outstanding"
 }
