@@ -10,6 +10,7 @@ import {
 import { getDb, schema } from "../../lib/db";
 import { amazonDestination } from "../../lib/site";
 import { destinationFor } from "../../content/commerce/destinations";
+import { ownerAmazonLinks, unavailableAmazonProducts } from "../../content/commerce/owner-amazon-links";
 import { marketplaceFor } from "../../content/commerce/amazon-marketplaces";
 import { ATTRIBUTION_HOSTS } from "../../lib/reporting";
 
@@ -88,6 +89,50 @@ export const GET: APIRoute = async ({ params, locals, request }) => {
     request.headers.get("cf-ipcountry") ??
     null;
   let marketplace = "US";
+  if (offer.retailerId === "ret-amazon") {
+    if (unavailableAmazonProducts.has(offer.productId)) {
+      return new Response("This Amazon offer is currently unavailable. Return to BotPlanet for alternatives.", { status: 410, headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" } });
+    }
+    const preferred = ownerAmazonLinks[offer.productId];
+    if (preferred && (!country || country.toUpperCase() === "US")) {
+      destination = preferred;
+      destinationKind = "offer_destination";
+    }
+  }
+
+  /*
+   * A manually entered Amazon destination in D1 previously bypassed the
+   * central tag builder and geo-routing altogether. That could cost credit
+   * on an untagged US URL or show a wrong US ASIN to an overseas shopper.
+   * Only normal Amazon.com retail URLs are rewritten. Short links and other
+   * affiliate providers stay untouched rather than having their URLs mangled.
+   */
+  if (destination && offer.retailerId === "ret-amazon") {
+    try {
+      const parsed = new URL(destination);
+      const host = parsed.hostname.toLowerCase();
+      if (host === "amazon.com" || host === "www.amazon.com") {
+        const exactAsin = parsed.pathname.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})(?:\/|$)/i)?.[1] ?? "";
+        const searchPage = parsed.pathname === "/s" || parsed.pathname === "/s/";
+        if (country && country.toUpperCase() !== "US") {
+          const named = (
+            await db.select({ name: schema.products.name }).from(schema.products)
+              .where(eq(schema.products.id, offer.productId)).limit(1)
+          )[0];
+          const routed = marketplaceFor(offer.productId, exactAsin, country, named?.name ?? "robot");
+          destination = amazonDestination(routed.url, routed.tag);
+          marketplace = routed.marketplace;
+          destinationKind = routed.kind === "regional_search" || routed.kind === "us_search"
+            ? "amazon_search" : "offer_destination";
+        } else {
+          destination = amazonDestination(destination);
+          destinationKind = searchPage ? "amazon_search" : exactAsin ? "offer_destination" : "retailer_home";
+        }
+      }
+    } catch {
+      // Leave the existing URL for the safety check below to reject.
+    }
+  }
 
   if (!destination && offer.retailerId === "ret-amazon") {
     // Prefer the exact product. Job 10 captured an ASIN for six of the ten from
@@ -128,8 +173,16 @@ export const GET: APIRoute = async ({ params, locals, request }) => {
           .where(eq(schema.products.id, offer.productId))
           .limit(1)
       )[0];
-      const q = encodeURIComponent(product?.name ?? "robotic pool cleaner");
-      destination = amazonDestination(`https://www.amazon.com/s?k=${q}`);
+      const productName = product?.name ?? "robotic pool cleaner";
+      if (country && country.toUpperCase() !== "US") {
+        // No verified US ASIN: give international visitors a named search via
+        // the same OneLink-aware routing rules as exact product destinations.
+        const routed = marketplaceFor(offer.productId, "", country, productName);
+        destination = amazonDestination(routed.url, routed.tag);
+        marketplace = routed.marketplace;
+      } else {
+        destination = amazonDestination(`https://www.amazon.com/s?k=${encodeURIComponent(productName)}`);
+      }
       destinationKind = "amazon_search";
     }
   } else if (!destination) {
@@ -162,7 +215,7 @@ export const GET: APIRoute = async ({ params, locals, request }) => {
     /* Which Amazon store took the click. A US row from a UK visitor is a click
        we could not localise, so the cost of the unconfigured countries is
        countable rather than invisible. */
-    destinationVersion: marketplace === "US" ? destinationKind : `${destinationKind}:${marketplace}`,
+    destinationVersion: `${destinationKind}:${marketplace === "US" ? (country?.toUpperCase() === "US" ? "US" : "unknown") : marketplace}`,
     sourcePage,
     pageType: pageTypeFromPath(sourcePage),
     deviceClass: deviceClassFromUserAgent(request.headers.get("user-agent")),

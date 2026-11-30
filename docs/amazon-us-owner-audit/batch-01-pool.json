@@ -1,0 +1,107 @@
+{
+  "checkedOn": "2026-11-30",
+  "market": "US",
+  "source": "Owner review of Amazon US links; no independent availability or price check",
+  "batch": 1,
+  "products": [
+    {
+      "productId": "prod-dolphin-nautilus-cc-plus",
+      "asin": "B09K4C9WGF",
+      "url": "https://www.amazon.com/dp/B09K4C9WGF",
+      "status": "replacement_supplied_availability_unconfirmed",
+      "availability": "Original listing unavailable; replacement supplied, stock not reconfirmed",
+      "ownerPreferredUrl": "https://link.amazon/A0cZfotRj",
+      "affiliateTracking": "Owner-supplied link; independent redirect and tag verification outstanding"
+    },
+    {
+      "productId": "prod-polaris-freedom",
+      "asin": "B0BX9DJS7R",
+      "url": "https://www.amazon.com/dp/B0BX9DJS7R",
+      "status": "owner_supplied_sitestripe_link",
+      "ownerPreferredUrl": "https://link.amazon/B0cIBkRbc",
+      "affiliateTracking": "Owner-supplied link; independent redirect and tag verification outstanding"
+    },
+    {
+      "productId": "prod-betta-se-plus",
+      "asin": "B0CVMQ3XBX",
+      "url": "https://www.amazon.com/dp/B0CVMQ3XBX",
+      "status": "owner_supplied_sitestripe_link",
+      "ownerPreferredUrl": "https://link.amazon/B090D3Hlc",
+      "affiliateTracking": "Owner-supplied link; independent redirect and tag verification outstanding"
+    },
+    {
+      "productId": "prod-beatbot-aquasense-2-ultra",
+      "asin": "B0G7B6F5FZ",
+      "url": "https://www.amazon.com/dp/B0G7B6F5FZ",
+      "status": "owner_supplied_sitestripe_link",
+      "ownerPreferredUrl": "https://link.amazon/B0hfV6E2Z",
+      "affiliateTracking": "Owner-supplied link; independent redirect and tag verification outstanding"
+    },
+    {
+      "productId": "prod-aiper-scuba-x1",
+      "asin": "B0GMPWMS2H",
+      "url": "https://www.amazon.com/dp/B0GMPWMS2H",
+      "status": "owner_supplied_sitestripe_link",
+      "ownerPreferredUrl": "https://link.amazon/B0cYSbkQN",
+      "affiliateTracking": "Owner-supplied link; independent redirect and tag verification outstanding"
+    },
+    {
+      "productId": "prod-dolphin-e10",
+      "asin": "B0GV15VY1N",
+      "url": "https://www.amazon.com/dp/B0GV15VY1N",
+      "status": "owner_supplied_sitestripe_link",
+      "ownerPreferredUrl": "https://link.amazon/B0eFonPqo",
+      "affiliateTracking": "Owner-supplied link; independent redirect and tag verification outstanding"
+    },
+    {
+      "productId": "prod-aiper-seagull-se",
+      "asin": "B0DJ6MV81N",
+      "url": "https://www.amazon.com/dp/B0DJ6MV81N",
+      "status": "owner_supplied_sitestripe_link",
+      "ownerPreferredUrl": "https://link.amazon/B07F9A5zc",
+      "affiliateTracking": "Owner-supplied link; independent redirect and tag verification outstanding"
+    },
+    {
+      "productId": "prod-dolphin-proteus-dx4-plus",
+      "asin": "B083YWJ5PQ",
+      "url": "https://www.amazon.com/dp/B083YWJ5PQ",
+      "status": "owner_supplied_sitestripe_link",
+      "ownerPreferredUrl": "https://link.amazon/B04z3GB2u",
+      "affiliateTracking": "Owner-supplied link; independent redirect and tag verification outstanding"
+    },
+    {
+      "productId": "prod-aiper-scuba-v3-ai-vision",
+      "asin": "B0GG97427D",
+      "url": "https://www.amazon.com/dp/B0GG97427D",
+      "status": "owner_supplied_sitestripe_link",
+      "ownerPreferredUrl": "https://link.amazon/B0dr15b76",
+      "affiliateTracking": "Owner-supplied link; independent redirect and tag verification outstanding"
+    },
+    {
+      "productId": "prod-wybot-c1",
+      "asin": "B0GYWJMNWK",
+      "url": "https://www.amazon.com/dp/B0GYWJMNWK",
+      "status": "owner_supplied_sitestripe_link",
+      "ownerPreferredUrl": "https://link.amazon/B06Rt25Sf",
+      "affiliateTracking": "Owner-supplied link; independent redirect and tag verification outstanding"
+    },
+    {
+      "productId": "prod-dolphin-premier",
+      "asin": "B0GTYX922J",
+      "url": "https://www.amazon.com/dp/B0GTYX922J",
+      "status": "unavailable",
+      "ownerPreferredUrl": "https://link.amazon/B0gKectkE",
+      "availability": "Currently unavailable per owner",
+      "affiliateTracking": "Owner-supplied link; independent redirect and tag verification outstanding"
+    },
+    {
+      "productId": "prod-aiper-scuba-s1",
+      "asin": "B0FJ818NNZ",
+      "url": "https://www.amazon.com/dp/B0FJ818NNZ",
+      "status": "broken_link",
+      "ownerPreferredUrl": null,
+      "availability": "Existing link does not work per owner",
+      "affiliateTracking": "Owner-supplied link; independent redirect and tag verification outstanding"
+    }
+  ]
+}

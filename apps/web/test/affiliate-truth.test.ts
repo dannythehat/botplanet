@@ -59,6 +59,31 @@ describe("Amazon referral configuration", () => {
   });
 });
 
+describe("Amazon redirect regression coverage", () => {
+  it("normalises manually stored US Amazon destinations through the tag builder", () => {
+    const src = readFileSync("apps/web/src/pages/go/[key].ts", "utf8");
+    expect(src).toContain('if (destination && offer.retailerId === "ret-amazon")');
+    expect(src).toContain("destination = amazonDestination(destination)");
+  });
+
+  it("routes no-ASIN international searches through OneLink-aware marketplace rules", () => {
+    const src = readFileSync("apps/web/src/pages/go/[key].ts", "utf8");
+    expect(src).toContain('marketplaceFor(offer.productId, "", country, productName)');
+    expect(src).toContain("marketplace = routed.marketplace");
+  });
+});
+
+describe("conversion reporting guardrails", () => {
+  it("separates exact product redirects from search fallbacks without claiming Amazon sales", () => {
+    const src = readFileSync("apps/web/src/pages/admin/reporting.astro", "utf8");
+    expect(src).toContain("Amazon click destinations");
+    expect(src).toContain("const amazonExact");
+    expect(src).toContain("const amazonSearch");
+    expect(src).toContain("byAmazonMarket");
+    expect(src).toContain("not purchases");
+  });
+});
+
 describe("homepage guide and affiliate semantics", () => {
   it("renders the robot-dog buying-guide feature once from the homepage", () => {
     const homepage = readFileSync("apps/web/src/pages/index.astro", "utf8");

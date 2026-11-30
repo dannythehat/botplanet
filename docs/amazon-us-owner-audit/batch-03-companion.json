@@ -1,0 +1,62 @@
+{
+  "checkedOn": "2026-11-30",
+  "market": "US",
+  "products": [
+    {
+      "productId": "prod-enabot-ebo-air-2",
+      "ownerPreferredUrl": "https://link.amazon/B04c3NYZw",
+      "status": "owner_supplied_link"
+    },
+    {
+      "productId": "prod-enabot-ebo-se",
+      "ownerPreferredUrl": "https://link.amazon/B0d6zvLtY",
+      "status": "owner_supplied_link"
+    },
+    {
+      "productId": "prod-enabot-rola-petpal",
+      "ownerPreferredUrl": "https://link.amazon/B0aJgtBBT",
+      "status": "owner_supplied_link"
+    },
+    {
+      "productId": "prod-ropet",
+      "ownerPreferredUrl": null,
+      "status": "amazon_listing_unavailable"
+    },
+    {
+      "productId": "prod-joy-for-all-companion-pets",
+      "ownerPreferredUrl": "https://link.amazon/B04Dm6zk2",
+      "status": "owner_supplied_link"
+    },
+    {
+      "productId": "prod-loona",
+      "ownerPreferredUrl": null,
+      "status": "amazon_listing_unavailable"
+    },
+    {
+      "productId": "prod-eilik",
+      "ownerPreferredUrl": null,
+      "status": "amazon_listing_unavailable"
+    },
+    {
+      "productId": "prod-vector-2",
+      "ownerPreferredUrl": "https://link.amazon/B05RGZbjE",
+      "status": "owner_supplied_link"
+    }
+  ],
+  "newProducts": [
+    {
+      "productId": "prod-emopet",
+      "name": "EMOPET AI Desk Robot Companion",
+      "ownerPreferredUrl": "https://link.amazon/B06gfzxJ1",
+      "replacesRecommendation": "prod-loona",
+      "image": "owner supplied emo.jpg"
+    },
+    {
+      "productId": "prod-senserobot",
+      "name": "SenseRobot AI Chess and Draughts Robot",
+      "ownerPreferredUrl": "https://link.amazon/A0iBg8Wky",
+      "replacesRecommendation": "prod-eilik",
+      "image": "pending verified image asset"
+    }
+  ]
+}

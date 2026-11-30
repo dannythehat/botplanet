@@ -1,0 +1,78 @@
+{
+  "checkedOn": "2026-11-30",
+  "market": "US",
+  "source": "Owner review of Amazon US links; no independent availability or price check",
+  "batch": 2,
+  "products": [
+    {
+      "productId": "prod-ecovacs-winbot-w2-pro-omni",
+      "asin": "B0DR8Y4VF9",
+      "url": "https://www.amazon.com/dp/B0DR8Y4VF9",
+      "status": "owner_reconfirmed_existing_link"
+    },
+    {
+      "productId": "prod-ecovacs-winbot-w2-pro",
+      "asin": "B0DSKC7QT7",
+      "url": "https://www.amazon.com/dp/B0DSKC7QT7",
+      "status": "owner_reconfirmed_existing_link"
+    },
+    {
+      "productId": "prod-ecovacs-winbot-w3-omni",
+      "asin": "B0GJDQ59J1",
+      "url": "https://www.amazon.com/dp/B0GJDQ59J1",
+      "status": "owner_reconfirmed_existing_link"
+    },
+    {
+      "productId": "prod-ecovacs-winbot-w1-pro",
+      "asin": "B0C2CQP8ZS",
+      "url": "https://www.amazon.com/dp/B0C2CQP8ZS",
+      "status": "owner_reconfirmed_existing_link"
+    },
+    {
+      "productId": "prod-ecovacs-winbot-w2s",
+      "asin": "B0G5Y3NHTX",
+      "url": "https://www.amazon.com/dp/B0G5Y3NHTX",
+      "status": "owner_reconfirmed_existing_link"
+    },
+    {
+      "productId": "prod-ecovacs-winbot-mini",
+      "asin": "B0DR8W696Y",
+      "url": "https://www.amazon.com/dp/B0DR8W696Y",
+      "status": "owner_reconfirmed_existing_link"
+    },
+    {
+      "productId": "prod-hobot-2s",
+      "asin": "B097CM7P9L",
+      "url": "https://www.amazon.com/dp/B097CM7P9L",
+      "status": "owner_supplied_sitestripe_link",
+      "ownerPreferredUrl": "https://link.amazon/B0doosk4I",
+      "affiliateTracking": "Independent redirect and tag verification outstanding"
+    },
+    {
+      "productId": "prod-hobot-298",
+      "asin": "B07LF4HZ6C",
+      "url": "https://www.amazon.com/dp/B07LF4HZ6C",
+      "status": "owner_reconfirmed_existing_link"
+    },
+    {
+      "productId": "prod-cop-rose-x5s",
+      "asin": "B09D98W5KQ",
+      "url": "https://www.amazon.com/dp/B09D98W5KQ",
+      "status": "listing_not_found",
+      "availability": "Does not exist per owner",
+      "ownerPreferredUrl": null
+    },
+    {
+      "productId": "prod-mamibot-w120-dp",
+      "asin": "B0DC6B81Z2",
+      "url": "https://www.amazon.com/dp/B0DC6B81Z2",
+      "status": "owner_reconfirmed_existing_link"
+    },
+    {
+      "productId": "prod-hutt-s55-pro",
+      "asin": "B0GFW8TFML",
+      "url": "https://www.amazon.com/dp/B0GFW8TFML",
+      "status": "owner_reconfirmed_existing_link"
+    }
+  ]
+}

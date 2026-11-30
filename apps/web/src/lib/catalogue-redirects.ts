@@ -1,3 +1,4 @@
+import { unavailableAmazonProducts } from "../content/commerce/owner-amazon-links";
 /**
  * Which /go link, if any, a hub or editorial page may offer for a product.
  *
@@ -16,9 +17,9 @@ export async function redirectKeysByProduct(
   db: ReturnType<typeof getDb>,
 ): Promise<Map<string, string>> {
   const rows = await db
-    .select({ productId: schema.offers.productId, key: schema.redirectLinks.key })
+    .select({ productId: schema.offers.productId, retailerId: schema.offers.retailerId, key: schema.redirectLinks.key })
     .from(schema.redirectLinks)
     .innerJoin(schema.offers, eq(schema.offers.id, schema.redirectLinks.offerId))
     .where(eq(schema.redirectLinks.active, true));
-  return new Map(rows.map((r) => [r.productId, r.key]));
+  return new Map(rows.filter((r) => r.retailerId !== "ret-amazon" || !unavailableAmazonProducts.has(r.productId)).map((r) => [r.productId, r.key]));
 }
