@@ -89,6 +89,40 @@ export const GET: APIRoute = async ({ params, locals, request }) => {
     null;
   let marketplace = "US";
 
+  /*
+   * A manually entered Amazon destination in D1 previously bypassed the
+   * central tag builder and geo-routing altogether. That could cost credit
+   * on an untagged US URL or show a wrong US ASIN to an overseas shopper.
+   * Only normal Amazon.com retail URLs are rewritten. Short links and other
+   * affiliate providers stay untouched rather than having their URLs mangled.
+   */
+  if (destination && offer.retailerId === "ret-amazon") {
+    try {
+      const parsed = new URL(destination);
+      const host = parsed.hostname.toLowerCase();
+      if (host === "amazon.com" || host === "www.amazon.com") {
+        const exactAsin = parsed.pathname.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})(?:\/|$)/i)?.[1] ?? "";
+        const searchPage = parsed.pathname === "/s" || parsed.pathname === "/s/";
+        if (country && country.toUpperCase() !== "US") {
+          const named = (
+            await db.select({ name: schema.products.name }).from(schema.products)
+              .where(eq(schema.products.id, offer.productId)).limit(1)
+          )[0];
+          const routed = marketplaceFor(offer.productId, exactAsin, country, named?.name ?? "robot");
+          destination = amazonDestination(routed.url, routed.tag);
+          marketplace = routed.marketplace;
+          destinationKind = routed.kind === "regional_search" || routed.kind === "us_search"
+            ? "amazon_search" : "offer_destination";
+        } else {
+          destination = amazonDestination(destination);
+          destinationKind = searchPage ? "amazon_search" : "offer_destination";
+        }
+      }
+    } catch {
+      // Leave the existing URL for the safety check below to reject.
+    }
+  }
+
   if (!destination && offer.retailerId === "ret-amazon") {
     // Prefer the exact product. Job 10 captured an ASIN for six of the ten from
     // the listings recorded in Job 8, so those clicks now land on the product
@@ -128,8 +162,16 @@ export const GET: APIRoute = async ({ params, locals, request }) => {
           .where(eq(schema.products.id, offer.productId))
           .limit(1)
       )[0];
-      const q = encodeURIComponent(product?.name ?? "robotic pool cleaner");
-      destination = amazonDestination(`https://www.amazon.com/s?k=${q}`);
+      const productName = product?.name ?? "robotic pool cleaner";
+      if (country && country.toUpperCase() !== "US") {
+        // No verified US ASIN: give international visitors a named search via
+        // the same OneLink-aware routing rules as exact product destinations.
+        const routed = marketplaceFor(offer.productId, "", country, productName);
+        destination = amazonDestination(routed.url, routed.tag);
+        marketplace = routed.marketplace;
+      } else {
+        destination = amazonDestination(`https://www.amazon.com/s?k=${encodeURIComponent(productName)}`);
+      }
       destinationKind = "amazon_search";
     }
   } else if (!destination) {
