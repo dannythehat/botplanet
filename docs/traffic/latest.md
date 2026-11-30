@@ -1,6 +1,6 @@
-# Traffic — botplanet.io, 2026-11-09 to 2026-11-22
+# Traffic — botplanet.io, 2026-11-16 to 2026-11-29
 
-Generated 2026-11-23 by `scripts/traffic-report.mjs` from the Cloudflare GraphQL
+Generated 2026-11-30 by `scripts/traffic-report.mjs` from the Cloudflare GraphQL
 Analytics API. Cloudflare plan: **Free Website**. Window: **14 days**, ending
 yesterday — today is always partial and would read as a collapse.
 
@@ -8,13 +8,13 @@ yesterday — today is always partial and would read as a collapse.
 
 | | |
 |---|---|
-| Browser page views (people, probably) | **3452** |
-| Crawler page views | **180** |
-| Unidentified / tooling page views *(excluded above)* | 2065 |
-| Total requests | 44584 |
-| Unique visitors (Cloudflare's estimate) | 6143 |
-| Threats blocked | 2041 |
-| Bandwidth | 0.50 GB |
+| Browser page views (people, probably) | **5404** |
+| Crawler page views | **173** |
+| Unidentified / tooling page views *(excluded above)* | 2410 |
+| Total requests | 68770 |
+| Unique visitors (Cloudflare's estimate) | 11557 |
+| Threats blocked | 2006 |
+| Bandwidth | 0.72 GB |
 
 **Two things this cannot tell you**, and they matter more than anything above:
 
@@ -28,34 +28,33 @@ yesterday — today is always partial and would read as a collapse.
 
 | Browser | Page views |
 |---|---|
-| Chrome | 1680 |
-| ChromeMobile | 1147 |
-| MobileSafari | 402 |
-| Firefox | 85 |
-| Edge | 68 |
-| Safari | 51 |
-| ChromeDerivative | 9 |
-| ChromeMobileWebview | 5 |
+| Chrome | 3941 |
+| ChromeMobile | 656 |
+| MobileSafari | 399 |
+| Firefox | 216 |
+| Edge | 91 |
+| Safari | 73 |
+| ChromeDerivative | 14 |
+| ChromeMobileWebview | 6 |
+| Opera | 4 |
 | Yandex | 2 |
-| Opera | 2 |
-| SamsungInternet | 1 |
+| SamsungInternet | 2 |
 
 ## Crawlers
 
 | Crawler | Page views |
 |---|---|
-| GoogleBot | 84 |
-| BingBot | 54 |
-| AppleBot | 35 |
-| ChromeHeadless | 4 |
-| YandexBot | 3 |
+| GoogleBot | 66 |
+| BingBot | 64 |
+| AppleBot | 41 |
+| YandexBot | 2 |
 
 Googlebot is the number to watch. Google does not accept IndexNow, so it finds
 pages by crawling, and a page it has never fetched cannot rank.
 
 ## Requests by country
 
-US 11810 · BE 9616 · ZA 4532 · SG 4397 · NL 3741 · BD 1735 · JP 1468 · DE 1424 · CN 996 · FR 679 · KR 598 · HK 589
+US 13310 · BE 10846 · GB 9173 · NL 6589 · ZA 4166 · SG 3954 · DE 2989 · CA 2321 · FR 1365 · AU 1267 · JP 1178 · KR 1099
 
 Datacentre traffic inflates NL, FR and DE — those are clouds, not customers.
 
@@ -63,13 +62,6 @@ Datacentre traffic inflates NL, FR and DE — those are clouds, not customers.
 
 | Date | Requests | Browser page views |
 |---|---|---|
-| 2026-11-09 | 3224 | 721 |
-| 2026-11-10 | 3434 | 78 |
-| 2026-11-11 | 1489 | 156 |
-| 2026-11-12 | 2038 | 639 |
-| 2026-11-13 | 2497 | 143 |
-| 2026-11-14 | 3035 | 119 |
-| 2026-11-15 | 2185 | 163 |
 | 2026-11-16 | 4506 | 248 |
 | 2026-11-17 | 9604 | 239 |
 | 2026-11-18 | 3271 | 180 |
@@ -77,3 +69,10 @@ Datacentre traffic inflates NL, FR and DE — those are clouds, not customers.
 | 2026-11-20 | 3306 | 216 |
 | 2026-11-21 | 2130 | 125 |
 | 2026-11-22 | 1002 | 142 |
+| 2026-11-23 | 1011 | 171 |
+| 2026-11-24 | 7263 | 292 |
+| 2026-11-25 | 9504 | 1640 |
+| 2026-11-26 | 7202 | 235 |
+| 2026-11-27 | 8965 | 1147 |
+| 2026-11-28 | 3859 | 280 |
+| 2026-11-29 | 4284 | 206 |
