@@ -70,11 +70,11 @@ jobs:
 
           for attempt in {1..12}; do
             homepage_status="$(curl -sS -o /dev/null -w '%{http_code}' https://botplanet.io/)"
-            headers="$(curl -sS -o /dev/null -D - https://botplanet.io/go/pool-dolphin-ccplus-amazon || true)"
+            headers="$(curl -sS -o /dev/null -D - https://botplanet.io/go/comp-moflin-amazon || true)"
             redirect_status="$(printf '%s\n' "$headers" | awk 'toupper($1) ~ /^HTTP\// {code=$2} END {print code}')"
             redirect_location="$(printf '%s\n' "$headers" | awk 'BEGIN{IGNORECASE=1} /^location:/ {sub(/^[^:]+:[[:space:]]*/, ""); sub(/\r$/, ""); print; exit}')"
 
-            if [[ "$homepage_status" == "200" && "$redirect_status" == "302" && "$redirect_location" == *"tag=botplanet-20"* ]]; then
+            if [[ "$homepage_status" == "200" && "$redirect_status" == "302" && "$redirect_location" == "https://link.amazon/B0jajrIkA" ]]; then
               break
             fi
             sleep 5
@@ -82,7 +82,7 @@ jobs:
 
           [[ "$homepage_status" == "200" ]]
           [[ "$redirect_status" == "302" ]]
-          [[ "$redirect_location" == *"tag=botplanet-20"* ]]
+          [[ "$redirect_location" == "https://link.amazon/B0jajrIkA" ]]
 
           echo "homepage_status=$homepage_status" >> "$GITHUB_OUTPUT"
           echo "redirect_status=$redirect_status" >> "$GITHUB_OUTPUT"
@@ -129,7 +129,7 @@ jobs:
               "homepageStatus": int(os.environ["HOMEPAGE_STATUS"]),
               "amazonRedirectStatus": int(os.environ["REDIRECT_STATUS"]),
               "amazonRedirectLocation": os.environ["REDIRECT_LOCATION"],
-              "amazonTagVerified": "tag=botplanet-20" in os.environ["REDIRECT_LOCATION"],
+              "amazonOwnerLinkVerified": os.environ["REDIRECT_LOCATION"] == "https://link.amazon/B0jajrIkA",
           }
           with open("docs/deployments/latest.json", "w", encoding="utf-8") as file:
               json.dump(receipt, file, indent=2)
