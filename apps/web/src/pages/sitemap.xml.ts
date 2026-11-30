@@ -1,3 +1,4 @@
+import { NEW_ROBOT_REVIEWS } from "../content/new-robot-reviews";
 import type { APIRoute } from "astro";
 import { and, eq } from "drizzle-orm";
 import { getDb, schema } from "../lib/db";
@@ -35,6 +36,7 @@ export const GET: APIRoute = async ({ locals }) => {
   for (const r of rows) published.set(r.categorySlug, (published.get(r.categorySlug) ?? 0) + 1);
 
   const paths = [
+    ...NEW_ROBOT_REVIEWS.map((r) => `/robots/${r.category}/${r.slug}/`),
     /* THE COMPARE ROUTES ARE FILTERED AGAINST THE CATALOGUE, not against their
        own registry flags. A route file cannot know how many products are
        published, so four live-but-empty categories were listing a comparison
@@ -123,6 +125,7 @@ export const GET: APIRoute = async ({ locals }) => {
    * The lead image first, then the figures in the order they appear in the
    * article, so the file a reader sees first is the file declared first.
    */
+  for (const r of NEW_ROBOT_REVIEWS) reviewed.set(`/robots/${r.category}/${r.slug}/`, "2026-11-30");
   const images = new Map<string, string[]>();
   for (const r of Object.values(REVIEWS)) {
     const srcs = [r.image?.src, ...(r.figures ?? []).map((f) => f.src)].filter(
