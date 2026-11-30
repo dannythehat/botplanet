@@ -178,6 +178,33 @@ const graph = schemaGraph(
       )}
     </main>
     <Footer />
+    {gaEnabled && <script is:inline>
+      // Observe intentional outbound clicks without delaying navigation.
+      // Never send query strings, recommendation tokens or questionnaire data.
+      (function () {
+        function record(event) {
+          if (!event.isTrusted || (event.type === "auxclick" && event.button !== 1)) return;
+          var link = event.target instanceof Element ? event.target.closest("a[href]") : null;
+          if (!link || typeof window.gtag !== "function") return;
+          var url;
+          try { url = new URL(link.href); } catch (_) { return; }
+          var sameSite = url.origin === location.origin;
+          var redirect = sameSite && /^\/go\/[a-z0-9-]+\/?$/i.test(url.pathname);
+          var amazon = !sameSite && /^(?:www\.)?amazon\.com(?:\.au|\.br|\.mx)?$|^(?:www\.)?amazon\.(?:co\.uk|ca|de|fr|it|es|nl|se|pl|co\.jp)$/i.test(url.hostname);
+          if (!redirect && !amazon) return;
+          var asin = amazon ? url.pathname.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})(?:\/|$)/i) : null;
+          var source = location.pathname.replace(/^\/recommendation\/[^/]+.*$/, "/recommendation/");
+          window.gtag("event", "affiliate_outbound", {
+            source_path: source,
+            destination_kind: redirect ? "internal_redirect" : asin ? "amazon_product" : /^\/s\/?$/.test(url.pathname) ? "amazon_search" : "amazon_other",
+            affiliate_key: redirect ? url.pathname.split("/")[2] : asin ? asin[1] : "unknown",
+            transport_type: "beacon"
+          });
+        }
+        document.addEventListener("click", record, true);
+        document.addEventListener("auxclick", record, true);
+      })();
+    </script>}
     <script is:inline>
       document.documentElement.classList.remove("no-js");
 
