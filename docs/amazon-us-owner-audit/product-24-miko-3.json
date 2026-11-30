@@ -1,0 +1,30 @@
+{
+  "productId": "prod-miko-3",
+  "asin": "B0GV37M678",
+  "checkedOn": "2026-11-30",
+  "market": "US",
+  "status": "broken_link",
+  "source": "Owner reports Amazon US page unavailable",
+  "action": "Disable broken Amazon offer, retain review URL, offer clearly labelled alternative merchants after availability verification",
+  "alternatives": [
+    {
+      "retailer": "Miko",
+      "url": "https://miko.ai/products/miko-3",
+      "availability": "unclear",
+      "affiliateProgram": "https://ui.awin.com/merchant-profile/38526",
+      "affiliateApproval": "unknown"
+    },
+    {
+      "retailer": "Toys R Us",
+      "url": "https://www.toysrus.com/products/miko-3-ai-powered-smart-robot-for-kids-steam-learning-educational-robot-interactive-robot-with-learning-apps-unlimited-games-birthday-gift-for-girls-boys-aged-5-12-red",
+      "availability": "reported in stock in indexed page",
+      "affiliateApproval": "unknown"
+    },
+    {
+      "retailer": "Walmart",
+      "url": "https://www.walmart.com/browse/toys/robotic-toys/miko/4171_1096069_1105959_2211540/YnJhbmQ6TUlLTwieie",
+      "availability": "listed, exact checkout availability unverified",
+      "affiliateApproval": "unknown"
+    }
+  ]
+}
