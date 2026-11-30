@@ -1,4 +1,3 @@
-import { unavailableAmazonProducts } from "../content/commerce/owner-amazon-links";
 /**
  * The offer engine: build, gate, rank and validate.
  *
@@ -379,7 +378,7 @@ export function publicationFor(offer: Offer): OfferPublication {
     blockers.push("shipping not exposed by any checked source");
   }
 
-  const showable = Boolean(r && r.approval === "approved") && offer.active && !(offer.retailerId === "ret-amazon" && unavailableAmazonProducts.has(offer.productId));
+  const showable = Boolean(r && r.approval === "approved") && offer.active;
   // Linkable is the loosest right: an approved retailer and a usable programme.
   const linkable = showable && Boolean(prog?.usableForUsMarket) && prog?.state === "active";
 
