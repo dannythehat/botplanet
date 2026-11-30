@@ -13,14 +13,31 @@ const parentName = hub.parent==="companion-robots"?"Companion robots & robot pet
     <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/robots/">Robot categories</a> / <a href={`/robots/${hub.parent}/`}>{parentName}</a> / {hub.name}</nav>
     <header><p class="kicker">BOTPLANET BUYING GUIDE</p><h1>{hub.title}</h1><p>{hub.intro}</p></header>
     <h2>{hub.slug==="game-robots"?"Physical board-game robots":"Desktop robot reviews"}</h2>
-    <div class="subgrid">{products.map(p=><section class="subcard"><a href={`/robots/${p.category}/${p.slug}/`}><img src={p.image} alt={p.alt} width="480" height="320" loading="lazy" /></a><div><h3><a href={`/robots/${p.category}/${p.slug}/`}>{p.name}</a></h3><p>{p.verdict}</p><a class="btn" href={`/robots/${p.category}/${p.slug}/`}>Read the review</a></div></section>)}</div>
-    <h2>What to look for before buying</h2>{hub.checks.map(([label,body])=><section><h3>{label}</h3><p>{body}</p></section>)}
+    <div class="featured-grid">{products.map(p=><section class="subcard featured-robot"><a href={`/robots/${p.category}/${p.slug}/`}><img src={p.image} alt={p.alt} width="480" height="320" loading="lazy" /></a><div><h3><a href={`/robots/${p.category}/${p.slug}/`}>{p.name}</a></h3><p>{p.verdict}</p><a class="btn" href={`/robots/${p.category}/${p.slug}/`}>Read the review</a></div></section>)}</div>
+    <h2>What to look for before buying</h2><div class="check-grid">{hub.checks.map(([label,body])=><section><h3>{label}</h3><p>{body}</p></section>)}</div>
     <h2>{hub.slug==="game-robots"?"Related robots for interactive play and learning":"Related desktop companions and robot pets"}</h2>
-    <div class="subgrid">{hub.related.map(([slug,label,body])=>{const review=REVIEWS[slug];return <section class="subcard"><a href={`/robots/${hub.parent}/${slug}/`}>{review?.image && <img src={review.image.src} alt={review.image.alt} width="480" height="320" loading="lazy"/>}</a><div><h3><a href={`/robots/${hub.parent}/${slug}/`}>{label}</a></h3><p>{body}</p><a class="btn" href={`/robots/${hub.parent}/${slug}/`}>Read review</a></div></section>})}</div>
+    <div class="subgrid related-four">{hub.related.map(([slug,label,body])=>{const review=REVIEWS[slug];return <section class="subcard"><a href={`/robots/${hub.parent}/${slug}/`}>{review?.image && <img src={review.image.src} alt={review.image.alt} width="480" height="320" loading="lazy"/>}</a><div><h3><a href={`/robots/${hub.parent}/${slug}/`}>{label}</a></h3><p>{body}</p><a class="btn" href={`/robots/${hub.parent}/${slug}/`}>Read review</a></div></section>})}</div>
     <p><a href={`/robots/${hub.parent}/`}>Explore {parentName}</a> · <a href="/robots/">All robot categories</a></p>
     <p class="muted">Research-based buying advice. BotPlanet is an affiliate publisher, not a retailer.</p>
   </article>
 </Base>
 <style>
 .subhub{max-width:1180px;margin:2rem auto 4rem;line-height:1.7}.subhub header{max-width:800px;padding:2rem 0}.subhub h1{font-size:clamp(2.4rem,5vw,4rem);line-height:1.1}.subhub h2{margin:2rem 0 1rem}.subgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.25rem}.subcard{border:1px solid var(--border-default);border-radius:16px;overflow:hidden;background:var(--surface-raised)}.subcard img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#fff}.subcard div{padding:1.2rem}.subcard h3{margin:0 0 .8rem}.subcard .btn{margin-top:.5rem}
-</style>
+
+/* Four balanced cards, dark media stages, and aligned actions. */
+.related-four,.related-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.subcard,.related-grid section{display:flex;flex-direction:column;overflow:hidden;min-width:0;background:linear-gradient(150deg,#181d25,#0c1016);border:1px solid rgba(168,185,210,.22);border-radius:16px}
+.subcard>a,.related-grid section>a:first-child{display:block;background:#0c1016;overflow:hidden}
+.subcard img,.related-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#0c1016;border-radius:0}
+.subcard>div{display:flex;flex-direction:column;flex:1;padding:1rem;gap:.65rem}
+.subcard h3{margin:0;font-size:1rem;line-height:1.35}
+.subcard p,.related-grid p{font-size:.88rem;line-height:1.55;color:var(--text-secondary)}
+.subcard .btn{align-self:flex-start;margin-top:auto}
+.featured-robot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;border-radius:20px}
+.featured-robot img{max-height:420px}
+.featured-robot>div{justify-content:center;padding:clamp(1.5rem,4vw,3rem)}
+.featured-robot h3{font-size:clamp(1.4rem,3vw,2rem)}.featured-robot p{font-size:1rem}
+.related-grid section{padding:0}.related-grid h3{margin:1rem 1rem 0;font-size:1rem;line-height:1.35}.related-grid p{margin:.7rem 1rem 1rem}.related-grid section>a:last-child{margin:auto 1rem 1rem;font-size:.85rem;font-weight:650}
+@media(max-width:950px){.subgrid.related-four,.related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.featured-robot{grid-template-columns:1fr}}
+.subgrid.related-four{grid-template-columns:repeat(4,minmax(0,1fr))}.check-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}.check-grid section{border-top:1px solid var(--border-default);padding:1rem 0}.check-grid h3{font-size:1.05rem}.check-grid p{color:var(--text-secondary)}@media(max-width:950px){.subgrid.related-four{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:650px){.check-grid{grid-template-columns:1fr}}</style>
