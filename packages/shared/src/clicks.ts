@@ -50,7 +50,7 @@ export type ClickCompleteness = "attributed" | "partial" | "minimal";
 export interface ClickContext {
   productId?: string | null;
   offerId?: string | null;
-  destinationKind?: DestinationKind | null;
+  destinationKind?: DestinationKind | `${DestinationKind}:${string}` | null;
   sourcePage?: string | null;
   pageType?: PageType | string | null;
   deviceClass?: DeviceClass | string | null;
@@ -134,9 +134,12 @@ export function deviceClassFromUserAgent(ua: string | null | undefined): DeviceC
 export function clickCompleteness(c: ClickContext): ClickCompleteness {
   const hasCore = !blank(c.productId) && !blank(c.offerId);
   if (!hasCore) return "minimal";
-  if (c.destinationKind === "retailer_home" || c.destinationKind === "unavailable") return "minimal";
+  // A marketplace suffix (for example, offer_destination:GB) is additional
+  // attribution detail, not a different kind of destination.
+  const kind = c.destinationKind?.split(":")[0] ?? null;
+  if (kind === "retailer_home" || kind === "unavailable") return "minimal";
   const hasContext = !blank(c.sourcePage) && !blank(c.pageType as string) && !blank(c.deviceClass as string);
-  if (c.destinationKind === "offer_destination" && hasContext) return "attributed";
+  if (kind === "offer_destination" && hasContext) return "attributed";
   return "partial";
 }
 
