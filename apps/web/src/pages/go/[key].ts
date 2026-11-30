@@ -115,7 +115,7 @@ export const GET: APIRoute = async ({ params, locals, request }) => {
             ? "amazon_search" : "offer_destination";
         } else {
           destination = amazonDestination(destination);
-          destinationKind = searchPage ? "amazon_search" : "offer_destination";
+          destinationKind = searchPage ? "amazon_search" : exactAsin ? "offer_destination" : "retailer_home";
         }
       }
     } catch {
@@ -204,7 +204,7 @@ export const GET: APIRoute = async ({ params, locals, request }) => {
     /* Which Amazon store took the click. A US row from a UK visitor is a click
        we could not localise, so the cost of the unconfigured countries is
        countable rather than invisible. */
-    destinationVersion: marketplace === "US" ? destinationKind : `${destinationKind}:${marketplace}`,
+    destinationVersion: `${destinationKind}:${marketplace === "US" ? (country?.toUpperCase() === "US" ? "US" : "unknown") : marketplace}`,
     sourcePage,
     pageType: pageTypeFromPath(sourcePage),
     deviceClass: deviceClassFromUserAgent(request.headers.get("user-agent")),
