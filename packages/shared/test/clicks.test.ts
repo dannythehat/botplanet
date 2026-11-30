@@ -130,3 +130,32 @@ describe("summariseClickQuality", () => {
     expect(summariseClickQuality([])).toEqual({ total: 0, attributed: 0, partial: 0, minimal: 0 });
   });
 });
+
+describe("international outbound attribution", () => {
+  const productClick = {
+    productId: "prod-test",
+    offerId: "offer-test",
+    sourcePage: "/robots/companion-robots/test/",
+    pageType: "product",
+    deviceClass: "mobile",
+  } as const;
+
+  it("counts exact-product clicks from a foreign marketplace as fully attributed", () => {
+    expect(clickCompleteness({ ...productClick, destinationKind: "offer_destination:GB" })).toBe("attributed");
+    expect(clickCompleteness({ ...productClick, destinationKind: "offer_destination:CA" })).toBe("attributed");
+  });
+
+  it("never conflates search fallbacks with exact product clicks", () => {
+    expect(clickCompleteness({ ...productClick, destinationKind: "amazon_search:GB" })).toBe("partial");
+    expect(clickCompleteness({ ...productClick, destinationKind: "amazon_search:AU" })).toBe("partial");
+  });
+
+  it("keeps retailer homepage clicks outside product-click totals", () => {
+    expect(clickCompleteness({ ...productClick, destinationKind: "retailer_home:AU" })).toBe("minimal");
+    expect(summariseClickQuality([
+      { ...productClick, destinationKind: "offer_destination:GB" },
+      { ...productClick, destinationKind: "amazon_search:GB" },
+      { ...productClick, destinationKind: "retailer_home:AU" },
+    ])).toEqual({ total: 3, attributed: 1, partial: 1, minimal: 1 });
+  });
+});
