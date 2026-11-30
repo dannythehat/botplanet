@@ -10,6 +10,7 @@ import {
 import { getDb, schema } from "../../lib/db";
 import { amazonDestination } from "../../lib/site";
 import { destinationFor } from "../../content/commerce/destinations";
+import { ownerAmazonLinks, unavailableAmazonProducts } from "../../content/commerce/owner-amazon-links";
 import { marketplaceFor } from "../../content/commerce/amazon-marketplaces";
 import { ATTRIBUTION_HOSTS } from "../../lib/reporting";
 
@@ -88,6 +89,16 @@ export const GET: APIRoute = async ({ params, locals, request }) => {
     request.headers.get("cf-ipcountry") ??
     null;
   let marketplace = "US";
+  if (offer.retailerId === "ret-amazon") {
+    if (unavailableAmazonProducts.has(offer.productId)) {
+      return new Response("This Amazon offer is currently unavailable. Return to BotPlanet for alternatives.", { status: 410, headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" } });
+    }
+    const preferred = ownerAmazonLinks[offer.productId];
+    if (preferred && (!country || country.toUpperCase() === "US")) {
+      destination = preferred;
+      destinationKind = "offer_destination";
+    }
+  }
 
   /*
    * A manually entered Amazon destination in D1 previously bypassed the
