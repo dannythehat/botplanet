@@ -1,3 +1,4 @@
+import { ROBOT_SUBHUBS } from "../content/robot-subhubs";
 import { NEW_ROBOT_REVIEWS } from "../content/new-robot-reviews";
 import type { APIRoute } from "astro";
 import { and, eq } from "drizzle-orm";
@@ -36,6 +37,7 @@ export const GET: APIRoute = async ({ locals }) => {
   for (const r of rows) published.set(r.categorySlug, (published.get(r.categorySlug) ?? 0) + 1);
 
   const paths = [
+    ...ROBOT_SUBHUBS.map(h=>`/robots/${h.slug}/`),
     ...NEW_ROBOT_REVIEWS.map((r) => `/robots/${r.category}/${r.slug}/`),
     /* THE COMPARE ROUTES ARE FILTERED AGAINST THE CATALOGUE, not against their
        own registry flags. A route file cannot know how many products are

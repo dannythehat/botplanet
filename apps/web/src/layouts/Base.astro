@@ -208,6 +208,34 @@ const graph = schemaGraph(
     </script>}
     <script is:inline>
       document.documentElement.classList.remove("no-js");
+      // Keep BotPlanet open while visitors visit a retailer or any external site.
+      (function () {
+        function setOutbound(link) {
+          if (!link || link.hasAttribute("download")) return;
+          var url;
+          try { url = new URL(link.href, location.href); } catch (_) { return; }
+          if (!/^https?:$/.test(url.protocol)) return;
+          var local = url.origin === location.origin || /^(www\.)?botplanet\.io$/i.test(url.hostname);
+          if (local && !/^\/go(?:\/|$)/i.test(url.pathname)) return;
+          link.target = "_blank";
+          link.relList.add("noopener", "noreferrer");
+        }
+        function scan(root) {
+          if (!(root instanceof Element)) return;
+          if (root.matches("a[href]")) setOutbound(root);
+          root.querySelectorAll("a[href]").forEach(setOutbound);
+        }
+        scan(document.documentElement);
+        document.addEventListener("click", function (event) {
+          if (event.target instanceof Element) setOutbound(event.target.closest("a[href]"));
+        }, true);
+        if ("MutationObserver" in window) new MutationObserver(function (changes) {
+          changes.forEach(function (change) {
+            if (change.type === "attributes") setOutbound(change.target);
+            else change.addedNodes.forEach(scan);
+          });
+        }).observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:["href"]});
+      })();
 
       (function () {
         var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

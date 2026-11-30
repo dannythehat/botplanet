@@ -1,4 +1,5 @@
 ---
+import { ROBOT_SUBHUBS } from "../../content/robot-subhubs";
 import Base from "../../layouts/Base.astro";
 import { categoryRoutes, liveCategories } from "../../content/routes";
 import { CATEGORY_DIRECTORY_ART } from "../../content/category-directory-art";
@@ -77,6 +78,7 @@ const schema = [
     ))}
   </ul>
 
+  <section style="margin:3rem 0"><h2>Desktop and game robots</h2><ul class="category-grid">{ROBOT_SUBHUBS.map(h=><li><a class="category-card" href={`/robots/${h.slug}/`}><span class="category-card__copy"><h2>{h.name}</h2><p>{h.description}</p><span class="category-card__action">Explore reviews →</span></span></a></li>)}</ul></section>
   <section class="finder-panel" aria-labelledby="finder-heading">
     <div>
       <p class="kicker">BOTMATCH</p>

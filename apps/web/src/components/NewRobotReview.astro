@@ -1,28 +1,33 @@
 ---
+import { ROBOT_SUBHUBS } from "../content/robot-subhubs";
+import { REVIEWS } from "../content/reviews";
 import Base from "../layouts/Base.astro";
 import "../styles/prose.css";
 interface Props { item: typeof import("../content/new-robot-reviews").NEW_ROBOT_REVIEWS[number] }
 const { item } = Astro.props;
+const hub = ROBOT_SUBHUBS.find(h=>h.parent===item.category)!;
 const path = `/robots/${item.category}/${item.slug}/`;
 ---
 <Base title={item.title} description={item.description} path={path} ogImage={item.image}>
   <article class="new-robot">
-    <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/robots/">Robots</a> / <a href={`/robots/${item.category}/`}>{item.category==="companion-robots"?"Companion robots":"Educational robots"}</a></nav>
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/robots/">Robots</a> / <a href={`/robots/${item.category}/`}>{item.category==="companion-robots"?"Companion robots":"Educational robots"}</a> / <a href={`/robots/${hub.slug}/`}>{hub.name}</a></nav>
     <p class="eyebrow">BotPlanet buying guide • US edition</p>
     <h1>{item.name} review</h1>
     <div class="robot-intro">
       <figure><img src={item.image} alt={item.alt} width="800" height="680" fetchpriority="high" referrerpolicy="no-referrer"/><figcaption>Product imagery from the referenced product source.</figcaption></figure>
-      <div><p>{item.intro}</p><h2>Our verdict</h2><p>{item.verdict}</p><a class="btn robot-buy" href={item.url} rel="sponsored nofollow noopener">Check price on Amazon US</a><p class="disclosure">As an Amazon Associate, BotPlanet earns from qualifying purchases.</p><p>Research-based review. Not hands-on tested. Updated November 30, 2026.</p></div>
+      <div><p>{item.intro}</p><h2>Our verdict</h2><p>{item.verdict}</p><a class="btn robot-buy" href={item.url} target="_blank" rel="sponsored nofollow noopener noreferrer">Check price on Amazon US</a><p class="disclosure">As an Amazon Associate, BotPlanet earns from qualifying purchases.</p><p>Research-based review. Not hands-on tested. Updated November 30, 2026.</p></div>
     </div>
     <h2>Key specifications</h2><dl class="robot-facts">{item.facts.map(([label,value])=><div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
     <div class="robot-columns"><section><h2>What we like</h2><ul>{item.pros.map(x=><li>{x}</li>)}</ul></section><section><h2>What to consider</h2><ul>{item.cons.map(x=><li>{x}</li>)}</ul></section></div>
     {item.sections.map(([heading,body])=><section><h2>{heading}</h2><p>{body}</p></section>)}
     <h2>Frequently asked questions</h2>{item.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
-    <h2>Where to buy in the US</h2><p>Check the current price, seller, model and availability before ordering. Prices and stock can change.</p><a class="btn robot-buy" href={item.url} rel="sponsored nofollow noopener">View {item.name} on Amazon</a>
+    <h2>Where to buy in the US</h2><p>Check the current price, seller, model and availability before ordering. Prices and stock can change.</p><a class="btn robot-buy" href={item.url} target="_blank" rel="sponsored nofollow noopener noreferrer">View {item.name} on Amazon</a>
+    <h2>Related products and alternatives</h2><p><a href={`/robots/${hub.slug}/`}>Explore all {hub.name.toLowerCase()}</a></p>
+    <div class="related-grid">{hub.related.map(([slug,label,body])=>{const review=REVIEWS[slug];return <section><a href={`/robots/${hub.parent}/${slug}/`}>{review?.image && <img src={review.image.src} alt={review.image.alt} width="320" height="220" loading="lazy"/>}</a><h3><a href={`/robots/${hub.parent}/${slug}/`}>{label}</a></h3><p>{body}</p><a href={`/robots/${hub.parent}/${slug}/`}>Read review</a></section>})}</div>
     <h2>Explore more robots</h2><ul>{item.related.map(([label,href])=><li><a href={href}>{label}</a></li>)}</ul>
-    <h2>Sources and methodology</h2><p>Specifications are based on <a href={item.source} rel="noopener">{item.sourceLabel}</a> and the owner-supplied listing. We have not independently tested the robot. No star rating or unverified live price is published.</p>
+    <h2>Sources and methodology</h2><p>Specifications are based on <a href={item.source} target="_blank" rel="noopener noreferrer">{item.sourceLabel}</a> and the owner-supplied listing. We have not independently tested the robot. No star rating or unverified live price is published.</p>
   </article>
 </Base>
 <style>
 .new-robot{max-width:1040px;margin:2rem auto 4rem;line-height:1.75}.new-robot h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.15;margin:1rem 0 2rem}.new-robot h2{margin-top:2rem;font-size:1.5rem}.robot-intro,.robot-columns{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}.robot-intro figure{margin:0}.robot-intro img{width:100%;height:auto;max-height:440px;object-fit:contain;background:#fff;border-radius:16px}.robot-intro figcaption,.disclosure{font-size:.8rem;opacity:.8}.robot-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.robot-facts div,.robot-columns section{padding:1rem;border:1px solid #495362;border-radius:12px}.robot-facts dt{font-weight:700}.robot-facts dd{margin:0}.robot-buy{display:inline-block;background:#f4c45e;color:#151515;padding:12px 22px;border-radius:8px;font-weight:700;text-decoration:none}.new-robot details{border-bottom:1px solid #495362;padding:12px 0}.new-robot summary{cursor:pointer;font-weight:600}.eyebrow{margin-top:2rem;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}@media(max-width:720px){.robot-intro,.robot-columns,.robot-facts{grid-template-columns:1fr}}
-</style>
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1rem}.related-grid section{border:1px solid var(--border-default);border-radius:12px;padding:1rem}.related-grid img{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:white;border-radius:8px}</style>
