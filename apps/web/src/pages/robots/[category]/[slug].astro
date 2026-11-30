@@ -1,4 +1,5 @@
 ---
+import { unavailableAmazonProducts } from "../../../content/commerce/owner-amazon-links";
 import Base from "../../../layouts/Base.astro";
 import { getDb, schema } from "../../../lib/db";
 import { productMetaDescription } from "../../../lib/product-meta";
@@ -99,7 +100,7 @@ try {
 }
 
 const engineOffers = buildOffers(new Date(), { live: live ? [live] : [] })
-  .filter((o) => o.productId === product.id)
+  .filter((o) => o.productId === product.id && !(o.retailerId === "ret-amazon" && unavailableAmazonProducts.has(o.productId)))
   .map((o) => ({ offer: o, pub: publicationFor(o) }))
   .filter((x) => x.pub.showable);
 
