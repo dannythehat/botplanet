@@ -191,12 +191,13 @@ const graph = schemaGraph(
           var sameSite = url.origin === location.origin;
           var redirect = sameSite && /^\/go\/[a-z0-9-]+\/?$/i.test(url.pathname);
           var amazon = !sameSite && /^(?:www\.)?amazon\.com(?:\.au|\.br|\.mx)?$|^(?:www\.)?amazon\.(?:co\.uk|ca|de|fr|it|es|nl|se|pl|co\.jp)$/i.test(url.hostname);
-          if (!redirect && !amazon) return;
+          var shortAmazon = !sameSite && url.hostname === "link.amazon";
+          if (!redirect && !amazon && !shortAmazon) return;
           var asin = amazon ? url.pathname.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})(?:\/|$)/i) : null;
           var source = location.pathname.replace(/^\/recommendation\/[^/]+.*$/, "/recommendation/");
           window.gtag("event", "affiliate_outbound", {
             source_path: source,
-            destination_kind: redirect ? "internal_redirect" : asin ? "amazon_product" : /^\/s\/?$/.test(url.pathname) ? "amazon_search" : "amazon_other",
+            destination_kind: redirect ? "internal_redirect" : shortAmazon ? "amazon_owner_short_link" : asin ? "amazon_product" : /^\/s\/?$/.test(url.pathname) ? "amazon_search" : "amazon_other",
             affiliate_key: redirect ? url.pathname.split("/")[2] : asin ? asin[1] : "unknown",
             transport_type: "beacon"
           });
