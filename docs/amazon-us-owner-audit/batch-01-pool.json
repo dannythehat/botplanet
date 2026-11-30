@@ -1,0 +1,81 @@
+{
+  "checkedOn": "2026-11-30",
+  "market": "US",
+  "source": "Owner review of Amazon US links; no independent availability or price check",
+  "batch": 1,
+  "products": [
+    {
+      "productId": "prod-dolphin-nautilus-cc-plus",
+      "asin": "B09K4C9WGF",
+      "url": "https://www.amazon.com/dp/B09K4C9WGF",
+      "status": "unavailable",
+      "availability": "Currently unavailable. We don't know when or if this item will be back in stock."
+    },
+    {
+      "productId": "prod-polaris-freedom",
+      "asin": "B0BX9DJS7R",
+      "url": "https://www.amazon.com/dp/B0BX9DJS7R",
+      "status": "owner_confirmed_correct"
+    },
+    {
+      "productId": "prod-betta-se-plus",
+      "asin": "B0CVMQ3XBX",
+      "url": "https://www.amazon.com/dp/B0CVMQ3XBX",
+      "status": "owner_confirmed_correct"
+    },
+    {
+      "productId": "prod-beatbot-aquasense-2-ultra",
+      "asin": "B0G7B6F5FZ",
+      "url": "https://www.amazon.com/dp/B0G7B6F5FZ",
+      "status": "owner_confirmed_correct"
+    },
+    {
+      "productId": "prod-aiper-scuba-x1",
+      "asin": "B0GMPWMS2H",
+      "url": "https://www.amazon.com/dp/B0GMPWMS2H",
+      "status": "owner_confirmed_correct"
+    },
+    {
+      "productId": "prod-dolphin-e10",
+      "asin": "B0GV15VY1N",
+      "url": "https://www.amazon.com/dp/B0GV15VY1N",
+      "status": "owner_confirmed_correct"
+    },
+    {
+      "productId": "prod-aiper-seagull-se",
+      "asin": "B0DJ6MV81N",
+      "url": "https://www.amazon.com/dp/B0DJ6MV81N",
+      "status": "owner_confirmed_correct"
+    },
+    {
+      "productId": "prod-dolphin-proteus-dx4-plus",
+      "asin": "B083YWJ5PQ",
+      "url": "https://www.amazon.com/dp/B083YWJ5PQ",
+      "status": "owner_confirmed_correct"
+    },
+    {
+      "productId": "prod-aiper-scuba-v3-ai-vision",
+      "asin": "B0GG97427D",
+      "url": "https://www.amazon.com/dp/B0GG97427D",
+      "status": "owner_confirmed_correct"
+    },
+    {
+      "productId": "prod-wybot-c1",
+      "asin": "B0GYWJMNWK",
+      "url": "https://www.amazon.com/dp/B0GYWJMNWK",
+      "status": "owner_confirmed_correct"
+    },
+    {
+      "productId": "prod-dolphin-premier",
+      "asin": "B0GTYX922J",
+      "url": "https://www.amazon.com/dp/B0GTYX922J",
+      "status": "owner_confirmed_correct"
+    },
+    {
+      "productId": "prod-aiper-scuba-s1",
+      "asin": "B0FJ818NNZ",
+      "url": "https://www.amazon.com/dp/B0FJ818NNZ",
+      "status": "owner_confirmed_correct"
+    }
+  ]
+}
