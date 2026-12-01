@@ -181,6 +181,8 @@ export interface LadderEntry {
   slug: string;
   name: string;
   href: string;
+  /** The review's own one line on who it suits. */
+  bestFor: string;
   /** Recorded facts that separate this one from its siblings. */
   separators: { label: string; value: string }[];
 }
@@ -201,6 +203,7 @@ export function winbotLadder(): LadderEntry[] {
       slug: r.slug,
       name: r.title.replace(/\s+review$/i, "").trim(),
       href: `/robots/${r.categorySlug}/${r.slug}/`,
+      bestFor: firstSentence(r.bestFor),
       separators: LADDER_SEPARATORS.map((s) => ({
         label: s.label,
         value: specValue(r, s.match) ?? "Not published",
@@ -330,11 +333,11 @@ export interface CompanionFitRow {
   skipIf: string;
 }
 
-const firstSentence = (text: string): string => {
+function firstSentence(text: string): string {
   const t = text.trim().replace(/\s+/g, " ");
   const m = t.match(/^.*?[.!?](?=\s|$)/);
   return (m ? m[0] : t).replace(/\.$/, "") + ".";
-};
+}
 
 export function companionFit(): CompanionFitRow[] {
   return Object.values(REVIEWS)
