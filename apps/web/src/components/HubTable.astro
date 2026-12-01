@@ -18,7 +18,7 @@
  */
 import WinbotLadder from "./WinbotLadder.astro";
 import CapabilityTable from "./CapabilityTable.astro";
-import { winbotLadder, companionCapabilities } from "../content/decision-tables";
+import { winbotLadder, companionFit } from "../content/decision-tables";
 
 interface Props {
   category: string;
@@ -27,4 +27,4 @@ interface Props {
 const { category } = Astro.props;
 ---
 {category === "window-cleaning-robots" && <WinbotLadder entries={winbotLadder()} />}
-{category === "companion-robots" && <CapabilityTable rows={companionCapabilities()} />}
+{category === "companion-robots" && <CapabilityTable rows={companionFit()} />}

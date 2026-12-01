@@ -314,3 +314,37 @@ export function companionCapabilities(): CapabilityRow[] {
     }))
     .sort((a, b) => a.name.localeCompare(b.name));
 }
+
+
+/* ============================================================
+   COMPANION HUB, WHO EACH ONE SUITS.
+
+   Built from each review's own "best for" and "not ideal for" lines, so
+   every cell holds something a buyer can use and none is ever empty.
+   ============================================================ */
+export interface CompanionFitRow {
+  slug: string;
+  name: string;
+  href: string;
+  bestFor: string;
+  skipIf: string;
+}
+
+const firstSentence = (text: string): string => {
+  const t = text.trim().replace(/\s+/g, " ");
+  const m = t.match(/^.*?[.!?](?=\s|$)/);
+  return (m ? m[0] : t).replace(/\.$/, "") + ".";
+};
+
+export function companionFit(): CompanionFitRow[] {
+  return Object.values(REVIEWS)
+    .filter((r) => r.categorySlug === "companion-robots")
+    .map((r) => ({
+      slug: r.slug,
+      name: r.title.replace(/\s+review$/i, "").trim(),
+      href: `/robots/${r.categorySlug}/${r.slug}/`,
+      bestFor: firstSentence(r.bestFor),
+      skipIf: firstSentence(r.notIdealFor),
+    }))
+    .sort((a, b) => a.name.localeCompare(b.name));
+}

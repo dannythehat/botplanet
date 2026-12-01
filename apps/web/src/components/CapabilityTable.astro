@@ -22,28 +22,21 @@
    actually mentions touch.
    ============================================================ */
 import SectionHead from "./SectionHead.astro";
-import type { CapabilityRow } from "../content/decision-tables";
+import type { CompanionFitRow } from "../content/decision-tables";
 
 interface Props {
-  rows: CapabilityRow[];
+  rows: CompanionFitRow[];
 }
 
 const { rows } = Astro.props;
-const labels = rows[0]?.cells.map((c) => c.label) ?? [];
-
-/* Counted, not asserted: the sentence under the table states how thin the
-   published record is, and the number has to come from the data or it is the
-   kind of claim this component exists to avoid. */
-const cells = rows.length * (labels.length || 1);
-const published = rows.reduce((n, r) => n + r.cells.filter((c) => c.published).length, 0);
 ---
 
 {rows.length > 0 && (
-  <section class="bp-cap" id="what-each-one-does" aria-label="What each one actually does">
+  <section class="bp-cap" id="what-each-one-does" aria-label="Who each one suits">
     <SectionHead
       eyebrow="Side by side"
-      title="What each one actually does"
-      intro="Five questions people ask about a robot pet before anything else, answered only where the manufacturer publishes an answer. Every value is that maker's own wording, taken from the product's review."
+      title="Who each one suits"
+      intro="The short version of each review: who it is for and who should look elsewhere."
     />
 
     <div class="bp-cap__scroll">
@@ -51,27 +44,21 @@ const published = rows.reduce((n, r) => n + r.cells.filter((c) => c.published).l
         <thead>
           <tr>
             <th scope="col">Robot</th>
-            {labels.map((l) => <th scope="col">{l}</th>)}
+            <th scope="col">Best for</th>
+            <th scope="col">Skip it if</th>
           </tr>
         </thead>
         <tbody>
           {rows.map((r) => (
             <tr>
               <th scope="row"><a href={r.href}>{r.name}</a></th>
-              {r.cells.map((c) => (
-                <td data-published={c.published ? "true" : "false"}>{c.value}</td>
-              ))}
+              <td>{r.bestFor}</td>
+              <td>{r.skipIf}</td>
             </tr>
           ))}
         </tbody>
       </table>
     </div>
-
-    <p class="note bp-cap__note">
-      Manufacturers publish an answer in {published} of these {cells} cells. The gaps are not
-      failings of the robots — they are what each company chooses to tell you before you buy, and
-      reading down a column is the fastest way to see who tells you least.
-    </p>
   </section>
 )}
 
@@ -110,11 +97,6 @@ const published = rows.reduce((n, r) => n + r.cells.filter((c) => c.published).l
   }
 
   .bp-cap__table tbody th { font-weight: 650; white-space: nowrap; }
-
-  .bp-cap__table td[data-published="false"] {
-    color: var(--text-secondary);
-    font-style: italic;
-  }
 
   .bp-cap__note { margin-top: 0.75rem; }
 </style>
