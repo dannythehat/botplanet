@@ -419,7 +419,12 @@ describe("public integration", () => {
        on purpose (so they win the tie for a product's picture), and so they do not
        resolve to an `art-` record. */
     const SKIMMERS = ["prod-betta-se-plus", "prod-aiper-ecosurfer-s2", "prod-beatbot-iskim", "prod-brinbo-sk01"];
-    const id = [...ARTWORK_PRODUCT_IDS].find((i) => !SKIMMERS.includes(i))!;
+    /* Manufacturer packshots are also product heroes. This assertion is about
+       owner artwork (the art- records) beating a placeholder, so it has to
+       pick a product that actually has one. */
+    const id = [...ARTWORK_PRODUCT_IDS].find(
+      (i) => !SKIMMERS.includes(i) && MEDIA_ASSETS.some((a) => a.productId === i && a.id.startsWith("art-")),
+    )!;
     const chosen = resolveImage(id, "listing_card")!;
     expect(chosen.assetId.startsWith("art-")).toBe(true);
     expect(chosen.bleed).toBe(true);

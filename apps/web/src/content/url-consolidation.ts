@@ -17,6 +17,7 @@ export const URL_CONSOLIDATION_REDIRECTS: Readonly<Record<string, string>> = {
   "/compare/self-cleaning-litter-boxes/": "/robots/self-cleaning-litter-boxes/",
   "/compare/educational-coding-robots/": "/robots/educational-coding-robots/",
   "/compare/grill-cleaning-robots/": "/robots/grill-cleaning-robots/",
+  "/compare/robot-dogs/": "/robots/robot-dogs/",
   "/guides/robotic-pool-cleaners/": "/robots/robotic-pool-cleaners/",
 };
 

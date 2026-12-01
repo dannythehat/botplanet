@@ -111,6 +111,15 @@ export const BOTMATCH_JOURNEYS: Record<string, BotMatchJourney> = {
     href: routes.botmatch("self-cleaning-litter-boxes"),
     accent: true,
   },
+  "robot-dogs": {
+    category: "robot-dogs",
+    ctaLabel: "Find my robot dog",
+    subject: "robot dog",
+    matchAgainst: "a toy or a kit",
+    journeyTitle: "Find your robot dog",
+    explanation: "Two questions separate a remote-control toy from a kit, then stop if the listings cannot pick a winner.",
+    href: routes.botmatch("robot-dogs"),
+  },
   "grill-cleaning-robots": {
     category: "grill-cleaning-robots",
     ctaLabel: "Find My Grill Cleaner",

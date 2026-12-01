@@ -66,6 +66,11 @@ export const PRODUCT_CLASSES = [
      only one bought to be outgrown: every other robot on this site is judged
      on how well it does a job, this one on whether a child keeps using it. */
   "educational_robot", // coding and STEM robot, kit or pre-built
+  /* Robot dogs, added 1 December 2026. Two classes, because a remote-control
+     toy and a programmable quadruped kit are not substitutes and must not be
+     able to win each other's recommendation. Loona stays a companion_robot. */
+  "robot_dog_toy", // remote-control interactive toy dog
+  "programmable_quadruped", // open-source or kit quadruped, not an RC toy
   /* Robot snow blowers, added 11 August 2026 for the Yarbo, the only consumer
      machine of its kind sold in the US.
 
@@ -185,6 +190,11 @@ export const CLEANING_SURFACES = [
   "block_coding", // Scratch-style drag-and-drop, the usual middle step
   "text_coding", // real Python or JavaScript, where it stops being a toy
   "build_it_yourself", // assembled from parts rather than arriving finished
+  /* Robot dogs. The column name is still "cleans"; these are capabilities a
+     buyer can ask for. A toy listing's remote control and a kit listing's
+     open-source claim are the split the matcher is allowed to use. */
+  "remote_control", // a handheld remote is named on the listing
+  "open_source", // the listing describes an open-source quadruped kit
 ] as const;
 export type CleaningSurface = (typeof CLEANING_SURFACES)[number];
 

@@ -58,6 +58,62 @@ export interface InternalAnchor {
    reader at the bottom of a review with nowhere to go. internal-links.test.ts
    checks the anchors that DO exist resolve; it cannot check for absence. */
 export const CATEGORY_ANCHORS: Record<string, InternalAnchor[]> = {
+  "robot-dogs": [
+    {
+      anchor: "Petoi Bittle X V2",
+      href: "/robots/robot-dogs/petoi-bittle-x-v2/",
+      why: "The pre-assembled lite-servo configuration. Longer than a bare Bittle so a mention of this exact kit does not land on a different machine.",
+      status: "live",
+    },
+    {
+      anchor: "MechDog Standard Kit",
+      href: "/robots/robot-dogs/mechdog-standard/",
+      why: "The Standard Kit only. A bare MechDog mention can mean the Pro, which this site does not sell from that page.",
+      status: "live",
+    },
+    {
+      anchor: "Ruko 18011",
+      href: "/robots/robot-dogs/ruko-18011/",
+      why: "The kids-toy listing B0FLXCXPHD. Named on the other robot-dog pages when they point at a remote-control toy.",
+      status: "live",
+    },
+    {
+      anchor: "Contixo R3",
+      href: "/robots/robot-dogs/contixo-r3/",
+      why: "The Pink Contixo R3. The phrase is how the other pages name the budget toy.",
+      status: "live",
+    },
+    {
+      anchor: "best robot dog toys",
+      href: "/guides/robot-dog-toys/",
+      why: "The ranked 2026 guide. The catalogue hub cedes that wording and should send the reader there.",
+      status: "live",
+    },
+    {
+      anchor: "Loona Petbot",
+      href: "/robots/companion-robots/loona/",
+      why: "The AI pet stays on its companion review. Toy and kit pages name it when the comparison is a different kind of machine.",
+      status: "live",
+    },
+    {
+      anchor: "robot dog catalogue",
+      href: "/robots/robot-dogs/",
+      why: "The hub. Product pages use this phrase when they send the reader back to the full list.",
+      status: "live",
+    },
+    {
+      anchor: "coding robots for kids",
+      href: "/robots/educational-coding-robots/",
+      why: "Screen-based coding robots that are not quadrupeds. The robot-dog pages point there instead of absorbing them.",
+      status: "live",
+    },
+    {
+      anchor: "companion robots",
+      href: "/robots/companion-robots/",
+      why: "The companion hub, for readers who wanted an AI pet rather than a quadruped toy or kit.",
+      status: "live",
+    },
+  ],
   "educational-coding-robots": [
     /* ADDED 1 OCTOBER 2026 — the retrofit rule, for the two reviews that shipped
        on 27 September with one inbound link between them. The older Sphero and
@@ -546,6 +602,12 @@ export const CATEGORY_ANCHORS: Record<string, InternalAnchor[]> = {
          back to the hub in its own words. Safe below the longer anchors: the
          literal string "robot pet" appears in none of them — "robotic pet for
          elderly" is "robotic", not "robot ". */
+      anchor: "robot dog catalogue",
+      href: "/robots/robot-dogs/",
+      why: "Loona and Moflin already talk about robot dog toys. The catalogue is the new home for the quadruped toys and kits, and those older reviews should reach it.",
+      status: "live",
+    },
+    {
       anchor: "robot pet",
       href: "/robots/companion-robots/",
       why: "The category's own head term at 8,100/mo. Any page in this family that uses the phrase in passing should reach the hub that owns it, and the guides use it constantly.",

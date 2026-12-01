@@ -39,6 +39,7 @@ const SCORING_CONFIG_BY_CATEGORY: Record<string, string> = {
   "grill-cleaning-robots": "sc-grill-v1",
   "robot-vacuums": "sc-vacuum-v1",
   "educational-coding-robots": "sc-coding-v1",
+  "robot-dogs": "sc-robot-dogs-v1",
 };
 
 export const POST: APIRoute = async ({ request, locals }) => {

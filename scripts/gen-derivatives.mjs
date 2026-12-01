@@ -567,6 +567,11 @@ const SOURCES = [
   "/media/reviews/brinbo-sk01/render.webp",
   "/media/reviews/beatbot-iskim/render.webp",
   "/media/reviews/aiper-ecosurfer-s2/render.webp",
+  // 1 December 2026: manufacturer packshots for the four robot-dog listings.
+  "/media/robot-dogs/ruko-18011/hero.webp",
+  "/media/robot-dogs/contixo-r3/hero.webp",
+  "/media/robot-dogs/petoi-bittle-x-v2/hero.webp",
+  "/media/robot-dogs/mechdog-standard/hero.webp",
 ];
 
 const run = async () => {

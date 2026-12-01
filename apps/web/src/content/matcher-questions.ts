@@ -1337,6 +1337,54 @@ const CODING_QUESTIONS: MatcherQuestion[] = [
   },
 ];
 
+/* Robot dogs. Only the split the listings support: a remote-control toy
+   versus a kit, plus a budget band from the 1 December 2026 Amazon reads.
+   Avoids the words the other categories' guards reserve. */
+const ROBOT_DOG_QUESTIONS: MatcherQuestion[] = [
+  {
+    id: "primary_need",
+    kicker: "The machine",
+    q: "What kind of robot dog are you looking for?",
+    options: [
+      {
+        label: "A remote-control toy",
+        hint: "Out of the box, driven with a remote",
+        scores: { primary_need: "rc_toy", desired_cleans: ["remote_control"] },
+      },
+      {
+        label: "A kit you write for yourself",
+        hint: "Scratch, Python or Arduino, not a remote-control toy",
+        scores: { primary_need: "stem_kit", desired_cleans: ["open_source"] },
+      },
+      {
+        label: "Show me both",
+        hint: "A tie stays a tie",
+        scores: { primary_need: "either" },
+      },
+    ],
+  },
+  {
+    id: "budget_tier",
+    kicker: "Your budget",
+    q: "Roughly what do you want to spend?",
+    options: [
+      { label: "Under $100", hint: "The two toy listings we read were in this band", scores: { budget_tier: "budget" } },
+      { label: "Around $300", hint: "The two kits we read were in this band", scores: { budget_tier: "premium" } },
+      { label: "No preference", scores: { budget_tier: "no_pref" } },
+    ],
+  },
+  {
+    id: "known_model",
+    kicker: "Already decided",
+    q: "Have you already picked one of the listings we read?",
+    options: [
+      { label: "The Pink Contixo", hint: "Noted for the email. It does not split two toys that score the same." },
+      { label: "The Ruko 18011", hint: "Noted for the email. It does not split two toys that score the same." },
+      { label: "No model yet", hint: "The shortlist stays a tie inside each group." },
+    ],
+  },
+];
+
 /* ============================================================
    The registry
    ============================================================ */
@@ -1361,6 +1409,7 @@ export const MATCHER_QUESTIONS_BY_CATEGORY: Record<string, MatcherQuestion[]> = 
   "grill-cleaning-robots": GRILL_QUESTIONS,
   "robot-vacuums": VACUUM_QUESTIONS,
   "educational-coding-robots": CODING_QUESTIONS,
+  "robot-dogs": ROBOT_DOG_QUESTIONS,
 };
 
 /**
@@ -1386,6 +1435,7 @@ export const MATCHER_DEFAULTS: Record<string, ScoreFragment> = {
   "grill-cleaning-robots": { power_pref: "no_pref", pool_length_ft: null, pool_area_sqft: null },
   "robot-vacuums": { power_pref: "no_pref", pool_length_ft: null, pool_area_sqft: null },
   "educational-coding-robots": { power_pref: "no_pref", pool_length_ft: null, pool_area_sqft: null },
+  "robot-dogs": { power_pref: "no_pref", pool_length_ft: null, pool_area_sqft: null },
 };
 
 /**
@@ -1464,6 +1514,13 @@ export const MATCHER_TASKS_BY_CATEGORY: Record<string, string[]> = {
     "Looking at what happens when the built-in challenges run out",
     "Weighing what each one costs against how sure you are",
     "Ranking on suitability — before any retailer is considered",
+  ],
+  "robot-dogs": [
+    "Separating remote-control toys from kits",
+    "Checking the capability you asked for",
+    "Comparing your budget with the price band on each catalogue row",
+    "Leaving a tie as a tie when two machines score the same",
+    "Ranking on suitability before any retailer is considered",
   ],
 };
 

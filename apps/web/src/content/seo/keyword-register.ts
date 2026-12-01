@@ -488,8 +488,8 @@ export const KEYWORD_REGISTER: PageKeywords[] = [
       },
       {
         term: "robot dog",
-        path: "",
-        why: "90,500/mo and refused outright rather than ceded to anything. The SERP is $1,600 Unitree developer quadrupeds at one end and Target's children's toys at the other, with an industrial inspection story in the middle. 'robotic puppy' runs 49,500 in November against 1,900 in June — a 26x swing that is the signature of a Christmas toy, not a household robot. Nothing BotMatch could score.",
+        path: "/robots/robot-dogs/",
+        why: "Handed to the robot dog catalogue on 1 December 2026. The earlier refusal treated the SERP as not ours. The new hub is the catalogue and does not use best-of wording. The buying guide keeps the ranked 2026 page.",
       },
       {
         term: "ai robot for kids",
@@ -2045,11 +2045,16 @@ export const KEYWORD_REGISTER: PageKeywords[] = [
   },
   {
     path: "/robots/robotic-lawn-mowers/worx-landroid-vision-wr320/",
+    /* Volumes re-read 1 December 2026. worx landroid vision stays 260.
+       worx wr320 is 70. The title keeps WORX and WR320 with Landroid Vision
+       between them so the family name stays; the exact bigram is not required
+       in the title. */
     primary: { term: "worx landroid vision", volume: 260, difficulty: 0, mustAppear: true },
     secondary: [
       { term: "landroid vision", volume: 50, difficulty: 0, mustAppear: true },
+      { term: "worx wr320", volume: 70, difficulty: 0, mustAppear: false },
     ],
-    researchedOn: RUN_AUGUST_10,
+    researchedOn: "2026-12-01",
   },
   {
     path: "/robots/robotic-lawn-mowers/dreame-a3-awd-1000/",
@@ -2850,6 +2855,94 @@ export const KEYWORD_REGISTER: PageKeywords[] = [
        matters — not building a page aimed at the bare brand query — holds
        either way. */
     researchedOn: RUN_VACUUM,
+  },
+  {
+    path: "/robots/robot-dogs/",
+    primary: { term: "robot dog", volume: 74000, difficulty: 7, mustAppear: true },
+    secondary: [
+      { term: "robot dog toys", volume: 14800, difficulty: 0, mustAppear: true },
+      { term: "quadruped robot", volume: 1600, difficulty: 3, mustAppear: true },
+    ],
+    cededTo: [
+      {
+        term: "best robot dog toys",
+        path: "/guides/robot-dog-toys/",
+        why: "The guide already ranks picks under a 2026 best-of title. The hub is the catalogue and does not take that wording.",
+      },
+      {
+        term: "best robot dog",
+        path: "/guides/robot-dog-toys/",
+        why: "Best-of intent stays on the buying guide. A second best page would cannibalise a URL that already gets sessions.",
+      },
+    ],
+    researchedOn: "2026-12-01",
+  },
+  {
+    path: "/robots/robot-dogs/ruko-18011/",
+    primary: { term: "ruko robot dog", volume: 210, difficulty: 0, mustAppear: true },
+    secondary: [
+      { term: "ruko 18011", volume: 20, difficulty: 0, mustAppear: true },
+    ],
+    cededTo: [
+      {
+        term: "robot dog",
+        path: "/robots/robot-dogs/",
+        why: "The category head term belongs to the hub. This page is one model.",
+      },
+    ],
+    researchedOn: "2026-12-01",
+  },
+  {
+    path: "/robots/robot-dogs/contixo-r3/",
+    primary: { term: "contixo r3 robot dog", volume: 2900, difficulty: 0, mustAppear: true },
+    secondary: [
+      { term: "contixo robot dog", volume: 170, difficulty: 0, mustAppear: false },
+      { term: "contixo r3", volume: 30, difficulty: 0, mustAppear: true },
+    ],
+    cededTo: [
+      {
+        term: "robot dog",
+        path: "/robots/robot-dogs/",
+        why: "The category head term belongs to the hub. This page is the Pink listing only.",
+      },
+    ],
+    researchedOn: "2026-12-01",
+  },
+  {
+    path: "/robots/robot-dogs/petoi-bittle-x-v2/",
+    /* Labs returned no KD for petoi bittle robot dog on 1 December 2026.
+       difficulty 0 here means unmeasured, not easy. */
+    primary: { term: "petoi bittle robot dog", volume: 480, difficulty: 0, mustAppear: true },
+    secondary: [
+      { term: "petoi bittle", volume: 390, difficulty: 0, mustAppear: true },
+      { term: "petoi bittle x", volume: 90, difficulty: 15, mustAppear: false },
+      { term: "bittle x", volume: 40, difficulty: 0, mustAppear: false },
+      { term: "programmable robot dog", volume: 90, difficulty: 10, mustAppear: false },
+    ],
+    cededTo: [
+      {
+        term: "robot dog",
+        path: "/robots/robot-dogs/",
+        why: "The category head term belongs to the hub. This page is one configuration.",
+      },
+    ],
+    researchedOn: "2026-12-01",
+  },
+  {
+    path: "/robots/robot-dogs/mechdog-standard/",
+    primary: { term: "mechdog", volume: 50, difficulty: 0, mustAppear: true },
+    secondary: [
+      { term: "hiwonder mechdog", volume: 50, difficulty: 3, mustAppear: false },
+      { term: "open source robot dog", volume: 110, difficulty: 22, mustAppear: false },
+    ],
+    cededTo: [
+      {
+        term: "robot dog",
+        path: "/robots/robot-dogs/",
+        why: "The category head term belongs to the hub. This page is the Standard Kit only.",
+      },
+    ],
+    researchedOn: "2026-12-01",
   },
 ];
 

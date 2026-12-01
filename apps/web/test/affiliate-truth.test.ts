@@ -49,7 +49,8 @@ describe("Amazon referral configuration", () => {
     expect(guide).toContain('import { amazonDestination } from "../../lib/site"');
     expect(guide).not.toContain("tag=botplanet-20");
     expect(guide).toContain("outboundAttrs(pick.buyHref,");
-    expect(guide).toContain("Search Amazon for Ruko 18011");
+    expect(guide).toContain("https://www.amazon.com/dp/B0FLXCXPHD");
+    expect(guide).not.toContain("amazon.com/s?k=");
   });
 
   it("keeps raw catalogue destinations untagged so the central builder remains the only tagging point", () => {
@@ -106,7 +107,7 @@ describe("production deploy smoke tests", () => {
     const workflow = readFileSync(".github/workflows/deploy-botplanet.yml", "utf8");
     expect(workflow).toContain("Verify deployed buying-guide HTML");
     expect(workflow).toContain('guide_count');
-    expect(workflow).toContain('Search Amazon for Ruko 18011');
+    expect(workflow).toContain('amazon.com/dp/B0FLXCXPHD');
   });
 });
 

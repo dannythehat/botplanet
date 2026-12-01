@@ -16,6 +16,13 @@
    keyword cluster.
    ============================================================ */
 
+import {
+  ROBOT_DOG_BOTMATCH,
+  ROBOT_DOG_DECISION,
+  ROBOT_DOG_FAQ,
+  ROBOT_DOG_SPLIT,
+  ROBOT_DOG_VERDICT,
+} from "./robot-dogs";
 import type { DecisionCard } from "../components/DecisionCards.astro";
 import type { CoverageRow } from "../components/CoverageRows.astro";
 import type { SplitPanel } from "../components/DecisionSplit.astro";
@@ -44,6 +51,8 @@ export interface DecisionSectionContent {
    and nothing in between. FAQ also feeds the FAQPage schema, so an absent
    record means no FAQ rich result. */
 export const DECISION_SECTION: Record<string, DecisionSectionContent> = {
+  /* robot-dogs */
+  ...ROBOT_DOG_DECISION,
   /* Carries the #age anchor from the hero's second CTA. Age is the category's
      hard exclusion and its real failure mode — the measured age long-tails
      are small (coding robots for 5 year olds 210, for 10 year olds 110, for 8
@@ -1276,6 +1285,8 @@ export interface SplitSectionContent {
 }
 
 export const SPLIT_SECTION: Record<string, SplitSectionContent> = {
+  /* robot-dogs — STEM kits live at #stem */
+  ...ROBOT_DOG_SPLIT,
   "educational-coding-robots": {
     id: "screen-or-app",
     eyebrow: "The fork",
@@ -3123,6 +3134,8 @@ export interface VerdictSectionContent {
 }
 
 export const VERDICT_SECTION: Record<string, VerdictSectionContent> = {
+  /* robot-dogs */
+  ...ROBOT_DOG_VERDICT,
   "educational-coding-robots": {
     id: "worth-it",
     eyebrow: "The verdict",
@@ -3421,6 +3434,8 @@ export interface FaqSectionContent {
 }
 
 export const FAQ_SECTION: Record<string, FaqSectionContent> = {
+  /* robot-dogs */
+  ...ROBOT_DOG_FAQ,
   /* From the People Also Ask boxes on the five SERPs that completed in run
      31094454463. One question appeared on two separate SERPs and is
      deliberately NOT answered here: "What is the AI robot for ADHD kids?",
@@ -4111,6 +4126,8 @@ export interface BotMatchCtaContent {
 }
 
 export const BOTMATCH_CTA: Record<string, BotMatchCtaContent> = {
+  /* robot-dogs */
+  ...ROBOT_DOG_BOTMATCH,
   /* THE PANELS BELOW ARE WRITTEN AND WAITING, NOT SWITCHED OFF BY HAND.
      Changed 6 August 2026.
 

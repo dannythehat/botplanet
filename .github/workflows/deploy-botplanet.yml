@@ -100,11 +100,15 @@ jobs:
             exit 1
           fi
           guide="$(curl --retry 3 -fsSL "https://botplanet.io/guides/robot-dog-toys/?bp_deploy_check=${GITHUB_SHA}")"
-          if ! grep -q 'Search Amazon for Ruko 18011' <<< "$guide"; then
-            echo "::error::Live robot dog buying guide still has the old Amazon search label."
+          if ! grep -q 'amazon.com/dp/B0FLXCXPHD' <<< "$guide"; then
+            echo "::error::Live robot dog buying guide is missing the Ruko 18011 product link."
             exit 1
           fi
-          echo "Live homepage: one featured guide. Live buying guide: corrected Amazon search labels."
+          if grep -q 'amazon.com/s?k=' <<< "$guide"; then
+            echo "::error::Live robot dog buying guide still has an Amazon search URL."
+            exit 1
+          fi
+          echo "Live homepage: one featured guide. Live buying guide: exact ASIN links."
 
       - name: Record deployment receipt
         shell: bash

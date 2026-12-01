@@ -92,6 +92,12 @@ export const MATCHER_JOBS: MatcherJob[] = [
     categorySlug: "educational-coding-robots",
   },
   {
+    id: "robot-dog",
+    label: "Get a robot dog",
+    description: "Robot dogs — a remote-control toy or a kit you write for yourself.",
+    categorySlug: "robot-dogs",
+  },
+  {
     id: "grill",
     label: "Clean the barbecue",
     description: "Grill-cleaning robots — they scrub the bars so you are not wire-brushing a hot grate.",

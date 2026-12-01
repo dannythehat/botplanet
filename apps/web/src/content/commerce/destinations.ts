@@ -986,7 +986,82 @@ for (const p of SOLAR_SKIMMER_ASINS) {
   };
 }
 
+const ROBOT_DOG_CHECK_DATE = "2026-12-01";
+
+/**
+ * ROBOT DOGS. Titles, prices and Amazon-reported ratings are from the
+ * DataForSEO Merchant API scrape on 1 December 2026, 09:16–09:17 Europe/Kiev.
+ * Confidence stays researched_exact: the Brand / Model Name / Model Number
+ * fields were not transcribed off the listing, so confirmed is false.
+ *
+ * SIBLINGS THAT MUST NOT BE SWAPPED. The offer refresh ASIN-equality check
+ * is the load-bearing guard. These comments exist so a later edit cannot
+ * "tidy" a sibling into the offer:
+ *   Ruko 18011 is B0FLXCXPHD, not B0F4R2DNFF (same reported price and rating counts).
+ *   Bittle X V2 pre-assembled lite is B0FV4Z5XT5, not alloy B0FNT2CXFR,
+ *   not construction B0FV4ZSD7V, not the older Bittle B08T8XN3MF.
+ *   MechDog Standard is B0D9VYRS97, not Pro B0F32PHYF8.
+ *   Contixo R3 here is the Pink listing B08JJG6K85 only.
+ */
+const ROBOT_DOG_ASINS: { productId: string; asin: string; exactModel: string; evidence: string }[] = [
+  {
+    productId: "prod-ruko-18011",
+    asin: "B0FLXCXPHD",
+    exactModel: "Ruko 18011",
+    evidence:
+      "Organic title on 1 December 2026: Ruko 18011 Smart Robot Dog, Interactive Puppy Pet with 30 LED Expressions. Amazon-reported $56.52, 4.5 from 427 ratings. NOT B0F4R2DNFF, a second Ruko 18011 listing with the same reported price and the same 4.5/427 counts.",
+  },
+  {
+    productId: "prod-contixo-r3",
+    asin: "B08JJG6K85",
+    exactModel: "Contixo R3 (Pink)",
+    evidence:
+      "Title on 1 December 2026 ends in Pink and includes Ages 3-12. Amazon-reported $27.99, 4.5 from 360 ratings. This ASIN is the Pink listing only.",
+  },
+  {
+    productId: "prod-petoi-bittle-x-v2",
+    asin: "B0FV4Z5XT5",
+    exactModel: "Petoi Bittle X V2 (pre-assembled, lite servos)",
+    evidence:
+      "Title on 1 December 2026 includes Pre-Assembled and Lite Servos. Amazon-reported $339, 4.1 from 47 ratings. NOT alloy B0FNT2CXFR, NOT construction B0FV4ZSD7V, NOT older Bittle B08T8XN3MF.",
+  },
+  {
+    productId: "prod-mechdog-standard",
+    asin: "B0D9VYRS97",
+    exactModel: "MechDog Standard Kit",
+    evidence:
+      "Title on 1 December 2026 includes Standard Kit and does not print Hiwonder. Amazon-reported $299.99, 3.8 from 15 ratings. NOT MechDog Pro B0F32PHYF8.",
+  },
+];
+
+for (const p of ROBOT_DOG_ASINS) {
+  IDENTITY_CHECKS[p.productId] = {
+    asin: p.asin,
+    confirmed: false,
+    evidence: p.evidence,
+    checkedOn: ROBOT_DOG_CHECK_DATE,
+  };
+}
+
 export const DESTINATIONS: ProductDestination[] = [
+  ...ROBOT_DOG_ASINS.map(
+    ({ productId, asin, exactModel, evidence }): ProductDestination => ({
+      productId,
+      retailerId: "ret-amazon",
+      market: "us",
+      retailerProductId: asin,
+      identifierKind: "asin",
+      exactModel,
+      destinationUrl: `https://www.amazon.com/dp/${asin}`,
+      confidence: "researched_exact" as const,
+      sourceReference: `DataForSEO Merchant API, Amazon US, 1 December 2026 09:16–09:17 Europe/Kiev. ${evidence}`,
+      sourceCheckedDate: ROBOT_DOG_CHECK_DATE,
+      sellerIdentity: null,
+      sellerModel: "unknown",
+      notes:
+        "IDENTITY NOT CONFIRMED to the window/lawn standard. The ASIN and title were read from the Merchant API scrape. Brand, Model Name and Model Number were not transcribed from the listing details table. Sibling ASINs named in the evidence must not be substituted. One field read raises this to verified_exact.",
+    }),
+  ),
   /**
    * The eleven vacuums, at researched_exact rather than verified_exact.
    *
@@ -1353,6 +1428,13 @@ export const REDIRECT_KEYS: Record<string, string> = {
   "prod-ecovacs-deebot-t90-pro-omni": "vac-ecovacs-t90proomni-amazon",
 
   "prod-grillbot": "grill-grillbot-amazon",
+
+  /* Robot dogs, 1 December 2026. Keys are facts about the seed and migration
+     0020, not derived from the slug. */
+  "prod-ruko-18011": "dog-ruko-18011-amazon",
+  "prod-contixo-r3": "dog-contixo-r3-pink-amazon",
+  "prod-petoi-bittle-x-v2": "dog-bittle-x-v2-lite-amazon",
+  "prod-mechdog-standard": "dog-mechdog-standard-amazon",
 };
 
 /* ------------------------------------------------------------------ */
@@ -1483,6 +1565,42 @@ export const REJECTED_CANDIDATES: RejectedCandidate[] = [
     reason:
       "The correct US programme, but the application is pending. Awin gates the feed behind 'No relationship exists', so there is no row to build an offer from yet.",
     rule: "search_not_offer",
+  },
+  {
+    productId: "prod-ruko-18011",
+    retailerId: "ret-amazon",
+    candidate: "ASIN B0F4R2DNFF",
+    reason:
+      "Also titled as a Ruko 18011 on 1 December 2026, with the same Amazon-reported $56.52 and the same 4.5 from 427 ratings as B0FLXCXPHD. Shared counts are an identity warning. This page sells B0FLXCXPHD only.",
+    rule: "sibling_model",
+  },
+  {
+    productId: "prod-petoi-bittle-x-v2",
+    retailerId: "ret-amazon",
+    candidate: "ASIN B0FNT2CXFR",
+    reason: "Alloy-servo Bittle X V2. It was not in the SERPs pulled on 1 December 2026. Not a substitute for the pre-assembled lite-servo listing B0FV4Z5XT5.",
+    rule: "sibling_model",
+  },
+  {
+    productId: "prod-petoi-bittle-x-v2",
+    retailerId: "ret-amazon",
+    candidate: "ASIN B0FV4ZSD7V",
+    reason: "Bittle X V2 construction kit with lite servos. Same Amazon-reported 4.1 from 47 ratings as B0FV4Z5XT5 on 1 December 2026. Variant-family risk. Not this page.",
+    rule: "sibling_model",
+  },
+  {
+    productId: "prod-petoi-bittle-x-v2",
+    retailerId: "ret-amazon",
+    candidate: "ASIN B08T8XN3MF",
+    reason: "An earlier Bittle, not the X V2 pre-assembled lite-servo listing.",
+    rule: "different_generation",
+  },
+  {
+    productId: "prod-mechdog-standard",
+    retailerId: "ret-amazon",
+    candidate: "ASIN B0F32PHYF8",
+    reason: "MechDog Pro, a different listing whose title includes a robotic arm. Not the Standard Kit B0D9VYRS97.",
+    rule: "sibling_model",
   },
   ...(
     [

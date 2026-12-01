@@ -494,4 +494,13 @@ export const AWAITING_DISCOVERY = [
   "prod-shark-matrix-plus-ur2650ws",
   "prod-roomba-max-705",
   "prod-yarbo-snow-blower",
+  /* Robot dogs, 1 December 2026. ASINs are pinned in DESTINATIONS. They stay
+     here, not in EXPECTED_IDENTITIES, until Brand / Model Name / Model Number
+     are transcribed. Writing deny tokens against an unread details table is
+     how the checker confirms the wrong machine. The sibling refusals are in
+     REJECTED_CANDIDATES and the ASIN pin is tested directly. */
+  "prod-ruko-18011",
+  "prod-contixo-r3",
+  "prod-petoi-bittle-x-v2",
+  "prod-mechdog-standard",
 ];

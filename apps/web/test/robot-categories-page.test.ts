@@ -13,7 +13,7 @@ const PAGE = readFileSync(
 describe("owner-approved robot category directory", () => {
   it("gives every live category its own relevant image and accessible description", () => {
     const categories = liveCategories();
-    expect(categories).toHaveLength(9);
+    expect(categories).toHaveLength(10);
     expect(Object.keys(CATEGORY_DIRECTORY_ART).sort()).toEqual(
       categories.map((category) => category.slug).sort(),
     );
