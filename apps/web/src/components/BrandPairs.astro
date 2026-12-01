@@ -49,9 +49,6 @@ const { id, eyebrow, title, intro, pairs } = Astro.props;
       <article class="bp-pairs__item" id={p.id}>
         <header class="bp-pairs__head">
           <h3 class="bp-pairs__h">{p.heading}</h3>
-          {p.volume > 0 && (
-            <span class="bp-pairs__vol">{p.volume.toLocaleString("en-US")} US searches/mo</span>
-          )}
         </header>
 
         <p class="bp-pairs__verdict">{p.verdict}</p>

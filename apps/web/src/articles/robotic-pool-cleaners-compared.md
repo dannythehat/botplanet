@@ -2,7 +2,7 @@
 
 Corded or cordless, and almost nothing else at the level of the badge.
 
-Every Aiper in this catalogue runs on a battery. Every Dolphin runs on mains
+Every Aiper pool cleaner in this catalogue runs on a battery. Every Dolphin runs on mains
 power. Polaris sits on the cordless side, BuBlue and its Bubot 800P on the corded
 side, and the two flagships from Beatbot and Aiper are both cordless. Once you
 know which side of that line you want to be on, the brand argument mostly answers
