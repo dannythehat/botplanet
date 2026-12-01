@@ -51,13 +51,13 @@ interface Props {
   image?: { src: string; alt: string } | null;
   /** Shown when there is no linkable offer at all. */
   emptyNote?: string;
-  /** The maker's own store, shown only when there is no linkable offer. */
-  makerStore?: { name: string; url: string } | null;
+  /** Set when the robot is not on Amazon right now: a similar one to buy instead. */
+  alternative?: { name: string; because: string; reviewHref: string; redirectKey: string } | null;
 }
 
 import { PRICE_WITHHELD_LABEL } from "../content/commerce/price-display";
 
-const { productName, offers, image, emptyNote, makerStore } = Astro.props;
+const { productName, offers, image, emptyNote, alternative } = Astro.props;
 const linkable = offers.filter((o) => o.redirectKey);
 const lead = linkable.find((o) => o.primary) ?? linkable[0] ?? null;
 const others = linkable.filter((o) => o !== lead);
@@ -150,13 +150,17 @@ const others = linkable.filter((o) => o !== lead);
           </ul>
         )}
       </>
-    ) : makerStore ? (
+    ) : alternative ? (
       <>
-        <p class="bp-buy__retailer">{makerStore.name}</p>
-        <a class="bp-buy__cta" href={makerStore.url} target="_blank" rel="nofollow noopener">
-          <span>Buy from {makerStore.name}</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
+        <p class="bp-buy__empty"><strong>Currently unavailable on Amazon.</strong> Here is a similar robot you can buy now.</p>
+        <div class="bp-buy__detail">
+          <p class="bp-buy__retailer"><a href={alternative.reviewHref}>{alternative.name}</a></p>
+          <p class="bp-buy__empty">{alternative.because}</p>
+          <a class="bp-buy__cta" href={`/go/${alternative.redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("buy-box-alternative", alternative.name, "Amazon")}>
+            <span>Check price on Amazon</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
       </>
     ) : (
       <p class="bp-buy__empty">

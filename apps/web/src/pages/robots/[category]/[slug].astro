@@ -1,5 +1,6 @@
 ---
-import { MAKER_STORES } from "../../../content/commerce/maker-stores";
+import { UNAVAILABLE_ALTERNATIVES } from "../../../content/commerce/unavailable-alternatives";
+import { REDIRECT_KEYS } from "../../../content/commerce/destinations";
 import { unavailableAmazonProducts } from "../../../content/commerce/owner-amazon-links";
 import { AFFILIATE_REL, EXTERNAL_REL, affiliateTrack } from "../../../lib/outbound";
 import { ROBOT_SUBHUBS } from "../../../content/robot-subhubs";
@@ -302,7 +303,7 @@ Astro.response.headers.set("cache-control", "public, max-age=300, stale-while-re
     review={displayReview!}
     html={reviewHtml!}
     productName={product.name}
-    makerStore={MAKER_STORES[product.id] ?? null}
+    alternative={engineOffers.length === 0 && UNAVAILABLE_ALTERNATIVES[product.id] && REDIRECT_KEYS[UNAVAILABLE_ALTERNATIVES[product.id].productId] ? { name: UNAVAILABLE_ALTERNATIVES[product.id].name, because: UNAVAILABLE_ALTERNATIVES[product.id].because, reviewHref: `/robots/${UNAVAILABLE_ALTERNATIVES[product.id].categorySlug}/${UNAVAILABLE_ALTERNATIVES[product.id].slug}/`, redirectKey: REDIRECT_KEYS[UNAVAILABLE_ALTERNATIVES[product.id].productId] } : null}
     offers={engineOffers.map(({ offer, pub }) => ({
       retailerName: retailer(offer.retailerId)?.displayName ?? offer.retailerId,
       sellerIdentity: offer.destination.sellerIdentity ?? null,
