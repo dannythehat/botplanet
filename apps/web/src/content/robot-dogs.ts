@@ -49,7 +49,7 @@ export const ROBOT_DOG_REVIEWS = {
       },
     ],
     skuNote:
-      "The buy button goes to one Ruko 18011 listing. Amazon has a second Ruko 18011 listing that we do not link.",
+      "the one Ruko 18011 listing on the buy button",
     lastReviewed: "2026-12-01",
   },
   "contixo-r3": {
@@ -86,7 +86,7 @@ export const ROBOT_DOG_REVIEWS = {
       },
     ],
     skuNote:
-      "This page and its buy button are for the pink Contixo R3. Other colours are separate listings.",
+      "the pink Contixo R3 only",
     lastReviewed: "2026-12-01",
   },
   "petoi-bittle-x-v2": {
@@ -123,7 +123,7 @@ export const ROBOT_DOG_REVIEWS = {
       },
     ],
     skuNote:
-      "This page is the pre-assembled Bittle X V2 with lite servos. The alloy-servo and build-it-yourself versions are separate listings.",
+      "the pre-assembled Bittle X V2 with lite servos",
     lastReviewed: "2026-12-01",
   },
   "mechdog-standard": {
@@ -160,7 +160,7 @@ export const ROBOT_DOG_REVIEWS = {
       },
     ],
     skuNote:
-      "This page is the Standard Kit. The MechDog Pro is a separate listing.",
+      "the Standard Kit, not the MechDog Pro",
     lastReviewed: "2026-12-01",
   },
 };

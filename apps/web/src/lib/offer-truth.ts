@@ -240,7 +240,7 @@ export function buildOffers(today = new Date(AS_AT), opts: BuildOptions = {}): O
         : manual
           ? "manual_check"
           : "researched_snapshot";
-      const checkedDate = check?.checkedDate ?? AS_AT;
+      const checkedDate = check?.checkedDate ?? dest.sourceCheckedDate ?? AS_AT;
       const freshness = freshnessFor(source, checkedDate, today);
       const shippingState = normaliseShipping(check?.shippingWording ?? null);
 
