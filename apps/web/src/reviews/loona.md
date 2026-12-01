@@ -1,5 +1,5 @@
 Loona is the closest thing to an actual robot pet that anybody sells. It sees
-you, recognises your face and your hand gestures, follows you across a room,
+you, recognizes your face and your hand gestures, follows you across a room,
 talks back, chases a laser pen and brings a ball.
 
 It costs $499 and runs for ninety minutes.

@@ -23,7 +23,7 @@ That is the real test this product passes and most of the category fails.
 Sensors respond to touch and movement. It turns its head, moves a paw, meows,
 and purrs in a way you feel through the fur rather than hear.
 
-That is the whole behavior list. It does not learn, it does not recognise
+That is the whole behavior list. It does not learn, it does not recognize
 faces, it does not have moods that develop over weeks, and it will not know
 your name. What it does instead is respond every single time, the same way,
 which for a person with dementia is the point rather than a limitation.

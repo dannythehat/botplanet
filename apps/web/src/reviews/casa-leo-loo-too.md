@@ -43,8 +43,8 @@ buying for a cat that will grow past twenty pounds.
 
 ## What $599 buys besides the sensor
 
-A 9.5-litre waste drawer, which is the largest of the four boxes here — bigger
-than the PETKIT's 8 litres, and a real figure rather than the Litter-Robot's
+A 9.5-liter waste drawer, which is the largest of the four boxes here — bigger
+than the PETKIT's 8 liters, and a real figure rather than the Litter-Robot's
 "as low as once every 8 days", which depends on cats.
 
 Wi-Fi with app and voice control, weight tracking per visit, UV odor control,

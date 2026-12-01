@@ -528,7 +528,7 @@ export const SNAPSHOTS: Record<string, ProductSnapshot> = {
       {
         label: "Filter",
         value: "180 μm, 2 × 3 L baskets",
-        note: "Six litres of basket in total, per BuBlue's page.",
+        note: "Six liters of basket in total, per BuBlue's page.",
       },
       {
         label: "Warranty",

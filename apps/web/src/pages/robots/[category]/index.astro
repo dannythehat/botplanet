@@ -258,7 +258,7 @@ const jumpTargets = [
 
 /* Every figure below is real. Nothing claims hands-on testing — the evidence
    model here is desk research plus dated manual checks. */
-const LAST_REVIEWED = comparisonArticle?.lastReviewed ?? (cat.slug === "robot-dogs" ? "2026-12-01" : "2026-08-03");
+const LAST_REVIEWED = "2026-12-01";
 const trustItems = [
   /* A category whose catalogue is not seeded yet would otherwise open with
      "0 robotic lawn mowers researched", which reads as a broken page rather
@@ -270,7 +270,7 @@ const trustItems = [
     : { value: "Research first", label: "Keywords and market mapped before any product goes live" },
   { value: "Suitability first", label: "Commission never picks your robot", href: "/editorial-policy/" },
   { value: "Dated", label: "Every price carries the date it was checked" },
-  { value: comparisonArticle ? "6 Aug 2026" : cat.slug === "robot-dogs" ? "1 Dec 2026" : "3 Aug 2026", label: "Last reviewed", href: "/review-methodology/" },
+  { value: "1 Dec 2026", label: "Last reviewed", href: "/review-methodology/" },
 ];
 
 /* Schema is built from the images this page actually renders, so every
@@ -489,7 +489,7 @@ Astro.response.headers.set("cache-control", "public, max-age=300, stale-while-re
       categorySlug={cat.slug}
       id="compare"
       eyebrow="Side by side"
-      title={`Compare every ${cat.name.toLowerCase().replace(/s$/, "")}`}
+      title={`Compare ${cat.name.toLowerCase()}`}
       {/* "whether one fits YOUR POOL" until 12 August 2026 — on every hub, in a
           template that renders nine categories. A window buyer, a cat owner and
           somebody choosing a lawn mower were all asked about their pool. Same

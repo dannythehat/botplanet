@@ -216,7 +216,7 @@ export const EDITORIAL: Record<string, EditorialContent> = {
         productSlug: "aiper-scuba-v3-ai-vision",
         award: "Best for heavy debris",
         why:
-          "The first robot here that looks at your pool: a camera recognises debris and steers at it instead of sweeping blind. " +
+          "The first robot here that looks at your pool: a camera recognizes debris and steers at it instead of sweeping blind. " +
           "Cordless, 18.1 lb, waterline coverage and the finest filter rating we list.",
         wrongFor:
           "Your pool is above ground, you want a manufacturer-stated maximum pool length or warranty term, or a camera in the water is a line you would rather not cross.",
@@ -354,7 +354,7 @@ export const EDITORIAL: Record<string, EditorialContent> = {
         award: "Best cordless with a dock",
         why:
           "Two and a half hours per charge and a dock it parks itself on, so the machine is never lifted dripping out of the water by " +
-          "hand. Floor, walls and waterline, rated to about 50 ft, from a brand American pool owners recognise.",
+          "hand. Floor, walls and waterline, rated to about 50 ft, from a brand American pool owners recognize.",
         wrongFor:
           "Your pool is above ground, deeper than 13 ft, or you keep equipment for a decade and do not want a part that wears out on a calendar.",
       },
@@ -362,7 +362,7 @@ export const EDITORIAL: Record<string, EditorialContent> = {
         productSlug: "aiper-scuba-v3-ai-vision",
         award: "Best cordless for heavy debris",
         why:
-          "A camera recognises debris and steers at it rather than sweeping a pattern and hoping. At 18.1 lb it is also the easiest " +
+          "A camera recognizes debris and steers at it rather than sweeping a pattern and hoping. At 18.1 lb it is also the easiest " +
           "machine here to lift out, which on a cordless robot is a daily consideration rather than a spec.",
         wrongFor:
           "Your pool is above ground, you want a manufacturer-stated maximum pool length or warranty term, or a camera in the water is a line you would rather not cross.",
@@ -771,7 +771,7 @@ export const EDITORIAL: Record<string, EditorialContent> = {
       {
         q: "Do cheap robot mowers cut as well as expensive ones?",
         a:
-          "Yes, on grass they can keep up with. Every machine here takes a few millimetres off frequently and mulches the clippings " +
+          "Yes, on grass they can keep up with. Every machine here takes a few millimeters off frequently and mulches the clippings " +
           "back, and a lawn kept at one height looks better than one cut weekly regardless of price. What you pay for is area, terrain " +
           "and how the mower knows where the lawn ends.",
       },
@@ -854,7 +854,7 @@ export const EDITORIAL: Record<string, EditorialContent> = {
         q: "Why does my robot mower scalp the lawn on the slope?",
         a:
           "The deck rides differently going downhill and a low cutting height takes the crown off the bank. Setting the height about " +
-          "ten millimetres above what you use on the flat fixes most of it. Bald patches where the wheels sit are a different problem " +
+          "ten millimeters above what you use on the flat fixes most of it. Bald patches where the wheels sit are a different problem " +
           "— that is slip, and it means the machine is at or past its gradient limit.",
       },
     ],

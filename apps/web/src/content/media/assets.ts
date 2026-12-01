@@ -79,8 +79,8 @@ export const ORIGINAL_ASSETS: MediaAssetRecord[] = [
   /* Category hub artwork, 8 August 2026. Seven hubs, three jobs per hub.
 
      A `hero` is a wide cinematic scene. A `card` is a situation the reader is
-     meant to recognise as their own house. A `row` is a tight detail shot that
-     has to survive being rendered at 96px — a scene shrunk that far is a grey
+     meant to recognize as their own house. A `row` is a tight detail shot that
+     has to survive being rendered at 96px — a scene shrunk that far is a gray
      smudge, which is why the three are shot differently and not
      interchangeable. None depicts a specific machine. */
   {
@@ -142,7 +142,7 @@ export const ORIGINAL_ASSETS: MediaAssetRecord[] = [
     height: 1024,
     src: "/media/hubs/vacuums/card-shag.webp",
     altText:
-      "Deep cream shag pile close up, the fibres catching low sunlight.",
+      "Deep cream shag pile close up, the fibers catching low sunlight.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: false,
@@ -1512,7 +1512,7 @@ const OWNER_ARTWORK: OwnerArtwork[] = [
     width: 1200,
     height: 1200,
     scene:
-      "the grey and blue tracked cleaner resting on stone coping beside a curved pool at dusk, with callouts for navigation, wall and waterline cleaning and top-load filtration",
+      "the gray and blue tracked cleaner resting on stone coping beside a curved pool at dusk, with callouts for navigation, wall and waterline cleaning and top-load filtration",
   },
   {
     slug: "aiper-scuba-s1",
@@ -1521,7 +1521,7 @@ const OWNER_ARTWORK: OwnerArtwork[] = [
     width: 1402,
     height: 1122,
     scene:
-      "the grey and black tracked cleaner on wet paving beside a lit pool at night, with a phone showing the Aiper app mid-cycle and callouts for navigation, suction, waterline cleaning, filtration and battery life",
+      "the gray and black tracked cleaner on wet paving beside a lit pool at night, with a phone showing the Aiper app mid-cycle and callouts for navigation, suction, waterline cleaning, filtration and battery life",
   },
   {
     // The file name follows the product ID, as every file here does. What it
@@ -1532,7 +1532,7 @@ const OWNER_ARTWORK: OwnerArtwork[] = [
     width: 1402,
     height: 1122,
     scene:
-      "the grey corded cleaner on its caddy at the poolside at night, lit blue along its front edge, with a phone showing the BuBlue app and callouts for suction, navigation, runtime, filtration and app control",
+      "the gray corded cleaner on its caddy at the poolside at night, lit blue along its front edge, with a phone showing the BuBlue app and callouts for suction, navigation, runtime, filtration and app control",
   },
   {
     slug: "aiper-scuba-x1",
@@ -1541,7 +1541,7 @@ const OWNER_ARTWORK: OwnerArtwork[] = [
     width: 1402,
     height: 1122,
     scene:
-      "the grey and black cleaner on its dock at the poolside at night, 'SCUBA X1 Pro Max' printed on its front, with a phone showing the Aiper app and callouts for suction, surface skimming, navigation, filtration and runtime",
+      "the gray and black cleaner on its dock at the poolside at night, 'SCUBA X1 Pro Max' printed on its front, with a phone showing the Aiper app and callouts for suction, surface skimming, navigation, filtration and runtime",
   },
   {
     slug: "aiper-seagull-se",
@@ -1550,7 +1550,7 @@ const OWNER_ARTWORK: OwnerArtwork[] = [
     width: 1254,
     height: 1254,
     scene:
-      "the compact grey cleaner on poolside paving next to its retrieval hook, 'SEAGULL SE' on the carry handle, with callouts for cordless running, self-parking, easy retrieval and a compact build",
+      "the compact gray cleaner on poolside paving next to its retrieval hook, 'SEAGULL SE' on the carry handle, with callouts for cordless running, self-parking, easy retrieval and a compact build",
   },
   {
     slug: "beatbot-aquasense-2-ultra",
@@ -1559,7 +1559,7 @@ const OWNER_ARTWORK: OwnerArtwork[] = [
     width: 1254,
     height: 1254,
     scene:
-      "the dark grey cleaner tilted on its dock beside a lit infinity pool at dusk, with a phone showing the AquaSense 2 Ultra app mid-cycle and callouts for app control, floor, wall and waterline cleaning, cordless running and navigation",
+      "the dark gray cleaner tilted on its dock beside a lit infinity pool at dusk, with a phone showing the AquaSense 2 Ultra app mid-cycle and callouts for app control, floor, wall and waterline cleaning, cordless running and navigation",
   },
   {
     slug: "wybot-c1",
@@ -2092,7 +2092,7 @@ const REVIEW_FIGURES: ReviewFigure[] = [
     width: 1254,
     height: 1254,
     scene:
-      "the compact grey cleaner with its carbon-weave handle beside its retrieval hook at a poolside, above panels for cordless design, self-parking, easy retrieval and compact build",
+      "the compact gray cleaner with its carbon-weave handle beside its retrieval hook at a poolside, above panels for cordless design, self-parking, easy retrieval and compact build",
   },
   {
     slug: "charging",
@@ -2138,7 +2138,7 @@ const REVIEW_FIGURES: ReviewFigure[] = [
     width: 1402,
     height: 1122,
     scene:
-      "the grey and black tracked cleaner at the edge of a night pool beside a phone showing the Aiper app with floor, wall, waterline and all modes and a running countdown",
+      "the gray and black tracked cleaner at the edge of a night pool beside a phone showing the Aiper app with floor, wall, waterline and all modes and a running countdown",
   },
   {
     slug: "four-zone",
@@ -2191,7 +2191,7 @@ const REVIEW_FIGURES: ReviewFigure[] = [
     width: 1254,
     height: 1254,
     scene:
-      "the grey tracked cleaner on a sunlit pool deck under the words Your Pool's Reliable Partner, with size and cable-length callouts beside it",
+      "the gray tracked cleaner on a sunlit pool deck under the words Your Pool's Reliable Partner, with size and cable-length callouts beside it",
   },
   {
     slug: "filtration",
@@ -2202,7 +2202,7 @@ const REVIEW_FIGURES: ReviewFigure[] = [
     width: 1254,
     height: 1254,
     scene:
-      "the cleaner opened to show its two 3-litre filter baskets, with 180 micron ultra-fine filtration callouts around them",
+      "the cleaner opened to show its two 3-liter filter baskets, with 180 micron ultra-fine filtration callouts around them",
   },
   {
     slug: "schedule",
@@ -2295,7 +2295,7 @@ const REVIEW_FIGURES: ReviewFigure[] = [
     width: 1254,
     height: 1254,
     scene:
-      "the dark grey cleaner tilted on its dock beside an infinity pool at dusk, next to a phone showing the AquaSense app and panels for app control, floor, wall and waterline cleaning, cordless running and navigation",
+      "the dark gray cleaner tilted on its dock beside an infinity pool at dusk, next to a phone showing the AquaSense app and panels for app control, floor, wall and waterline cleaning, cordless running and navigation",
   },
   {
     slug: "coverage",
@@ -2505,7 +2505,7 @@ const REVIEW_FIGURES: ReviewFigure[] = [
     width: 1254,
     height: 1254,
     scene:
-      "the robot on wet glass with detection arcs at its edge, beside the underside of the machine showing its yellow border pad and grey center pad",
+      "the robot on wet glass with detection arcs at its edge, beside the underside of the machine showing its yellow border pad and gray center pad",
   },
   {
     slug: "bluetooth-remote",
@@ -3575,7 +3575,7 @@ export const AUGUST_UPLOAD_ASSETS: MediaAssetRecord[] = [
     height: 1086,
     src: "/media/hubs/petcam/row-cat-watching.webp",
     altText:
-      "A tabby and white cat crouched flat on a wooden floor, eyes fixed on a small grey ball just in front of it.",
+      "A tabby and white cat crouched flat on a wooden floor, eyes fixed on a small gray ball just in front of it.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: false,
@@ -3623,7 +3623,7 @@ export const AUGUST_UPLOAD_ASSETS: MediaAssetRecord[] = [
     height: 1086,
     src: "/media/companion/moflin/hero.webp",
     altText:
-      "Moflin, a small grey-brown ball of fur with a single dark eye, held in two cupped hands in a lamplit living room. Panels set into the artwork name it as an AI pet.",
+      "Moflin, a small gray-brown ball of fur with a single dark eye, held in two cupped hands in a lamplit living room. Panels set into the artwork name it as an AI pet.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: false,
@@ -3831,7 +3831,7 @@ export const AUGUST_UPLOAD_ASSETS: MediaAssetRecord[] = [
     height: 1086,
     src: "/media/companion/eilik/figure-1.webp",
     altText:
-      "Four Eiliks in a row on a pale surface, trimmed gold, blue, pink and grey, each with a black screen face and raised arms.",
+      "Four Eiliks in a row on a pale surface, trimmed gold, blue, pink and gray, each with a black screen face and raised arms.",
     altTextStatus: "approved",
     schema: DEPICTION_SCHEMA,
     depictsRealProduct: true,
@@ -4126,7 +4126,7 @@ export const AUGUST_UPLOAD_ASSETS: MediaAssetRecord[] = [
     height: 1254,
     src: "/media/petcam/ebo-air-2/figure-1.webp",
     altText:
-      "The EBO Air 2 parked on a grey rug in a living room at dusk, its camera lens and lit heart facing the camera.",
+      "The EBO Air 2 parked on a gray rug in a living room at dusk, its camera lens and lit heart facing the camera.",
     altTextStatus: "approved",
     schema: DEPICTION_SCHEMA,
     depictsRealProduct: true,
@@ -4701,7 +4701,7 @@ export const CODING_UPLOAD_ASSETS: MediaAssetRecord[] = [
     height: 1214,
     src: "/media/coding/code-and-go-robot-mouse/figure-1.webp",
     altText:
-      "A close-up of the purple Code & Go Robot Mouse, showing its coloured directional buttons and painted-on eyes and whiskers.",
+      "A close-up of the purple Code & Go Robot Mouse, showing its colored directional buttons and painted-on eyes and whiskers.",
     altTextStatus: "approved",
     schema: DEPICTION_SCHEMA,
     depictsRealProduct: true,
@@ -4738,7 +4738,7 @@ export const CODING_UPLOAD_ASSETS: MediaAssetRecord[] = [
     height: 1214,
     src: "/media/coding/code-and-go-robot-mouse/card.webp",
     altText:
-      "A close-up of the purple Code & Go Robot Mouse, showing its coloured directional buttons and painted-on eyes and whiskers.",
+      "A close-up of the purple Code & Go Robot Mouse, showing its colored directional buttons and painted-on eyes and whiskers.",
     altTextStatus: "approved",
     schema: DEPICTION_SCHEMA,
     depictsRealProduct: true,
@@ -5222,7 +5222,7 @@ export const AUGUST_11_UPLOAD_ASSETS: MediaAssetRecord[] = [
     altText:
       "A BotPlanet panel headed “automatic mop washing” for the Dreame X50 Ultra, " +
       "showing the open dock tray with the two round mop pads being washed under " +
-      "jets of water. Labels read deep cleans mop pads, helps reduce odours and " +
+      "jets of water. Labels read deep cleans mop pads, helps reduce odors and " +
       "residue, and always ready for the next clean.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
@@ -5241,7 +5241,7 @@ export const AUGUST_11_UPLOAD_ASSETS: MediaAssetRecord[] = [
     src: "/media/reviews/dreame-x50-ultra/brushes.webp",
     altText:
       "A BotPlanet panel headed “no more tangled hair” for the Dreame X50 Ultra, " +
-      "showing a close view of the machine's tan-coloured anti-tangle roller " +
+      "showing a close view of the machine's tan-colored anti-tangle roller " +
       "brush, with two inset panels beneath showing it cleaning a floor crevice " +
       "and crossing a carpet.",
     altTextStatus: "approved",
@@ -5498,7 +5498,7 @@ export const AUGUST_11_UPLOAD_ASSETS: MediaAssetRecord[] = [
     src: "/media/reviews/shark-matrix-plus-ur2650ws/pets.webp",
     altText:
       "A BotPlanet panel headed “perfect for homes with pets” for the Shark " +
-      "Matrix Plus UR2650WS, showing a golden retriever lying on a grey rug with " +
+      "Matrix Plus UR2650WS, showing a golden retriever lying on a gray rug with " +
       "the robot working beside it. Labels read powerful suction and " +
       "self-cleaning brushroll.",
     altTextStatus: "approved",
@@ -5607,7 +5607,7 @@ export const AUGUST_11_UPLOAD_ASSETS: MediaAssetRecord[] = [
     src: "/media/reviews/husqvarna-automower-410iq/hero.webp",
     altText:
       "A BotPlanet panel naming the Husqvarna Automower 410iQ, showing the low " +
-      "dark grey mower on a lawn at night with lit borders behind it.",
+      "dark gray mower on a lawn at night with lit borders behind it.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: false,
@@ -5840,7 +5840,7 @@ export const AUGUST_11_UPLOAD_ASSETS: MediaAssetRecord[] = [
     src: "/media/reviews/segway-navimow-i110n/hero.webp",
     altText:
       "A BotPlanet panel naming the Segway Navimow i110N and describing it as " +
-      "wire-free robotic mowing, showing the grey and orange mower on a lawn at " +
+      "wire-free robotic mowing, showing the gray and orange mower on a lawn at " +
       "night with a blue line drawn along the lawn edge and a lit house behind.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
@@ -5922,7 +5922,7 @@ export const AUGUST_11_UPLOAD_ASSETS: MediaAssetRecord[] = [
     src: "/media/reviews/eufy-e15/hero.webp",
     altText:
       "A BotPlanet panel for the eufy Robot Lawn Mower E15, showing the white and " +
-      "grey mower on a lawn at dusk with a curved blue guide line running behind " +
+      "gray mower on a lawn at dusk with a curved blue guide line running behind " +
       "it and a lit house beyond. Labels read wire-free freedom, precise vision " +
       "navigation, smart and even cutting and app control.",
     altTextStatus: "approved",
@@ -5943,7 +5943,7 @@ export const AUGUST_11_UPLOAD_ASSETS: MediaAssetRecord[] = [
     src: "/media/reviews/eufy-e15/cutting-height.webp",
     altText:
       "Three stacked panels from eufy's own listing for the E15: the mower on " +
-      "grass above the cutting-height range 25 to 75 millimetres, with a note " +
+      "grass above the cutting-height range 25 to 75 millimeters, with a note " +
       "that 9 centimetres is the maximum grass height before mowing and that it " +
       "is not suitable for dense Zoysia or St Augustine; the mower on a bank " +
       "labelled slopes of up to 18 degrees; and the mower passing a person " +
@@ -6117,7 +6117,7 @@ export const AUGUST_11_UPLOAD_ASSETS: MediaAssetRecord[] = [
  * have just declined to assert. The two positions have to agree.
  *
  * WHAT THE PIXELS GOT RIGHT THAT THE BRIEF GOT WRONG. The brief asked for a
- * white and grey machine. The renders are black and yellow, which is Yarbo's
+ * white and gray machine. The renders are black and yellow, which is Yarbo's
  * actual livery — Lowe's and Best Buy both picture it that way, and Best Buy
  * titles the SKU "Black Yarbo S1". The brief was wrong and the artwork is not,
  * so nothing here is corrected in a caption.
@@ -6333,7 +6333,7 @@ export const SOLAR_SKIMMER_UPLOAD_ASSETS: MediaAssetRecord[] = [
     width: 1080,
     height: 1080,
     src: "/media/reviews/betta-se-plus/motors-sct.webp",
-    altText: "Betta's marketing panel for its twin Salt Chlorine Tolerant motors, showing the skimmer from the rear with its two blue propellers, on a pool-grey surface.",
+    altText: "Betta's marketing panel for its twin Salt Chlorine Tolerant motors, showing the skimmer from the rear with its two blue propellers, on a pool-gray surface.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: true,
@@ -6365,7 +6365,7 @@ export const SOLAR_SKIMMER_UPLOAD_ASSETS: MediaAssetRecord[] = [
     width: 1080,
     height: 1080,
     src: "/media/reviews/betta-se-plus/basket-photo.webp",
-    altText: "The skimmer's black debris basket lifted out and holding a handful of brown leaves, with a red gear wheel at one end and a grey handle across the middle.",
+    altText: "The skimmer's black debris basket lifted out and holding a handful of brown leaves, with a red gear wheel at one end and a gray handle across the middle.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: true,
@@ -6405,7 +6405,7 @@ export const SOLAR_SKIMMER_NEW_ASSETS: MediaAssetRecord[] = [
     width: 900,
     height: 910,
     src: "/media/reviews/aiper-ecosurfer-s2/thumb.webp",
-    altText: "The grey and teal Aiper EcoSurfer S2 floating beside a pool wall, seen from above: a dark mesh solar panel in a grey frame, a teal carry handle with the Aiper name beside it, and a few leaves on the water.",
+    altText: "The gray and teal Aiper EcoSurfer S2 floating beside a pool wall, seen from above: a dark mesh solar panel in a gray frame, a teal carry handle with the Aiper name beside it, and a few leaves on the water.",
     altTextStatus: "approved",
     schema: DEPICTION_SCHEMA,
     depictsRealProduct: true,
@@ -6421,7 +6421,7 @@ export const SOLAR_SKIMMER_NEW_ASSETS: MediaAssetRecord[] = [
     width: 1500,
     height: 1500,
     src: "/media/reviews/aiper-ecosurfer-s2/hero.webp",
-    altText: "Aiper's own marketing panel for the EcoSurfer S2: a close-up of the grey and teal skimmer's solar panel with the Aiper name along its edge, under a headline claiming a 35 hour battery and 24/7 cleaning with Aiper's SolarSeeker technology. The 35 hours and the 24/7 are Aiper's claims, not measurements made here.",
+    altText: "Aiper's own marketing panel for the EcoSurfer S2: a close-up of the gray and teal skimmer's solar panel with the Aiper name along its edge, under a headline claiming a 35 hour battery and 24/7 cleaning with Aiper's SolarSeeker technology. The 35 hours and the 24/7 are Aiper's claims, not measurements made here.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: true,
@@ -6494,14 +6494,14 @@ export const SOLAR_SKIMMER_NEW_ASSETS: MediaAssetRecord[] = [
   {
     ...base("beatbot-iskim-basket-9l", "illustration"),
     productId: PRODUCT_ID["beatbot-iskim"] ?? "prod-beatbot-iskim",
-    purpose: "Beatbot iSkim \u2014 review figure: the 9 litre basket",
+    purpose: "Beatbot iSkim \u2014 review figure: the 9 liter basket",
     exactModel: "Beatbot iSkim",
     type: "filtration_detail",
     checksum: "sha256:c66d4ceff61bdfcfcfbb59c7673fec8ff80ed0715032f7ba6fe10a85bce29234",
     width: 1500,
     height: 1500,
     src: "/media/reviews/beatbot-iskim/basket-9l.webp",
-    altText: "Beatbot's marketing panel for the iSkim's 9 litre debris basket, shown full of leaves and petals, with a day-by-day fill chart comparing it to a basket Beatbot says holds 4.5 litres. The comparison and the fill estimates are Beatbot's own.",
+    altText: "Beatbot's marketing panel for the iSkim's 9 liter debris basket, shown full of leaves and petals, with a day-by-day fill chart comparing it to a basket Beatbot says holds 4.5 liters. The comparison and the fill estimates are Beatbot's own.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: true,
@@ -6613,7 +6613,7 @@ export const SOLAR_SKIMMER_NEW_ASSETS: MediaAssetRecord[] = [
     width: 1500,
     height: 1156,
     src: "/media/reviews/brinbo-sk01/hero.webp",
-    altText: "The grey and black BRINBO SK01 solar skimmer on a white background: a dark panel on top under a clear lid, two large teal-ringed propellers at the front, teal feet, and a phone beside it showing the SK01 app with a pause button, a battery reading of 42 per cent and a temperature of 21 degrees.",
+    altText: "The gray and black BRINBO SK01 solar skimmer on a white background: a dark panel on top under a clear lid, two large teal-ringed propellers at the front, teal feet, and a phone beside it showing the SK01 app with a pause button, a battery reading of 42 per cent and a temperature of 21 degrees.",
     altTextStatus: "approved",
     schema: DEPICTION_SCHEMA,
     depictsRealProduct: true,
@@ -6726,7 +6726,7 @@ export const SOLAR_SKIMMER_NEW_ASSETS: MediaAssetRecord[] = [
     height: 941,
     src: "/media/editorial/best-solar-pool-skimmers-v3.webp",
     altText:
-      "Four solar pool skimmers in a row under the words Solar Skimmers: the grey Betta SE Plus on a dark platter, the grey and teal BRINBO SK01 in a pool, the dark blue Beatbot iSkim at dusk, and the grey Aiper Surfer S2 on a dark platter.",
+      "Four solar pool skimmers in a row under the words Solar Skimmers: the gray Betta SE Plus on a dark platter, the gray and teal BRINBO SK01 in a pool, the dark blue Beatbot iSkim at dusk, and the gray Aiper Surfer S2 on a dark platter.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: true,
@@ -6814,7 +6814,7 @@ export const BETTA_SE_ASSETS: MediaAssetRecord[] = [
     width: 1080,
     height: 1080,
     src: "/media/reviews/betta-se-plus/se-motors.webp",
-    altText: "Betta's marketing panel headed Twin Salt Chlorine Tolerant SCT Motors, showing the blue Betta SE from the rear with its two blue propellers on a pool-grey surface. The salt tolerance is Betta's claim.",
+    altText: "Betta's marketing panel headed Twin Salt Chlorine Tolerant SCT Motors, showing the blue Betta SE from the rear with its two blue propellers on a pool-gray surface. The salt tolerance is Betta's claim.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: true,
@@ -6846,7 +6846,7 @@ export const BETTA_SE_ASSETS: MediaAssetRecord[] = [
     width: 1080,
     height: 1080,
     src: "/media/reviews/betta-se-plus/se-basket.webp",
-    altText: "A black debris basket with a grey handle lifted out of the Betta SE, holding a handful of brown leaves, with a red gear wheel at one end. Betta's panel says to dock the machine, open the cover and empty the basket.",
+    altText: "A black debris basket with a gray handle lifted out of the Betta SE, holding a handful of brown leaves, with a red gear wheel at one end. Betta's panel says to dock the machine, open the cover and empty the basket.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: true,
@@ -6871,7 +6871,7 @@ export const SOLAR_SKIMMER_RENDER_ASSETS: MediaAssetRecord[] = [
     width: 1504,
     height: 1046,
     src: "/media/reviews/betta-se-plus/render.webp",
-    altText: "The silver and grey Betta SE Plus solar skimmer on a round dark metal platter edged with cyan light, seen from above at an angle: a dark solar panel across the top with a long clear window, the Betta name on the front, and a pale grey side cover.",
+    altText: "The silver and gray Betta SE Plus solar skimmer on a round dark metal platter edged with cyan light, seen from above at an angle: a dark solar panel across the top with a long clear window, the Betta name on the front, and a pale gray side cover.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: true,
@@ -6887,7 +6887,7 @@ export const SOLAR_SKIMMER_RENDER_ASSETS: MediaAssetRecord[] = [
     width: 1428,
     height: 1101,
     src: "/media/reviews/brinbo-sk01/render.webp",
-    altText: "The grey and black BRINBO SK01 solar skimmer floating in bright blue pool water beside a stone edge: a dark mesh panel under a clear lid, a teal carry handle, and two large teal-ringed propellers at the front.",
+    altText: "The gray and black BRINBO SK01 solar skimmer floating in bright blue pool water beside a stone edge: a dark mesh panel under a clear lid, a teal carry handle, and two large teal-ringed propellers at the front.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: true,
@@ -6919,7 +6919,7 @@ export const SOLAR_SKIMMER_RENDER_ASSETS: MediaAssetRecord[] = [
     width: 1504,
     height: 1046,
     src: "/media/reviews/aiper-ecosurfer-s2/render.webp",
-    altText: "The grey Aiper skimmer on a round dark metal platter edged with cyan light, seen from above at an angle: a dark mesh panel, the Aiper name and a teal handle on the front, and Surfer S2 lettered on the side. Amazon sells this machine as the EcoSurfer S2.",
+    altText: "The gray Aiper skimmer on a round dark metal platter edged with cyan light, seen from above at an angle: a dark mesh panel, the Aiper name and a teal handle on the front, and Surfer S2 lettered on the side. Amazon sells this machine as the EcoSurfer S2.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: true,

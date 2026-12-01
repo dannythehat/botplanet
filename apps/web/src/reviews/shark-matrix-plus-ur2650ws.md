@@ -18,7 +18,7 @@ will not remember it, you will be dragging a damp pad across a rug on a
 schedule.
 
 And 360-degree LiDAR is mapping, not seeing. It builds an accurate plan of your
-rooms and drives it well. It does not recognise a charging cable, a sock or a
+rooms and drives it well. It does not recognize a charging cable, a sock or a
 dog's mess as objects to be avoided — Shark's own PowerDetect line adds 3D
 object detection explicitly and this listing does not mention it, which is how
 you can tell the two apart.

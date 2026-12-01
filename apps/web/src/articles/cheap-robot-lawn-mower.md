@@ -54,7 +54,7 @@ help you and the page on the best robot lawn mower for hills is the one you
 want.
 
 **Basic obstacle handling.** Cheap mowers bump into things and turn away. They
-do not recognise a hosepipe, a dog toy or a sleeping hedgehog, and the more
+do not recognize a hosepipe, a dog toy or a sleeping hedgehog, and the more
 expensive machines that claim to are not uniformly good at it either.
 
 **A shorter warranty, usually.** The single most useful number to compare at
@@ -63,7 +63,7 @@ machine lasts.
 
 ## What you do not give up
 
-The cut. A budget machine takes a few millimetres off, most days, and drops the
+The cut. A budget machine takes a few millimeters off, most days, and drops the
 clippings back as mulch — which is the same thing the flagship does. Grass kept
 at one height by frequent cutting looks better than grass cut weekly, and that
 result has nothing to do with what you paid.

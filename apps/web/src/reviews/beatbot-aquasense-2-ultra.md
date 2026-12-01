@@ -97,7 +97,7 @@ navigation creative shows the practical result: a machine that knows an inlet, a
 drain and a ladder are obstacles rather than floor.
 
 Between this and the catalogue's other camera robot, the Aiper Scuba V3, the
-difference is scope: the V3's camera recognises debris and adjusts its route; the
+difference is scope: the V3's camera recognizes debris and adjusts its route; the
 Ultra's stack claims full pool mapping with obstacle awareness, plus smart return —
 it comes back to the surface at the poolside on one tap of the app. That is the
 capability the price is arguing for.

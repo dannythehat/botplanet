@@ -129,7 +129,7 @@ manual. So a claim that this machine filters to any particular fineness has no
 manufacturer source behind it, and you should treat a retailer quoting one as
 quoting themselves.
 
-Four litres is a large canister for this class, which matters in practice more than
+Four liters is a large canister for this class, which matters in practice more than
 a micron figure does: capacity is what decides whether you empty it every cycle or
 every third one.
 

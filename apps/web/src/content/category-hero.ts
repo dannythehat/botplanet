@@ -248,7 +248,7 @@ export const CATEGORY_HERO: Record<string, CategoryHeroContent> = {
       "question rather than a preference.",
     seoTitle: "Self-Cleaning Litter Boxes: Compare Automatic Litter Boxes",
     metaDescription:
-      "Compare self-cleaning litter boxes by cat size, multi-cat capacity, odour sealing, litter " +
+      "Compare self-cleaning litter boxes by cat size, multi-cat capacity, odor sealing, litter " +
       "type and running cost — including which cats they are not safe for.",
     image: {
       src: "/media/hubs/litter/hero.webp",

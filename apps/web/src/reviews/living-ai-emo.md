@@ -85,7 +85,7 @@ obtain. Expressive, reactive, no account and no subscription, and two of them
 interact with each other. It does not converse and it runs 90 minutes. If what
 you liked about EMO was the character, this is the substitute.
 
-**Loona, $499.** If what you liked about EMO was that it sees you, recognises
+**Loona, $499.** If what you liked about EMO was that it sees you, recognizes
 gestures and follows you around, Loona does all of that and more, with a camera
 that doubles as a home monitor. It charges longer than it plays.
 

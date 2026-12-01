@@ -172,7 +172,7 @@ export const DECISION_SECTION: Record<string, DecisionSectionContent> = {
         image: {
           src: "/media/hubs/vacuums/card-shag.webp",
           alt:
-            "Deep cream shag pile close up, the fibres catching low sunlight.",
+            "Deep cream shag pile close up, the fibers catching low sunlight.",
         },
       },
     ],
@@ -261,7 +261,7 @@ export const DECISION_SECTION: Record<string, DecisionSectionContent> = {
         bestFor: "Roughly eight to fifteen pounds — most cats, most households.",
         points: [
           "Every machine in the category is designed around this cat, so the whole catalogue is open to you.",
-          "Judge on drawer capacity, odour sealing and running cost instead, because fit is not the constraint.",
+          "Judge on drawer capacity, odor sealing and running cost instead, because fit is not the constraint.",
           "This is also where the cheapest machines stop being a compromise and start being a sensible buy.",
         ],
         image: {
@@ -397,7 +397,7 @@ export const DECISION_SECTION: Record<string, DecisionSectionContent> = {
       },
       {
         title: "Stairs between the rooms that matter",
-        bestFor: "Two-storey houses where the pet follows you up and down.",
+        bestFor: "Two-story houses where the pet follows you up and down.",
         points: [
           "No pet camera robot on the market climbs stairs. This is a hard limit, not a specification to compare.",
           "You are choosing one floor to cover, or buying two machines and two docks.",
@@ -586,7 +586,7 @@ export const DECISION_SECTION: Record<string, DecisionSectionContent> = {
         image: {
           src: "/media/pool/pool-type-above-ground.webp",
           alt:
-            "A round above-ground swimming pool with grey panelled walls, edged with pebbles " +
+            "A round above-ground swimming pool with gray panelled walls, edged with pebbles " +
             "and lawn, next to a raised timber deck.",
         },
         points: [
@@ -761,7 +761,7 @@ export const COVERAGE_SECTION: Record<string, CoverageSectionContent> = {
         whoFor: "Everyone, before they spend",
         body:
           "Pet accidents. Every serious manufacturer now claims obstacle avoidance that " +
-          "recognises this specific hazard, and the claims are better than they were, but none " +
+          "recognizes this specific hazard, and the claims are better than they were, but none " +
           "is perfect and the failure mode is genuinely awful — a robot that drives through mess " +
           "spreads it across every floor it can reach. If your animal has accidents, run the " +
           "machine while you are home rather than on a schedule, and treat avoidance as a " +
@@ -1050,7 +1050,7 @@ export const COVERAGE_SECTION: Record<string, CoverageSectionContent> = {
         image: {
           src: "/media/hubs/petcam/row-cat-watching.webp",
           alt:
-            "A tabby and white cat crouched flat on a wooden floor, eyes fixed on a small grey ball just in front of it.",
+            "A tabby and white cat crouched flat on a wooden floor, eyes fixed on a small gray ball just in front of it.",
         },
         whoFor: "Dogs that follow you room to room, and cats that hide",
         body:
@@ -1454,7 +1454,7 @@ export const SPLIT_SECTION: Record<string, SplitSectionContent> = {
         title: "When a sealed tray system earns it",
         points: [
           "The least hands-on option in the category — you lift out a tray and put a new one in.",
-          "Crystal litter controls odour well and tracks less through the house.",
+          "Crystal litter controls odor well and tracks less through the house.",
           "Nothing to scoop, empty or wash, which is the whole reason some people buy these.",
           "Genuinely good for anyone who cannot face the drawer.",
         ],
@@ -1864,7 +1864,7 @@ export const MATRIX_SECTION: Record<string, MatrixSectionContent> = {
       {
         label: "Smell",
         cells: [
-          "Much better than an open tray. Removing waste quickly is what actually controls odour, and a sealed drawer with a carbon filter holds what is left.",
+          "Much better than an open tray. Removing waste quickly is what actually controls odor, and a sealed drawer with a carbon filter holds what is left.",
           "Filters are a consumable and stop working quietly. A machine that has begun to smell usually needs its filter changed and its chamber washed, not replacing.",
         ],
       },
@@ -1985,7 +1985,7 @@ export const MATRIX_SECTION: Record<string, MatrixSectionContent> = {
     eyebrow: "The cut",
     title: "What a robot mower actually does to your lawn",
     intro:
-      "A robot mower does not mow the way you do. It takes a few millimetres off, every day, " +
+      "A robot mower does not mow the way you do. It takes a few millimeters off, every day, " +
       "and drops the clippings back as mulch instead of collecting them. On grass that is " +
       "already short that produces a better lawn than weekly cutting. On grass that has got " +
       "away from you it produces a mess, and that difference explains most of the " +
@@ -2232,7 +2232,7 @@ export const CHECK_SECTION: Record<string, CheckSectionContent> = {
           "If you have any carpet at all, this is the specification that decides everything. A " +
           "low lift clears a thin rug and nothing more. Machines that lift high, or that remove " +
           "the pads at the base before doing carpet, are the ones that work in a mixed house.",
-        ask: "How many millimetres do the pads lift, and will that clear my thickest rug?",
+        ask: "How many millimeters do the pads lift, and will that clear my thickest rug?",
       },
       {
         title: "The brush roll, if there is hair in your house",
@@ -2760,7 +2760,7 @@ export const PRICE_SECTION: Record<string, PriceSectionContent> = {
       {
         label: "Upper",
         what:
-          "Camera-based obstacle avoidance that genuinely recognises cables and pet mess, " +
+          "Camera-based obstacle avoidance that genuinely recognizes cables and pet mess, " +
           "anti-tangle brushes and a base that washes and dries the pads. The step that buys " +
           "unattended running in a house that is not spotless.",
       },
@@ -2859,7 +2859,7 @@ export const PRICE_SECTION: Record<string, PriceSectionContent> = {
       {
         label: "Top",
         what:
-          "Flagship territory: the largest chambers, the best odour sealing, self-washing in one " +
+          "Flagship territory: the largest chambers, the best odor sealing, self-washing in one " +
           "or two cases, and the longest warranties in the category. Diminishing returns unless " +
           "you have several cats or a very large one.",
       },
@@ -2997,7 +2997,7 @@ export const PRICE_SECTION: Record<string, PriceSectionContent> = {
       {
         label: "Upper",
         what:
-          "Wire-free as standard, obstacle avoidance that recognises what it is looking at, " +
+          "Wire-free as standard, obstacle avoidance that recognizes what it is looking at, " +
           "multiple zones handled properly, and enough battery to cover ground without living " +
           "on the charging base.",
       },
@@ -3153,7 +3153,7 @@ export const VERDICT_SECTION: Record<string, VerdictSectionContent> = {
       "effect is genuine at every age band. Where the category disappoints is duration: most of " +
       "these have a fixed set of challenges, and when those run out the robot is finished. The " +
       "ones worth real money are the ones with somewhere to go — a building system, a community, " +
-      "or a path from coloured blocks into typed code. The other thing worth saying plainly is " +
+      "or a path from colored blocks into typed code. The other thing worth saying plainly is " +
       "that no robot here creates interest that was not already there. Buying the flagship kit " +
       "for a child who has never mentioned coding is a way to own an expensive box.",
     against:
@@ -3543,7 +3543,7 @@ export const FAQ_SECTION: Record<string, FaqSectionContent> = {
         a:
           "Far better than three years ago and still not perfectly. Cheap machines bump and turn, " +
           "which means cables and socks end runs. Camera-based avoidance on the upper tiers " +
-          "genuinely recognises common hazards, and that difference is most of the price gap " +
+          "genuinely recognizes common hazards, and that difference is most of the price gap " +
           "between a $250 machine and a $900 one. Treat every avoidance claim as a reduction in " +
           "risk, not a guarantee — particularly the one about pet accidents.",
       },
@@ -3815,7 +3815,7 @@ export const FAQ_SECTION: Record<string, FaqSectionContent> = {
         q: "Can a pet camera robot climb stairs?",
         a:
           "No. Every one of these on the US market is a small wheeled machine and none of them " +
-          "climbs. Whichever floor you leave it on is the floor it covers. In a two-storey " +
+          "climbs. Whichever floor you leave it on is the floor it covers. In a two-story " +
           "house that means choosing the floor your pet actually spends the day on, or buying " +
           "two robots and two docks — and it is the single most common reason people are " +
           "disappointed by one.",
@@ -3921,7 +3921,7 @@ export const FAQ_SECTION: Record<string, FaqSectionContent> = {
         a:
           "Badly, and there is no polite version of this answer. A mower that drives through it " +
           "will spread it across the lawn and into its own underside. The better machines use " +
-          "cameras to recognise and avoid obstacles, which includes this one, but the reliable " +
+          "cameras to recognize and avoid obstacles, which includes this one, but the reliable " +
           "answer is still to check the lawn before a scheduled run — the same as you would " +
           "before mowing it yourself.",
       },

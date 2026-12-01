@@ -70,7 +70,7 @@ that is the argument.
 
 What it does not buy you is a better cut. Navigation decides where the machine
 goes, not what it does to the grass when it gets there. Both kinds mulch the
-same way, take the same few millimetres off, and leave the same edges for you to
+same way, take the same few millimeters off, and leave the same edges for you to
 strim.
 
 It also does not buy you traction. A machine that cannot hold a slope cannot

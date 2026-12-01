@@ -1,4 +1,4 @@
-A four-year-old programs the Sphero indi by putting coloured cards on the
+A four-year-old programs the Sphero indi by putting colored cards on the
 floor.
 
 No screen. No account. No app, unless you want one. It is one of three

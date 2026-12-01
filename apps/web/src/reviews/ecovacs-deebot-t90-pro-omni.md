@@ -18,10 +18,10 @@ because it sits in the middle of the range where most readers arriving on that
 search will end up. If you have been comparing "a DEEBOT" against something,
 check which one.
 
-## Fifteen millimetres and a roller
+## Fifteen millimeters and a roller
 
 ECOVACS states plainly that "on carpets, the mop roller automatically lifts to
-prevent moisture", with a published figure of 15mm. That is three millimetres
+prevent moisture", with a published figure of 15mm. That is three millimeters
 more than the eufy and five less than the roborock S8 Max Ultra, which puts it
 comfortably in fitted-carpet-and-thin-rug territory and nowhere near deep pile.
 

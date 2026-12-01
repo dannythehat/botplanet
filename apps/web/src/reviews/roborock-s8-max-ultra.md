@@ -22,7 +22,7 @@ cannot say from outside.
 
 ## What the machine does
 
-Twenty millimetres of mop lift, which is the largest figure of the eleven
+Twenty millimeters of mop lift, which is the largest figure of the eleven
 vacuums in our catalogue and nearly double the eufy X10 Pro Omni's twelve.
 Roborock's own page states the mop "lifts up to 20mm above the ground while
 cleaning carpets, allowing simultaneous vacuuming and mopping without causing
@@ -38,9 +38,9 @@ The FlexiArm side brush swings out to reach into corners. Whether it earns
 five hundred dollars over the eufy is a different question from whether it
 works.
 
-## Twenty millimetres against twelve
+## Twenty millimeters against twelve
 
-Here is the practical difference. Twelve millimetres clears a fitted carpet
+Here is the practical difference. Twelve millimeters clears a fitted carpet
 and a thin rug. Twenty clears those and gives you room for a thicker rug
 without the pad touching it.
 

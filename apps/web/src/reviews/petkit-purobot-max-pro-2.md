@@ -15,7 +15,7 @@ high, against 15.75 inches square. A 22 lb cat that fits the weight sensor may
 still decide that hole is not for it, and a litter box a cat refuses is worse
 than no litter box at all.
 
-The word "Max" in the name refers to the cylinder, which is 76 litres. It does
+The word "Max" in the name refers to the cylinder, which is 76 liters. It does
 not refer to the door.
 
 Anyone with a kitten under 3.3 lb, for the same reason as the Whisker: below

@@ -148,7 +148,7 @@ These are different products, and neither page is wrong — they describe differ
 regional SKUs. We are not going to tell you which one is in the box, because that
 depends on the exact item the retailer ships. Check the listing.
 
-**Filter capacity is not disclosed** in litres or any other unit on the sources we
+**Filter capacity is not disclosed** in liters or any other unit on the sources we
 checked.
 
 **There is no full-filter indicator.** This is the one omission that will actually

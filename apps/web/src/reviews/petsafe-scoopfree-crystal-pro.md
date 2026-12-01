@@ -58,7 +58,7 @@ about the litter box for a month at a time, nothing else here comes close —
 the PETKIT claims seventeen days, the Litter-Robot about eight for one cat.
 
 Crystal litter dehydrates solid waste rather than clumping it, which PetSafe
-puts at five times the odour control of clumping litter, and it is 99% dust
+puts at five times the odor control of clumping litter, and it is 99% dust
 free. It also does not stick to paws, which is the thing tracked litter across
 a hallway is.
 

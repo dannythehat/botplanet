@@ -1,5 +1,5 @@
 Draw a line in felt-tip and the Ozobot Evo follows it. Draw a short sequence of
-coloured dashes across that line and it obeys them as instructions.
+colored dashes across that line and it obeys them as instructions.
 
 That is the trick, it costs $175, and the thing worth paying for is what sits
 behind it: over 700 free lessons.

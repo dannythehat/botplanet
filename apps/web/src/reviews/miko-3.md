@@ -3,7 +3,7 @@ and rated by its maker for ages five to ten. Say "Hey Miko" and it answers.
 
 It is the only product in this category designed around a child from the start
 rather than adapted for one, and that shows in the things that are easy to
-overlook: it drives itself, it recognises a face, it works in eight languages,
+overlook: it drives itself, it recognizes a face, it works in eight languages,
 and a parent app sits behind all of it.
 
 The question worth answering before any of that is what the $299 actually buys,

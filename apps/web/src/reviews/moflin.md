@@ -16,7 +16,7 @@ Movement is two axes: head rotation and tilt. Audio is one speaker and one
 microphone. It carries four kinds of sensor — a microphone, an illuminance
 sensor, touch sensors, and an accelerometer and gyroscope pair — and it uses
 them to work out how it is being handled, how much light is around it, and
-whether the voice it can hear is one it recognises.
+whether the voice it can hear is one it recognizes.
 
 Out of that it builds a response to you specifically. Handle it often and
 gently and it settles; leave it alone and it does not. Casio describes the
@@ -119,7 +119,7 @@ use in particular it is the better first purchase.
 Two comparisons come up constantly and both deserve an honest answer.
 
 **Sony aibo** is the robot dog people mean when they ask. It walks, it
-recognises faces, and it costs several times a Moflin. It is also not sold on
+recognizes faces, and it costs several times a Moflin. It is also not sold on
 Amazon in the US, which makes it a considerably harder thing to buy than its
 fame suggests. If you want a robot that moves around your house, aibo is the
 product — Moflin is not competing for that buyer. If you want something

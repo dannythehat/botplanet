@@ -102,7 +102,7 @@ export const COMPARE_PAGES: Record<string, ComparePageContent> = {
         verdict:
           "Polaris if you want cordless from a name your pool store knows. Dolphin if unlimited runtime matters more than the dock.",
         body:
-          "Two brands American pool owners actually recognise, on opposite sides of the same argument. The Polaris FREEDOM is " +
+          "Two brands American pool owners actually recognize, on opposite sides of the same argument. The Polaris FREEDOM is " +
           "cordless, runs two and a half hours, does the waterline and parks itself on a dock. The Dolphins are corded and never " +
           "run out — but the Nautilus CC Plus stops at the walls and the Proteus DX4 Plus is rated to only 33 ft, which is " +
           "shorter than most people expect at that price.",

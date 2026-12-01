@@ -18,7 +18,7 @@ spread. If you have been comparing "the Qrevo" against something else, you have
 been comparing a range against a product, and the answer changes depending on
 which end of the range you meant.
 
-## The FlexiArm edge, and the ten millimetres
+## The FlexiArm edge, and the ten millimeters
 
 Roborock's FlexiArm swings the side brush and the mop out past the body so the
 machine can reach a baseboard rather than leaving a stripe along it. That
@@ -26,8 +26,8 @@ is the S5V's headline feature and it is a genuine one — the strip along the
 edge of the room is where a robot vacuum most obviously fails a visual
 inspection.
 
-Ten millimetres of mop lift is the other number to hold on to. It is two
-millimetres less than the eufy X10 Pro Omni's twelve and half the S8 Max
+Ten millimeters of mop lift is the other number to hold on to. It is two
+millimeters less than the eufy X10 Pro Omni's twelve and half the S8 Max
 Ultra's twenty, and it is enough for a fitted carpet and a thin rug. It is not
 enough for anything thicker, and roborock makes no high-pile claim for this
 machine.

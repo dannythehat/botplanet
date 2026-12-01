@@ -55,7 +55,7 @@ Against its own stablemate, the $849 Scuba V3, the Pro Max adds:
   100 ft for this machine.
 
 What it gives up: the camera. This machine maps with ultrasound and avoids
-obstacles, but it does not recognise a drift of sand and drive to it the way the V3
+obstacles, but it does not recognize a drift of sand and drive to it the way the V3
 does. Aiper's range splits the two ideas, and the flagship got the sonar.
 
 ---
@@ -108,18 +108,18 @@ of hard floor cleaning, which is comfortably the longest-legged machine we list.
 ## Filtration: the same 3-micron story, doubled
 
 A replaceable 3-micron ultra-fine filter paired with a 180-micron standard mesh —
-the same dual-layer arrangement as the Scuba V3, in a five-litre basket.
+the same dual-layer arrangement as the Scuba V3, in a five-liter basket.
 
 Three microns is the finest published rating in our catalogue, shared by these two
 Aipers, and the same context applies here as there: it is the manufacturer's figure
-for one layer, not a lab result. The five-litre capacity is the number that matters
+for one layer, not a lab result. The five-liter capacity is the number that matters
 day to day on a big pool — it is what decides whether you empty it every cycle.
 
 ---
 
 ## The bundle trap, and a lesson our own records learned
 
-Three ASINs currently sell under this machine's name: the bare Pro Max in grey —
+Three ASINs currently sell under this machine's name: the bare Pro Max in gray —
 the one this page describes — a bundle with a caddy, and a bundle with Aiper's
 HydroComm Pure water monitor. Different contents, different prices, one product
 family.

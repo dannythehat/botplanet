@@ -32,8 +32,8 @@ These are the four best-selling solar skimmers on Amazon US, picked from Amazon'
 
 Four things decide most skimmer purchases, and the headline runtime is the least useful of them.
 
-- **Battery on a grey week.** Betta claims 30 hours and Aiper 35, but a battery that size is refilled by a panel the size of a tray. The question that matters is how long it runs after three cloudy days, and none of the makers answer it.
-- **Basket size and mesh.** Beatbot lists a 9 litre basket, the biggest of the four. Betta uses a 200 micron mesh and Aiper 150 micron. A bigger basket means fewer trips to empty it; a finer mesh catches pollen but clogs sooner.
+- **Battery on a gray week.** Betta claims 30 hours and Aiper 35, but a battery that size is refilled by a panel the size of a tray. The question that matters is how long it runs after three cloudy days, and none of the makers answer it.
+- **Basket size and mesh.** Beatbot lists a 9 liter basket, the biggest of the four. Betta uses a 200 micron mesh and Aiper 150 micron. A bigger basket means fewer trips to empty it; a finer mesh catches pollen but clogs sooner.
 - **How it gets out of trouble.** Steps and ledges strand a floating machine. Aiper and BRINBO both describe adjustable bars on the underside, and Beatbot uses a guide wheel along the edge.
 - **How you get it out.** Beatbot says the iSkim parks itself on one tap in its app, and the BRINBO app has a park button. The others you lift out with a pole or by hand.
 

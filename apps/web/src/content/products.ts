@@ -362,9 +362,9 @@ const RAW: Record<string, Omit<ProductEditorial, "productId">> = {
   "aiper-scuba-v3-ai-vision": {
     slug: "aiper-scuba-v3-ai-vision",
     oneLiner:
-      "Camera-guided cordless cleaner that recognises debris and steers at it, covering floor, walls and waterline.",
+      "Camera-guided cordless cleaner that recognizes debris and steers at it, covering floor, walls and waterline.",
     verdict:
-      "The first robot in the catalogue that looks at the pool: a front camera with a 2 m detection range recognises twenty-plus debris types and plans routes toward what it sees, with night lights for after dark. Cordless, 18.1 lb — the lightest full cleaner here — with a wireless dock, waterline parking with app alerts, and a 3 micron fine filter layer that is the finest published rating we list. The headline 10x figure is Aiper's own benchmark, and neither a maximum pool length nor a warranty term is published.",
+      "The first robot in the catalogue that looks at the pool: a front camera with a 2 m detection range recognizes twenty-plus debris types and plans routes toward what it sees, with night lights for after dark. Cordless, 18.1 lb — the lightest full cleaner here — with a wireless dock, waterline parking with app alerts, and a 3 micron fine filter layer that is the finest published rating we list. The headline 10x figure is Aiper's own benchmark, and neither a maximum pool length nor a warranty term is published.",
     bestFor: "Camera-guided cleaning of pools that collect real debris",
     priceRangeUsdApprox: [800, 900],
     specs: {

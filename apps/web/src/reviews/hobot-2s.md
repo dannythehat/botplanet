@@ -46,7 +46,7 @@ part of why two small tanks are enough.
 ## AI route planning
 
 HOBOT's term, not ours, and it means path planning rather than anything that
-recognises what it is looking at.
+recognizes what it is looking at.
 
 Every machine here plans a route — the WINBOT range calls its version WIN-SLAM
 and publishes a generation number for each model, which is more useful than a

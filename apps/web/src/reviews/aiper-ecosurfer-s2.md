@@ -18,7 +18,7 @@ Anyone whose complaint is the floor, the walls or the waterline. A skimmer does 
 
 Every machine here floats, runs on a solar panel plus a battery and charges from a wall adapter on dull days. Where they differ is in how they stay out of trouble: how they sense a wall, whether they get stranded on a step, and how much they hold before the basket needs emptying. Those are the questions the Aiper listing spends its time on, and they are the ones that matter in a real pool.
 
-The listing's headline claim is a 35 hour battery and 24/7 cleaning, with what Aiper calls SolarSeeker technology. Both are Aiper's figures. A battery that long is not the same as a machine that cleans for 35 hours on a grey week, because the panel has to refill it.
+The listing's headline claim is a 35 hour battery and 24/7 cleaning, with what Aiper calls SolarSeeker technology. Both are Aiper's figures. A battery that long is not the same as a machine that cleans for 35 hours on a gray week, because the panel has to refill it.
 
 ## Edges, corners and sensors
 

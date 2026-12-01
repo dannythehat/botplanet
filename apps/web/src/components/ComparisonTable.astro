@@ -100,7 +100,7 @@ const [sizeLabel, typeLabel] = HEADINGS[categorySlug ?? ""] ?? ["Size", "Suits"]
 const showSize = !rows.every((r) => r.poolSize === NOT_DISCLOSED);
 const showType = !rows.every((r) => !r.environments || r.environments === NOT_DISCLOSED);
 const showPower = rows.length < 2 || !rows.every((r) => r.power === rows[0]!.power);
-const cleansLabel = ["companion-robots", "pet-camera-robots", "educational-coding-robots"].includes(categorySlug ?? "")
+const cleansLabel = ["companion-robots", "pet-camera-robots", "educational-coding-robots", "robotic-lawn-mowers"].includes(categorySlug ?? "")
   ? "What it does"
   : "Cleans";
 const COLUMNS = [

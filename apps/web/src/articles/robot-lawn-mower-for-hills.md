@@ -52,7 +52,7 @@ rather than pulling. Machines built for gradient tend to drive all four, and
 they cost accordingly.
 
 **Cutting height on the descent.** Going downhill the deck rides differently and
-a low setting scalps the crown of the bank. Setting the height 10 millimetres
+a low setting scalps the crown of the bank. Setting the height 10 millimeters
 above what you would use on the flat solves most complaints about bald patches.
 
 There is a fifth thing that decides gradient and no mower in this category has

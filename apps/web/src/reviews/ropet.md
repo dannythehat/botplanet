@@ -15,7 +15,7 @@ AI talking experience", and it "remembers your preferences" to build
 conversations that feel personal.
 
 So the machine you take out of the box is not the machine the marketing shows.
-For the first three weeks you have a reactive furry thing that recognises you
+For the first three weeks you have a reactive furry thing that recognizes you
 and responds to handling. After that, it talks.
 
 Two honest readings of this. The generous one is that a relationship you have
@@ -33,7 +33,7 @@ machine.
 It responds to voice, touch and gestures from the first day, and its
 personality shifts with how you handle it.
 
-**Long-term memory.** It recognises its owner and adapts its responses over
+**Long-term memory.** It recognizes its owner and adapts its responses over
 time rather than resetting.
 
 **AI Diary.** It captures photos and records daily activity, turning them into

@@ -920,7 +920,7 @@ const GRILL_QUESTIONS: MatcherQuestion[] = [
     options: [
       {
         label: "Porcelain-coated",
-        hint: "Shiny black or grey coating — nylon brushes only",
+        hint: "Shiny black or gray coating — nylon brushes only",
         scores: { environment: "porcelain_grates" },
       },
       {

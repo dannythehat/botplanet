@@ -105,7 +105,7 @@ const others = linkable.filter((o) => o !== lead);
             </p>
 
             <ul class="bp-buy__meta">
-              {/* The marker is coloured by the STATE, not by position in the
+              {/* The marker is colored by the STATE, not by position in the
                   list — "Only 1 left" and "In Stock" are different news and
                   should not look identical. */}
               {lead.stock && <li data-state={/in stock|available/i.test(lead.stock) ? "good" : "warn"}>{lead.stock}</li>}
@@ -292,7 +292,7 @@ const others = linkable.filter((o) => o !== lead);
     line-height: 1;
     /* Polished rather than painted: white at the top edge, cooling through a
        faint blue in the middle band, dropping to shadowed steel at the base.
-       The blue stop is what stops it reading as plain grey text. */
+       The blue stop is what stops it reading as plain gray text. */
     background: linear-gradient(168deg, #ffffff 2%, #eaf1fb 34%, #b9c8de 62%, #93a0b1 100%);
     -webkit-background-clip: text;
     background-clip: text;
@@ -363,9 +363,9 @@ const others = linkable.filter((o) => o !== lead);
     padding: 0 1.1rem 0 1.4rem;
     border-radius: 13px;
     border: 1px solid rgba(255, 255, 255, 0.7);
-    /* Brushed steel with the sky in it — the middle band cools to a blue-grey
+    /* Brushed steel with the sky in it — the middle band cools to a blue-gray
        instead of a neutral one, which is the difference between a metal
-       button and a grey one. */
+       button and a gray one. */
     background: linear-gradient(178deg, #ffffff 0%, #e6ecf6 40%, #b4bfd0 100%);
     color: #0a0d11;
     font-weight: 800;

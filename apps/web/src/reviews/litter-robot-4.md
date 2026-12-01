@@ -72,10 +72,10 @@ what Whisker thinks about that.
 ## What we could not find out
 
 Whisker publishes a weight range, an entry size, a globe height, a litter type
-and a warranty. It does not publish a waste drawer volume in litres — the
+and a warranty. It does not publish a waste drawer volume in liters — the
 figure it gives is "as low as once every 8 days", which depends on how many
 cats and how big they are and is therefore not comparable with the PETKIT's
-8 litres or Casa Leo's 9.5.
+8 liters or Casa Leo's 9.5.
 
 It does not publish a decibel figure, a cycle time, or the weight of the unit.
 Those are recorded as not disclosed rather than borrowed from a review site

@@ -2,7 +2,7 @@
 catalogue's upper half. While every flagship went cordless, BuBlue built a
 corded robotic pool cleaner that never runs out mid-clean, scrubs the waterline,
 climbs steps, and publishes more real numbers than several bigger brands — 3,566 GPH, a
-150-watt motor, four brushes, two suction ports, six litres of basket. It costs
+150-watt motor, four brushes, two suction ports, six liters of basket. It costs
 about $800 and carries a stated one-year warranty, which half this catalogue
 cannot manage.
 

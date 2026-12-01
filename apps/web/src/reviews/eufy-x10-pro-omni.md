@@ -9,13 +9,13 @@ finding your cable by driving into it.
 ## Who should not buy this one
 
 If your floors are deep or shag pile from wall to wall, none of this matters
-and you should stop here. Twelve millimetres of lift is enough for a fitted
+and you should stop here. Twelve millimeters of lift is enough for a fitted
 carpet and a thin rug. It is not enough for a deep pile, and no robot vacuum
 in this price bracket is, which is a fact about the category rather than about
 eufy.
 
 If you want the machine to work three floors on its own, it will not. Nothing
-here climbs stairs. It maps more than one storey, so you carry it up and it
+here climbs stairs. It maps more than one story, so you carry it up and it
 knows where it is — but you are the lift.
 
 And if you have already been looking at eufy's newer C28, note that eufy's own
@@ -24,7 +24,7 @@ company has moved on. At $499.99 the C28 is fifty dollars more with a roller
 mop instead of dual pads, and it is a genuine alternative rather than a
 successor that makes this one obsolete.
 
-## What the 12 millimetres actually buys
+## What the 12 millimeters actually buys
 
 A vacuum-mop with fixed pads in a house with carpet is a machine that drags a
 wet cloth across your rug on a schedule. That is the single most common
@@ -32,7 +32,7 @@ disappointment in this category and it is entirely predictable from the
 specification, which is why the BotMatch questionnaire asks about floors before
 it asks about anything else.
 
-Twelve millimetres is roughly the height of two stacked coins. It clears an
+Twelve millimeters is roughly the height of two stacked coins. It clears an
 ordinary fitted carpet and it clears a thin rug. What to do with that: if the
 rugs in your house are the kind you can slide a finger under and no more, this
 works. If you can lose a finger in them, it does not, and the honest answer is

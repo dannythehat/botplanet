@@ -1,5 +1,5 @@
 **The short answer.** The Scuba V3 is the first robot in our catalogue that looks at
-your pool. A single front-facing camera watches the floor ahead, recognises what is
+your pool. A single front-facing camera watches the floor ahead, recognizes what is
 lying on it, and steers at the dirt instead of mowing the whole pool in stripes. It
 is cordless, parks itself at the waterline, charges on a contact dock, and carries
 the finest filter rating of anything we list.

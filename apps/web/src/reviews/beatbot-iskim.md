@@ -1,4 +1,4 @@
-**The short answer.** The Beatbot iSkim is a solar skimmer with the largest basket volume any of the four we cover states. Beatbot lists it at 9 litres and says that is twice the basket of the skimmers it compares itself with. It floats, skims the surface, and does nothing to the floor, the walls or the waterline.
+**The short answer.** The Beatbot iSkim is a solar skimmer with the largest basket volume any of the four we cover states. Beatbot lists it at 9 liters and says that is twice the basket of the skimmers it compares itself with. It floats, skims the surface, and does nothing to the floor, the walls or the waterline.
 
 Everything below about what it does comes from Beatbot's own listing. We have not run one, and each figure is Beatbot's claim unless we say otherwise.
 
@@ -16,7 +16,7 @@ Anyone expecting a clean floor. For that see the [best robotic pool cleaners](/b
 
 ## The basket
 
-Nine litres is Beatbot's figure, set against what it says is 4.5 litres on other skimmers. Beatbot's own chart has the iSkim's basket full after 28 days and the smaller one full after 14, and it adds that actual emptying depends on pool size, debris load and how often you run it.
+Nine liters is Beatbot's figure, set against what it says is 4.5 liters on other skimmers. Beatbot's own chart has the iSkim's basket full after 28 days and the smaller one full after 14, and it adds that actual emptying depends on pool size, debris load and how often you run it.
 
 ## Keeping debris in
 
@@ -51,6 +51,6 @@ Through the app the machine can park itself after cleaning or on a single tap, w
 
 ## The verdict
 
-The iSkim is the skimmer for heavy debris. The 9 litre basket and the covered intake are the two claims that set it apart, and they are the two you should check against owner reviews on the Amazon listing. It does not publish a runtime, so it is hard to line up against the others on battery alone.
+The iSkim is the skimmer for heavy debris. The 9 liter basket and the covered intake are the two claims that set it apart, and they are the two you should check against owner reviews on the Amazon listing. It does not publish a runtime, so it is hard to line up against the others on battery alone.
 
 See how it sits against the Betta SE Plus and the other two in our ranking of the [best solar powered pool skimmers](/best-robots/robotic-pool-cleaners/solar-powered-skimmers/).

@@ -52,7 +52,7 @@ Miko 3 subscription, and roughly two years of it costs more than the robot.
 
 A robot about four inches long and under six ounces, on treads, with a screen
 for a face and an arm that lifts. It drives around a desk, avoids the edge,
-recognises faces, answers questions and goes back to its own charger.
+recognizes faces, answers questions and goes back to its own charger.
 
 The character is the product and it is genuinely well done. Vector reacts,
 sulks, gets curious and notices you — the animation work came from people who

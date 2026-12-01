@@ -92,12 +92,12 @@ not buy this machine on the strength of the bigger one. Charging is stated as 3 
 
 4,200 GPH of suction, and the same two-layer filter arrangement as Aiper's
 flagships: a 180-micron basket for leaves and grit in front of a 3-micron MicroMesh
-ultra-fine layer, in a 3.5-litre basket.
+ultra-fine layer, in a 3.5-liter basket.
 
 That 3-micron figure is the finest published rating in our catalogue, shared across
 Aiper's Scuba range — and the S1 is the cheapest machine that carries it. The usual
 context applies: it is the manufacturer's rating for one layer, not a lab result.
-The 3.5-litre basket is mid-sized — smaller than the X1 Pro Max's five litres,
+The 3.5-liter basket is mid-sized — smaller than the X1 Pro Max's five liters,
 bigger than anything the budget class publishes, which is nothing.
 
 ---

@@ -379,7 +379,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       },
       {
         id: "filtration-and-the-rating-nobody-publishes",
-        teaser: "A 4 litre canister, and why no micron figure here has a source.",
+        teaser: "A 4 liter canister, and why no micron figure here has a source.",
       },
       {
         id: "weight-handling-and-getting-it-out",
@@ -765,7 +765,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       "charge means, the 3-micron filter claim, and the privacy question nobody " +
       "else asks.",
     verdict:
-      "The first robot in our catalogue that looks at your pool: a camera recognises debris and " +
+      "The first robot in our catalogue that looks at your pool: a camera recognizes debris and " +
       "steers at it instead of sweeping blind. Cordless, 18.1 lb, waterline coverage, and the " +
       "finest filter rating we list — with headline numbers that are Aiper's own benchmarks, and a " +
       "camera in your water that deserves more published detail than it gets.",
@@ -1121,7 +1121,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         afterHeading: "Filtration: the same 3-micron story, doubled",
         src: "/media/reviews/aiper-scuba-x1-pro-max/filtration.webp",
         caption:
-          "A 180 micron standard mesh paired with a replaceable 3 micron ultra-fine filter in a five-litre basket — the same dual-layer arrangement as the Scuba V3, at flagship scale.",
+          "A 180 micron standard mesh paired with a replaceable 3 micron ultra-fine filter in a five-liter basket — the same dual-layer arrangement as the Scuba V3, at flagship scale.",
       },
     ],
     folds: [
@@ -1135,7 +1135,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       },
       {
         id: "filtration-the-same-3-micron-story-doubled",
-        teaser: "3 μm + 180 μm in a five-litre basket, same as the V3, bigger.",
+        teaser: "3 μm + 180 μm in a five-liter basket, same as the V3, bigger.",
       },
       {
         id: "what-we-cannot-tell-you",
@@ -1230,7 +1230,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       },
     ],
     skuNote:
-      "Specifications describe the bare Aiper Scuba X1 Pro Max in grey, ASIN B0GMPWMS2H, model " +
+      "Specifications describe the bare Aiper Scuba X1 Pro Max in gray, ASIN B0GMPWMS2H, model " +
       "number X9-Grey, from Aiper's own product page and the Amazon listing, both read 4 August " +
       "2026. Two bundles share the name — a caddy version and a HydroComm Pure version — and a " +
       "further listing whose URL says 'Scuba-X1-Pro' names itself 'Scuba X1+Hy Pro' in its own " +
@@ -1328,9 +1328,9 @@ export const REVIEWS: Record<string, ReviewContent> = {
     title: "Beatbot iSkim solar skimmer review",
     seoTitle: "Beatbot iSkim Review — The 9 Litre Solar Skimmer",
     metaDescription:
-      "Our Beatbot iSkim review: a solar skimmer with a 9 litre basket, an anti-spill intake and app parking. What Beatbot claims and what we cannot yet confirm.",
+      "Our Beatbot iSkim review: a solar skimmer with a 9 liter basket, an anti-spill intake and app parking. What Beatbot claims and what we cannot yet confirm.",
     verdict:
-      "A solar skimmer, so it keeps the surface clear and never touches the floor, the walls or the waterline. It lists the largest basket of the four we cover, 9 litres, and a covered intake Beatbot says stops debris escaping; it publishes no runtime in hours.",
+      "A solar skimmer, so it keeps the surface clear and never touches the floor, the walls or the waterline. It lists the largest basket of the four we cover, 9 liters, and a covered intake Beatbot says stops debris escaping; it publishes no runtime in hours.",
     bestFor:
       "A pool that sheds a lot, where a bigger basket means fewer trips to empty it.",
     notIdealFor:
@@ -1374,13 +1374,13 @@ export const REVIEWS: Record<string, ReviewContent> = {
       {
         afterHeading: "The basket",
         src: "/media/reviews/beatbot-iskim/basket-9l.webp",
-        caption: "The 9 litre basket and Beatbot's own fill chart against a 4.5 litre basket. The chart is Beatbot's estimate.",
+        caption: "The 9 liter basket and Beatbot's own fill chart against a 4.5 liter basket. The chart is Beatbot's estimate.",
       },
     ],
     facts: [
       { label: "Power", value: "Solar, 24 W panel" },
       { label: "Cleans", value: "The surface only" },
-      { label: "Basket", value: "9 litres (Beatbot's figure)" },
+      { label: "Basket", value: "9 liters (Beatbot's figure)" },
       { label: "App", value: "Yes, with auto-park" },
     ],
     specGroups: [
@@ -1402,7 +1402,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         heading: "Cleaning",
         rows: [
           { label: "Surfaces", value: "Water surface only", note: "No floor, no walls, no waterline." },
-          { label: "Basket", value: "9 litres", note: "Beatbot's figure, against 4.5 litres it says rivals hold." },
+          { label: "Basket", value: "9 liters", note: "Beatbot's figure, against 4.5 liters it says rivals hold." },
           { label: "Intake", value: "Covered, anti-spill", note: "Beatbot's claim that debris stays inside when reversing." },
           { label: "Navigation", value: "SonicSense dual-ultrasonic, guide wheel for edges", note: "Beatbot's description." },
         ],
@@ -1441,7 +1441,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
     image: {
       src: "/media/reviews/brinbo-sk01/hero.webp",
       alt:
-        "The grey and black BRINBO SK01 solar skimmer on a white background, with a phone beside it showing the SK01 app.",
+        "The gray and black BRINBO SK01 solar skimmer on a white background, with a phone beside it showing the SK01 app.",
     },
     figures: [
       {
@@ -1700,7 +1700,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         afterHeading: "Suction and filtration: the flagship parts, downsized",
         src: "/media/reviews/aiper-scuba-s1/filtration.webp",
         caption:
-          "The 180 micron basket in front of the 3 micron MicroMesh layer — Aiper's figures, the same arrangement as its flagships, in a 3.5 litre basket.",
+          "The 180 micron basket in front of the 3 micron MicroMesh layer — Aiper's figures, the same arrangement as its flagships, in a 3.5 liter basket.",
       },
       {
         afterHeading: "Five modes and the weekly plan",
@@ -1850,7 +1850,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         afterHeading: "Suction: the numbers BuBlue actually publishes",
         src: "/media/reviews/bublue-bubot-800p/filtration.webp",
         caption:
-          "Two 3-litre baskets behind 180-micron ultra-fine filtration — six litres in total. These figures are BuBlue's own, confirmed on its product page.",
+          "Two 3-liter baskets behind 180-micron ultra-fine filtration — six liters in total. These figures are BuBlue's own, confirmed on its product page.",
       },
       {
         afterHeading: "Four zones, and what \"shallow\" really means here",
@@ -2906,7 +2906,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         afterHeading: "Ultrasonic spray at the cheap end",
         src: "/media/reviews/hobot-298/edge-detection.webp",
         caption:
-          "The underside, and the reason the edge matters: a yellow border pad around a grey center pad. The border is the part doing the work at the frame, where every robot in this category is at its worst.",
+          "The underside, and the reason the edge matters: a yellow border pad around a gray center pad. The border is the part doing the work at the frame, where every robot in this category is at its worst.",
       },
       {
         afterHeading: "Who should look elsewhere",
@@ -3447,7 +3447,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       "The Loona robot is the most capable robot pet you can buy, and it charges " +
       "longer than it plays. What $499 gets you, and the battery nobody mentions.",
     verdict:
-      "The most capable machine in this category and the hardest to justify on paper. Loona sees, recognises faces and gestures, follows you, talks back, plays fetch and doubles as a home camera — for 90 minutes, after which it needs 2.5 hours on its dock.",
+      "The most capable machine in this category and the hardest to justify on paper. Loona sees, recognizes faces and gestures, follows you, talks back, plays fetch and doubles as a home camera — for 90 minutes, after which it needs 2.5 hours on its dock.",
     bestFor:
       "Someone who wants the closest thing to a robot pet that exists, uses it in sessions rather than all day, and will get value from the camera as well as the character.",
     notIdealFor:
@@ -3810,7 +3810,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         rows: [
           { label: "AI conversation unlocks", value: "After around 20 to 25 days of bonding" },
           { label: "Before that", value: "Responds to voice, touch and gestures" },
-          { label: "Long-term memory", value: "Yes — recognises its owner and adapts" },
+          { label: "Long-term memory", value: "Yes — recognizes its owner and adapts" },
           { label: "AI Diary", value: "Captures photos and records daily activity" },
         ],
       },
@@ -4402,10 +4402,10 @@ export const REVIEWS: Record<string, ReviewContent> = {
     title: "Sphero indi review",
     seoTitle: "Sphero indi Review — Coding With No Screen At All",
     metaDescription:
-      "The Sphero indi is a $100 robot a four-year-old programs with coloured " +
+      "The Sphero indi is a $100 robot a four-year-old programs with colored " +
       "cards and no screen. What indi teaches, and the age it stops working.",
     verdict:
-      "The one product here that teaches programming without a screen. A four-year-old lays coloured cards on the floor, indi drives over them and does what each color says, and that is a program — cause, effect and sequence, with nothing to log into.",
+      "The one product here that teaches programming without a screen. A four-year-old lays colored cards on the floor, indi drives over them and does what each color says, and that is a program — cause, effect and sequence, with nothing to log into.",
     bestFor:
       "Four to seven, and any household that would rather not add another screen to the day.",
     notIdealFor:
@@ -5202,7 +5202,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
     },
     figures: [
       {
-        afterHeading: "What the 12 millimetres actually buys",
+        afterHeading: "What the 12 millimeters actually buys",
         src: "/media/reviews/eufy-x10-pro-omni/underside.webp",
         caption:
           "The two round pads at the back are what lift 12mm. They spin rather than " +
@@ -5365,7 +5365,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
     },
     figures: [
       {
-        afterHeading: "Twenty millimetres against twelve",
+        afterHeading: "Twenty millimeters against twelve",
         src: "/media/reviews/roborock-s8-max-ultra/underside.webp",
         caption:
           "The riser is the mechanism behind the 20mm figure: the roller assembly " +
@@ -5398,7 +5398,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       "This is what roborock sells instead: 20mm of mop lift, structured light, " +
       "$949.99.",
     verdict:
-      "Twenty millimetres of mop lift, the largest figure of the eleven vacuums we catalogue, with structured-light obstacle avoidance and a dock that empties mid-clean. It also carries the traffic for a term that names a different machine: the S8 MaxV Ultra has no first-party listing on Amazon US at all. At $949.99 the extra over a $449.99 eufy buys lift height, a better dock and better seeing.",
+      "Twenty millimeters of mop lift, the largest figure of the eleven vacuums we catalogue, with structured-light obstacle avoidance and a dock that empties mid-clean. It also carries the traffic for a term that names a different machine: the S8 MaxV Ultra has no first-party listing on Amazon US at all. At $949.99 the extra over a $449.99 eufy buys lift height, a better dock and better seeing.",
     bestFor:
       "Hard floor and rugs, where getting the wet pads properly out of the way is the deciding factor.",
     notIdealFor:
@@ -5787,7 +5787,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
           "why it is not the number to buy on.",
       },
       {
-        afterHeading: "Fifteen millimetres and a roller",
+        afterHeading: "Fifteen millimeters and a roller",
         src: "/media/reviews/ecovacs-deebot-t90-pro-omni/lift.webp",
         caption:
           "The 15mm in the heading above is our figure for the mop lift; ECOVACS " +
@@ -6398,7 +6398,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         heading: "App and support",
         rows: [
           { label: "App", value: "Wi-Fi app and voice control, with weight tracking per visit" },
-          { label: "Odour control", value: "UV" },
+          { label: "Odor control", value: "UV" },
           { label: "Subscription", value: null },
           { label: "Warranty", value: "1 year; 3-year extension sold separately" },
         ],
@@ -6535,7 +6535,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       src: "/media/reviews/husqvarna-automower-410iq/hero.webp",
       alt:
         "A BotPlanet panel naming the Husqvarna Automower 410iQ, showing the low " +
-        "dark grey mower on a lawn at night with lit borders behind it.",
+        "dark gray mower on a lawn at night with lit borders behind it.",
     },
     figures: [
       {
@@ -6959,7 +6959,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       src: "/media/reviews/segway-navimow-i110n/hero.webp",
       alt:
         "A BotPlanet panel naming the Segway Navimow i110N and describing it as " +
-        "wire-free robotic mowing, showing the grey and orange mower on a lawn at " +
+        "wire-free robotic mowing, showing the gray and orange mower on a lawn at " +
         "night with a blue line drawn along the lawn edge and a lit house behind.",
     },
     figures: [
@@ -7055,7 +7055,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       src: "/media/reviews/eufy-e15/hero.webp",
       alt:
         "A BotPlanet panel for the eufy Robot Lawn Mower E15, showing the white and " +
-        "grey mower on a lawn at dusk with a curved blue guide line running behind " +
+        "gray mower on a lawn at dusk with a curved blue guide line running behind " +
         "it and a lit house beyond. Labels read wire-free freedom, precise vision " +
         "navigation, smart and even cutting and app control.",
     },
