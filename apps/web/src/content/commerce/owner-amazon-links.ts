@@ -15,11 +15,11 @@ export const ownerAmazonLinks: Readonly<Record<string,string>> = {
   "prod-enabot-ebo-se": "https://link.amazon/B0d6zvLtY",
   "prod-enabot-rola-petpal": "https://link.amazon/B0aJgtBBT",
   "prod-joy-for-all-companion-pets": "https://link.amazon/B04Dm6zk2",
-  "prod-vector-2": "https://link.amazon/B05RGZbjE"
+  "prod-vector-2": "https://link.amazon/B05RGZbjE",
+  "prod-dolphin-nautilus-cc-plus": "https://link.amazon/A0cZfotRj",
+  "prod-dolphin-premier": "https://link.amazon/B0gKectkE"
 };
 export const unavailableAmazonProducts: ReadonlySet<string> = new Set([
-  "prod-dolphin-nautilus-cc-plus",
-  "prod-dolphin-premier",
   "prod-cop-rose-x5s",
   "prod-miko-3",
   "prod-ropet",
