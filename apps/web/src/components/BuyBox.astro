@@ -13,11 +13,13 @@
    checked, and if that check is stale the box says so instead of
    showing a number as though it were current.
 
-   Every link is rel="sponsored nofollow" and routes through /go so
+   Every link is rel="sponsored nofollow noopener", opens in a new tab, and
+   routes through /go so
    the click is attributed and counted. The disclosure sits inside
    the box, not in a footer nobody reads.
    ============================================================ */
 import { srcsetFor, sizeOf } from "../lib/srcset";
+import { AFFILIATE_REL, affiliateTrack } from "../lib/outbound";
 
 export interface BuyOffer {
   retailerName: string;
@@ -71,7 +73,9 @@ const others = linkable.filter((o) => o !== lead);
             <a
               class="bp-buy__art"
               href={`/go/${lead.redirectKey}`}
-              rel="sponsored nofollow"
+              target="_blank"
+              rel={AFFILIATE_REL}
+              {...affiliateTrack("buy-box", productName, lead.retailerName)}
               tabindex="-1"
               aria-hidden="true"
             >
@@ -118,7 +122,7 @@ const others = linkable.filter((o) => o !== lead);
                 the current figure is the one that counts. Owner instruction. */}
             {lead.shippingNote && <p class="bp-buy__shipnote">{lead.shippingNote}</p>}
 
-            <a class="bp-buy__cta" href={`/go/${lead.redirectKey}`} rel="sponsored nofollow">
+            <a class="bp-buy__cta" href={`/go/${lead.redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("buy-box", productName, lead.retailerName)}>
               {/* "Check price on …", matching BuyStrip, which has always said
                   it. The page carried both labels for the same action, and
                   with no price printed above it "View on Amazon" also
@@ -135,7 +139,7 @@ const others = linkable.filter((o) => o !== lead);
           <ul class="bp-buy__others">
             {others.map((o) => (
               <li>
-                <a href={`/go/${o.redirectKey}`} rel="sponsored nofollow">
+                <a href={`/go/${o.redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("buy-box", productName, o.retailerName)}>
                   <span class="bp-buy__oname">{o.retailerName}</span>
                   <span class="bp-buy__oprice">{o.price ?? "Check price"}</span>
                 </a>

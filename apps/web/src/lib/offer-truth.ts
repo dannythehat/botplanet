@@ -17,6 +17,7 @@ import { buildReport } from "./evidence-report";
 import { WARRANTY_NOT_CONFIRMED } from "./warranty";
 import { DESTINATIONS, REDIRECT_KEYS, REJECTED_CANDIDATES, destinationFor } from "../content/commerce/destinations";
 import { PROGRAMMES, RETAILERS, programme, retailer } from "../content/commerce/registry";
+import { unavailableAmazonProducts } from "../content/commerce/owner-amazon-links";
 import { manualCheckFor } from "../content/commerce/manual-checks";
 import { serpApiObservationFor } from "../content/commerce/serpapi-observations";
 import {
@@ -378,7 +379,13 @@ export function publicationFor(offer: Offer): OfferPublication {
     blockers.push("shipping not exposed by any checked source");
   }
 
-  const showable = Boolean(r && r.approval === "approved") && offer.active;
+  // Owner-marked Amazon listings are not buyable. The same set already 410s
+  // /go/ and is dropped from catalogue keys; the engine has to agree, or a
+  // surface that only asks publicationFor() still prints the button.
+  const amazonUnavailable = offer.retailerId === "ret-amazon" && unavailableAmazonProducts.has(offer.productId);
+  if (amazonUnavailable) blockers.push("Amazon listing is unavailable");
+
+  const showable = Boolean(r && r.approval === "approved") && offer.active && !amazonUnavailable;
   // Linkable is the loosest right: an approved retailer and a usable programme.
   const linkable = showable && Boolean(prog?.usableForUsMarket) && prog?.state === "active";
 

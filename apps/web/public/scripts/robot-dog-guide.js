@@ -28,10 +28,6 @@
     }
   };
 
-  function isExternal(url) {
-    return /^https?:\/\//i.test(url);
-  }
-
   function addComparisonTableLinks() {
     var table = document.querySelector('.dog-table');
     if (!table) return;
@@ -69,7 +65,11 @@
         buy.href = product.amazon;
         buy.className = 'dog-table-buy';
         buy.textContent = 'Amazon →';
-        if (isExternal(product.amazon)) buy.rel = 'sponsored nofollow';
+        buy.target = '_blank';
+        buy.rel = 'sponsored nofollow noopener';
+        buy.setAttribute('data-placement', 'guide-table');
+        buy.setAttribute('data-product', name);
+        buy.setAttribute('data-merchant', 'amazon');
         td.appendChild(buy);
         row.appendChild(td);
       }
@@ -94,7 +94,11 @@
     if (primary) {
       primary.href = amazon;
       primary.textContent = 'Check Joy for All on Amazon';
-      primary.rel = 'sponsored nofollow';
+      primary.target = '_blank';
+      primary.rel = 'sponsored nofollow noopener';
+      primary.setAttribute('data-placement', 'guide-buy');
+      primary.setAttribute('data-product', 'joy');
+      primary.setAttribute('data-merchant', 'amazon');
     }
 
     if (!links.querySelector('a[href="/robots/companion-robots/joy-for-all-companion-pets/"]')) {

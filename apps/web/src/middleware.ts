@@ -1,5 +1,5 @@
 import { defineMiddleware } from "astro:middleware";
-import { isGone, resolveRedirect, safeQuery } from "./lib/routing";
+import { isGone, resolveRedirect, safeQuery, staticAssetRedirect } from "./lib/routing";
 import { isSeoMigrationRetiredPath } from "./content/seo-migration-overrides";
 
 /**
@@ -22,6 +22,17 @@ function goneResponse(): Response {
 }
 
 export const onRequest = defineMiddleware(async (context, next) => {
+  const asset = staticAssetRedirect(context.url.pathname);
+  if (asset) {
+    return new Response(null, {
+      status: asset.status,
+      headers: {
+        Location: asset.to,
+        "cache-control": "public, max-age=604800",
+      },
+    });
+  }
+
   // Canonical host: 301 www → apex so there is one true production host.
   const host = context.request.headers.get("host")?.toLowerCase() ?? "";
   if (host === "www.botplanet.io") {

@@ -24,6 +24,7 @@ import { getDb, schema } from "../lib/db";
 import { redirectKeysByProduct } from "../lib/catalogue-redirects";
 import { productPath } from "../content/routes";
 import { and, eq, inArray } from "drizzle-orm";
+import { AFFILIATE_REL, affiliateTrack } from "../lib/outbound";
 
 interface Props {
   /** The page's canonical path, which names its file in content/pages/. */
@@ -94,7 +95,7 @@ const pageSchema = [
     <nav slot="after-hero" class="bo-top" aria-label="Check prices on Amazon">
       <span class="bo-top__label">Check price on Amazon</span>
       {buyRows.map((r) => (
-        <a class="bo-top__btn" href={`/go/${r.redirectKey}`} rel="sponsored nofollow">{r.name}</a>
+        <a class="bo-top__btn" href={`/go/${r.redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("best-of-quick", r.productId, "amazon")}>{r.name}</a>
       ))}
     </nav>
     )}
@@ -114,7 +115,7 @@ const pageSchema = [
                   <a class="bo-buy__name" href={r.href}>{r.name}</a>
                   <span class="bo-buy__sub">Read the review first</span>
                 </div>
-                <a class="bo-buy__btn" href={`/go/${r.redirectKey}`} rel="sponsored nofollow">
+                <a class="bo-buy__btn" href={`/go/${r.redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("best-of-buy", r.productId, "amazon")}>
                   Check price on Amazon
                 </a>
               </li>

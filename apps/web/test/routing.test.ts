@@ -9,6 +9,7 @@ import {
   isGone,
   resolveRedirect,
   safeQuery,
+  staticAssetRedirect,
 } from "../src/lib/routing";
 import {
   CATEGORIES,
@@ -60,6 +61,14 @@ describe("normalisePath — locked URL standards", () => {
     expect(normalisePath("/sitemap.xml")).toBe("/sitemap.xml");
     expect(normalisePath("/robots.txt")).toBe("/robots.txt");
     expect(normalisePath("/fonts/space-grotesk-latin.woff2")).toBe("/fonts/space-grotesk-latin.woff2");
+  });
+});
+
+describe("staticAssetRedirect", () => {
+  it("sends the bare favicon request to the published icon", () => {
+    expect(staticAssetRedirect("/favicon.ico")).toEqual({ to: "/logo/favicon-128.png", status: 301 });
+    expect(staticAssetRedirect("/logo/favicon-128.png")).toBeNull();
+    expect(staticAssetRedirect("/favicon.svg")).toBeNull();
   });
 });
 

@@ -20,6 +20,7 @@ import ProductImage from "./ProductImage.astro";
 import type { ComparisonRow } from "./ComparisonTable.astro";
 import type { BestOfPage } from "../page-system/schema";
 import { ratingFor, readOnLabel } from "../content/commerce/amazon-ratings";
+import { AFFILIATE_REL, affiliateTrack } from "../lib/outbound";
 
 interface Props {
   rows: ComparisonRow[];
@@ -78,7 +79,7 @@ const midWidth = (57 / COLS.length).toFixed(2);
             </td>
             <td class="gl__buy" data-label="">
               {r.redirectKey && (
-                <a class="gl__btn" href={`/go/${r.redirectKey}`} rel="sponsored nofollow">Check price on Amazon</a>
+                <a class="gl__btn" href={`/go/${r.redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("glance-table", r.productId, "amazon")}>Check price on Amazon</a>
               )}
             </td>
           </tr>
