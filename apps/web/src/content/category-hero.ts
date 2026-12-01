@@ -548,15 +548,13 @@ export const CATEGORY_HERO: Record<string, CategoryHeroContent> = {
     eyebrow: "Robot category",
     title: "Robot dogs",
     subtitle:
-      "A robot dog here is a remote-control toy, a programmable kit, or a larger quadruped robot " +
-      "we only link out to. Robot dog toys in this catalogue are the Ruko 18011 and the Pink " +
-      "Contixo R3. The kits are the pre-assembled Petoi Bittle X V2 with lite servos and the " +
-      "MechDog Standard Kit. Loona stays on the companion page. For ranked picks, use the buying guide.",
+      "Robot dogs range from cheap remote-control toys to coding kits you program yourself. " +
+      "Here are the four we cover, what each is for, and who should buy something else.",
     seoTitle: "Robot Dogs: Toys, Programmable Kits & Quadrupeds | BotPlanet",
     metaDescription:
       "Compare robot dog toys, programmable STEM kits and larger quadrupeds. Includes the Ruko 18011, Contixo R3, Petoi Bittle X V2 and MechDog, plus our buying guide.",
     primaryCta: { label: "See the robot dogs", href: "#products" },
-    secondaryCta: { label: "STEM kits", href: "#stem" },
+    secondaryCta: { label: "Coding kits", href: "#stem" },
   },
 };
 

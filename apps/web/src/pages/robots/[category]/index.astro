@@ -258,7 +258,7 @@ const jumpTargets = [
 
 /* Every figure below is real. Nothing claims hands-on testing — the evidence
    model here is desk research plus dated manual checks. */
-const LAST_REVIEWED = comparisonArticle?.lastReviewed ?? "2026-08-03";
+const LAST_REVIEWED = comparisonArticle?.lastReviewed ?? (cat.slug === "robot-dogs" ? "2026-12-01" : "2026-08-03");
 const trustItems = [
   /* A category whose catalogue is not seeded yet would otherwise open with
      "0 robotic lawn mowers researched", which reads as a broken page rather
@@ -415,7 +415,7 @@ Astro.response.headers.set("cache-control", "public, max-age=300, stale-while-re
       brochure. */}
   <HubDiagram category={cat.slug} />
 
-  {cluster(0).length > 0 && (
+  {cluster(0).length > 0 && cat.slug !== "robot-dogs" && (
     <div class="grid grid--products" id="products">
       {cluster(0).map((p, i) => (
         <ProductCard
@@ -484,7 +484,7 @@ Astro.response.headers.set("cache-control", "public, max-age=300, stale-while-re
     </section>
   )}
 
-  {compareRows.length > 1 && (
+  {compareRows.length > 1 && cat.slug !== "robot-dogs" && (
     <ComparisonTable
       categorySlug={cat.slug}
       id="compare"
@@ -529,7 +529,7 @@ Astro.response.headers.set("cache-control", "public, max-age=300, stale-while-re
     />
   )}
 
-  {cluster(1).length > 0 && (
+  {cluster(1).length > 0 && cat.slug !== "robot-dogs" && (
     <div class="grid grid--products">
       {cluster(1).map((p, i) => (
         <ProductCard
@@ -615,7 +615,7 @@ Astro.response.headers.set("cache-control", "public, max-age=300, stale-while-re
     <PriceLadder id={price.id} eyebrow={price.eyebrow} title={price.title} intro={price.intro} rungs={price.rungs} note={price.note} linkCategory={cat.slug} />
   )}
 
-  {cluster(2).length > 0 && (
+  {cluster(2).length > 0 && cat.slug !== "robot-dogs" && (
     <div class="grid grid--products">
       {cluster(2).map((p, i) => (
         <ProductCard

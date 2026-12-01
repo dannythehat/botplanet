@@ -2,83 +2,80 @@
 /**
  * Robot-dog catalogue showcase. Rendered on /robots/robot-dogs/ only.
  *
- * Prices and ratings are Amazon-reported on 1 December 2026. Cells that were
- * not on the listing title or the manufacturer page we used for the photo say
- * so. No BotPlanet star rating and no invented battery, age or test result.
+ * Prices and ratings are what Amazon showed on 1 December 2026. No BotPlanet
+ * star rating and no invented battery, age or test result. Rows that a machine
+ * cannot fill are left out rather than printed as gaps.
  */
 import { outboundAttrs } from "../lib/outbound";
 
 const picks = [
   {
     slug: "ruko-18011",
-    kicker: "Best for a toy",
+    kicker: "Remote-control toy",
     name: "Ruko 18011",
-    reason: "The buying guide's kids pick. Organic Amazon title names 30 LED expressions.",
-    price: "Amazon-reported $56.52 on 1 Dec 2026",
+    reason: "The toy our buying guide picks for children. The listing mentions 30 LED expressions.",
+    price: "$56.52 on Amazon, 1 Dec 2026",
     image: "/media/robot-dogs/ruko-18011/hero.webp",
-    alt: "Manufacturer packshot of the Ruko 18011 from ruko.net. Not a BotPlanet test shot.",
+    alt: "Ruko 18011 robot dog, seller's product photo",
     href: "/robots/robot-dogs/ruko-18011/",
     go: "/go/dog-ruko-18011-amazon",
     placement: "hub-quick-pick-ruko",
   },
   {
     slug: "contixo-r3",
-    kicker: "Best budget",
+    kicker: "Cheapest toy",
     name: "Contixo R3 (Pink)",
-    reason: "Lowest Amazon-reported price of the four. This card is the Pink listing only.",
-    price: "Amazon-reported $27.99 on 1 Dec 2026",
+    reason: "The lowest price of the four. The listing says ages 3 to 12. This card is the pink one only.",
+    price: "$27.99 on Amazon, 1 Dec 2026",
     image: "/media/robot-dogs/contixo-r3/hero.webp",
-    alt: "Manufacturer packshot of the pink Contixo R3 with its pink remote. Not a BotPlanet test shot.",
+    alt: "Pink Contixo R3 robot dog with its pink remote, seller's product photo",
     href: "/robots/robot-dogs/contixo-r3/",
     go: "/go/dog-contixo-r3-pink-amazon",
     placement: "hub-quick-pick-contixo",
   },
   {
     slug: "petoi-bittle-x-v2",
-    kicker: "Best programmable kit",
+    kicker: "Pre-assembled coding kit",
     name: "Petoi Bittle X V2",
-    reason: "Listing title says programmable, open source, pre-assembled, lite servos.",
-    price: "Amazon-reported $339 on 1 Dec 2026",
+    reason: "A small open-source robot dog you program yourself. This one arrives built, with lite servos.",
+    price: "$339 on Amazon, 1 Dec 2026",
     image: "/media/robot-dogs/petoi-bittle-x-v2/hero.webp",
-    alt: "Manufacturer packshot from the Petoi Bittle X product page. Not a BotPlanet test shot.",
+    alt: "Petoi Bittle X V2 robot dog, maker's product photo",
     href: "/robots/robot-dogs/petoi-bittle-x-v2/",
     go: "/go/dog-bittle-x-v2-lite-amazon",
     placement: "hub-quick-pick-bittle",
   },
   {
     slug: "mechdog-standard",
-    kicker: "Best advanced kit",
+    kicker: "Arduino and Python kit",
     name: "MechDog Standard Kit",
-    reason: "Listing title names Arduino, Scratch, Python and an ESP32 AI camera.",
-    price: "Amazon-reported $299.99 on 1 Dec 2026",
+    reason: "A kit for learning to code a robot dog in Arduino, Scratch or Python, with an ESP32 camera.",
+    price: "$299.99 on Amazon, 1 Dec 2026",
     image: "/media/robot-dogs/mechdog-standard/hero.webp",
-    alt: "Manufacturer packshot of the MechDog from hiwonder.com. The buy link is the Standard Kit.",
+    alt: "MechDog Standard Kit robot dog, maker's product photo",
     href: "/robots/robot-dogs/mechdog-standard/",
     go: "/go/dog-mechdog-standard-amazon",
     placement: "hub-quick-pick-mechdog",
   },
 ];
 
+/* Only rows every machine can fill. No "not stated" cells. */
 const rows = [
-  ["Amazon-reported price, 1 Dec 2026", "$56.52", "$27.99", "$339", "$299.99"],
-  ["Amazon-reported rating, same date", "4.5 from 427", "4.5 from 360", "4.1 from 47", "3.8 from 15"],
-  ["Age or skill on the title we read", "Not stated", "Ages 3–12, in the Amazon title", "STEM classroom, in the title. No numeric age.", "Not stated"],
-  ["Described as programmable?", "Not in the organic title", "No. Title says remote control.", "Yes. Title says programmable and open source.", "Yes. Title names Arduino, Scratch and Python."],
-  ["Assembly", "Not stated", "Not stated", "Pre-assembled, in the title", "Sold as a kit. Further assembly detail not in the title."],
-  ["Power or battery", "Not published on the sources we read", "Not published on the sources we read", "Not published on the sources we read", "Not published on the sources we read"],
-  ["Control named on the title", "Sponsored title on this ASIN: 2.4GHz remote, gesture, touch sensor", "Interactive remote control", "Voice controlled, in the title", "Arduino, Scratch, Python"],
-  ["Exact listing", "B0FLXCXPHD. Not B0F4R2DNFF.", "B08JJG6K85. Pink only.", "B0FV4Z5XT5. Lite servos. Not alloy or construction.", "B0D9VYRS97. Standard Kit. Not Pro."],
+  ["Price on Amazon", "$56.52", "$27.99", "$339", "$299.99"],
+  ["Amazon rating", "4.5 from 427 ratings", "4.5 from 360 ratings", "4.1 from 47 ratings", "3.8 from 15 ratings"],
+  ["What it is", "Remote-control toy", "Remote-control toy", "Pre-assembled coding kit", "Coding kit you build"],
+  ["How you run it", "Remote, gestures and touch sensor (seller's listing)", "Remote control", "Voice, or your own code (maker's listing)", "Arduino, Scratch or Python code"],
 ];
 ---
 
-<section class="rd-show" id="quick-picks" aria-labelledby="rd-picks-heading">
+<section class="rd-show" id="products" aria-labelledby="rd-picks-heading">
   <header class="rd-show__head">
-    <p class="rd-kicker">Quick picks</p>
-    <h2 id="rd-picks-heading">Four robot dogs, four different jobs</h2>
+    <p class="rd-kicker">The four we cover</p>
+    <h2 id="rd-picks-heading">Two toys and two coding kits</h2>
     <p>
-      These labels are jobs, not a BotPlanet award. Ranked “best of 2026” wording stays on the
-      <a href="/guides/robot-dog-toys/">buying guide</a>. Prices and stars below are Amazon-reported
-      on 1 December 2026, not our ratings.
+      Prices and star ratings are what Amazon showed on 1 December 2026. They are not our scores,
+      and we have not tested these in person. For ranked picks, see the
+      <a href="/guides/robot-dog-toys/">robot dog buying guide</a>.
     </p>
   </header>
   <div class="rd-picks">
@@ -102,17 +99,21 @@ const rows = [
   </div>
 </section>
 
-<section class="rd-show" id="compare-dogs" aria-labelledby="rd-compare-heading">
+<section class="rd-show" id="compare" aria-labelledby="rd-compare-heading">
   <header class="rd-show__head">
-    <p class="rd-kicker">Comparison</p>
-    <h2 id="rd-compare-heading">What the listings actually say</h2>
-    <p>Empty cells would be guesses. Where a title did not say it, the cell says that.</p>
+    <p class="rd-kicker">Side by side</p>
+    <h2 id="rd-compare-heading">How the four compare</h2>
+    <p>
+      Each button goes to one exact Amazon listing: the Ruko 18011 (a second Ruko 18011 listing
+      exists and is not linked), the pink Contixo R3, the pre-assembled Bittle X V2 with lite servos,
+      and the MechDog Standard Kit, not the Pro.
+    </p>
   </header>
   <div class="rd-scroll">
     <table class="rd-table">
       <thead>
         <tr>
-          <th scope="col"> </th>
+          <th scope="col"><span class="sr-only">Detail</span></th>
           <th scope="col">Ruko 18011</th>
           <th scope="col">Contixo R3 Pink</th>
           <th scope="col">Bittle X V2</th>
@@ -136,7 +137,6 @@ const rows = [
     {picks.map((pick, i) => (
       <article class="rd-stack__card">
         <h3>{pick.name}</h3>
-        <img src={pick.image} alt={pick.alt} width="1200" height="900" loading="lazy" decoding="async" />
         <dl>
           {rows.map((row) => (
             <div>
@@ -145,42 +145,15 @@ const rows = [
             </div>
           ))}
         </dl>
-        <a class="rd-btn rd-btn--amazon" href={pick.go} {...outboundAttrs(pick.go, { placement: `${pick.placement}-mobile`, product: pick.slug, merchant: "amazon" })}>See it on Amazon</a>
       </article>
     ))}
   </div>
-</section>
-
-<section class="rd-show" id="how-to-choose" aria-labelledby="rd-choose-heading">
-  <header class="rd-show__head">
-    <p class="rd-kicker">Buying guide</p>
-    <h2 id="rd-choose-heading">How to choose a robot dog</h2>
-    <p>
-      A robot dog toy and a quadruped robot kit answer different searches. Start with the job,
-      then open the exact listing. This section is for the robot dog and robot dog toy decision,
-      not a ranked award.
-    </p>
-  </header>
-  <div class="rd-choose">
-    <article>
-      <h3>Toy</h3>
-      <p>The Ruko 18011 and the Pink Contixo R3 are the remote-control toys in this catalogue. The Contixo title states ages 3–12. The Ruko title we read does not state an age.</p>
-    </article>
-    <article>
-      <h3>STEM kit</h3>
-      <p>The Petoi Bittle X V2 page is only the pre-assembled lite-servo listing. The title calls it a programmable open-source quadruped for STEM classrooms.</p>
-    </article>
-    <article>
-      <h3>Advanced kit</h3>
-      <p>The MechDog page is the Standard Kit whose title names Arduino, Scratch, Python and an ESP32 AI camera. It is not MechDog Pro.</p>
-    </article>
-  </div>
   <p class="rd-links">
-    <a href="/guides/robot-dog-toys/">Best robot dog toys and AI robot dogs in 2026</a>
-    <a href="/robots/companion-robots/">Companion robots</a>
+    <a href="/guides/robot-dog-toys/">Robot dog buying guide</a>
     <a href="/robots/companion-robots/loona/">Loona Petbot</a>
+    <a href="/robots/companion-robots/">Companion robots</a>
     <a href="/robots/educational-coding-robots/">Coding robots for kids</a>
-    <a href="#stem">STEM kits on this page</a>
+    <a href="#stem">Coding kits on this page</a>
   </p>
 </section>
 
@@ -190,21 +163,20 @@ const rows = [
   .rd-show__head h2 { margin: 0.35rem 0 0.6rem; font-size: clamp(1.7rem, 3vw, 2.4rem); letter-spacing: -0.03em; }
   .rd-show__head p, .rd-links { color: var(--text-secondary, rgba(247,249,252,.72)); line-height: 1.55; }
   .rd-kicker { margin: 0; color: var(--accent, #8fe6ff); font: 700 .72rem/1 var(--font-mono, ui-monospace, monospace); letter-spacing: .14em; text-transform: uppercase; }
-  .rd-picks, .rd-choose { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
-  .rd-choose { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .rd-card, .rd-choose article, .rd-stack__card {
+  .rd-picks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+  .rd-card, .rd-stack__card {
     display: flex; flex-direction: column; gap: .75rem;
     padding: .85rem; border: 1px solid rgba(255,255,255,.08); border-radius: 18px;
     background: rgba(255,255,255,.03);
   }
-  .rd-card__media, .rd-stack__card img {
+  .rd-card__media {
     display: block; border: 0; border-radius: 12px; background: #0b0f14; overflow: hidden;
   }
-  .rd-card__media img, .rd-stack__card img {
+  .rd-card__media img {
     display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border: 0; background: #0b0f14;
   }
-  .rd-card h3, .rd-choose h3, .rd-stack__card h3 { margin: 0; font-size: 1.15rem; }
-  .rd-card p, .rd-choose p { margin: 0; line-height: 1.5; }
+  .rd-card h3, .rd-stack__card h3 { margin: 0; font-size: 1.15rem; }
+  .rd-card p { margin: 0; line-height: 1.5; }
   .rd-price { color: var(--text-secondary, rgba(247,249,252,.72)); font-size: .92rem; }
   .rd-card__actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: auto; }
   .rd-btn {
@@ -214,7 +186,7 @@ const rows = [
   }
   .rd-btn--amazon { background: #e8a317; color: #1a1203; border-color: transparent; }
   .rd-scroll { overflow-x: auto; border: 1px solid rgba(255,255,255,.08); border-radius: 16px; }
-  .rd-table { width: 100%; min-width: 880px; border-collapse: collapse; }
+  .rd-table { width: 100%; min-width: 760px; border-collapse: collapse; }
   .rd-table th, .rd-table td { padding: .85rem .9rem; border-bottom: 1px solid rgba(255,255,255,.08); text-align: left; vertical-align: top; }
   .rd-table thead th { position: sticky; top: 0; background: #0e141c; }
   .rd-stack { display: none; }
@@ -223,10 +195,10 @@ const rows = [
   .rd-stack__card dt { font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; color: var(--text-secondary, rgba(247,249,252,.62)); }
   .rd-links { display: flex; flex-wrap: wrap; gap: .8rem 1.2rem; margin-top: 1.2rem; }
   @media (max-width: 980px) {
-    .rd-picks, .rd-choose { grid-template-columns: 1fr 1fr; }
+    .rd-picks { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 720px) {
-    .rd-picks, .rd-choose { grid-template-columns: 1fr; }
+    .rd-picks { grid-template-columns: 1fr; }
     .rd-scroll { display: none; }
     .rd-stack { display: grid; gap: 1rem; }
   }

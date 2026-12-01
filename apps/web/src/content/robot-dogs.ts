@@ -262,38 +262,36 @@ export const ROBOT_DOG_DECISION: Record<string, DecisionSectionContent> = {
   "robot-dogs": {
     id: "kinds",
     eyebrow: "Three different machines",
-    title: "A toy, a kit, or a larger quadruped",
+    title: "A toy, a kit, or a bigger robot",
     intro:
-      "Robot dog on this hub means the machines in the catalogue below, not a ranked award. " +
-      "A remote-control toy, a programmable kit and a larger quadruped robot are listed " +
-      "separately because the listing titles describe different products. Robot dog toys " +
-      "in the grid are the Ruko 18011 and the Contixo R3 Pink.",
+      "People search for \"robot dog\" and mean very different things. Work out which of these you " +
+      "are after before you look at prices.",
     cards: [
       {
         title: "Remote-control toys",
-        bestFor: "A toy the listing describes as remote-controlled.",
+        bestFor: "A fun toy for a child that you steer with a remote.",
         points: [
-          "Ruko 18011, ASIN B0FLXCXPHD. The organic Amazon title names 30 LED expressions.",
-          "Contixo R3 on this site is the Pink listing only, ASIN B08JJG6K85.",
-          "Amazon-reported prices on 1 December 2026 were $56.52 and $27.99.",
+          "The Ruko 18011 and the pink Contixo R3 are the two we cover.",
+          "They are the cheapest way into robot dogs.",
+          "They do tricks and dance. You do not write code for them.",
         ],
       },
       {
-        title: "Programmable kits",
-        bestFor: "A quadruped the listing describes as a kit, not an RC toy.",
+        title: "Coding kits",
+        bestFor: "Someone who wants to learn robotics by programming a four-legged robot.",
         points: [
-          "Petoi Bittle X V2 on this site is pre-assembled with lite servos, ASIN B0FV4Z5XT5.",
-          "MechDog on this site is the Standard Kit, ASIN B0D9VYRS97.",
-          "The Amazon titles name open-source kits. We have not hands-on tested either.",
+          "The Petoi Bittle X V2 arrives built. The MechDog Standard Kit you put together.",
+          "They cost several times more than the toys and are open source.",
+          "Skip these if you only want something to play with out of the box.",
         ],
       },
       {
-        title: "Already on another page",
-        bestFor: "An AI pet, or a screen-based coding robot that is not a quadruped.",
+        title: "Pets and bigger robots",
+        bestFor: "A robot that acts like a pet, or a full-size quadruped robot for research.",
         points: [
-          "Loona Petbot stays on the companion robots page. There is no second Loona review here.",
-          "Screen-based kids' coding robots that are not quadrupeds stay on the coding robots for kids hub.",
-          "Unitree Go2 is not in this catalogue. The buying guide still links the manufacturer page.",
+          "Loona Petbot is a pet robot. Its review is on the companion robots page.",
+          "Coding robots that are not dogs are on the kids' coding robots page.",
+          "We do not cover large quadruped robots such as the Unitree Go2.",
         ],
       },
     ],
@@ -303,35 +301,34 @@ export const ROBOT_DOG_DECISION: Record<string, DecisionSectionContent> = {
 export const ROBOT_DOG_SPLIT: Record<string, SplitSectionContent> = {
   "robot-dogs": {
     id: "stem",
-    eyebrow: "STEM kits",
-    title: "Programmable kits in this catalogue",
+    eyebrow: "Coding kits",
+    title: "The two coding kits",
     intro:
-      "Two kits are in the robot dog catalogue. Both Amazon titles, read on 1 December 2026, " +
-      "describe open-source quadrupeds rather than remote-control toys. Screen-based coding " +
-      "robots that are not quadrupeds are on the coding robots for kids hub.",
+      "Both are open-source four-legged robots you program yourself, not remote-control toys. " +
+      "Read the trade-off on each before you buy.",
     panels: [
       {
         label: "BITTLE",
-        title: "Petoi Bittle X V2, pre-assembled, lite servos",
+        title: "Petoi Bittle X V2, pre-assembled",
         points: [
-          "ASIN B0FV4Z5XT5. The title says pre-assembled and lite servos.",
-          "Amazon-reported $339, and 4.1 from 47 ratings, on 1 December 2026.",
-          "The alloy-servo model and the construction kit are different ASINs and are not linked here.",
+          "Comes built, so you start coding straight away.",
+          "Has lite servos. Petoi also sells alloy-servo and build-it-yourself versions, which we do not cover.",
+          "Priced at $339 on Amazon, 1 Dec 2026.",
         ],
         tradeOff:
-          "The construction listing shared the same 4.1 from 47 rating counts on that read. " +
-          "Shared counts are a variant-family warning, so this page does not pretend to cover every Bittle.",
+          "Amazon shows more than one Bittle listing with the same star rating, so check the listing " +
+          "says pre-assembled and lite servos before you pay.",
       },
       {
         label: "MECHDOG",
         title: "MechDog Standard Kit",
         points: [
-          "ASIN B0D9VYRS97. The title says Standard Kit, and names Arduino, Scratch and Python.",
-          "Amazon-reported $299.99, and 3.8 from 15 ratings, on 1 December 2026.",
-          "The title does not print Hiwonder. This page is not titled Hiwonder MechDog.",
+          "Programmable in Arduino, Scratch or Python, with an ESP32 camera.",
+          "The listing does not name the maker, so check the box and brand before you pay.",
+          "Priced at $299.99 on Amazon, 1 Dec 2026.",
         ],
         tradeOff:
-          "MechDog Pro is a different listing, with a robotic arm in the title we saw, and is not sold from this page.",
+          "Only 15 Amazon ratings so far, which is thin. The MechDog Pro, with a robotic arm, is a different product we do not sell from here.",
       },
     ],
   },
@@ -340,19 +337,17 @@ export const ROBOT_DOG_SPLIT: Record<string, SplitSectionContent> = {
 export const ROBOT_DOG_VERDICT: Record<string, VerdictSectionContent> = {
   "robot-dogs": {
     id: "guide",
-    eyebrow: "Ranked picks",
-    title: "The buying guide is a different page",
+    eyebrow: "Which one",
+    title: "Which robot dog should you look at?",
     intro:
-      "This hub is the catalogue. It does not rank a winner and it does not use the year as an award.",
+      "Start with what the robot is for. The price gap between toys and kits is large, and they do different jobs.",
     verdict:
-      "For ranked picks, see best robot dog toys and AI robot dogs in 2026.",
+      "For a child who wants to play, look at the toys. For someone who wants to learn coding, look at a kit.",
     body:
-      "The buying guide already answers which job each machine is for. This page lists the " +
-      "exact models we can link, with the ASIN on the buy button. Loona Petbot remains a " +
-      "companion robot. The quadruped robot kits are the STEM section above.",
+      "Ranked picks for 2026 are in the robot dog buying guide. If you want a robot that acts like a pet, " +
+      "read the Loona Petbot review on the companion robots page.",
     against:
-      "Do not use this hub as a best-of list. Do not treat a search-results page as a product. " +
-      "Every buy path from here is a product page, or the existing Loona page.",
+      "Skip both kits if you want a toy that works out of the box. Skip both toys if you want to write code.",
   },
 };
 
