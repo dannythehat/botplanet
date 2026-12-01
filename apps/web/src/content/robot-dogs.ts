@@ -355,7 +355,7 @@ export const ROBOT_DOG_FAQ: Record<string, FaqSectionContent> = {
   "robot-dogs": {
     id: "faqs",
     eyebrow: "Questions",
-    title: "Robot dog catalogue questions",
+    title: "Robot dog questions",
     intro: "Short answers from the listings we read on 1 December 2026. Not from a hands-on test.",
     items: [
       {
@@ -368,6 +368,24 @@ export const ROBOT_DOG_FAQ: Record<string, FaqSectionContent> = {
         q: "Where is Loona?",
         a:
           "Loona Petbot has one review, on companion robots. This hub links to it and does not publish a second one.",
+      },
+      {
+        q: "Are robot dogs worth it?",
+        a:
+          "It depends on the job. A cheap robot dog toy is worth it as a toy for a child who wants to play. " +
+          "A coding kit is worth it if you want to learn to program a robot. Neither does what a real dog does.",
+      },
+      {
+        q: "What age is a robot dog for?",
+        a:
+          "The Contixo R3 listing says ages 3 to 12. The Ruko 18011 listing gives no age. " +
+          "The coding kits, the Petoi Bittle X V2 and the MechDog, suit older children and adults who want to code.",
+      },
+      {
+        q: "Should I buy a robot dog toy or a coding kit?",
+        a:
+          "Buy a toy if you want something to play with straight away. Buy a coding kit if you want to write the " +
+          "program yourself. For ranked picks, see our best robot dog toys guide.",
       },
       {
         q: "Which Bittle is this?",
