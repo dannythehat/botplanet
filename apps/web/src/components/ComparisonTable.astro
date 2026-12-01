@@ -92,7 +92,23 @@ const HEADINGS: Record<string, [string, string]> = {
 };
 const [sizeLabel, typeLabel] = HEADINGS[categorySlug ?? ""] ?? ["Size", "Suits"];
 
-const COLUMNS = [sizeLabel, typeLabel, "Cleans", "Power", "Price band"];
+/* A column that says the same thing on every row, or nothing on every row,
+   tells the reader nothing and prints filler. Companion robots showed a size
+   column of dashes, a "Suits" column of "Not disclosed" and a power column that
+   said "Cordless" nine times. Those columns are left out. */
+const showSize = !rows.every((r) => r.poolSize === NOT_DISCLOSED);
+const showType = !rows.every((r) => !r.environments || r.environments === NOT_DISCLOSED);
+const showPower = rows.length < 2 || !rows.every((r) => r.power === rows[0]!.power);
+const cleansLabel = ["companion-robots", "pet-camera-robots", "educational-coding-robots"].includes(categorySlug ?? "")
+  ? "What it does"
+  : "Cleans";
+const COLUMNS = [
+  showSize && sizeLabel,
+  showType && typeLabel,
+  cleansLabel,
+  showPower && "Power",
+  "Price band",
+].filter(Boolean) as string[];
 ---
 
 <section class="bp-cmp" id={id}>
@@ -123,23 +139,27 @@ const COLUMNS = [sizeLabel, typeLabel, "Cleans", "Power", "Price band"];
               </a>
             </th>
 
-            <td data-label={sizeLabel}>
-              <span class:list={["bp-cmp__figure", r.poolSize === NOT_DISCLOSED && "is-unknown"]} title={r.poolSize === NOT_DISCLOSED ? "The maker does not state a size" : undefined}>{r.poolSize === NOT_DISCLOSED ? "—" : r.poolSize}</span>
-            </td>
+            {showSize && (
+              <td data-label={sizeLabel}>
+                <span class:list={["bp-cmp__figure", r.poolSize === NOT_DISCLOSED && "is-unknown"]} title={r.poolSize === NOT_DISCLOSED ? "The maker does not state a size" : undefined}>{r.poolSize === NOT_DISCLOSED ? "—" : r.poolSize}</span>
+              </td>
+            )}
 
-            <td data-label={typeLabel}>
-              <span class="bp-cmp__tags">
-                {r.environments.split(" · ").map((v) => <span class="bp-cmp__tag">{v}</span>)}
-              </span>
-            </td>
+            {showType && (
+              <td data-label={typeLabel}>
+                <span class="bp-cmp__tags">
+                  {r.environments.split(" · ").map((v) => <span class="bp-cmp__tag">{v}</span>)}
+                </span>
+              </td>
+            )}
 
-            <td data-label="Cleans">
+            <td data-label={cleansLabel}>
               <span class="bp-cmp__tags">
                 {r.cleans.split(" · ").map((v) => <span class="bp-cmp__tag bp-cmp__tag--clean">{v}</span>)}
               </span>
             </td>
 
-            <td data-label="Power"><span class="bp-cmp__tag">{r.power}</span></td>
+            {showPower && <td data-label="Power"><span class="bp-cmp__tag">{r.power}</span></td>}
 
             <td data-label="Price band"><span class="bp-cmp__band" data-band={r.band.toLowerCase()}>{r.band}</span></td>
 

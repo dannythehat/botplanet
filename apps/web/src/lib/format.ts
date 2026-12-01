@@ -17,5 +17,5 @@ export function freshnessLabel(freshnessClass: string | null): string {
 }
 
 export function titleCase(s: string): string {
-  return s.replace(/(^|[\s-])\w/g, (m) => m.toUpperCase()).replace(/-/g, " ");
+  return s.replace(/(^|[\s_-])\w/g, (m) => m.toUpperCase()).replace(/[-_]/g, " ");
 }
