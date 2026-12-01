@@ -337,8 +337,8 @@ export const ROBOT_DOG_SPLIT: Record<string, SplitSectionContent> = {
 export const ROBOT_DOG_VERDICT: Record<string, VerdictSectionContent> = {
   "robot-dogs": {
     id: "guide",
-    eyebrow: "Which one",
-    title: "Which robot dog should you look at?",
+    eyebrow: "The short answer",
+    title: "Toy or coding kit?",
     intro:
       "Start with what the robot is for. The price gap between toys and kits is large, and they do different jobs.",
     verdict:
@@ -358,17 +358,6 @@ export const ROBOT_DOG_FAQ: Record<string, FaqSectionContent> = {
     title: "Robot dog questions",
     intro: "Short answers from the listings we read on 1 December 2026. Not from a hands-on test.",
     items: [
-      {
-        q: "Is this the best robot dog list?",
-        a:
-          "No. Ranked picks stay on the buying guide, best robot dog toys and AI robot dogs in 2026. " +
-          "This page is the robot dog catalogue.",
-      },
-      {
-        q: "Where is Loona?",
-        a:
-          "Loona Petbot has one review, on companion robots. This hub links to it and does not publish a second one.",
-      },
       {
         q: "Are robot dogs worth it?",
         a:
@@ -397,6 +386,11 @@ export const ROBOT_DOG_FAQ: Record<string, FaqSectionContent> = {
         q: "Which Contixo R3 is this?",
         a:
           "The Contixo R3 page is the Pink listing, ASIN B08JJG6K85. The ages 3-12 line is in the Amazon title, not a result of our testing.",
+      },
+      {
+        q: "Where is the best robot dog list?",
+        a:
+          "Ranked picks are in our best robot dog toys guide. This page shows the four robot dogs we cover and what each is for.",
       },
     ],
   },

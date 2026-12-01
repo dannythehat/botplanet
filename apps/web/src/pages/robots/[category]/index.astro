@@ -270,7 +270,7 @@ const trustItems = [
     : { value: "Research first", label: "Keywords and market mapped before any product goes live" },
   { value: "Suitability first", label: "Commission never picks your robot", href: "/editorial-policy/" },
   { value: "Dated", label: "Every price carries the date it was checked" },
-  { value: comparisonArticle ? "6 Aug 2026" : "3 Aug 2026", label: "Last reviewed", href: "/review-methodology/" },
+  { value: comparisonArticle ? "6 Aug 2026" : cat.slug === "robot-dogs" ? "1 Dec 2026" : "3 Aug 2026", label: "Last reviewed", href: "/review-methodology/" },
 ];
 
 /* Schema is built from the images this page actually renders, so every

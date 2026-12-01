@@ -550,9 +550,9 @@ export const CATEGORY_HERO: Record<string, CategoryHeroContent> = {
     subtitle:
       "Robot dogs range from cheap remote-control toys to coding kits you program yourself. " +
       "Here are the four we cover, what each is for, and who should buy something else.",
-    seoTitle: "Robot Dogs: Toys, Programmable Kits & Quadrupeds | BotPlanet",
+    seoTitle: "Robot Dogs: Toys and Coding Kits Compared | BotPlanet",
     metaDescription:
-      "Compare robot dog toys, programmable STEM kits and larger quadrupeds. Includes the Ruko 18011, Contixo R3, Petoi Bittle X V2 and MechDog, plus our buying guide.",
+      "Compare robot dog toys and coding kits side by side: Ruko 18011, Contixo R3, Petoi Bittle X V2 and MechDog. Prices, what each is for, and who should skip it.",
     primaryCta: { label: "See the robot dogs", href: "#products" },
     secondaryCta: { label: "Coding kits", href: "#stem" },
   },
