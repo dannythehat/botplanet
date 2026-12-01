@@ -31,6 +31,7 @@ import SectionHead from "./SectionHead.astro";
 import ProductImage from "./ProductImage.astro";
 import { readOnLabel, type AmazonRating } from "../content/commerce/amazon-ratings";
 import type { EditorialPick } from "../content/editorial";
+import { AFFILIATE_REL, affiliateTrack } from "../lib/outbound";
 
 export interface RenderedPick extends EditorialPick {
   /** Product display name, from the catalogue rather than retyped. */
@@ -156,7 +157,7 @@ const ratedFor = (p: RenderedPick): string | null => {
 
           <div class="bp-picks__actions">
             {p.redirectKey && (
-              <a class="bp-picks__buy" href={`/go/${p.redirectKey}`} rel="sponsored nofollow">
+              <a class="bp-picks__buy" href={`/go/${p.redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("pick-list", p.productId || p.name, "amazon")}>
                 <span>Check price on Amazon</span>
                 <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </a>

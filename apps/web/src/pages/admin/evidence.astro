@@ -12,6 +12,7 @@ import { buildClaimLedger } from "../../content/evidence/claims";
 import { FIELD_REGISTRY } from "../../content/evidence/field-registry";
 import { VERIFICATION_DATE } from "../../content/evidence/verification";
 import { productPath } from "../../content/routes";
+import { EXTERNAL_REL } from "../../lib/outbound";
 import { REVIEW_WEIGHTED_THRESHOLD, REVIEW_SECTIONS } from "../../lib/evidence-report";
 
 const today = new Date();
@@ -261,7 +262,7 @@ const readyCount = (k: string) => products.filter((p) => pubState(p, k)).length;
           <tr>
             <td>{p.canonicalName}</td>
             <td class="mono" style="font-size:12px">{p.modelNumber ?? <span class="tag warn">not published</span>}</td>
-            <td>{p.manualUrl ? <a href={p.manualUrl}>document</a> : <span class="tag warn">none accepted</span>}</td>
+            <td>{p.manualUrl ? <a href={p.manualUrl} target="_blank" rel={EXTERNAL_REL}>document</a> : <span class="tag warn">none accepted</span>}</td>
             <td class="muted" style="font-size:12px">{p.identityIssue}</td>
           </tr>
         ))}

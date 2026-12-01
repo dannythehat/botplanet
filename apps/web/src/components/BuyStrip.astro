@@ -10,7 +10,7 @@
 
    So this is the compact version of the buy box, placed wherever
    a reader is likely to have decided. Same destination, same
-   tracked /go route, same rel="sponsored nofollow", same
+   tracked /go route, same rel="sponsored nofollow noopener", same
    disclosure obligation — it is a shortcut, not a second offer.
 
    WHAT IT DOES NOT DO. Repeat the price. The buy box carries the
@@ -28,12 +28,14 @@ interface Props {
   tone?: "inline" | "strong";
 }
 
+import { AFFILIATE_REL, affiliateTrack } from "../lib/outbound";
+
 const { retailerName, redirectKey, line, tone = "inline" } = Astro.props;
 ---
 
 <aside class="bp-strip" data-tone={tone}>
   <p class="bp-strip__line">{line}</p>
-  <a class="bp-strip__cta" href={`/go/${redirectKey}`} rel="sponsored nofollow">
+  <a class="bp-strip__cta" href={`/go/${redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("buy-strip", null, retailerName)}>
     <span>Check price on {retailerName}</span>
     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </a>

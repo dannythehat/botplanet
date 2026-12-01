@@ -10,11 +10,11 @@
     "offers": 66,
     "exactDestination": 66,
     "searchOnly": 0,
-    "showable": 66,
-    "linkable": 66,
-    "priceShowable": 3,
-    "stockShowable": 3,
-    "schemaEligible": 3,
+    "showable": 58,
+    "linkable": 58,
+    "priceShowable": 2,
+    "stockShowable": 2,
+    "schemaEligible": 2,
     "rejectedCandidates": 16,
     "destinationsRecorded": 67
   },
@@ -132,8 +132,8 @@
       "active": true,
       "suppressionReason": null,
       "publication": {
-        "showable": true,
-        "linkable": true,
+        "showable": false,
+        "linkable": false,
         "priceShowable": false,
         "stockShowable": false,
         "shippingShowable": false,
@@ -141,7 +141,8 @@
         "blockers": [
           "no price from an approved source",
           "stock state unknown — the destination resolving is not proof of stock",
-          "shipping not exposed by any checked source"
+          "shipping not exposed by any checked source",
+          "Amazon listing is unavailable"
         ]
       }
     },
@@ -258,13 +259,15 @@
       "active": true,
       "suppressionReason": null,
       "publication": {
-        "showable": true,
-        "linkable": true,
-        "priceShowable": true,
-        "stockShowable": true,
-        "shippingShowable": true,
-        "schemaEligible": true,
-        "blockers": []
+        "showable": false,
+        "linkable": false,
+        "priceShowable": false,
+        "stockShowable": false,
+        "shippingShowable": false,
+        "schemaEligible": false,
+        "blockers": [
+          "Amazon listing is unavailable"
+        ]
       }
     },
     {
@@ -296,8 +299,8 @@
       "active": true,
       "suppressionReason": null,
       "publication": {
-        "showable": true,
-        "linkable": true,
+        "showable": false,
+        "linkable": false,
         "priceShowable": false,
         "stockShowable": false,
         "shippingShowable": false,
@@ -305,7 +308,8 @@
         "blockers": [
           "no price from an approved source",
           "stock state unknown — the destination resolving is not proof of stock",
-          "shipping not exposed by any checked source"
+          "shipping not exposed by any checked source",
+          "Amazon listing is unavailable"
         ]
       }
     },
@@ -1041,8 +1045,8 @@
       "active": true,
       "suppressionReason": null,
       "publication": {
-        "showable": true,
-        "linkable": true,
+        "showable": false,
+        "linkable": false,
         "priceShowable": false,
         "stockShowable": false,
         "shippingShowable": false,
@@ -1050,7 +1054,8 @@
         "blockers": [
           "no price from an approved source",
           "stock state unknown — the destination resolving is not proof of stock",
-          "shipping not exposed by any checked source"
+          "shipping not exposed by any checked source",
+          "Amazon listing is unavailable"
         ]
       }
     },
@@ -1125,8 +1130,8 @@
       "active": true,
       "suppressionReason": null,
       "publication": {
-        "showable": true,
-        "linkable": true,
+        "showable": false,
+        "linkable": false,
         "priceShowable": false,
         "stockShowable": false,
         "shippingShowable": false,
@@ -1134,7 +1139,8 @@
         "blockers": [
           "no price from an approved source",
           "stock state unknown — the destination resolving is not proof of stock",
-          "shipping not exposed by any checked source"
+          "shipping not exposed by any checked source",
+          "Amazon listing is unavailable"
         ]
       }
     },
@@ -1209,8 +1215,8 @@
       "active": true,
       "suppressionReason": null,
       "publication": {
-        "showable": true,
-        "linkable": true,
+        "showable": false,
+        "linkable": false,
         "priceShowable": false,
         "stockShowable": false,
         "shippingShowable": false,
@@ -1218,7 +1224,8 @@
         "blockers": [
           "no price from an approved source",
           "stock state unknown — the destination resolving is not proof of stock",
-          "shipping not exposed by any checked source"
+          "shipping not exposed by any checked source",
+          "Amazon listing is unavailable"
         ]
       }
     },
@@ -1251,8 +1258,8 @@
       "active": true,
       "suppressionReason": null,
       "publication": {
-        "showable": true,
-        "linkable": true,
+        "showable": false,
+        "linkable": false,
         "priceShowable": false,
         "stockShowable": false,
         "shippingShowable": false,
@@ -1260,7 +1267,8 @@
         "blockers": [
           "no price from an approved source",
           "stock state unknown — the destination resolving is not proof of stock",
-          "shipping not exposed by any checked source"
+          "shipping not exposed by any checked source",
+          "Amazon listing is unavailable"
         ]
       }
     },
@@ -1335,8 +1343,8 @@
       "active": true,
       "suppressionReason": null,
       "publication": {
-        "showable": true,
-        "linkable": true,
+        "showable": false,
+        "linkable": false,
         "priceShowable": false,
         "stockShowable": false,
         "shippingShowable": false,
@@ -1344,7 +1352,8 @@
         "blockers": [
           "no price from an approved source",
           "stock state unknown — the destination resolving is not proof of stock",
-          "shipping not exposed by any checked source"
+          "shipping not exposed by any checked source",
+          "Amazon listing is unavailable"
         ]
       }
     },

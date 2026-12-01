@@ -26,6 +26,7 @@
 
 import SectionHead from "./SectionHead.astro";
 import ProductImage from "./ProductImage.astro";
+import { AFFILIATE_REL, affiliateTrack } from "../lib/outbound";
 
 /** What a manufacturer has not said. One wording, used everywhere. */
 export const NOT_DISCLOSED = "Not disclosed";
@@ -152,7 +153,7 @@ const COLUMNS = [sizeLabel, typeLabel, "Cleans", "Power", "Price band"];
                   buy. Same /go route and disclosure obligation as everywhere
                   else — this is a shortcut, not a second recommendation. */}
               {r.redirectKey && (
-                <a class="bp-cmp__price" href={`/go/${r.redirectKey}`} rel="sponsored nofollow">
+                <a class="bp-cmp__price" href={`/go/${r.redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("comparison-table", r.productId, "amazon")}>
                   Check price
                 </a>
               )}

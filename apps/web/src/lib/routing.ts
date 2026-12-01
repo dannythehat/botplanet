@@ -81,6 +81,16 @@ export function isGone(pathname: string): boolean {
   return GONE_PREFIXES.some(({ prefix }) => p === prefix || p.startsWith(`${prefix}/`));
 }
 
+/**
+ * Files browsers request by well-known name, answered with a permanent hop
+ * onto the asset we actually publish. `/favicon.ico` is the one: the pages
+ * declare `/logo/favicon-128.png`, and this stops the bare request 404ing.
+ */
+export function staticAssetRedirect(pathname: string): { to: string; status: 301 } | null {
+  if (pathname === "/favicon.ico") return { to: "/logo/favicon-128.png", status: 301 };
+  return null;
+}
+
 export interface RedirectResult {
   /** Canonical destination path. */
   to: string;

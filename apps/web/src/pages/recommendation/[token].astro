@@ -4,6 +4,7 @@ import ProductImage from "../../components/ProductImage.astro";
 import { getDb, schema } from "../../lib/db";
 import { usd, freshnessLabel } from "../../lib/format";
 import { eq } from "drizzle-orm";
+import { AFFILIATE_REL, affiliateTrack } from "../../lib/outbound";
 
 const { token } = Astro.params;
 const db = getDb(Astro.locals);
@@ -183,7 +184,7 @@ const hrefFor = (p: { categoryId: string; slug: string }) => `/robots/${catSlugO
             <span class="price">{usd(chosenOffer.basePriceMinor)}</span>
             <span class="pill">{freshnessLabel(chosenOffer.freshnessClass)}</span>
             {chosenOffer.redirectKey && (
-              <a class="btn primary" href={`/go/${chosenOffer.redirectKey}`} rel="sponsored nofollow">See current offer</a>
+              <a class="btn primary" href={`/go/${chosenOffer.redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("botmatch-result", chosen.slug, chosenOffer.retailerId)}>See current offer</a>
             )}
             <a class="btn" href={hrefFor(chosen)}>Full details</a>
           </div>

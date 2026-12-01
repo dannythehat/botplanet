@@ -20,6 +20,7 @@
    BotPlanet or the manufacturer's own marketing.
    ============================================================ */
 import { srcsetFor, sizeOf } from "../lib/srcset";
+import { EXTERNAL_REL, affiliateTrack } from "../lib/outbound";
 
 export interface ReviewVideo {
   /** Full YouTube watch URL, or an Amazon /vdp/ video page. */
@@ -80,7 +81,7 @@ const privacyLine = isYouTube
       <p class="bp-vid__eyebrow">Watch it work</p>
       <h2 id="video-heading">{productName} on video</h2>
 
-      <a class="bp-vid__link" href={video.url} rel="noopener nofollow" target="_blank">
+      <a class="bp-vid__link" href={video.url} rel={EXTERNAL_REL} target="_blank" {...(isAmazon ? affiliateTrack("video", productName, "amazon") : {})}>
         <span class="bp-vid__poster">
           {video.poster ? (
             <img

@@ -8,6 +8,7 @@ import {
 } from "../../lib/seo";
 import { FOUNDER } from "../../content/team";
 import { amazonDestination } from "../../lib/site";
+import { outboundAttrs } from "../../lib/outbound";
 import { srcsetFor, sizeOf } from "../../lib/srcset";
 
 const PATH = "/guides/robot-dog-toys/";
@@ -364,9 +365,9 @@ const schema = [
             </div>
 
             <div class="dog-links">
-              <a class="dog-btn dog-btn--primary" href={pick.buyHref} rel={pick.buyHref.startsWith("http") || pick.buyHref.startsWith("/go/") ? "sponsored nofollow" : undefined}>{pick.buyLabel}</a>
+              <a class="dog-btn dog-btn--primary" href={pick.buyHref} {...outboundAttrs(pick.buyHref, { placement: "guide-buy", product: pick.id, merchant: "amazon" })}>{pick.buyLabel}</a>
               {pick.internalHref && <a class="dog-btn" href={pick.internalHref}>{pick.internalLabel}</a>}
-              <a class="dog-text-link" href={pick.sourceHref} rel="nofollow">Manufacturer source →</a>
+              <a class="dog-text-link" href={pick.sourceHref} {...outboundAttrs(pick.sourceHref)}>Manufacturer source →</a>
             </div>
           </div>
         </article>
@@ -392,9 +393,9 @@ const schema = [
         <h2>Why some famous robot dogs are not in the top six</h2>
       </header>
       <div class="dog-alt-list">
-        <article><h3>Unitree Go2</h3><p>A serious quadruped with far greater physical capability — and a completely different budget. It is not a normal toy or home AI-pet purchase.</p><a href="https://www.unitree.com/go2/" rel="nofollow">See Unitree Go2 →</a></article>
-        <article><h3>Sony aibo</h3><p>One of the defining robot pets, but current US availability and purchasing are less straightforward than the products above.</p><a href="https://electronics.sony.com/more/aibo" rel="nofollow">Check Sony aibo →</a></article>
-        <article><h3>WowWee Dog-E</h3><p>A mainstream toy worth considering when it is readily available. We have not promoted it above products with a clearer current buying route.</p><a href="https://wowwee.com/dog-e/" rel="nofollow">Check Dog-E →</a></article>
+        <article><h3>Unitree Go2</h3><p>A serious quadruped with far greater physical capability — and a completely different budget. It is not a normal toy or home AI-pet purchase.</p><a href="https://www.unitree.com/go2/" {...outboundAttrs("https://www.unitree.com/go2/")}>See Unitree Go2 →</a></article>
+        <article><h3>Sony aibo</h3><p>One of the defining robot pets, but current US availability and purchasing are less straightforward than the products above.</p><a href="https://electronics.sony.com/more/aibo" {...outboundAttrs("https://electronics.sony.com/more/aibo")}>Check Sony aibo →</a></article>
+        <article><h3>WowWee Dog-E</h3><p>A mainstream toy worth considering when it is readily available. We have not promoted it above products with a clearer current buying route.</p><a href="https://wowwee.com/dog-e/" {...outboundAttrs("https://wowwee.com/dog-e/")}>Check Dog-E →</a></article>
         <article><h3>Chongker companion dogs</h3><p>A soft companion alternative. We prefer Joy for All here because BotPlanet already has deeper product research and a clearer older-adult use case.</p></article>
       </div>
     </section>

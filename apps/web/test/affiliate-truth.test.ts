@@ -48,7 +48,7 @@ describe("Amazon referral configuration", () => {
     const guide = readFileSync("apps/web/src/pages/guides/robot-dog-toys.astro", "utf8");
     expect(guide).toContain('import { amazonDestination } from "../../lib/site"');
     expect(guide).not.toContain("tag=botplanet-20");
-    expect(guide).toContain('pick.buyHref.startsWith("/go/")');
+    expect(guide).toContain("outboundAttrs(pick.buyHref,");
     expect(guide).toContain("Search Amazon for Ruko 18011");
   });
 

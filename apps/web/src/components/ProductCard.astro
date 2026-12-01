@@ -14,6 +14,7 @@
 import RobotSilhouette from "./RobotSilhouette.astro";
 import ProductImage from "./ProductImage.astro";
 import { resolveImage } from "../lib/media-registry";
+import { AFFILIATE_REL, affiliateTrack } from "../lib/outbound";
 
 interface Props {
   href: string;
@@ -125,7 +126,7 @@ const bleed = productId ? Boolean(resolveImage(productId, "listing_card")?.bleed
   </div>
 </a>
 {buyKey && (
-  <a class="pcard-buy" href={`/go/${buyKey}`} rel="sponsored nofollow">
+  <a class="pcard-buy" href={`/go/${buyKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("product-card", productId || name, "amazon")}>
     <span>Check price on Amazon</span>
     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </a>

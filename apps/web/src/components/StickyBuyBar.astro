@@ -13,7 +13,8 @@
    once the full buy box (#buy) is on screen — so it never sits
    directly beside the thing it is a stand-in for. Same /go route,
    same rel, same "Check price on" wording as every other buy
-   surface. No price here either: see BuyStrip for why.
+   surface. Same new-tab affiliate rel as every other buy surface.
+   No price here either: see BuyStrip for why.
    ============================================================ */
 
 interface Props {
@@ -22,12 +23,14 @@ interface Props {
   redirectKey: string;
 }
 
+import { AFFILIATE_REL, affiliateTrack } from "../lib/outbound";
+
 const { productName, retailerName, redirectKey } = Astro.props;
 ---
 
 <div class="bp-stickybuy" data-visible="false">
   <p class="bp-stickybuy__name">{productName}</p>
-  <a class="bp-stickybuy__cta" href={`/go/${redirectKey}`} rel="sponsored nofollow">
+  <a class="bp-stickybuy__cta" href={`/go/${redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("sticky-buy-bar", productName, retailerName)}>
     <span>Check price on {retailerName}</span>
     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </a>

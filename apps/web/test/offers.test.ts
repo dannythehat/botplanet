@@ -45,6 +45,7 @@ import { ACTIVE_PRODUCTS, CATALOGUE_WITHDRAWALS, LIFTED_WITHDRAWALS, PRODUCT_ID,
 import { RETIRED_SLUGS, resolveSlug } from "../src/content/product-names";
 import { SHOW_PRICES } from "../src/content/commerce/price-display";
 import { AMAZON_MARKETPLACES, REGIONAL_ASIN, REGIONAL_SKU_CONFLICTS, marketplaceFor } from "../src/content/commerce/amazon-marketplaces";
+import { unavailableAmazonProducts } from "../src/content/commerce/owner-amazon-links";
 import { RETIRED_VERIFICATIONS } from "../src/content/evidence/verification";
 import { deriveLedger } from "../src/content/evidence/derive";
 import { SERPAPI_OBSERVATIONS, SERPAPI_REJECTIONS, SERPAPI_RUN_CREDITS, SERPAPI_UNRESOLVED } from "../src/content/commerce/serpapi-observations";
@@ -430,8 +431,10 @@ describe("price, stock and shipping normalisation", () => {
        assertions in the loop still run, which is the point: the rules keep
        being tested while the display is dark, so turning it back on restores
        a behaviour that is still under test rather than one nobody has
-       exercised in months. */
-    expect(REPORT.totals.priceShowable).toBe(SHOW_PRICES ? checked.size : 0);
+       exercised in months. An owner-unavailable Amazon listing keeps the
+       reading and does not publish it. */
+    const publishable = [...checked].filter((id) => !unavailableAmazonProducts.has(id));
+    expect(REPORT.totals.priceShowable).toBe(SHOW_PRICES ? publishable.length : 0);
   });
 
   it("the switch is the only thing that ever suppresses an evidenced price", () => {
@@ -446,6 +449,11 @@ describe("price, stock and shipping normalisation", () => {
     const SWITCH = "price display is switched off site-wide — see content/commerce/price-display.ts";
     for (const o of evidenced) {
       const blockers = publicationFor(o).blockers;
+      if (o.retailerId === "ret-amazon" && unavailableAmazonProducts.has(o.productId)) {
+        expect(blockers).toContain("Amazon listing is unavailable");
+        expect(publicationFor(o).priceShowable).toBe(false);
+        continue;
+      }
       if (SHOW_PRICES) {
         expect(blockers).not.toContain(SWITCH);
         expect(publicationFor(o).priceShowable).toBe(true);
@@ -640,14 +648,16 @@ describe("schema eligibility gates", () => {
       [
         ...MANUAL_CHECKS.map((c) => c.productId),
         ...SERPAPI_OBSERVATIONS.filter((o) => o.priceMinor !== null).map((o) => o.productId),
-      ].filter((id) => catalogueStatusOf(id) === "active"),
+      ].filter((id) => catalogueStatusOf(id) === "active" && !unavailableAmazonProducts.has(id)),
     );
     /* Offer schema carries a price in machine-readable form, so it follows the
        display switch exactly — publishing a figure to Google that the page
-       itself refuses to print would be the same claim in a worse place. */
+       itself refuses to print would be the same claim in a worse place.
+       An owner-unavailable Amazon listing is not an offer, even with a reading. */
     expect(REPORT.totals.schemaEligible).toBe(SHOW_PRICES ? checked.size : 0);
     for (const o of OFFERS) {
-      expect(publicationFor(o).schemaEligible).toBe(SHOW_PRICES && checked.has(o.productId));
+      const blocked = o.retailerId === "ret-amazon" && unavailableAmazonProducts.has(o.productId);
+      expect(publicationFor(o).schemaEligible).toBe(SHOW_PRICES && checked.has(o.productId) && !blocked);
     }
   });
 
@@ -757,6 +767,24 @@ describe("/go redirect", () => {
         expect(r.url).toContain("/s?k=");
         expect(decodeURIComponent(r.url)).toContain(NAME);
       }
+    }
+  });
+
+  it("uses the recorded ASIN product page for US clicks on Wybot C1 and Sphero BOLT", () => {
+    for (const [id, asin] of [
+      ["prod-wybot-c1", "B0GYWJMNWK"],
+      ["prod-sphero-bolt", "B07DLM5DL7"],
+    ] as const) {
+      expect(destinationFor(id)?.retailerProductId).toBe(asin);
+      const us = marketplaceFor(id, asin, "US", "ignored for a US product page");
+      expect(us.url).toBe(`https://www.amazon.com/dp/${asin}`);
+      expect(amazonDestination(us.url, us.tag)).toBe(`https://www.amazon.com/dp/${asin}?tag=botplanet-20`);
+      // A non-US click must not follow that US ASIN. The same ten characters
+      // can be a different product on another store, so the click is a named
+      // search until a regional ASIN is verified.
+      const gb = marketplaceFor(id, asin, "GB", "Named product");
+      expect(gb.url).toContain("amazon.com/s?k=");
+      expect(gb.url).not.toContain(`/dp/${asin}`);
     }
   });
 
@@ -1648,10 +1676,13 @@ describe("scheduled refresh — wiring", () => {
       expect(offer, `${p.slug}: no offer at all`).toBeDefined();
       expect(offer!.destination.retailerProductId, `${p.slug}: no ASIN`).toMatch(/^B0[A-Z0-9]{8}$/);
       expect(offer!.redirectKey, `${p.slug}: buy button has no /go key`).toBeTruthy();
+      const amazonUnavailable = offer!.retailerId === "ret-amazon" && unavailableAmazonProducts.has(p.productId);
       expect(
         publicationFor(offer!).linkable,
-        `${p.slug}: has a destination but the buy button will not render`,
-      ).toBe(true);
+        amazonUnavailable
+          ? `${p.slug}: unavailable Amazon listing must not render a buy button`
+          : `${p.slug}: has a destination but the buy button will not render`,
+      ).toBe(!amazonUnavailable);
     }
   });
 
