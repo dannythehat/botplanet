@@ -43,6 +43,7 @@ import { applyInternalLinks } from "../../../lib/internal-linker";
 import { anchorsFor } from "../../../content/internal-links";
 import { srcsetFor } from "../../../lib/srcset";
 import HubDiagram from "../../../components/diagrams/HubDiagram.astro";
+import RobotDogShowcase from "../../../components/RobotDogShowcase.astro";
 import HubTable from "../../../components/HubTable.astro";
 import "../../../styles/prose.css";
 
@@ -385,6 +386,8 @@ Astro.response.headers.set("cache-control", "public, max-age=300, stale-while-re
       {journey && <a class="btn btn--accent" href={journey.href}>{journey.ctaLabel}</a>}
     </div>
   )}
+
+  {cat.slug === "robot-dogs" && <RobotDogShowcase />}
 
   <JumpLinks targets={jumpTargets} />
 

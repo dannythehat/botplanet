@@ -130,6 +130,17 @@ export const questionnaireRows: (typeof questionnaires.$inferInsert)[] = [
       set: "CODING_QUESTIONS",
     },
   },
+  {
+    id: "q-robot-dogs-v1",
+    categoryId: "cat-robot-dogs",
+    version: 1,
+    status: "draft",
+    schemaJson: {
+      version: 1,
+      source: "apps/web/src/content/matcher-questions.ts",
+      set: "ROBOT_DOG_QUESTIONS",
+    },
+  },
 ];
 
 export const scoringConfigRows: (typeof scoringConfigs.$inferInsert)[] = [
@@ -484,6 +495,27 @@ export const scoringConfigRows: (typeof scoringConfigs.$inferInsert)[] = [
         progression: ["educational_robot"],
         building: ["educational_robot"],
         screen_free_play: ["educational_robot"],
+      },
+    },
+    tiebreakTolerancesJson: {
+      totalPricePctWithin: 1,
+      deliveryDaysWithin: 1,
+      requireSameWarrantyBand: true,
+    },
+    status: "draft",
+  },
+  {
+    id: "sc-robot-dogs-v1",
+    questionnaireId: "q-robot-dogs-v1",
+    version: 1,
+    weightsJson: { cleansCoverage: 55, power: 0, priceTier: 45, poolSize: 0 },
+    hardExclusionsJson: { environmentMismatch: false, poolTooLong: false },
+    classEligibilityJson: {
+      default: ["robot_dog_toy", "programmable_quadruped"],
+      byPrimaryNeed: {
+        rc_toy: ["robot_dog_toy"],
+        stem_kit: ["programmable_quadruped"],
+        either: ["robot_dog_toy", "programmable_quadruped"],
       },
     },
     tiebreakTolerancesJson: {

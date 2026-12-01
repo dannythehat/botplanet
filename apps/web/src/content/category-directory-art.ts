@@ -52,4 +52,8 @@ export const CATEGORY_DIRECTORY_ART: Record<string, CategoryDirectoryArt> = {
     focal: "60% center",
     alt: "A child's hands beside a tracked coding robot and its parts on a table.",
   },
+  "robot-dogs": {
+    src: "/media/guides/robot-dog-toys/hero.webp",
+    alt: "An illustration of three robot dogs beside a golden retriever, from the buying guide. Not a photo of one listing.",
+  },
 };

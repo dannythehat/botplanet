@@ -1,11 +1,12 @@
 {
   "generatedFor": "2026-07-31",
-  "total": 16,
+  "total": 21,
   "byRule": {
-    "sibling_model": 3,
+    "sibling_model": 7,
     "search_not_offer": 3,
     "refurbished_or_used": 1,
     "wrong_region": 1,
+    "different_generation": 1,
     "unclear_seller": 8
   },
   "rows": [
@@ -64,6 +65,41 @@
       "candidate": "Awin WYBOTICS INC programme 76816 product feed",
       "reason": "The correct US programme, but the application is pending. Awin gates the feed behind 'No relationship exists', so there is no row to build an offer from yet.",
       "rule": "search_not_offer"
+    },
+    {
+      "productId": "prod-ruko-18011",
+      "retailerId": "ret-amazon",
+      "candidate": "ASIN B0F4R2DNFF",
+      "reason": "Also titled as a Ruko 18011 on 1 December 2026, with the same Amazon-reported $56.52 and the same 4.5 from 427 ratings as B0FLXCXPHD. Shared counts are an identity warning. This page sells B0FLXCXPHD only.",
+      "rule": "sibling_model"
+    },
+    {
+      "productId": "prod-petoi-bittle-x-v2",
+      "retailerId": "ret-amazon",
+      "candidate": "ASIN B0FNT2CXFR",
+      "reason": "Alloy-servo Bittle X V2. It was not in the SERPs pulled on 1 December 2026. Not a substitute for the pre-assembled lite-servo listing B0FV4Z5XT5.",
+      "rule": "sibling_model"
+    },
+    {
+      "productId": "prod-petoi-bittle-x-v2",
+      "retailerId": "ret-amazon",
+      "candidate": "ASIN B0FV4ZSD7V",
+      "reason": "Bittle X V2 construction kit with lite servos. Same Amazon-reported 4.1 from 47 ratings as B0FV4Z5XT5 on 1 December 2026. Variant-family risk. Not this page.",
+      "rule": "sibling_model"
+    },
+    {
+      "productId": "prod-petoi-bittle-x-v2",
+      "retailerId": "ret-amazon",
+      "candidate": "ASIN B08T8XN3MF",
+      "reason": "An earlier Bittle, not the X V2 pre-assembled lite-servo listing.",
+      "rule": "different_generation"
+    },
+    {
+      "productId": "prod-mechdog-standard",
+      "retailerId": "ret-amazon",
+      "candidate": "ASIN B0F32PHYF8",
+      "reason": "MechDog Pro, a different listing whose title includes a robotic arm. Not the Standard Kit B0D9VYRS97.",
+      "rule": "sibling_model"
     },
     {
       "productId": "prod-dolphin-e10",

@@ -53,6 +53,14 @@ export const GLANCE_FIELDS: Record<string, GlanceField[]> = {
      publishes a thin sheet — the four fields below are what it actually states,
      and the box needs three filled rows to show at all, so a maker who
      publishes less than this gets no box rather than a padded one. */
+  /* Robot dogs, 1 December 2026. Only rows the listing titles and the
+     Amazon read actually support. A missing battery figure stays missing. */
+  "robot-dogs": [
+    { label: "Kind", match: ["Kind"] },
+    { label: "Listing", match: ["Amazon ASIN"] },
+    { label: "Amazon-reported price", match: ["Amazon-reported price"] },
+  ],
+
   "grill-cleaning-robots": [
     { label: "Brush heads", match: ["Heads supplied", "Brush heads"] },
     { label: "Grill temperature", match: ["Grill temperature"] },

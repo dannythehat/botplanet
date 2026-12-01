@@ -541,6 +541,23 @@ export const CATEGORY_HERO: Record<string, CategoryHeroContent> = {
     },
     imageLayout: "above",
   },
+
+  /* Catalogue hub, 1 December 2026. H1 is the category name. "Best" and the
+     year stay on /guides/robot-dog-toys/. Primary term is robot dog. */
+  "robot-dogs": {
+    eyebrow: "Robot category",
+    title: "Robot dogs",
+    subtitle:
+      "A robot dog here is a remote-control toy, a programmable kit, or a larger quadruped robot " +
+      "we only link out to. Robot dog toys in this catalogue are the Ruko 18011 and the Pink " +
+      "Contixo R3. The kits are the pre-assembled Petoi Bittle X V2 with lite servos and the " +
+      "MechDog Standard Kit. Loona stays on the companion page. For ranked picks, use the buying guide.",
+    seoTitle: "Robot Dogs: Toys, Programmable Kits & Quadrupeds | BotPlanet",
+    metaDescription:
+      "Compare robot dog toys, programmable STEM kits and larger quadrupeds. Includes the Ruko 18011, Contixo R3, Petoi Bittle X V2 and MechDog, plus our buying guide.",
+    primaryCta: { label: "See the robot dogs", href: "#products" },
+    secondaryCta: { label: "STEM kits", href: "#stem" },
+  },
 };
 
 export function heroFor(slug: string | undefined): CategoryHeroContent | undefined {

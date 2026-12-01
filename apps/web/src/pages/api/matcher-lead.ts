@@ -139,6 +139,12 @@ function reflect(categorySlug: string | undefined, a: Record<string, string>): s
       a.primary_need ? `you want it to ${lower(a.primary_need)}` : null,
       a.asked_for_it ? `and ${lower(a.asked_for_it)}` : null,
     ];
+  } else if (categorySlug === "robot-dogs") {
+    bits = [
+      a.primary_need ? `you are looking for ${lower(a.primary_need)}` : null,
+      a.budget_tier ? `your budget is ${lower(a.budget_tier)}` : null,
+      a.known_model && a.known_model !== "No model yet" ? `you named ${lower(a.known_model)}` : null,
+    ];
   } else if (categorySlug === "robotic-pool-cleaners") {
     bits = [
       a.environment ? `you have ${lower(a.environment)} pool` : null,
@@ -202,6 +208,7 @@ function renderReply(opts: {
       "what is on your floors, whether there is hair in the house, how clear the floor is and your budget band",
     "educational-coding-robots":
       "the child's age, whether a tablet is free, what you want from it and your budget band",
+    "robot-dogs": "whether you want a remote-control toy or a kit, and your budget band",
   };
   const seen = SEEN[opts.categorySlug ?? ""] ?? "what you told us and your budget band";
   /* "your pool" in the sign-off, or the right noun for the category. */
@@ -215,6 +222,7 @@ function renderReply(opts: {
     "grill-cleaning-robots": "your grill",
     "robot-vacuums": "your floors",
     "educational-coding-robots": "the child",
+    "robot-dogs": "the robot dog",
   };
   const theirs = THEIRS[opts.categorySlug ?? ""] ?? "what you told us";
   const p = (t: string) =>

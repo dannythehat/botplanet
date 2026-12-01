@@ -153,10 +153,10 @@ export const ROUTES: RouteDef[] = [
        checks and nothing asserting it existed — the keyword register's own
        path test failed the moment the page was given a row.
 
-       NO `category`, deliberately. "Robot dog" spans a $70 toy, an AI pet, an
-       open-source coding platform and a ROS quadruped, so it belongs to no
-       single category here, and a category field would make the page plan
-       demand a plan entry for a page that is a cross-category guide. */
+       NO `category`, deliberately. The catalogue hub is /robots/robot-dogs/.
+       This guide stays the ranked "best of 2026" page and is not filed as a
+       category route, so the page-plan gate does not demand a second plan
+       for a URL that already has a keyword row. */
     path: "/guides/robot-dog-toys/",
     label: "Robot dog toys and AI robot dogs",
     section: "guides",
@@ -537,6 +537,51 @@ export const ROUTES: RouteDef[] = [
     inSitemap: false,
     indexable: false,
     category: "educational-coding-robots",
+  },
+
+  /* ---------------- Robot dogs ----------------
+     Catalogue hub. The guide at /guides/robot-dog-toys/ keeps "best … 2026".
+     No second Loona page. Comparison intent stays on the hub, same as the
+     other categories: /compare/robot-dogs/ redirects there. */
+  {
+    path: "/robots/robot-dogs/",
+    label: "Robot Dogs",
+    section: "shop",
+    parent: "/robots/",
+    status: "live",
+    navSurface: "none",
+    footerGroup: "Explore",
+    inSitemap: true,
+    indexable: true,
+    category: "robot-dogs",
+  },
+  {
+    path: "/compare/robot-dogs/",
+    label: "Compare robot dogs",
+    breadcrumbLabel: "Robot Dogs",
+    section: "compare",
+    parent: "/compare/",
+    status: "live",
+    navSurface: "none",
+    footerGroup: null,
+    inSitemap: true,
+    indexable: true,
+    category: "robot-dogs",
+  },
+  {
+    path: "/botmatch/robot-dogs/",
+    label: "Find My Robot Dog",
+    breadcrumbLabel: "Find My Robot Dog",
+    parent: "/robots/robot-dogs/",
+    section: "botmatch",
+    /* Own questions. They only separate a remote-control toy from a kit and
+       a budget band. A tie stays a tie. Not in the sitemap. */
+    status: "live",
+    navSurface: "none",
+    footerGroup: null,
+    inSitemap: false,
+    indexable: false,
+    category: "robot-dogs",
   },
 
   /* ---------------- Robot vacuums and mops ----------------

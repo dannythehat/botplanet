@@ -55,8 +55,10 @@ const picks = [
     ],
     sourceHref: "https://www.ruko.net/products/ruko-18011-rc-robot-dog-toy",
     sourceLabel: "Ruko product page",
-    buyHref: amazonDestination("https://www.amazon.com/s?k=Ruko+18011+Robot+Dog+Toy"),
-    buyLabel: "Search Amazon for Ruko 18011",
+    buyHref: amazonDestination("https://www.amazon.com/dp/B0FLXCXPHD"),
+    buyLabel: "See the Ruko 18011 on Amazon",
+    internalHref: "/robots/robot-dogs/ruko-18011/",
+    internalLabel: "Read the Ruko 18011 review",
   },
   {
     id: "loona",
@@ -105,10 +107,10 @@ const picks = [
     ],
     sourceHref: "https://www.hiwonder.com/products/mechdog",
     sourceLabel: "Hiwonder MechDog product page",
-    buyHref: amazonDestination("https://www.amazon.com/s?k=Hiwonder+MechDog+Robot+Dog"),
-    buyLabel: "Search Amazon for MechDog",
-    internalHref: "/robots/educational-coding-robots/",
-    internalLabel: "Explore coding robots",
+    buyHref: amazonDestination("https://www.amazon.com/dp/B0D9VYRS97"),
+    buyLabel: "See the MechDog Standard Kit on Amazon",
+    internalHref: "/robots/robot-dogs/mechdog-standard/",
+    internalLabel: "Read the MechDog Standard Kit review",
   },
   {
     id: "bittle",
@@ -131,10 +133,10 @@ const picks = [
     ],
     sourceHref: "https://www.petoi.com/products/petoi-robot-dog-bittle-x-voice-controlled",
     sourceLabel: "Petoi Bittle X product page",
-    buyHref: amazonDestination("https://www.amazon.com/s?k=Petoi+Bittle+X+V2"),
-    buyLabel: "Search Amazon for Bittle X V2",
-    internalHref: "/robots/educational-coding-robots/",
-    internalLabel: "Explore coding robots",
+    buyHref: amazonDestination("https://www.amazon.com/dp/B0FV4Z5XT5"),
+    buyLabel: "See this Bittle X V2 on Amazon",
+    internalHref: "/robots/robot-dogs/petoi-bittle-x-v2/",
+    internalLabel: "Read the pre-assembled lite-servo review",
   },
   {
     id: "puppypi",
@@ -157,8 +159,9 @@ const picks = [
     ],
     sourceHref: "https://www.hiwonder.com/products/puppypi",
     sourceLabel: "Hiwonder PuppyPi product page",
-    buyHref: amazonDestination("https://www.amazon.com/s?k=HIWONDER+PuppyPi+Robot+Dog"),
-    buyLabel: "Search Amazon for PuppyPi",
+    buyHref: undefined,
+    buyLabel: "",
+    note: "We have not confirmed a current Amazon US product link for PuppyPi.",
     internalHref: "/robots/educational-coding-robots/",
     internalLabel: "Explore coding robots",
   },
@@ -365,7 +368,8 @@ const schema = [
             </div>
 
             <div class="dog-links">
-              <a class="dog-btn dog-btn--primary" href={pick.buyHref} {...outboundAttrs(pick.buyHref, { placement: "guide-buy", product: pick.id, merchant: "amazon" })}>{pick.buyLabel}</a>
+              {pick.buyHref && <a class="dog-btn dog-btn--primary" href={pick.buyHref} {...outboundAttrs(pick.buyHref, { placement: "guide-buy", product: pick.id, merchant: "amazon" })}>{pick.buyLabel}</a>}
+              {pick.note && <p class="dog-small">{pick.note}</p>}
               {pick.internalHref && <a class="dog-btn" href={pick.internalHref}>{pick.internalLabel}</a>}
               <a class="dog-text-link" href={pick.sourceHref} {...outboundAttrs(pick.sourceHref)}>Manufacturer source →</a>
             </div>
@@ -427,6 +431,7 @@ const schema = [
         change, so retailer figures are snapshots rather than promises.
       </p>
       <nav aria-label="Related BotPlanet pages">
+        <a href="/robots/robot-dogs/">Browse the robot dog catalogue</a>
         <a href="/robots/companion-robots/">Companion robots</a>
         <a href="/robots/educational-coding-robots/">Coding robots</a>
         <a href="/guides/robotic-pets-for-elderly/">Robotic pets for older adults</a>

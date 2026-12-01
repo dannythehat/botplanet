@@ -47,6 +47,9 @@ export const CATEGORIES: CategoryDef[] = [
   { slug: "self-cleaning-litter-boxes", name: "Self-Cleaning Litter Boxes", jtbd: "Stop scooping", short: "Automatic litter boxes that sift and seal the waste themselves.", launch: "live", order: 8 },
   { slug: "grill-cleaning-robots", name: "Grill-Cleaning Robots", jtbd: "Clean my grill", short: "Robots that scrub the barbecue grates so you do not have to.", launch: "live", order: 9 },
   { slug: "educational-coding-robots", name: "Coding Robots for Kids", jtbd: "Teach my kid to code", short: "Robots children program themselves, from screen-free floor bots up.", launch: "live", order: 10 },
+  /* Catalogue hub for quadruped toys and STEM kits. The buying guide at
+     /guides/robot-dog-toys/ keeps the ranked "best of 2026" job. */
+  { slug: "robot-dogs", name: "Robot Dogs", jtbd: "A robot dog, from toy to programmable kit.", short: "Remote-control robot dog toys, programmable kits and links to larger quadrupeds.", launch: "live", order: 11 },
   { slug: "solar-panel-robots", name: "Solar-Panel Cleaning Robots", jtbd: "Clean solar panels", short: "Automated cleaners that keep rooftop and ground arrays producing.", launch: "hidden", order: 5 },
   /* ROBOT SNOW BLOWERS — HIDDEN ON PURPOSE, and the purpose is not "not ready".
      Added 11 August 2026 after four review rounds concluded the category has

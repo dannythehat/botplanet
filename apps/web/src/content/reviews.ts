@@ -13,6 +13,7 @@
    filled in from a third-party review.
    ============================================================ */
 
+import { ROBOT_DOG_REVIEWS } from "./robot-dogs";
 import type { SpecGroup } from "../components/SpecTable.astro";
 import type { HeroImage } from "../components/CategoryHero.astro";
 import type { ReviewFigureRef } from "../lib/review-figures";
@@ -6902,11 +6903,9 @@ export const REVIEWS: Record<string, ReviewContent> = {
     categorySlug: "robotic-lawn-mowers",
     eyebrow: "Robotic lawn mower review",
     title: "WORX Landroid Vision WR320 review",
-    seoTitle: "WORX Landroid Vision WR320 Review — Half an Acre, $1,023",
+    seoTitle: "WORX Landroid Vision WR320 — 1/2 Acre, No Perimeter Wire",
     metaDescription:
-      "The WORX Landroid Vision WR320 uses a camera, no antenna, and covers half " +
-      "an acre for forty per cent of the Husqvarna price. No published runtime at " +
-      "all.",
+      "WORX Landroid Vision WR320, camera-navigated, rated for 1/2 acre and 30% slopes. No perimeter wire, no on-site antenna. Runtime, battery, warranty unpublished.",
     verdict:
       "Half an acre for $1,022.54, navigated by camera rather than satellite, which is the right technology for a garden with trees and the reason this is comfortably the best value in the catalogue for a flat lawn. What WORX does not publish is anything about the battery — no capacity, no runtime, no charge time — on a machine rated for a lot of ground, and at thirty per cent it is not a slope mower.",
     bestFor:
@@ -7307,6 +7306,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
     lastReviewed: "2026-08-11",
   },
 
+  ...ROBOT_DOG_REVIEWS,
 };
 
 export function reviewFor(slug: string | undefined): ReviewContent | undefined {

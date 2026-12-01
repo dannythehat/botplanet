@@ -14063,5 +14063,129 @@
         "checksum": "sha256:34d05cde886e3d861113992354906a16020eec33f0c1acb2bd6025260961c108"
       }
     ]
+  },
+  {
+    "source": "/media/robot-dogs/ruko-18011/hero.webp",
+    "sourceWidth": 1200,
+    "sourceHeight": 900,
+    "derivatives": [
+      {
+        "id": "media-robot-dogs-ruko-18011-hero-webp-360",
+        "src": "/media/robot-dogs/ruko-18011/hero-360w.webp",
+        "width": 360,
+        "height": 270,
+        "bytes": 5954,
+        "checksum": "sha256:ac458b8d3e38da711cd14305773ce8276d0d3cff2aaef31001e7f96f61835a63"
+      },
+      {
+        "id": "media-robot-dogs-ruko-18011-hero-webp-640",
+        "src": "/media/robot-dogs/ruko-18011/hero-640w.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 13218,
+        "checksum": "sha256:f5ad2fedab42bc77a08c0c015dcda4eb79298996f17972b0f7d72d4d2ec0fb50"
+      },
+      {
+        "id": "media-robot-dogs-ruko-18011-hero-webp-960",
+        "src": "/media/robot-dogs/ruko-18011/hero-960w.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 24028,
+        "checksum": "sha256:47523dbbc79df17da61339021dccc23b75dd649f64da7c7711822e55cab39670"
+      }
+    ]
+  },
+  {
+    "source": "/media/robot-dogs/contixo-r3/hero.webp",
+    "sourceWidth": 1200,
+    "sourceHeight": 900,
+    "derivatives": [
+      {
+        "id": "media-robot-dogs-contixo-r3-hero-webp-360",
+        "src": "/media/robot-dogs/contixo-r3/hero-360w.webp",
+        "width": 360,
+        "height": 270,
+        "bytes": 7964,
+        "checksum": "sha256:21881a2c0d327ebf57c1e93cee23791d71ca42c987cad8db563adc2f5661d3f2"
+      },
+      {
+        "id": "media-robot-dogs-contixo-r3-hero-webp-640",
+        "src": "/media/robot-dogs/contixo-r3/hero-640w.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 17692,
+        "checksum": "sha256:1ae4d4c74e59ce78e6a6b00e32a4b1916cfb34935f9b9fc4b856275527dbafc4"
+      },
+      {
+        "id": "media-robot-dogs-contixo-r3-hero-webp-960",
+        "src": "/media/robot-dogs/contixo-r3/hero-960w.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 30306,
+        "checksum": "sha256:26e50fbe58fd31909963bc18b9c5b9fdaf76e734b71ebdf54f7c9084db8746bb"
+      }
+    ]
+  },
+  {
+    "source": "/media/robot-dogs/petoi-bittle-x-v2/hero.webp",
+    "sourceWidth": 1200,
+    "sourceHeight": 900,
+    "derivatives": [
+      {
+        "id": "media-robot-dogs-petoi-bittle-x-v2-hero-webp-360",
+        "src": "/media/robot-dogs/petoi-bittle-x-v2/hero-360w.webp",
+        "width": 360,
+        "height": 270,
+        "bytes": 5880,
+        "checksum": "sha256:be76562f5780e2c8e0cb7eb23286f6fe4308085376cae2b86deca802b2041b4c"
+      },
+      {
+        "id": "media-robot-dogs-petoi-bittle-x-v2-hero-webp-640",
+        "src": "/media/robot-dogs/petoi-bittle-x-v2/hero-640w.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 13022,
+        "checksum": "sha256:443d15e01422d572f506ee4c0fcb4d362b307dd818fe3a673446a0fdd20c9b8f"
+      },
+      {
+        "id": "media-robot-dogs-petoi-bittle-x-v2-hero-webp-960",
+        "src": "/media/robot-dogs/petoi-bittle-x-v2/hero-960w.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 23008,
+        "checksum": "sha256:07f0d3cb90ce57bc6905293eafa80e1e93b78087cb8edb090c2a07315e1583e8"
+      }
+    ]
+  },
+  {
+    "source": "/media/robot-dogs/mechdog-standard/hero.webp",
+    "sourceWidth": 1200,
+    "sourceHeight": 900,
+    "derivatives": [
+      {
+        "id": "media-robot-dogs-mechdog-standard-hero-webp-360",
+        "src": "/media/robot-dogs/mechdog-standard/hero-360w.webp",
+        "width": 360,
+        "height": 270,
+        "bytes": 6786,
+        "checksum": "sha256:c4cd656090811c83e1de3c03cac0a22d9441577b2f041df184fa7d4999600675"
+      },
+      {
+        "id": "media-robot-dogs-mechdog-standard-hero-webp-640",
+        "src": "/media/robot-dogs/mechdog-standard/hero-640w.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 15594,
+        "checksum": "sha256:186740be81269c676ad50006627303e106c421cc05661aaef94de8d31b34f31f"
+      },
+      {
+        "id": "media-robot-dogs-mechdog-standard-hero-webp-960",
+        "src": "/media/robot-dogs/mechdog-standard/hero-960w.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 29066,
+        "checksum": "sha256:71d57b188014356ee6a9ac3c2ea094bffb56e1f1c9b4e67a83c83c2dab977697"
+      }
+    ]
   }
 ]

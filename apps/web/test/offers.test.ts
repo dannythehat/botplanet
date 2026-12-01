@@ -233,8 +233,14 @@ describe("exact-product destinations", () => {
        SK01, three of the owner's top four solar skimmers (the fourth, the
        Betta SE Plus, was already here). The owner pasted each ASIN and a
        fetch returned a title naming the machine; no details table. Same
-       grade as Botley and Code & Go. */
-    expect(exact).toHaveLength(67);
+       grade as Botley and Code & Go.
+
+       71 on 1 December 2026: four robot dogs, each a pinned ASIN and a
+       researched_exact destination. Ruko 18011 B0FLXCXPHD, Contixo R3 Pink
+       B08JJG6K85, Petoi Bittle X V2 pre-assembled lite servos B0FV4Z5XT5,
+       MechDog Standard Kit B0D9VYRS97. Sibling ASINs were refused rather
+       than merged. */
+    expect(exact).toHaveLength(71);
     expect(search).toHaveLength(0);
     for (const d of exact) {
       expect(d.identifierKind).toBe("asin");

@@ -1,23 +1,23 @@
 {
   "launchProducts": 12,
   "totals": {
-    "assets": 413,
-    "productAssets": 293,
-    "depictions": 158,
-    "illustrations": 244,
+    "assets": 418,
+    "productAssets": 297,
+    "depictions": 162,
+    "illustrations": 245,
     "placeholders": 11,
     "withdrawn": 0,
     "exactModelConfirmed": 12,
     "publicSafe": 12,
     "heroReady": 11,
     "fullSetReady": 11,
-    "derivatives": 1314,
-    "altApproved": 399,
+    "derivatives": 1330,
+    "altApproved": 404,
     "altDecorative": 14,
     "altMissing": 0,
     "altRejected": 0,
-    "schemaProductEligible": 134,
-    "schemaOpenGraphEligible": 413
+    "schemaProductEligible": 138,
+    "schemaOpenGraphEligible": 418
   },
   "rows": [
     {

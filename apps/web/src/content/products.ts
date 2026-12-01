@@ -929,6 +929,13 @@ export const PRODUCT_ID: Record<string, string> = {
      table has not been read, so the ASIN is unconfirmed and no buy link ships
      until it is. */
   "yarbo-snow-blower": "prod-yarbo-snow-blower",
+
+  /* ROBOT DOGS, 1 December 2026. Exact ASINs only. Editorial lives in
+     reviews.ts. These four are sellable through /go/ keys in REDIRECT_KEYS. */
+  "ruko-18011": "prod-ruko-18011",
+  "contixo-r3": "prod-contixo-r3",
+  "petoi-bittle-x-v2": "prod-petoi-bittle-x-v2",
+  "mechdog-standard": "prod-mechdog-standard",
 };
 
 /**
@@ -1284,6 +1291,13 @@ const VACUUM_SLUGS = new Set([
    nobody can navigate to. */
 const SNOW_SLUGS = new Set(["yarbo-snow-blower"]);
 
+const ROBOT_DOG_SLUGS = new Set([
+  "ruko-18011",
+  "contixo-r3",
+  "petoi-bittle-x-v2",
+  "mechdog-standard",
+]);
+
 const CATEGORY_OF: Record<string, string> = Object.fromEntries(
   Object.keys(PRODUCT_ID).map((slug) => [
     slug,
@@ -1305,6 +1319,8 @@ const CATEGORY_OF: Record<string, string> = Object.fromEntries(
                   ? "robot-vacuums"
                 : SNOW_SLUGS.has(slug)
                   ? "robot-snow-blowers"
+                : ROBOT_DOG_SLUGS.has(slug)
+                  ? "robot-dogs"
                 : /* THE DEFAULT IS POOL AND THAT IS A TRAP. A slug in no set
                      above lands in the launch category silently, which is how
                      ten litter boxes and lawn mowers were briefly filed as pool

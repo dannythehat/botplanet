@@ -551,6 +551,7 @@ const HUB_SEEDS: HubSeed[] = [
       { term: "ai companion robot", volume: 1900, difficulty: 0 },
     ],
     ceded: [
+      { term: "robot dog", toPath: "/robots/robot-dogs/", why: "The 1 December 2026 catalogue hub owns the head term. This page keeps robot pets. The earlier refusal is withdrawn." },
       { term: "pet camera robot", toPath: "/robots/pet-camera-robots/", why: "Measured as a separate category: discount amazon and reddit and the two share no domain at all, and their seasons run opposite ways." },
       /* Was a SECONDARY here until 6 August 2026, when the guide was built.
          Left in both places it would have put two of our own pages into one
@@ -559,7 +560,6 @@ const HUB_SEEDS: HubSeed[] = [
       { term: "robotic pet for elderly", toPath: "/guides/robotic-pets-for-elderly/", why: "≈1,090/mo across four eldercare phrasings at KD 0, and a different reader — somebody buying for another person, often at a distance. The hub separates the three audiences; the guide answers the hardest of them properly." },
     ],
     refused: [
-      { term: "robot dog", volume: 90500, why: "Huge, and the SERP is $1,600 Unitree developer quadrupeds beside Target children's toys. Two markets, neither ours." },
     ],
     products: [],
     productsNote: "No products seeded.",
@@ -615,6 +615,26 @@ const HUB_SEEDS: HubSeed[] = [
     heroShows: "A child at a table with a small coding robot, screen-free",
     research: "31094454463 + 31094682067 · 2026-08-06",
     evidence: "Built on the coding family, not the educational one — the two share 4 domains and 'educational robot' returns institutional procurement and Wikipedia.",
+  },
+  {
+    slug: "robot-dogs",
+    intent: "See which robot dogs we catalogue, from a remote-control toy to a programmable kit.",
+    primary: { term: "robot dog", volume: 74000, difficulty: 7 },
+    secondary: [
+      { term: "robot dog toys", volume: 14800, difficulty: 0 },
+      { term: "quadruped robot", volume: 1600, difficulty: 3 },
+    ],
+    ceded: [],
+    refused: [
+      { term: "dog robot", volume: 74000, why: "Close variant of robot dog. Same 74,000 figure. Not a second target." },
+      { term: "robotic dog", volume: 74000, why: "Close variant of robot dog. Same 74,000 figure. Not a second target." },
+    ],
+    products: ["ruko-18011", "contixo-r3", "petoi-bittle-x-v2", "mechdog-standard"],
+    cards: ["Remote-control toys", "Programmable kits", "Already on another page"],
+    matrix: ["Toy listings", "Kit listings"],
+    heroShows: "Illustration from the robot dog buying guide, not a photograph of one listing",
+    research: "DataForSEO 2026-12-01",
+    evidence: "robot dog is 74,000 US at KD 7. The guide keeps best-of. This URL is the catalogue.",
   },
 ];
 
@@ -2044,6 +2064,96 @@ const POOL_ROUND_TWO: PagePlan[] = [
   },
 ];
 
+const ROBOT_DOG_RESEARCH = "DataForSEO Merchant API · 2026-12-01 · 09:16–09:17 Europe/Kiev";
+
+const ROBOT_DOG_REVIEWS_PLANS: PagePlan[] = [
+  {
+    path: "/robots/robot-dogs/ruko-18011/",
+    category: "robot-dogs",
+    type: "review",
+    status: "built",
+    intent: "Decide whether this exact Ruko 18011 listing is the toy, not a sibling ASIN.",
+    primary: { term: "ruko robot dog", volume: 210, difficulty: 0 },
+    secondary: [{ term: "ruko 18011", volume: 20, difficulty: 0 }],
+    ceded: [
+      { term: "robot dog", toPath: "/robots/robot-dogs/", why: "The category head term belongs to the catalogue hub. This page is one listing." },
+    ],
+    products: ["ruko-18011"],
+    productsNote: "Amazon US B0FLXCXPHD only. Sibling listing B0F4R2DNFF shared the title and the rating counts on 1 December 2026 and is refused.",
+    linksOut: ["/robots/robot-dogs/", "/guides/robot-dog-toys/", "/robots/companion-robots/loona/"],
+    images: [{ slot: "hero", shows: "Ruko manufacturer packshot of the 18011", supplied: true }],
+    schema: ["Review", "Article", "WebPage", "BreadcrumbList"],
+    research: ROBOT_DOG_RESEARCH,
+    evidence: "210/mo at KD 0 on ruko robot dog. The page sells one ASIN and labels the Amazon-reported price and rating.",
+  },
+  {
+    path: "/robots/robot-dogs/contixo-r3/",
+    category: "robot-dogs",
+    type: "review",
+    status: "built",
+    intent: "Decide whether the Pink Contixo R3 listing is the toy, not another colour.",
+    primary: { term: "contixo r3 robot dog", volume: 2900, difficulty: 0 },
+    secondary: [
+      { term: "contixo r3", volume: 30, difficulty: 0 },
+      { term: "contixo robot dog", volume: 170, difficulty: 0 },
+    ],
+    ceded: [
+      { term: "robot dog", toPath: "/robots/robot-dogs/", why: "The category head term belongs to the catalogue hub. This page is the Pink listing only." },
+    ],
+    products: ["contixo-r3"],
+    productsNote: "Amazon US B08JJG6K85, Pink, as printed in the title. Other colours are not this row.",
+    linksOut: ["/robots/robot-dogs/", "/guides/robot-dog-toys/", "/robots/robot-dogs/ruko-18011/"],
+    images: [{ slot: "hero", shows: "Contixo manufacturer packshot of the pink R3", supplied: true }],
+    schema: ["Review", "Article", "WebPage", "BreadcrumbList"],
+    research: ROBOT_DOG_RESEARCH,
+    evidence: "2,900/mo at KD 0. Ages 3-12 are quoted from the Amazon title, not from a test.",
+  },
+  {
+    path: "/robots/robot-dogs/petoi-bittle-x-v2/",
+    category: "robot-dogs",
+    type: "review",
+    status: "built",
+    intent: "Decide whether the pre-assembled lite-servo Bittle X V2 is the kit, not a sibling configuration.",
+    primary: { term: "petoi bittle robot dog", volume: 480, difficulty: 0 },
+    secondary: [
+      { term: "petoi bittle", volume: 390, difficulty: 0 },
+      { term: "petoi bittle x", volume: 90, difficulty: 15 },
+    ],
+    ceded: [
+      { term: "robot dog", toPath: "/robots/robot-dogs/", why: "The category head term belongs to the catalogue hub. This page is one Bittle configuration." },
+    ],
+    products: ["petoi-bittle-x-v2"],
+    productsNote: "Amazon US B0FV4Z5XT5, pre-assembled, lite servos. Alloy B0FNT2CXFR, construction B0FV4ZSD7V and older B08T8XN3MF are refused.",
+    linksOut: ["/robots/robot-dogs/", "/robots/educational-coding-robots/", "/robots/robot-dogs/mechdog-standard/"],
+    images: [{ slot: "hero", shows: "Petoi Bittle X packshot that does not identify servo type", supplied: true }],
+    schema: ["Review", "Article", "WebPage", "BreadcrumbList"],
+    research: ROBOT_DOG_RESEARCH,
+    evidence: "petoi bittle robot dog is 480/mo. Difficulty on that exact phrase was unmeasured and is stored as 0. The page names the lite-servo pre-assembled ASIN in the title.",
+  },
+  {
+    path: "/robots/robot-dogs/mechdog-standard/",
+    category: "robot-dogs",
+    type: "review",
+    status: "built",
+    intent: "Decide whether the MechDog Standard Kit listing is the kit, not MechDog Pro.",
+    primary: { term: "mechdog", volume: 50, difficulty: 0 },
+    secondary: [{ term: "hiwonder mechdog", volume: 50, difficulty: 3 }],
+    ceded: [
+      { term: "robot dog", toPath: "/robots/robot-dogs/", why: "The category head term belongs to the catalogue hub. This page is the Standard Kit listing." },
+    ],
+    refused: [
+      { term: "mechdog pro", volume: 0, why: "A different ASIN, B0F32PHYF8. Not linked and not merged into this page." },
+    ],
+    products: ["mechdog-standard"],
+    productsNote: "Amazon US B0D9VYRS97, Standard Kit, as printed in the title. The title does not print Hiwonder. Pro is refused.",
+    linksOut: ["/robots/robot-dogs/", "/robots/educational-coding-robots/", "/robots/robot-dogs/petoi-bittle-x-v2/"],
+    images: [{ slot: "hero", shows: "Hiwonder MechDog packshot that does not prove Standard versus Pro", supplied: true }],
+    schema: ["Review", "Article", "WebPage", "BreadcrumbList"],
+    research: ROBOT_DOG_RESEARCH,
+    evidence: "mechdog is 50/mo. hiwonder mechdog is the same volume at KD 3 and must not be forced into the title, because the Amazon title does not print Hiwonder.",
+  },
+];
+
 export const PAGE_PLAN: PagePlan[] = [
   ...POOL_ROUND_TWO,
   ...POOL,
@@ -2067,6 +2177,7 @@ export const PAGE_PLAN: PagePlan[] = [
   ...LAWN_REVIEWS,
   ...LAWN_GUIDES,
   COMPANION_GUIDE,
+  ...ROBOT_DOG_REVIEWS_PLANS,
 ];
 
 export const planFor = (path: string): PagePlan | undefined =>
