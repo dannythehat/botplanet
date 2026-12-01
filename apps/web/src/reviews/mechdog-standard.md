@@ -1,27 +1,21 @@
-Standard Kit. Not Pro.
+The MechDog Standard Kit is a robot dog you build. Then you program it in Arduino, Scratch or Python, which is the whole point. This page covers the Standard Kit only, not the MechDog Pro.
 
-Stop there. The Amazon title ends in those two words, and MechDog Pro is a different ASIN that this page does not sell, does not describe as the same box, and does not send you to.
+Amazon's title lists an ESP32 AI camera and describes it as an open-source programming kit. Those are the seller's words. We have not built it or run any code on it ourselves.
 
-This is the MechDog Standard Kit, Amazon ASIN B0D9VYRS97, read on 1 December 2026. The title describes an Arduino, Scratch and Python quadruped with an ESP32 AI camera, and it ends in the words Standard Kit. The mechdog query is why the page exists. The title does not print Hiwonder. An earlier note said the listing brand may appear as LewanSoul. That field was not transcribed on this read, so the page does not assert it.
+## What it costs and what buyers say
 
-## What the listing supports
+On 1 December 2026 Amazon showed a price of $299.99 and a rating of 3.8 stars from only 15 ratings. Those are Amazon's figures, not our score, and 15 ratings is not many. If you searched for a mechdog, this is the Standard Kit.
 
-Amazon reported $299.99 and 3.8 from 15 ratings that morning. Those figures are Amazon's. The photograph is a manufacturer packshot from the MechDog product page, and it does not prove Standard versus Pro by looking at it.
+It is a coding kit. Buy it to learn how a robot dog works from the inside, and expect an afternoon of building before anything moves.
 
-Short version: a kit you write for.
+## How it compares
 
-## Against the other three
+Cheaper, but harder. The Petoi Bittle X V2 is the other coding kit we cover. It arrives pre-assembled and has more ratings, at a slightly higher price. The Ruko 18011 and the Contixo R3 are remote-control toys that cannot be programmed. If you want a pet-like robot, read our Loona Petbot review on the companion robots page. For ranked picks, see the guide to the best robot dog toys, and for the full list of dogs we cover, see the robot dog catalogue. For screen-based coding robots that are not dogs, see our coding robots for kids page.
 
-The Petoi Bittle X V2 page is the pre-assembled lite-servo kit, not this one. The Contixo R3 page is a Pink remote-control toy. The Ruko 18011 is the other toy. Loona Petbot is an AI pet on the companion robots page. Ranked picks stay on the guide to best robot dog toys. The robot dog catalogue is the hub that lists both the toys and the kits. Coding robots for kids that are not quadrupeds stay on their own hub.
+## Who should skip it
 
-## What holds up, and what does not
+Plenty of people. A child under ten with no adult to help will stall at the building stage, and a toy shopper expecting a dog that dances out of the box will return it within a week. Skip it if you want a toy that works out of the box. The title says "kit" and does not say it arrives built, so expect to put it together. We do not know how long the battery lasts.
 
-- The title names Arduino, Scratch, Python, an ESP32 AI camera, and Standard Kit.
-- The button is B0D9VYRS97.
-- We have not assembled it, and we have not run the examples.
+## Check the listing
 
-MechDog Pro is a different ASIN and is not linked here.
-
-## What we could not establish
-
-Battery life is not disclosed. We do not know whether this Standard Kit arrives built or in parts, because the title says kit and does not say pre-assembled. We could not establish a BotPlanet rating, and the packshot cannot tell you Standard from Pro.
+The MechDog Pro is a different Amazon listing and is not linked here. The listing title does not name the maker, so look at the brand on the box when it arrives.

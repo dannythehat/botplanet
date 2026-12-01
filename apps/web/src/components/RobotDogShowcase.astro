@@ -1,9 +1,9 @@
 ---
 /**
- * Robot-dog catalogue showcase. Rendered on /robots/robot-dogs/ only.
+ * Robot-dog showcase. Rendered on /robots/robot-dogs/ only.
  *
  * Prices and ratings are what Amazon showed on 1 December 2026. No BotPlanet
- * star rating and no invented battery, age or test result. Rows that a machine
+ * star rating and no invented battery, age or test result. Rows a machine
  * cannot fill are left out rather than printed as gaps.
  */
 import { outboundAttrs } from "../lib/outbound";
@@ -13,8 +13,8 @@ const picks = [
     slug: "ruko-18011",
     kicker: "Remote-control toy",
     name: "Ruko 18011",
-    reason: "The toy our buying guide picks for children. The listing mentions 30 LED expressions.",
-    price: "$56.52 on Amazon, 1 Dec 2026",
+    reason: "The toy our buying guide picks for children. LED eyes and gesture control.",
+    price: "$56.52",
     image: "/media/robot-dogs/ruko-18011/hero.webp",
     alt: "Ruko 18011 robot dog, seller's product photo",
     href: "/robots/robot-dogs/ruko-18011/",
@@ -25,8 +25,8 @@ const picks = [
     slug: "contixo-r3",
     kicker: "Cheapest toy",
     name: "Contixo R3 (Pink)",
-    reason: "The lowest price of the four. The listing says ages 3 to 12. This card is the pink one only.",
-    price: "$27.99 on Amazon, 1 Dec 2026",
+    reason: "The lowest price of the four. Made for ages 3 to 12, says the seller.",
+    price: "$27.99",
     image: "/media/robot-dogs/contixo-r3/hero.webp",
     alt: "Pink Contixo R3 robot dog with its pink remote, seller's product photo",
     href: "/robots/robot-dogs/contixo-r3/",
@@ -37,8 +37,8 @@ const picks = [
     slug: "petoi-bittle-x-v2",
     kicker: "Pre-assembled coding kit",
     name: "Petoi Bittle X V2",
-    reason: "A small open-source robot dog you program yourself. This one arrives built, with lite servos.",
-    price: "$339 on Amazon, 1 Dec 2026",
+    reason: "A small open-source robot dog you program yourself. Arrives built.",
+    price: "$339",
     image: "/media/robot-dogs/petoi-bittle-x-v2/hero.webp",
     alt: "Petoi Bittle X V2 robot dog, maker's product photo",
     href: "/robots/robot-dogs/petoi-bittle-x-v2/",
@@ -49,8 +49,8 @@ const picks = [
     slug: "mechdog-standard",
     kicker: "Arduino and Python kit",
     name: "MechDog Standard Kit",
-    reason: "A kit for learning to code a robot dog in Arduino, Scratch or Python, with an ESP32 camera.",
-    price: "$299.99 on Amazon, 1 Dec 2026",
+    reason: "Build it, then code it in Arduino, Scratch or Python. Comes with an ESP32 camera.",
+    price: "$299.99",
     image: "/media/robot-dogs/mechdog-standard/hero.webp",
     alt: "MechDog Standard Kit robot dog, maker's product photo",
     href: "/robots/robot-dogs/mechdog-standard/",
@@ -59,42 +59,42 @@ const picks = [
   },
 ];
 
-/* Only rows every machine can fill. No "not stated" cells. */
+/* Only rows every machine can fill. */
 const rows = [
   ["Price on Amazon", "$56.52", "$27.99", "$339", "$299.99"],
   ["Amazon rating", "4.5 from 427 ratings", "4.5 from 360 ratings", "4.1 from 47 ratings", "3.8 from 15 ratings"],
   ["What it is", "Remote-control toy", "Remote-control toy", "Pre-assembled coding kit", "Coding kit you build"],
-  ["How you run it", "Remote, gestures and touch sensor (seller's listing)", "Remote control", "Voice, or your own code (maker's listing)", "Arduino, Scratch or Python code"],
+  ["How you run it", "Remote, gestures and touch sensor", "Remote control", "Voice, or your own code", "Arduino, Scratch or Python code"],
 ];
+
 const fit = [
-  { need: "A cheap toy a child can play with today", pick: "Contixo R3 (Pink)", href: "/robots/robot-dogs/contixo-r3/", skip: "you want something that does more than the remote and the dance moves." },
-  { need: "A toy with a few more expressions and gestures", pick: "Ruko 18011", href: "/robots/robot-dogs/ruko-18011/", skip: "you want to write your own code for it." },
-  { need: "To learn robotics without building it first", pick: "Petoi Bittle X V2", href: "/robots/robot-dogs/petoi-bittle-x-v2/", skip: "you only want a toy, or you want to build the robot yourself." },
-  { need: "To build and program a robot dog in Arduino or Python", pick: "MechDog Standard Kit", href: "/robots/robot-dogs/mechdog-standard/", skip: "you want it working out of the box." },
+  { need: "A cheap toy a child can play with today", pick: "Contixo R3 (Pink)", href: "/robots/robot-dogs/contixo-r3/", image: picks[1].image, skip: "you want more than a remote and dance moves." },
+  { need: "A toy with more expressions and gestures", pick: "Ruko 18011", href: "/robots/robot-dogs/ruko-18011/", image: picks[0].image, skip: "you want to write your own code for it." },
+  { need: "To learn robotics without building it first", pick: "Petoi Bittle X V2", href: "/robots/robot-dogs/petoi-bittle-x-v2/", image: picks[2].image, skip: "you only want a toy." },
+  { need: "To build and program a robot dog", pick: "MechDog Standard Kit", href: "/robots/robot-dogs/mechdog-standard/", image: picks[3].image, skip: "you want it working out of the box." },
 ];
+
+const srcset = (img: string) =>
+  `${img.replace(".webp", "-360w.webp")} 360w, ${img.replace(".webp", "-640w.webp")} 640w, ${img.replace(".webp", "-960w.webp")} 960w`;
 ---
 
 <section class="rd-show" id="products" aria-labelledby="rd-picks-heading">
   <header class="rd-show__head">
     <p class="rd-kicker">The four we cover</p>
     <h2 id="rd-picks-heading">Two toys and two coding kits</h2>
-    <p>
-      Prices and star ratings are what Amazon showed on 1 December 2026. They are not our scores,
-      and we have not tested these in person. For ranked picks, see the
-      <a href="/guides/robot-dog-toys/">robot dog buying guide</a>.
-    </p>
+    <p>Prices and ratings are from Amazon, 1 December 2026. Ranked picks are in the <a href="/guides/robot-dog-toys/">robot dog buying guide</a>.</p>
   </header>
   <div class="rd-picks">
     {picks.map((pick) => (
       <article class="rd-card">
-        <a class="rd-card__media" href={pick.href}>
-          <img src={pick.image} srcset={`${pick.image.replace(".webp", "-360w.webp")} 360w, ${pick.image.replace(".webp", "-640w.webp")} 640w, ${pick.image.replace(".webp", "-960w.webp")} 960w`} sizes="(max-width: 720px) 92vw, (max-width: 980px) 46vw, 24vw" alt={pick.alt} width="1200" height="900" loading="lazy" decoding="async" />
+        <a class="rd-stage" href={pick.href} aria-label={`${pick.name} review`}>
+          <img src={pick.image} srcset={srcset(pick.image)} sizes="(max-width: 720px) 92vw, (max-width: 980px) 46vw, 24vw" alt={pick.alt} width="1200" height="900" loading="lazy" decoding="async" />
+          <span class="rd-badge">{pick.kicker}</span>
+          <span class="rd-pricetag">{pick.price}</span>
         </a>
         <div class="rd-card__body">
-          <p class="rd-kicker">{pick.kicker}</p>
           <h3><a href={pick.href}>{pick.name}</a></h3>
           <p>{pick.reason}</p>
-          <p class="rd-price">{pick.price}</p>
           <div class="rd-card__actions">
             <a class="rd-btn rd-btn--amazon" href={pick.go} {...outboundAttrs(pick.go, { placement: pick.placement, product: pick.slug, merchant: "amazon" })}>See it on Amazon</a>
             <a class="rd-btn" href={pick.href}>Read the review</a>
@@ -109,13 +109,8 @@ const fit = [
   <header class="rd-show__head">
     <p class="rd-kicker">Side by side</p>
     <h2 id="rd-compare-heading">How the four compare</h2>
-    <p>
-      Each button goes to one exact Amazon listing: the Ruko 18011 (a second Ruko 18011 listing
-      exists and is not linked), the pink Contixo R3, the pre-assembled Bittle X V2 with lite servos,
-      and the MechDog Standard Kit, not the Pro.
-    </p>
   </header>
-  <div class="rd-scroll">
+  <div class="rd-glass rd-scroll">
     <table class="rd-table">
       <thead>
         <tr>
@@ -123,7 +118,7 @@ const fit = [
           {picks.map((pick) => (
             <th scope="col">
               <a class="rd-th" href={pick.href}>
-                <img src={pick.image.replace(".webp", "-360w.webp")} alt="" width="360" height="270" loading="lazy" decoding="async" />
+                <span class="rd-th__stage"><img src={pick.image.replace(".webp", "-360w.webp")} alt="" width="360" height="270" loading="lazy" decoding="async" /></span>
                 <span>{pick.name}</span>
               </a>
             </th>
@@ -153,10 +148,14 @@ const fit = [
   </div>
   <div class="rd-stack">
     {picks.map((pick, i) => (
-      <article class="rd-stack__card">
+      <article class="rd-glass rd-stack__card">
+        <a class="rd-stage rd-stage--short" href={pick.href} aria-label={`${pick.name} review`}>
+          <img src={pick.image} srcset={srcset(pick.image)} sizes="92vw" alt={pick.alt} width="1200" height="900" loading="lazy" decoding="async" />
+          <span class="rd-pricetag">{pick.price}</span>
+        </a>
         <h3>{pick.name}</h3>
         <dl>
-          {rows.map((row) => (
+          {rows.slice(1).map((row) => (
             <div>
               <dt>{row[0]}</dt>
               <dd>{row[i + 1]}</dd>
@@ -176,27 +175,18 @@ const fit = [
   <header class="rd-show__head">
     <p class="rd-kicker">Which one</p>
     <h2 id="rd-which-heading">Pick by what you want to do</h2>
-    <p>Match the job first. The price follows from that.</p>
   </header>
-  <div class="rd-scroll rd-scroll--which">
-    <table class="rd-table rd-table--which">
-      <thead>
-        <tr>
-          <th scope="col">If you want…</th>
-          <th scope="col">Look at</th>
-          <th scope="col">Skip it if</th>
-        </tr>
-      </thead>
-      <tbody>
-        {fit.map((row) => (
-          <tr>
-            <th scope="row">{row.need}</th>
-            <td><a href={row.href}>{row.pick}</a></td>
-            <td>{row.skip}</td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
+  <div class="rd-fit">
+    {fit.map((row) => (
+      <a class="rd-glass rd-fit__card" href={row.href}>
+        <span class="rd-fit__thumb"><img src={row.image.replace(".webp", "-360w.webp")} alt="" width="360" height="270" loading="lazy" decoding="async" /></span>
+        <span class="rd-fit__text">
+          <strong>{row.need}</strong>
+          <span class="rd-fit__pick">{row.pick}</span>
+          <span class="rd-fit__skip">Skip it if {row.skip}</span>
+        </span>
+      </a>
+    ))}
   </div>
 </section>
 
@@ -205,23 +195,26 @@ const fit = [
     <p class="rd-kicker">Looking for something else?</p>
     <h2 id="rd-pet-heading">A pet robot, or a coding robot that is not a dog</h2>
   </header>
-  <div class="rd-pet">
-    <a class="rd-pet__media" href="/robots/companion-robots/loona/">
-      <img src="/media/companion/loona/card-640w.webp" srcset="/media/companion/loona/card-360w.webp 360w, /media/companion/loona/card-640w.webp 640w" sizes="(max-width: 720px) 92vw, 320px" alt="Loona Petbot, the maker's product photo" width="640" height="480" loading="lazy" decoding="async" />
+  <div class="rd-glass rd-pet">
+    <a class="rd-stage rd-pet__media" href="/robots/companion-robots/loona/" aria-label="Loona Petbot review">
+      <img src="/media/companion/loona/card-640w.webp" srcset="/media/companion/loona/card-360w.webp 360w, /media/companion/loona/card-640w.webp 640w, /media/companion/loona/card-960w.webp 960w" sizes="(max-width: 720px) 92vw, 380px" alt="Loona Petbot, the maker's product photo" width="640" height="480" loading="lazy" decoding="async" />
     </a>
     <div class="rd-pet__body">
       <h3><a href="/robots/companion-robots/loona/">Loona Petbot</a></h3>
       <p>
         Loona behaves like a pet rather than a toy or a kit, so its review lives with the
-        <a href="/robots/companion-robots/">companion robots</a>. For a child who wants to learn
-        to code with something that is not a dog, see the
+        <a href="/robots/companion-robots/">companion robots</a>. For a child who wants to learn to code
+        with something that is not a dog, see the
         <a href="/robots/educational-coding-robots/">coding robots for kids</a>.
       </p>
+      <div class="rd-card__actions">
+        <a class="rd-btn rd-btn--amazon" href="/robots/companion-robots/loona/">Read the Loona review</a>
+        <a class="rd-btn" href="/botmatch/robot-dogs/">Find my robot dog</a>
+      </div>
     </div>
   </div>
   <p class="rd-links">
     <a href="/guides/robot-dog-toys/">Robot dog buying guide</a>
-    <a href="/botmatch/robot-dogs/">Find my robot dog</a>
     <a href="/robots/companion-robots/">Companion robots</a>
     <a href="/robots/educational-coding-robots/">Coding robots for kids</a>
     <a href="#stem">The two coding kits</a>
@@ -230,56 +223,120 @@ const fit = [
 </section>
 
 <style>
-  .rd-show { margin: clamp(2.5rem, 6vw, 4.5rem) 0; }
+  .rd-show { position: relative; margin: clamp(2.5rem, 6vw, 4.5rem) 0; isolation: isolate; }
+  .rd-show::before {
+    content: ""; position: absolute; inset: -10% -4% -10%; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(40% 50% at 12% 20%, rgba(143, 230, 255, .10), transparent 70%),
+      radial-gradient(35% 45% at 88% 75%, rgba(232, 163, 23, .09), transparent 70%);
+  }
   .rd-show__head { max-width: 68ch; margin-bottom: 1.4rem; }
   .rd-show__head h2 { margin: 0.35rem 0 0.6rem; font-size: clamp(1.7rem, 3vw, 2.4rem); letter-spacing: -0.03em; }
   .rd-show__head p, .rd-links { color: var(--text-secondary, rgba(247,249,252,.72)); line-height: 1.55; }
   .rd-kicker { margin: 0; color: var(--accent, #8fe6ff); font: 700 .72rem/1 var(--font-mono, ui-monospace, monospace); letter-spacing: .14em; text-transform: uppercase; }
-  .rd-picks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
-  .rd-card, .rd-stack__card {
-    display: flex; flex-direction: column; gap: .75rem;
-    padding: .85rem; border: 1px solid rgba(255,255,255,.08); border-radius: 18px;
-    background: rgba(255,255,255,.03);
+
+  /* Glass */
+  .rd-glass, .rd-card {
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: 22px;
+    background: linear-gradient(145deg, rgba(255,255,255,.10), rgba(255,255,255,.025));
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+    backdrop-filter: blur(16px) saturate(140%);
+    box-shadow: 0 1px 0 rgba(255,255,255,.12) inset, 0 18px 50px -18px rgba(0,0,0,.65);
   }
-  .rd-card__media {
-    display: block; border: 0; border-radius: 12px; background: #0b0f14; overflow: hidden;
+
+  /* Product cards */
+  .rd-picks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.1rem; }
+  .rd-card { display: flex; flex-direction: column; gap: .9rem; padding: .7rem .7rem 1rem; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+  .rd-card:hover { transform: translateY(-4px); border-color: rgba(143,230,255,.45); box-shadow: 0 1px 0 rgba(255,255,255,.15) inset, 0 26px 60px -16px rgba(0,0,0,.75), 0 0 0 1px rgba(143,230,255,.12); }
+  .rd-card__body { display: flex; flex-direction: column; gap: .55rem; padding: 0 .35rem; flex: 1; }
+  .rd-card h3 { margin: 0; font-size: 1.2rem; letter-spacing: -.01em; }
+  .rd-card h3 a { color: inherit; text-decoration: none; }
+  .rd-card p { margin: 0; line-height: 1.5; color: var(--text-secondary, rgba(247,249,252,.75)); }
+
+  /* Lit display stage for the white packshots */
+  .rd-stage {
+    position: relative; display: block; overflow: hidden; border-radius: 16px;
+    background: radial-gradient(circle at 50% 38%, #ffffff 0%, #eef2f8 62%, #dde4ee 100%);
+    box-shadow: 0 0 0 1px rgba(255,255,255,.35) inset, 0 10px 30px -12px rgba(0,0,0,.6);
   }
-  .rd-card__media img {
-    display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border: 0; background: #0b0f14;
+  .rd-stage img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; transition: transform .4s ease; }
+  .rd-card:hover .rd-stage img { transform: scale(1.05); }
+  .rd-stage--short img { aspect-ratio: 16 / 10; }
+  .rd-badge {
+    position: absolute; top: .6rem; left: .6rem; padding: .3rem .65rem; border-radius: 999px;
+    background: rgba(10,14,20,.78); color: #fff; font: 700 .68rem/1 var(--font-mono, ui-monospace, monospace);
+    letter-spacing: .08em; text-transform: uppercase; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
   }
-  .rd-card h3, .rd-stack__card h3 { margin: 0; font-size: 1.15rem; }
-  .rd-card p { margin: 0; line-height: 1.5; }
-  .rd-price { color: var(--text-secondary, rgba(247,249,252,.72)); font-size: .92rem; }
-  .rd-card__actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: auto; }
+  .rd-pricetag {
+    position: absolute; right: .6rem; bottom: .6rem; padding: .4rem .8rem; border-radius: 999px;
+    background: #e8a317; color: #1a1203; font-weight: 800; font-size: 1rem; box-shadow: 0 6px 18px -6px rgba(232,163,23,.8);
+  }
+
+  .rd-card__actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: auto; padding-top: .35rem; }
   .rd-btn {
     display: inline-flex; align-items: center; justify-content: center;
-    min-height: 44px; padding: .55rem .9rem; border-radius: 999px;
-    border: 1px solid rgba(255,255,255,.16); color: inherit; text-decoration: none; font-weight: 700;
+    min-height: 44px; padding: .55rem 1rem; border-radius: 999px;
+    border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.05); color: inherit; text-decoration: none; font-weight: 700;
+    transition: transform .2s ease, background .2s ease;
   }
-  .rd-btn--amazon { background: #e8a317; color: #1a1203; border-color: transparent; }
-  .rd-scroll { overflow-x: auto; border: 1px solid rgba(255,255,255,.08); border-radius: 16px; }
-  .rd-table { width: 100%; min-width: 760px; border-collapse: collapse; }
-  .rd-table th, .rd-table td { padding: .85rem .9rem; border-bottom: 1px solid rgba(255,255,255,.08); text-align: left; vertical-align: top; }
-  .rd-table thead th { position: sticky; top: 0; background: #0e141c; }
+  .rd-btn:hover { transform: translateY(-1px); background: rgba(255,255,255,.12); }
+  .rd-btn--amazon { background: linear-gradient(180deg, #f3b73a, #e8a317); color: #1a1203; border-color: transparent; box-shadow: 0 8px 20px -8px rgba(232,163,23,.8); }
+  .rd-btn--amazon:hover { background: linear-gradient(180deg, #f7c350, #ecab26); }
+
+  /* Compare table */
+  .rd-scroll { overflow-x: auto; padding: .4rem; }
+  .rd-table { width: 100%; min-width: 820px; border-collapse: separate; border-spacing: 0; }
+  .rd-table th, .rd-table td { padding: .9rem 1rem; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255,255,255,.08); }
+  .rd-table tbody tr:last-child th, .rd-table tbody tr:last-child td { border-bottom: 0; }
+  .rd-table tbody tr:nth-child(odd) { background: rgba(255,255,255,.03); }
+  .rd-table tbody th { position: sticky; left: 0; background: rgba(14,20,28,.92); font-weight: 600; color: var(--text-secondary, rgba(247,249,252,.72)); white-space: nowrap; }
+  .rd-th { display: flex; flex-direction: column; gap: .5rem; color: inherit; text-decoration: none; font-weight: 700; }
+  .rd-th__stage { display: block; border-radius: 12px; overflow: hidden; background: radial-gradient(circle at 50% 38%, #fff, #e3e9f2); max-width: 150px; }
+  .rd-th__stage img { display: block; width: 100%; height: auto; }
+
+  /* Which one */
+  .rd-fit { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .rd-fit__card { display: flex; gap: 1rem; align-items: center; padding: .8rem; color: inherit; text-decoration: none; transition: transform .25s ease, border-color .25s ease; }
+  .rd-fit__card:hover { transform: translateY(-3px); border-color: rgba(143,230,255,.45); }
+  .rd-fit__thumb { flex: 0 0 120px; border-radius: 14px; overflow: hidden; background: radial-gradient(circle at 50% 38%, #fff, #e3e9f2); }
+  .rd-fit__thumb img { display: block; width: 100%; height: auto; }
+  .rd-fit__text { display: flex; flex-direction: column; gap: .3rem; }
+  .rd-fit__text strong { font-size: 1.05rem; line-height: 1.3; }
+  .rd-fit__pick { color: var(--accent, #8fe6ff); font-weight: 700; }
+  .rd-fit__skip { font-size: .9rem; color: var(--text-secondary, rgba(247,249,252,.65)); }
+
+  /* Pet strip */
+  .rd-pet { display: grid; grid-template-columns: 380px 1fr; gap: 1.4rem; align-items: center; padding: .8rem; }
+  .rd-pet h3 { margin: 0 0 .5rem; font-size: 1.4rem; }
+  .rd-pet h3 a { color: inherit; text-decoration: none; }
+  .rd-pet p { margin: 0 0 .9rem; line-height: 1.6; color: var(--text-secondary, rgba(247,249,252,.78)); }
+
   .rd-stack { display: none; }
-  .rd-stack__card dl { margin: 0; }
-  .rd-stack__card div { padding: .45rem 0; border-top: 1px solid rgba(255,255,255,.08); }
-  .rd-stack__card dt { font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; color: var(--text-secondary, rgba(247,249,252,.62)); }
-  .rd-th { display: flex; flex-direction: column; gap: .4rem; color: inherit; text-decoration: none; }
-  .rd-th img { width: 100%; max-width: 140px; height: auto; border-radius: 10px; background: #0b0f14; }
-  .rd-table--which { min-width: 640px; }
-  .rd-pet { display: grid; grid-template-columns: 320px 1fr; gap: 1.2rem; align-items: center; padding: .85rem; border: 1px solid rgba(255,255,255,.08); border-radius: 18px; background: rgba(255,255,255,.03); }
-  .rd-pet__media img { display: block; width: 100%; height: auto; border-radius: 12px; }
-  .rd-pet h3 { margin: 0 0 .4rem; font-size: 1.15rem; }
-  .rd-pet p { margin: 0; line-height: 1.55; }
-  @media (max-width: 720px) { .rd-pet { grid-template-columns: 1fr; } .rd-scroll.rd-scroll--which { display: block; } }
+  .rd-stack__card { display: flex; flex-direction: column; gap: .8rem; padding: .7rem .7rem 1rem; }
+  .rd-stack__card h3 { margin: 0 .35rem; font-size: 1.2rem; }
+  .rd-stack__card dl { margin: 0 .35rem; }
+  .rd-stack__card dl div { padding: .5rem 0; border-top: 1px solid rgba(255,255,255,.1); }
+  .rd-stack__card dt { font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--text-secondary, rgba(247,249,252,.6)); }
+  .rd-stack__card dd { margin: .15rem 0 0; }
+  .rd-stack__card .rd-card__actions { margin: 0 .35rem; }
+
   .rd-links { display: flex; flex-wrap: wrap; gap: .8rem 1.2rem; margin-top: 1.2rem; }
+
   @media (max-width: 980px) {
     .rd-picks { grid-template-columns: 1fr 1fr; }
+    .rd-pet { grid-template-columns: 1fr; }
   }
   @media (max-width: 720px) {
     .rd-picks { grid-template-columns: 1fr; }
+    .rd-fit { grid-template-columns: 1fr; }
+    .rd-fit__thumb { flex-basis: 96px; }
     .rd-scroll { display: none; }
     .rd-stack { display: grid; gap: 1rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .rd-card, .rd-btn, .rd-fit__card, .rd-stage img { transition: none; }
+    .rd-card:hover, .rd-fit__card:hover { transform: none; }
+    .rd-card:hover .rd-stage img { transform: none; }
   }
 </style>

@@ -1,29 +1,21 @@
-Pink. Only pink.
+The Contixo R3 is cheap. It is a remote-control robot dog toy for children, and for the price it is hard to argue with. This page covers the pink one.
 
-Read the title twice. The sentence that follows is the whole identity of the page, because a Contixo R3 in another colour is a different Amazon listing and this button must not send anyone there.
+Amazon's title says it is a "Robot Dog Toy for Children" for "Ages 3-12". It also mentions remote control and dancing. That age range comes from the seller, not from our testing, and we have not held the toy ourselves.
 
-This page is the Pink Contixo R3, Amazon ASIN B08JJG6K85, read on 1 December 2026. The listing title is "Contixo R3 Robot Dog Toy for Children - Interactive Remote Control Smart Dancing Robotic Pet for Boys & Girls Ages 3-12 - Pink". Ages 3-12 are in that title. They are not a test we ran.
+## What it costs and what buyers say
 
-## What the listing supports
+On 1 December 2026 Amazon showed a price of $27.99 and a rating of 4.5 stars from 360 ratings, with 1,000 bought in the past month. Those are Amazon's figures, not our score. If you searched for a contixo r3 robot dog, this is the pink version.
 
-Amazon reported $27.99, 4.5 from 360 ratings, and 1,000 bought in the past month. The contixo r3 robot dog term is the one this page targets, and contixo r3 is the shorter form of the same model. The title is also the source for the remote control and the dancing claim.
+It is the cheapest robot dog we cover.
 
-It is the budget toy in the robot dog catalogue.
+## How it compares
 
-The Ruko 18011 page is the other remote-control toy, pinned to a different ASIN. Loona Petbot sits on the companion robots page. A kit such as the MechDog Standard Kit is a different kind of machine.
+The Ruko 18011 is the other remote-control toy we cover. It costs more and lists LED expressions and gesture control. If you want a robot dog you can program, look at the Petoi Bittle X V2 or the MechDog Standard Kit, which are coding kits and cost several times more. For a pet-like robot, read our Loona Petbot review on the companion robots page. For ranked picks, see the guide to the best robot dog toys.
 
-## Against the other three
+## Who should skip it
 
-The Petoi Bittle X V2 page is a pre-assembled lite-servo kit, not a remote-control toy. Ranked picks live on the guide to best robot dog toys. Screen-based coding robots for kids that are not quadrupeds are not this product, and they are not this page.
+Skip it. Well, skip it if you want to write code for it, or want more than a remote and dance moves. We do not know how long the battery lasts.
 
-## What holds up, and what does not
+## Other colours
 
-- The Amazon title names a remote, a dancing claim, ages 3-12, and the colour Pink.
-- The Amazon-reported price that morning was $27.99.
-- We have not held it.
-
-Other colours, if we add them, get their own ASIN rows. This button does not cover them.
-
-## What we could not establish
-
-Battery life is not disclosed. We do not know how long a charge lasts, and we could not establish a BotPlanet rating. This is not every Contixo R3 colour.
+This page and its buy button are for the pink listing only. Other colours are separate Amazon listings and are not covered here.

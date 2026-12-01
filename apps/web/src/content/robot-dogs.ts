@@ -13,7 +13,6 @@ import type {
   VerdictSectionContent,
 } from "./category-sections";
 
-const READ = "1 December 2026";
 
 export const ROBOT_DOG_REVIEWS = {
   "ruko-18011": {
@@ -21,22 +20,21 @@ export const ROBOT_DOG_REVIEWS = {
     categorySlug: "robot-dogs",
     image: {
       src: "/media/robot-dogs/ruko-18011/hero.webp",
-      alt: "Manufacturer packshot of the Ruko 18011 from ruko.net. Not a BotPlanet test shot. Buy link is Amazon ASIN B0FLXCXPHD.",
+      alt: "Ruko 18011 robot dog, seller's product photo",
     },
     eyebrow: "Researched · not hands-on tested",
     title: "Ruko 18011 robot dog review",
     seoTitle: "Ruko 18011 Robot Dog Review | BotPlanet",
     metaDescription:
-      "Review of the Ruko 18011 robot dog, a remote- and gesture-controlled toy. Amazon listing B0FLXCXPHD as read on 1 December 2026.",
+      "Ruko 18011 robot dog review: a remote-control toy dog. Price, rating, who it suits and who should skip it.",
     verdict:
-      "A remote-control toy dog, and the model our buying guide currently picks for children. This page is one Amazon listing, ASIN B0FLXCXPHD, read on 1 December 2026. It is not a hands-on test and it is not the sibling listing B0F4R2DNFF.",
+      "A remote-control toy dog, and the one our buying guide picks for children.",
     bestFor:
-      "Someone who wants the guide's kids pick as a toy, and who will check the exact listing rather than another Ruko 18011 page.",
+      "A child who wants a toy dog to play with.",
     notIdealFor:
-      "Anyone who wants an AI pet such as Loona Petbot, or a kit they write for themselves. Also anyone who lands on the other Ruko 18011 listing, B0F4R2DNFF, which we do not sell from this page.",
+      "Anyone who wants to code the robot, or wants a pet-like robot such as Loona Petbot.",
     facts: [
       { label: "Evidence", value: "Researched. Not hands-on tested." },
-      { label: "Listing", value: "Amazon B0FLXCXPHD, read 1 December 2026" },
       { label: "Amazon-reported price", value: "$56.52 on 1 December 2026" },
       { label: "Amazon-reported rating", value: "4.5 from 427 ratings on 1 December 2026" },
     ],
@@ -49,31 +47,9 @@ export const ROBOT_DOG_REVIEWS = {
           { label: "Amazon-reported price", value: "$56.52 on 1 December 2026" },
         ],
       },
-      {
-        heading: "What the listing title says",
-        rows: [
-          { label: "Model", value: "Ruko 18011" },
-          {
-            label: "Organic title",
-            value: "Ruko 18011 Smart Robot Dog, Interactive Puppy Pet with 30 LED Expressions",
-          },
-          {
-            label: "Also named on a sponsored title for this ASIN",
-            value: "2.4GHz remote, gesture control and a touch sensor",
-          },
-        ],
-      },
-      {
-        heading: "Not established here",
-        rows: [
-          { label: "Age suitability from our own testing", value: null },
-          { label: "Battery life", value: null },
-          { label: "BotPlanet star rating", value: null },
-        ],
-      },
     ],
     skuNote:
-      "Buy button: Amazon ASIN B0FLXCXPHD only. A second listing, B0F4R2DNFF, was also titled as a Ruko 18011 on 1 December 2026, at the same Amazon-reported $56.52 and the same 4.5 from 427 ratings. Those shared counts are an identity warning. The two ASINs are not treated as one product.",
+      "The buy button goes to one Ruko 18011 listing. Amazon has a second Ruko 18011 listing that we do not link.",
     lastReviewed: "2026-12-01",
   },
   "contixo-r3": {
@@ -81,23 +57,21 @@ export const ROBOT_DOG_REVIEWS = {
     categorySlug: "robot-dogs",
     image: {
       src: "/media/robot-dogs/contixo-r3/hero.webp",
-      alt: "Manufacturer packshot of the pink Contixo R3 with its pink remote. Not a BotPlanet test shot. This page is Amazon ASIN B08JJG6K85.",
+      alt: "Pink Contixo R3 robot dog with its pink remote, seller's product photo",
     },
     eyebrow: "Researched · not hands-on tested",
-    title: "Contixo R3 robot dog review",
+    title: "Contixo R3 robot dog review (pink)",
     seoTitle: "Contixo R3 Robot Dog Review (Pink) | BotPlanet",
     metaDescription:
-      "Review of the Contixo R3 robot dog toy. This page is the Pink listing, Amazon ASIN B08JJG6K85, as read on 1 December 2026.",
+      "Contixo R3 robot dog review: a cheap remote-control toy dog in pink. Price, rating, who it suits and who should skip it.",
     verdict:
-      "This page is the Pink Contixo R3 only, Amazon ASIN B08JJG6K85, read on 1 December 2026. It does not cover other colours. Other colours, if we add them, get their own ASIN rows.",
+      "The cheapest robot dog we cover, a remote-control toy for children.",
     bestFor:
-      "Someone shopping the Pink listing specifically, as a remote-control toy rather than a kit.",
+      "A child who wants a cheap toy dog.",
     notIdealFor:
-      "Anyone who needs a different colour, or a programmable quadruped kit such as the Petoi Bittle X V2 or the MechDog Standard Kit.",
+      "Anyone who wants to code the robot, or wants a different colour.",
     facts: [
       { label: "Evidence", value: "Researched. Not hands-on tested." },
-      { label: "Colour on this page", value: "Pink. This ASIN only." },
-      { label: "Listing", value: "Amazon B08JJG6K85, read 1 December 2026" },
       { label: "Amazon-reported price", value: "$27.99 on 1 December 2026" },
       { label: "Amazon-reported rating", value: "4.5 from 360 ratings on 1 December 2026" },
     ],
@@ -105,36 +79,14 @@ export const ROBOT_DOG_REVIEWS = {
       {
         heading: "Checked on 1 December 2026",
         rows: [
-          { label: "Kind", value: "Remote-control toy, Pink" },
+          { label: "Kind", value: "Remote-control toy, pink" },
           { label: "Amazon ASIN", value: "B08JJG6K85" },
           { label: "Amazon-reported price", value: "$27.99 on 1 December 2026" },
         ],
       },
-      {
-        heading: "What the listing title says",
-        rows: [
-          {
-            label: "Exact title",
-            value:
-              "Contixo R3 Robot Dog Toy for Children - Interactive Remote Control Smart Dancing Robotic Pet for Boys & Girls Ages 3-12 - Pink",
-          },
-          {
-            label: "Ages 3-12",
-            value: "Printed in the Amazon title. Not a BotPlanet test of age suitability.",
-          },
-        ],
-      },
-      {
-        heading: "Not established here",
-        rows: [
-          { label: "Other colours", value: "Not this page" },
-          { label: "Battery life", value: null },
-          { label: "BotPlanet star rating", value: null },
-        ],
-      },
     ],
     skuNote:
-      "Pink listing only, ASIN B08JJG6K85. The Amazon title is the source for the remote control, the dancing claim and the ages 3-12 line. Read 1 December 2026.",
+      "This page and its buy button are for the pink Contixo R3. Other colours are separate listings.",
     lastReviewed: "2026-12-01",
   },
   "petoi-bittle-x-v2": {
@@ -142,23 +94,21 @@ export const ROBOT_DOG_REVIEWS = {
     categorySlug: "robot-dogs",
     image: {
       src: "/media/robot-dogs/petoi-bittle-x-v2/hero.webp",
-      alt: "Manufacturer packshot from the Petoi Bittle X product page. Not a BotPlanet test shot. Buy link is the pre-assembled lite-servo ASIN B0FV4Z5XT5.",
+      alt: "Petoi Bittle X V2 robot dog, maker's product photo",
     },
     eyebrow: "Researched · not hands-on tested",
-    title: "Petoi Bittle X V2 review (pre-assembled, lite servos)",
-    seoTitle: "Petoi Bittle X V2 Review — Pre-Assembled, Lite Servos",
+    title: "Petoi Bittle X V2 review (pre-assembled)",
+    seoTitle: "Petoi Bittle X V2 Review: Pre-Assembled | BotPlanet",
     metaDescription:
-      "Review of the pre-assembled Petoi Bittle X V2 with lite servos, Amazon ASIN B0FV4Z5XT5. A programmable open-source quadruped kit, not a children’s RC toy.",
+      "Petoi Bittle X V2 review: a pre-assembled open-source robot dog you program yourself. Price, rating, who it suits and who should skip it.",
     verdict:
-      "The pre-assembled Petoi Bittle X V2 with lite servos, Amazon ASIN B0FV4Z5XT5. A programmable open-source quadruped kit, not a children's remote-control toy, and not the alloy-servo model or the construction kit.",
+      "A small robot dog you program yourself. It arrives built, so you can start coding straight away.",
     bestFor:
-      "Someone who wants this exact configuration: pre-assembled, lite servos, and who will not treat a different Bittle listing as the same purchase.",
+      "Someone who wants to learn robotics by programming a robot dog.",
     notIdealFor:
-      "Anyone shopping the alloy-servo model or the construction kit. Those are different ASINs and are not linked from this page. Also anyone who wants a remote-control toy such as the Ruko 18011.",
+      "Anyone who only wants a toy to play with.",
     facts: [
       { label: "Evidence", value: "Researched. Not hands-on tested." },
-      { label: "Configuration", value: "Pre-assembled, lite servos" },
-      { label: "Listing", value: "Amazon B0FV4Z5XT5, read 1 December 2026" },
       { label: "Amazon-reported price", value: "$339 on 1 December 2026" },
       { label: "Amazon-reported rating", value: "4.1 from 47 ratings on 1 December 2026" },
     ],
@@ -166,33 +116,14 @@ export const ROBOT_DOG_REVIEWS = {
       {
         heading: "Checked on 1 December 2026",
         rows: [
-          { label: "Kind", value: "Pre-assembled programmable kit, lite servos" },
+          { label: "Kind", value: "Pre-assembled coding kit" },
           { label: "Amazon ASIN", value: "B0FV4Z5XT5" },
           { label: "Amazon-reported price", value: "$339 on 1 December 2026" },
         ],
       },
-      {
-        heading: "What the listing title says",
-        rows: [
-          {
-            label: "Exact title",
-            value:
-              "Petoi Programmable Robot Dog Bittle X V2(Pre-Assembled) - Robotics Kit, Hands-On Physical AI - Portable Open Source Voice Controlled Quadruped, STEM Classroom & Education - Lite Servos",
-          },
-        ],
-      },
-      {
-        heading: "Not this listing",
-        rows: [
-          { label: "Alloy servos", value: "Not B0FV4Z5XT5. Not linked here." },
-          { label: "Construction kit", value: "Not B0FV4Z5XT5. Not linked here." },
-          { label: "Earlier Bittle", value: "Not this page." },
-          { label: "BotPlanet star rating", value: null },
-        ],
-      },
     ],
     skuNote:
-      `Pre-assembled, lite servos, ASIN B0FV4Z5XT5, Amazon-reported $339 and 4.1 from 47 ratings on ${READ}. The construction lite listing shared those same rating counts on that read, which is a variant-family warning, so it is not merged into this page. The alloy-servo ASIN was not in the SERPs we pulled and is not used.`,
+      "This page is the pre-assembled Bittle X V2 with lite servos. The alloy-servo and build-it-yourself versions are separate listings.",
     lastReviewed: "2026-12-01",
   },
   "mechdog-standard": {
@@ -200,23 +131,21 @@ export const ROBOT_DOG_REVIEWS = {
     categorySlug: "robot-dogs",
     image: {
       src: "/media/robot-dogs/mechdog-standard/hero.webp",
-      alt: "Manufacturer packshot of the MechDog from hiwonder.com. Not a BotPlanet test shot. Buy link is the Standard Kit, Amazon ASIN B0D9VYRS97.",
+      alt: "MechDog Standard Kit robot dog, maker's product photo",
     },
     eyebrow: "Researched · not hands-on tested",
     title: "MechDog Standard Kit review",
     seoTitle: "MechDog Standard Kit Review | BotPlanet",
     metaDescription:
-      "Review of the MechDog Standard Kit, a programmable quadruped (Arduino / Scratch / Python) listed as Amazon ASIN B0D9VYRS97 on 1 December 2026.",
+      "MechDog Standard Kit review: a robot dog kit you build and program in Arduino, Scratch or Python. Price, rating, who it suits and who should skip it.",
     verdict:
-      "The MechDog Standard Kit, Amazon ASIN B0D9VYRS97, read on 1 December 2026. The listing title describes an Arduino, Scratch and Python quadruped kit. This page does not cover MechDog Pro.",
+      "A robot dog kit you build and then program in Arduino, Scratch or Python.",
     bestFor:
-      "Someone who wants the Standard Kit named on that listing, and who will check the box contents against the title rather than a Pro or arm variant.",
+      "Someone who wants to build a robot dog and learn to code it.",
     notIdealFor:
-      "Anyone shopping MechDog Pro. That is a different ASIN and is not linked here. Also anyone who wants a remote-control toy such as the Contixo R3.",
+      "Anyone who wants a toy that works out of the box.",
     facts: [
       { label: "Evidence", value: "Researched. Not hands-on tested." },
-      { label: "Kit", value: "Standard Kit, as printed on the listing title" },
-      { label: "Listing", value: "Amazon B0D9VYRS97, read 1 December 2026" },
       { label: "Amazon-reported price", value: "$299.99 on 1 December 2026" },
       { label: "Amazon-reported rating", value: "3.8 from 15 ratings on 1 December 2026" },
     ],
@@ -224,36 +153,14 @@ export const ROBOT_DOG_REVIEWS = {
       {
         heading: "Checked on 1 December 2026",
         rows: [
-          { label: "Kind", value: "Standard Kit, Arduino / Scratch / Python" },
+          { label: "Kind", value: "Coding kit you build" },
           { label: "Amazon ASIN", value: "B0D9VYRS97" },
           { label: "Amazon-reported price", value: "$299.99 on 1 December 2026" },
         ],
       },
-      {
-        heading: "What the listing title says",
-        rows: [
-          {
-            label: "Exact title",
-            value:
-              "MechDog Robot Dog for Arduino Scratch Python Starter Smart Robot Kit with ESP32 AI Camera, Self Balancing Target Recognition&Tracing Open Source Bionic Quadruped Programming Science Set, Standard Kit",
-          },
-          {
-            label: "Name used here",
-            value:
-              "MechDog, from the listing title. The title does not print Hiwonder. An earlier note said the listing brand may appear as LewanSoul. That field was not transcribed on this read.",
-          },
-        ],
-      },
-      {
-        heading: "Not this listing",
-        rows: [
-          { label: "MechDog Pro", value: "Not B0D9VYRS97. Not linked here." },
-          { label: "BotPlanet star rating", value: null },
-        ],
-      },
     ],
     skuNote:
-      "Standard Kit only, ASIN B0D9VYRS97. The page name follows the listing title, which says MechDog and Standard Kit. It is not titled Hiwonder MechDog here, because that brand string was not on the title we read on 1 December 2026. The guide still links the manufacturer page at hiwonder.com in a new tab.",
+      "This page is the Standard Kit. The MechDog Pro is a separate listing.",
     lastReviewed: "2026-12-01",
   },
 };
