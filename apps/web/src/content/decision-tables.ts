@@ -196,6 +196,11 @@ const LADDER_SEPARATORS: { label: string; match: string[] }[] = [
   { label: "Station", match: ["Station"] },
 ];
 
+/** A recorded "absent" is a gap, not a figure, so it never reaches the table. */
+function ladderValue(v: string | null): string {
+  return !v || /^(absent|published for every other)/i.test(v.trim()) ? "Not published" : v;
+}
+
 export function winbotLadder(): LadderEntry[] {
   return Object.values(REVIEWS)
     .filter((r) => r.categorySlug === "window-cleaning-robots" && /winbot/i.test(r.slug))
@@ -206,7 +211,7 @@ export function winbotLadder(): LadderEntry[] {
       bestFor: firstSentence(r.bestFor),
       separators: LADDER_SEPARATORS.map((s) => ({
         label: s.label,
-        value: specValue(r, s.match) ?? "Not published",
+        value: ladderValue(specValue(r, s.match)),
       })),
     }))
     /* Named order, not catalogue order: the reader is climbing a range and
