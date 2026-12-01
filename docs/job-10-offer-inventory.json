@@ -10,8 +10,8 @@
     "offers": 70,
     "exactDestination": 70,
     "searchOnly": 0,
-    "showable": 62,
-    "linkable": 62,
+    "showable": 63,
+    "linkable": 63,
     "priceShowable": 2,
     "stockShowable": 2,
     "schemaEligible": 2,
@@ -110,11 +110,11 @@
       "programmeId": "prog-amazon-us",
       "market": "us",
       "currency": "USD",
-      "retailerProductId": "B0FJ818NNZ",
+      "retailerProductId": "B0HMZLKG6P",
       "identifierKind": "asin",
       "exactModel": "Aiper Scuba S1 Cordless Robotic Pool Cleaner",
       "matchConfidence": "verified_exact",
-      "destinationUrl": "https://www.amazon.com/dp/B0FJ818NNZ",
+      "destinationUrl": "https://www.amazon.com/dp/B0HMZLKG6P",
       "sellerIdentity": null,
       "priceMinor": null,
       "stockState": "unknown",
@@ -132,8 +132,8 @@
       "active": true,
       "suppressionReason": null,
       "publication": {
-        "showable": false,
-        "linkable": false,
+        "showable": true,
+        "linkable": true,
         "priceShowable": false,
         "stockShowable": false,
         "shippingShowable": false,
@@ -141,8 +141,7 @@
         "blockers": [
           "no price from an approved source",
           "stock state unknown — the destination resolving is not proof of stock",
-          "shipping not exposed by any checked source",
-          "Amazon listing is unavailable"
+          "shipping not exposed by any checked source"
         ]
       }
     },

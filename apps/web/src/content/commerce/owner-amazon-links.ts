@@ -20,7 +20,6 @@ export const ownerAmazonLinks: Readonly<Record<string,string>> = {
 export const unavailableAmazonProducts: ReadonlySet<string> = new Set([
   "prod-dolphin-nautilus-cc-plus",
   "prod-dolphin-premier",
-  "prod-aiper-scuba-s1",
   "prod-cop-rose-x5s",
   "prod-miko-3",
   "prod-ropet",

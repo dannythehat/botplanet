@@ -93,7 +93,7 @@ const AMAZON_ASINS: { productId: string; asin: string; sourceUrl: string }[] = [
   // markup, so their identity rests on published fields rather than on the
   // owner's word. See IDENTITY_CHECKS below for what each page actually said.
   { productId: "prod-dolphin-premier", asin: "B0GTYX922J", sourceUrl: "Owner-supplied 2026-08-03, read the same day: https://www.amazon.com/BUBLUE-Bubot-800P-Navigation-Scheduling/dp/B0GTYX922J" },
-  { productId: "prod-aiper-scuba-s1", asin: "B0FJ818NNZ", sourceUrl: "Owner-supplied 2026-08-03, read the same day: https://www.amazon.com/Waterline-Cleaning-Filtration-Navigation-High-Precision/dp/B0FJ818NNZ" },
+  { productId: "prod-aiper-scuba-s1", asin: "B0HMZLKG6P", sourceUrl: "Owner-supplied 2026-12-01: https://www.amazon.com/dp/B0HMZLKG6P (Amazon blocks our reader, so the page was not machine-read)" },
 ];
 
 
@@ -141,11 +141,11 @@ export const IDENTITY_CHECKS: Record<string, IdentityCheck> = {
     checkedOn: "2026-08-03",
   },
   "prod-aiper-scuba-s1": {
-    asin: "B0FJ818NNZ",
+    asin: "B0HMZLKG6P",
     confirmed: true,
     evidence:
-      "Details table gives Brand 'AIPER', Manufacturer 'Aiper', Model Name 'Scuba S1' and Power Source 'Battery Powered'; canonical URL /Waterline-Cleaning-Filtration-Navigation-High-Precision/. Title: 'Aiper Scuba S1 Robotic Pool Cleaner, Wall & Waterline Cleaning, Dual Filtration, Extended 180-Min Battery Life'. The Model NUMBER field reads '1', which is junk and carries no weight either way — the match rests on brand plus model name plus a title naming the S1, the same basis the E10 was accepted on. It names the S1 and not the S1 Pro, which is the distinction that matters for this product.",
-    checkedOn: "2026-08-03",
+      "Owner-supplied on 1 December 2026 from an Amazon search for Aiper S1; the owner confirmed it is the Scuba S1. Amazon's canonical URL is /Auto-Parking-Filtration-Navigation-Waterline-Scrubbing/. Amazon refused our reader, so no details table was read. The earlier ASIN B0FJ818NNZ is replaced because it was unavailable.",
+    checkedOn: "2026-12-01",
   },
   "prod-betta-se-plus": {
     asin: "B0CVMQ3XBX",
