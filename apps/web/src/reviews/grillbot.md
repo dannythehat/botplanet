@@ -23,7 +23,7 @@ over a grill scrubbing.
 Loose wire bristles from conventional grill brushes end up in food. It is a
 documented injury, and it is the honest case for this whole category.
 
-Grillbot's three heads are nylon, brass and stainless steel — none of them the
+Grillbot's three heads are nylon, brass and stainless steel, none of them the
 loose twisted wire that breaks off. Grillbot's own guidance is nylon for most
 grills, brass for porcelain and stainless, stainless steel for cast iron and
 expanded steel.
@@ -38,7 +38,7 @@ The published specification is thin, and some of what a buyer needs is simply
 not disclosed. Grillbot states three motors, three brush
 types, hot-or-cold operation, an LCD timer with auto shut-off and a one-year
 warranty. It does not publish a runtime for the standard battery, a cleaning
-cycle length, a weight, or dimensions — and the units it fits are described as
+cycle length, a weight, or dimensions, and the units it fits are described as
 "all grills" rather than a size range.
 
 The runtime figure it does publish belongs to the upgraded lithium battery:
@@ -62,7 +62,7 @@ on Amazon's own brand field returned through a third-party API on that date,
 not on a page we read ourselves. The price, the 4.1-star rating and the 5,400
 ratings come from the same read and carry the same date.
 
-There are four Grillbot ASINs sharing one review pool — red and black, each
+There are four Grillbot ASINs sharing one review pool, red and black, each
 with and without a carry case. They are the same machine. A link that does not
 force a variant can land you on the $139.99 bundle when you meant the $129.99
 unit.

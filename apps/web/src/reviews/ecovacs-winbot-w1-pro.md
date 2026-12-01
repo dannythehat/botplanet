@@ -1,6 +1,6 @@
 The cheapest way into a brand that knows what it is doing, and a machine that is
-honest about being the entry model. ECOVACS gives it 2,800 Pa — roughly half the
-W2 PRO — three cleaning modes instead of seven, and a dual cross nozzle instead
+honest about being the entry model. ECOVACS gives it 2,800 Pa, roughly half the
+W2 PRO, three cleaning modes instead of seven, and a dual cross nozzle instead
 of six.
 
 ## Who this is for
@@ -19,7 +19,7 @@ floor, cleaned every few weeks rather than constantly.
 ## Who should look elsewhere
 
 Large panes. 2,800 Pa is the lowest maximum suction of any WINBOT and a big
-sheet of glass is where that shows — the machine has further to travel and more
+sheet of glass is where that shows, the machine has further to travel and more
 weight of water on board while it does it.
 
 Anyone who wants scheduling, mapping or a serious app experience. Three modes is
@@ -27,9 +27,9 @@ three modes. WIN-SLAM 3.0 is two generations behind the WINBOT W3 Omni.
 
 Anyone above the first floor who wants the longest safety margin available.
 ECOVACS states eight-tier protection here against ten on the WINBOT W2 PRO and
-twelve on the flagships, and — this is the part that matters — it states a
+twelve on the flagships, and, this is the part that matters, it states a
 power-off hold that is not a battery at all. ECOVACS' own safety copy explains
-it as a carabiner and a tether arresting a fall — there is no backup cell in
+it as a carabiner and a tether arresting a fall, there is no backup cell in
 this machine. Every other machine in the range holds the glass for a published
 30 minutes when the power goes. This one stops holding when the socket does,
 and the rope is what stands between it and your drive.
@@ -81,11 +81,11 @@ ecovacs.com on 5 August 2026.
 Buy it to find out whether you want one, and buy it for ordinary framed windows
 you can reach.
 
-Do not buy it as a cheaper flagship, because it is not one — half the suction,
+Do not buy it as a cheaper flagship, because it is not one, half the suction,
 three modes, and no backup battery at all.
 
 And check the WINBOT Mini before you buy this one. It costs less, it grips
-harder — 7,500 Pa against this machine's 2,800 — and it is small enough for
+harder, 7,500 Pa against this machine's 2,800, and it is small enough for
 panes this one cannot fit. That is why our window hub names the W1 PRO as one
 of two machines we hold and do not recommend: not because it is bad, but
 because its own cheaper sibling beats it on the two numbers a buyer actually

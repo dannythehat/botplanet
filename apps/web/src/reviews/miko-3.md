@@ -30,7 +30,7 @@ Lingo Kids.
 Miko Max costs from $8.25 a month, or $99 for a year against a $180 list price.
 
 Two things follow. The first is that parental controls and progress reports —
-the features a parent is most likely to assume are part of the product — are on
+the features a parent is most likely to assume are part of the product, are on
 the limited list rather than the free one. The second is that a robot bought at
 Christmas and used without Max is still a working robot, which is more than
 several competitors can say.
@@ -40,7 +40,7 @@ if you want what the advertising shows.
 
 ## What it does out of the box
 
-It holds a conversation. Not a scripted exchange of voice commands — you ask it
+It holds a conversation. Not a scripted exchange of voice commands, you ask it
 things, it answers, and it follows up. For a five-year-old that distinction is
 the entire product.
 
@@ -85,7 +85,7 @@ in two years.
 ## Who this is for
 
 A child roughly five to ten who talks. That is the real test, more than any
-specification — this robot rewards a child who will chat to it and does
+specification, this robot rewards a child who will chat to it and does
 comparatively little for one who will not.
 
 It suits a household that already has reliable Wi-Fi and a parent willing to
@@ -122,7 +122,7 @@ Red and Blue, at the same $299, sold as two separate Amazon listings. Our buy
 button points at the Red. Nothing else differs.
 
 Miko also sells directly and through Walmart, Target, Costco and others, so it
-is worth a price check before ordering — this is a machine that goes on offer.
+is worth a price check before ordering, this is a machine that goes on offer.
 
 One year of warranty, thirty days to return it.
 

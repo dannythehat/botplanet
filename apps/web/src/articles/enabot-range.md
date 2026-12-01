@@ -31,7 +31,7 @@ you actually want is company for the animal rather than a view of it, a robot
 pet is a different product and a different page.
 
 All seven have night vision, two-way talk, and dock themselves when the battery
-runs low. That last one decides whether you keep using it — a camera you have
+runs low. That last one decides whether you keep using it, a camera you have
 to remember to plug in becomes a camera you stop bothering with.
 
 **None of them needs a subscription.** Furbo and Petcube both sell monthly
@@ -71,7 +71,7 @@ it will talk to you. It does not reach anywhere the cheaper machine
 cannot.
 
 So the honest framing is that Enabot's range has two real decisions in it —
-**how small** and **whether treats** — and one soft one, which is how many
+**how small** and **whether treats**, and one soft one, which is how many
 megapixels you want to pay for. The SE is the answer to the first. The PetPal
 is the answer to the second. Everything else is the third.
 
@@ -93,7 +93,7 @@ full model name.
 
 **The EBO Air and the EBO X are gone.** We checked every Enabot listing on
 Amazon US and found neither. The Air was replaced by the Air 2, which is why
-searching for the old model brings back Air 2 results — including CNET's review
+searching for the old model brings back Air 2 results, including CNET's review
 of a machine you can no longer buy under the name you searched.
 
 ## One thing to check before you order
@@ -106,8 +106,8 @@ selling before you buy, on any of these.
 
 ## What we cannot tell you
 
-**How long any of them runs.** Enabot publishes battery capacity — 2,500 mAh on
-the SE and Air 2 — and no runtime, on the listings or its own store. Every
+**How long any of them runs.** Enabot publishes battery capacity, 2,500 mAh on
+the SE and Air 2, and no runtime, on the listings or its own store. Every
 competitor in this space publishes a duration.
 
 **How well the self-docking works in a cluttered room.** It is the feature that

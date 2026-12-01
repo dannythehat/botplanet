@@ -1,5 +1,5 @@
 Half an acre for about a thousand dollars. Nothing else in our lawn catalogue covers that much
-ground for anywhere near that money — the Husqvarna rated for the same area
+ground for anywhere near that money, the Husqvarna rated for the same area
 costs $2,499.99.
 
 The Landroid Vision navigates by camera rather than by satellite, which is a
@@ -36,20 +36,20 @@ it, and it is the single most common disappointment in this category.
 
 "Landroid Vision" is a family, not a model. At least four are live in the US:
 
-- WR320, 2WD, half acre — this one, and the cheapest of the four
+- WR320, 2WD, half acre, this one, and the cheapest of the four
 - WO7144, quarter acre, $999.99
 - WR342, 4WD, half acre, $2,069.99
 - WR344, 4WD, one acre, $2,646.18
 
 Twenty-three dollars separates the half-acre 2WD from the quarter-acre model,
 which is the sort of gap that catches people who compared on price alone. And
-the 4WD models are a different argument entirely — if you are looking at those,
+the 4WD models are a different argument entirely, if you are looking at those,
 you have a slope, and the slope is what to compare on.
 
 ## The numbers
 
 An 8.7-inch cutting width, which is the narrowest of the three machines here
-that publish one — the Husqvarna cuts 9.4 inches, the eufy 8.
+that publish one, the Husqvarna cuts 9.4 inches, the eufy 8.
 
 Cutting height 1.57 to 3.54 inches, electronically adjusted. That top end
 matters: warm-season grasses want three inches and more, and this clears it.

@@ -1,9 +1,9 @@
 **The short answer.** The Scuba X1 Pro Max sits near the top of what we cover
 and is the only one that genuinely does all four jobs: it skims the surface, scrubs the
 waterline, climbs the walls and vacuums the floor, mapping the pool with ultrasound
-as it goes. Aiper backs it with a three-year warranty — the longest stated term in
+as it goes. Aiper backs it with a three-year warranty, the longest stated term in
 our catalogue, matched only by the Beatbot, which backs its three years with
-replacement rather than repair — and publishes more engineering detail than any rival we have read.
+replacement rather than repair, and publishes more engineering detail than any rival we have read.
 
 At $1,700 it costs twice what the camera-guided Scuba V3 does. Whether the second
 thousand dollars is worth it comes down to one question: do you want one machine
@@ -13,14 +13,14 @@ doing the skimmer's job as well as the cleaner's?
 
 ## Who this is for
 
-A large in-ground pool — our catalogue holds a 100 ft rating from owner research —
+A large in-ground pool, our catalogue holds a 100 ft rating from owner research —
 whose owner wants the whole job done by one machine: surface debris before it sinks,
 the tide-mark at the tile line, the walls, and the floor. Run separately, that is a
 skimmer plus a cleaner; this does both, and parks itself at the surface when it is
 done.
 
 It also suits a salt pool owner thinking long-term. Aiper publishes an unusually
-frank durability sheet for this machine — tested to 50,000 ppm salinity, a design
+frank durability sheet for this machine, tested to 50,000 ppm salinity, a design
 lifespan of ten years, and that three-year warranty in writing.
 
 ---
@@ -31,7 +31,7 @@ lifespan of ten years, and that three-year warranty in writing.
   waterline with a camera for half the price. It does not skim the surface; that is
   most of what the extra money buys here.
 - **Your pool already has a skimmer you like.** Then you are paying the flagship
-  premium for a job that is already done — a Betta SE Plus alongside a cheaper
+  premium for a job that is already done, a Betta SE Plus alongside a cheaper
   cleaner covers the same ground for far less.
 - **Your pool is above ground.** Aiper lists this for in-ground pools.
 - **You want the lightest possible lift.** This is a big machine. Aiper publishes
@@ -64,12 +64,12 @@ does. Aiper's range splits the two ideas, and the flagship got the sonar.
 
 Aiper's listing bullet is explicit: floor, walls, waterline, and the water surface.
 The machine is sold as a robot vacuum *and* a robotic pool skimmer, and that second
-noun is the unusual one — no other machine in our catalogue except the Betta
+noun is the unusual one, no other machine in our catalogue except the Betta
 touches the surface at all, and the Betta does nothing else.
 
 Debris caught on the surface never sinks, never stains, and never needs vacuuming
 off the bottom later. A cleaner that skims is eating its own future workload. When
-it finishes, Smart Surface Parking floats it to the edge for collection — no hook,
+it finishes, Smart Surface Parking floats it to the edge for collection, no hook,
 no reaching into the deep end.
 
 ---
@@ -77,13 +77,13 @@ no reaching into the deep end.
 ## Suction: 8,500 GPH and nine motors
 
 The headline suction figure is Aiper's, printed in the listing title, and it is the
-largest in our catalogue by some distance — the V3 claims 4,800, the Nautilus 4,500.
+largest in our catalogue by some distance, the V3 claims 4,800, the Nautilus 4,500.
 Nine brushless motors drive the dual-jet system, per Aiper's own page.
 
 The usual caveat applies to all three numbers: gallons-per-hour is a manufacturer's
 pump rating, not an independent measurement of cleaning, and no lab we know of has
 put these machines side by side. What a bigger number reliably buys is headroom for
-heavy debris — sand, stones, acorns — which is exactly what Amazon's bullet claims
+heavy debris, sand, stones, acorns, which is exactly what Amazon's bullet claims
 for it.
 
 ---
@@ -113,19 +113,19 @@ the same dual-layer arrangement as the Scuba V3, in a five-liter basket.
 Three microns is the finest published rating in our catalogue, shared by these two
 Aipers, and the same context applies here as there: it is the manufacturer's figure
 for one layer, not a lab result. The five-liter capacity is the number that matters
-day to day on a big pool — it is what decides whether you empty it every cycle.
+day to day on a big pool, it is what decides whether you empty it every cycle.
 
 ---
 
 ## The bundle trap, and a lesson our own records learned
 
 Three ASINs currently sell under this machine's name: the bare Pro Max in gray —
-the one this page describes — a bundle with a caddy, and a bundle with Aiper's
+the one this page describes, a bundle with a caddy, and a bundle with Aiper's
 HydroComm Pure water monitor. Different contents, different prices, one product
 family.
 
 It gets worse. Aiper also sells a listing whose URL reads "Scuba-X1-Pro" but whose
-own product fields name it the **Scuba X1+Hy Pro** — the base X1 bundled with a
+own product fields name it the **Scuba X1+Hy Pro**, the base X1 bundled with a
 HydroComm monitor, not a Pro at all. Our own product register accepted that listing
 once, on the strength of its URL, and had to be corrected when the fields were
 actually read. If a register built specifically to catch this got caught, a shopper
@@ -138,7 +138,7 @@ never the URL and never the title. Ours says, in full, "Scuba X1 Pro Max".
 
 ## Warranty and durability, in writing
 
-Three years, stated on Aiper's own page — level with the Beatbot for the longest
+Three years, stated on Aiper's own page, level with the Beatbot for the longest
 published term in our catalogue, against one year for the Nautilus and the Betta,
 and no stated term at all for the Polaris FREEDOM or the Scuba V3. The Beatbot's
 three years promise replacement rather than repair, which is the part this does
@@ -147,7 +147,7 @@ not match.
 Around it, Aiper publishes an unusually specific durability sheet: a ten-year
 design lifespan, salt tested to 50,000 ppm, chlorine to 40 ppm, temperature tested
 from -4°F to 158°F, and a million component test cycles. Those are the
-manufacturer's own test claims, not ours — but publishing them at all is more than
+manufacturer's own test claims, not ours, but publishing them at all is more than
 most of this market does, and a three-year term suggests Aiper believes them.
 
 ---
@@ -175,7 +175,7 @@ most expensive one to discover.
 Written from published sources and no pool:
 
 - **Weight.** Not stated by Aiper or the listing. For a machine this large that is
-  a real gap — it decides whether one person lifts it comfortably.
+  a real gap, it decides whether one person lifts it comfortably.
 - **The 40-sensor figure.** Our artwork carries it; neither Aiper's page nor the
   listing we read states a sensor count. Treat it as unverified until Aiper prints
   it somewhere checkable.
@@ -189,7 +189,7 @@ Written from published sources and no pool:
 
 ## The verdict
 
-If you want one machine to do everything a pool needs — surface to floor — this is
+If you want one machine to do everything a pool needs, surface to floor, this is
 the only robot in our catalogue that honestly claims the whole job, and it pairs the
 claim with the longest warranty and the frankest durability data we have seen from
 any maker here.

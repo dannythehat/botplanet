@@ -17,17 +17,17 @@ ones that do are quoting their own benchmark.
 
 Three surfaces get dirty and they are three separate capabilities. A machine that
 climbs your wall can still leave the waterline untouched, and that is not a
-cheap-machine problem — the Dolphin Nautilus CC Plus is a well-built corded robot
+cheap-machine problem, the Dolphin Nautilus CC Plus is a well-built corded robot
 that does the floor and the walls and does not scrub the band at the surface.
 
 Ranked by what they reach, the catalogue splits four ways:
 
-- **Floor only** — the Aiper Seagull SE, and honestly so.
-- **Floor and walls** — the Dolphin Nautilus CC Plus.
-- **Floor, walls and waterline** — the Aiper Scuba S1, the WYBOT C1, the Aiper
+- **Floor only**, the Aiper Seagull SE, and honestly so.
+- **Floor and walls**, the Dolphin Nautilus CC Plus.
+- **Floor, walls and waterline**, the Aiper Scuba S1, the WYBOT C1, the Aiper
   Scuba V3, the Polaris FREEDOM, the Dolphin Proteus DX4 Plus and the BuBlue
   Bubot 800P.
-- **All four, surface included** — the Aiper Scuba X1 Pro Max and the AquaSense 2
+- **All four, surface included**, the Aiper Scuba X1 Pro Max and the AquaSense 2
   Ultra, and nothing else.
 
 The Betta SE Plus is in none of those groups because it is a skimmer, not a
@@ -38,8 +38,8 @@ iSkim and the BRINBO SK01.
 ## Then compare on the pool you actually own
 
 The second filter is size, and it is the most common rule-out on this site. Makers
-rate a machine two ways and rarely both — a maximum length in feet or a maximum
-cleaning area in square feet — and converting between them invents a number
+rate a machine two ways and rarely both, a maximum length in feet or a maximum
+cleaning area in square feet, and converting between them invents a number
 nobody stated, so the table shows whichever the maker published.
 
 The spread is wider than the prices suggest. The Aiper Scuba X1 Pro Max is rated
@@ -60,7 +60,7 @@ the warranty says, and whether you want a cable in the water.
 
 The warranty is the one worth dwelling on, because nobody publishes a lifespan
 and the term is the only commitment anyone makes. On a corded machine it covers a
-motor and some seals. On a cordless one it is also covering the battery — the
+motor and some seals. On a cordless one it is also covering the battery, the
 part that fades rather than fails, and the part you usually cannot replace
 yourself. That is why a 3-year full replacement term reads differently on a
 cordless flagship than a 3-year parts warranty does on a corded mid-ranger.
@@ -70,8 +70,8 @@ cordless flagship than a 3-year parts warranty does on a corded mid-ranger.
 It usually is, because a robotic pool cleaner comparison answers a question about
 machines in general, and you have one specific pool.
 
-BotMatch asks eight questions about the pool itself — length, type, what actually
-gets dirty, whether the cable is the thing you hate — and scores the whole
+BotMatch asks eight questions about the pool itself, length, type, what actually
+gets dirty, whether the cable is the thing you hate, and scores the whole
 catalogue against the answers. It cannot see what anything pays us, which is
 deliberate and explained in our editorial policy. If you would rather read a
 ranking, the best robotic pool cleaner page takes the same catalogue and ranks it

@@ -8,7 +8,7 @@ Shark rates at thirty days.
 
 ## The fifty-dollar word
 
-AV2820S is the vacuum. RV2820ZE — the PowerDetect NeverTouch Pro — is the
+AV2820S is the vacuum. RV2820ZE, the PowerDetect NeverTouch Pro, is the
 vacuum and mop, at $599.99. There is also an RV3020XE UV Reveal at $849.99.
 
 Three machines, one family name, and the difference between the first two is
@@ -26,13 +26,13 @@ wheels and clearance that get it off a threshold.
 
 3D object detection is the one worth paying attention to. It is the capability
 that separates a machine which drives round a phone charger from one that eats
-it, and Shark states it explicitly on this listing — which is more than dreame
+it, and Shark states it explicitly on this listing, which is more than dreame
 does at the same money.
 
 What no part of PowerDetect addresses is pet hair. Shark publishes no
 statement about the brushroll on this SKU, which is the specification that
 decides whether hair wraps or gets cut, so a house with a shedding animal
-should read the iRobot Roomba Max 705 at $499 first — its dual rubber
+should read the iRobot Roomba Max 705 at $499 first, its dual rubber
 anti-tangle brushes are documented and these are not.
 
 ## Not mopping is a feature for some houses
@@ -53,7 +53,7 @@ Shark's own product page for this SKU redirected to a corporate landing page
 rather than serving a specification when we fetched it on 10 August 2026, so
 everything here comes from the Amazon listing.
 
-Suction is not published as a figure — Shark does not compete on Pascals and
+Suction is not published as a figure, Shark does not compete on Pascals and
 prints none. Runtime, bin capacity, noise, dimensions and weight are not
 published either. All recorded as not disclosed rather than borrowed.
 

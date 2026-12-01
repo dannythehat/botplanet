@@ -25,8 +25,8 @@ No app. No Wi-Fi. A digital display health counter on the unit tells you how
 many times the cat has been in, and that is the entirety of the health
 tracking.
 
-That is not automatically a fault — plenty of people do not want another
-account — but it is a different product from the other three, and it is worth
+That is not automatically a fault, plenty of people do not want another
+account, but it is a different product from the other three, and it is worth
 being clear that "health monitoring" here means a number on a display, not a
 per-cat history you can show a vet.
 
@@ -41,8 +41,8 @@ number lifted from a different product is worse than no number.
 Trays or Reusable Litter Trays."
 
 That is the sentence to read twice. The crystal system is why the box goes up
-to thirty days untouched — the longest interval of the four, and a genuine
-advantage — but it also means the consumable is chosen for you for as long as
+to thirty days untouched, the longest interval of the four, and a genuine
+advantage, but it also means the consumable is chosen for you for as long as
 you own it. The other three boxes here take ordinary clumping litter from any
 shop.
 
@@ -79,8 +79,8 @@ from PetSafe's own product page.
 
 One more thing worth knowing before you search: "ScoopFree Crystal" is a family
 rather than a model, and it contains four live SKUs. The Crystal Pro is
-$229.99. There is also a Crystal Pro **Legacy** front-entry at $229.95 — five
-cents apart and a previous generation — a Legacy uncovered at $142.49 and a
+$229.99. There is also a Crystal Pro **Legacy** front-entry at $229.95, five
+cents apart and a previous generation, a Legacy uncovered at $142.49 and a
 Crystal Classic at $99. The one reviewed here is the non-Legacy Crystal Pro,
 ASIN B0DR3JP2FZ.
 

@@ -2155,7 +2155,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
     },
     figures: [
       {
-        afterHeading: "One machine, five jobs — including two nobody else does",
+        afterHeading: "One machine, five jobs, including two nobody else does",
         src: "/media/reviews/beatbot-aquasense-2-ultra/coverage.webp",
         caption:
           "Beatbot's 5-in-1 set: surface, clarification, walls, platforms, waterline and floor. The \"multizone mode\" label is our artwork's phrasing — Beatbot calls it Adaptive Multi-Platform Cleaning.",

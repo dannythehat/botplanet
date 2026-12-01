@@ -10,7 +10,7 @@ more than two of its three competitors manage.
 ## Who should not buy this
 
 Anyone with a kitten under three pounds. Whisker's stated minimum is 3 lb and
-the machine works by weight — under the threshold it does not know the cat is
+the machine works by weight, under the threshold it does not know the cat is
 in there, which is the whole reason the sensor exists. Casa Leo's Leo's Loo Too
 detects from 1 lb and is the answer under that threshold.
 
@@ -29,7 +29,7 @@ Fifteen and three-quarter inches square, with a globe 16.5 inches high inside.
 That matters more than any other number here and almost nobody prints it in a
 comparison. A cat that has to duck and squeeze to get in is a cat that
 eventually stops going in, and the failure mode of an automatic litter box is
-not that it breaks — it is that the cat goes on the rug instead. The PETKIT
+not that it breaks, it is that the cat goes on the rug instead. The PETKIT
 Purobot Max Pro 2, which is called Max and costs two hundred dollars less, has
 an entrance 10.51 inches wide and 10.03 inches high. That is five inches
 narrower and it is the reason to look at the Litter-Robot for a big cat even
@@ -51,7 +51,7 @@ reports, for a monthly fee.
 
 Seven days is enough to notice that something changed this week. It is not
 enough to notice that your cat has been drinking more since March, which is the
-kind of trend that gets a kidney problem caught early — and that is the thing
+kind of trend that gets a kidney problem caught early, and that is the thing
 the health tracking is sold on. The tracking is real either way. The *history*
 is the paid part, and the pitch does not make that obvious until you are in the
 app looking for last month.
@@ -60,7 +60,7 @@ app looking for last month.
 
 The drawer takes ordinary clumping clay from any shop, which is the single
 biggest running-cost difference between this and the PetSafe ScoopFree at a
-third of the price — the PetSafe works only with PetSafe's own crystal trays,
+third of the price, the PetSafe works only with PetSafe's own crystal trays,
 for the life of the machine. Over three years that gap closes a good deal of
 the purchase-price difference.
 
@@ -72,7 +72,7 @@ what Whisker thinks about that.
 ## What we could not find out
 
 Whisker publishes a weight range, an entry size, a globe height, a litter type
-and a warranty. It does not publish a waste drawer volume in liters — the
+and a warranty. It does not publish a waste drawer volume in liters, the
 figure it gives is "as low as once every 8 days", which depends on how many
 cats and how big they are and is therefore not comparable with the PETKIT's
 8 liters or Casa Leo's 9.5.
@@ -83,8 +83,8 @@ that borrowed them from another review site.
 
 The price and rating here were read on 10 August 2026: $699 for B0BH6MD3DJ,
 4.4 stars from 156 ratings. Note that the bundles outrank the bare unit in
-Amazon's own results — a $749 supply bundle sits above it and a $799 accessory
-bundle beside it — so the machine on its own is not the first thing you see.
+Amazon's own results, a $749 supply bundle sits above it and a $799 accessory
+bundle beside it, so the machine on its own is not the first thing you see.
 
 ## Who should buy one
 

@@ -1,7 +1,7 @@
 There is no remote and no app. You lay cards on the floor and the mouse
 follows them.
 
-Each card is a move — forward, turn left, turn right. A child lines a row of
+Each card is a move, forward, turn left, turn right. A child lines a row of
 them up on a grid mat leading to a wedge of plastic cheese, then places the
 mouse on the sequence and lets it run. Change the cards, change the path.
 That is the entire interface.
@@ -14,7 +14,7 @@ follows whichever sequence is in front of it. Rated for age 4 and up, which
 ties Sphero's indi for the youngest floor in the coding-robot lineup, and the
 mechanism is simple enough to justify it.
 
-What that trades away is obvious. There is nothing to grow into here — no
+What that trades away is obvious. There is nothing to grow into here, no
 app, no block editor, no text mode waiting a year down the line. This is a
 toy for finding out whether the idea of "instructions in order" clicks at
 all, not a platform.
@@ -29,7 +29,7 @@ this sits underneath both.
 ## Who should look elsewhere
 
 **A child already coding with Sphero or Ozobot.** This is not a step down in
-quality, it is a step down in age band — a five-to-seven-year-old already
+quality, it is a step down in age band, a five-to-seven-year-old already
 driving a Sphero BOLT in Scratch has outgrown what a card sequence teaches.
 
 **Anyone who wants a growth path in the box.** See above. This is a single
@@ -38,13 +38,13 @@ toy, not the entry point to a wider app or coding language.
 ## What we can and cannot tell you
 
 **The price is confirmed, not estimated.** $40.90, read directly off the
-live Amazon listing on 27 September 2026 — 4.6 stars across 1,736 ratings.
+live Amazon listing on 27 September 2026, 4.6 stars across 1,736 ratings.
 The buy button below shows whatever figure our own price-check service has
 most recently confirmed and dated, which may move from this over time.
 
 **Exactly what ships in the box beyond the mouse and its card set.**
 Learning Resources also sells this as a larger Activity Set and as a
-Classroom Set under similar names, at meaningfully higher prices — this
+Classroom Set under similar names, at meaningfully higher prices, this
 review is about the bare single-unit listing, not either of those, and the
 card count in that bare listing was not stated anywhere we could confirm it.
 

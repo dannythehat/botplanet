@@ -11,7 +11,7 @@ Somebody whose complaint is the edge.
 
 The border is the strip a cloth reaches last and a circular cleaning path
 reaches worst, and it is where every robot in this category does its poorest
-work. TruEdge is hardware aimed at exactly that — scrubbers along the edge
+work. TruEdge is hardware aimed at exactly that, scrubbers along the edge
 rather than a wider spray pattern hoping to cover it.
 
 If you have looked at a pane after a robot has been over it and the only thing
@@ -25,8 +25,8 @@ publishes maximum suction for every other WINBOT in this range and **none for
 this one.** No tank figure, no weight, no dimensions. The W2 PRO publishes all
 four.
 
-That is the honest reason to walk past it. Not that it is bad — we have no
-evidence either way — but that a mid-priced machine with no published grip figure
+That is the honest reason to walk past it. Not that it is bad, we have no
+evidence either way, but that a mid-priced machine with no published grip figure
 is a machine you are buying on a brand name.
 
 **Anyone whose problem is the middle of the pane.** Three nozzles against the
@@ -44,7 +44,7 @@ for a mechanism nobody outside ECOVACS has tested.
 
 We have not run one. No independent lab figure exists that we could find. What
 we can say is what it is aimed at, which is a genuine and common complaint, and
-that the trade against it — half the nozzles — is stated plainly in the
+that the trade against it, half the nozzles, is stated plainly in the
 specification rather than hidden.
 
 Treat the edge performance as plausible and unproven, and buy on whether the

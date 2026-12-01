@@ -1,7 +1,7 @@
 We had this machine's rated area wrong until 10 August 2026 and the correction
 is the first thing on this page.
 
-Our catalogue recorded 10,890 square feet — a quarter acre, a round number
+Our catalogue recorded 10,890 square feet, a quarter acre, a round number
 somebody reached for. eufy states 800 square metres, which is 8,611 square feet.
 That is twenty-six per cent less grass, and because rated area is a rule-out in
 this category rather than a ranking factor, a reader with 10,000 square feet was
@@ -19,7 +19,7 @@ Anybody with a slope past eighteen degrees. That is the lowest ceiling of the
 seven mowers we hold, and it is a gentle incline rather than a bank.
 
 Anybody who cuts long. The E15 tops out at three inches, and warm-season
-grasses — St Augustine, Bahia — are cut at three and up. This machine is at its
+grasses, St Augustine, Bahia, are cut at three and up. This machine is at its
 limit where those lawns start.
 
 ## No wires, no antenna, no satellites
@@ -48,8 +48,8 @@ they describe the machine accurately: a suburban lawn robot for a flat garden
 under about a fifth of an acre, at $1,199.99.
 
 What it is not is a cheap way into the category. The WORX Landroid Vision
-covers half an acre for less than this — and the gap
-for two and a half times the ground — and also navigates by camera. On paper
+covers half an acre for less than this, and the gap
+for two and a half times the ground, and also navigates by camera. On paper
 that is a hard comparison for the E15 to win, and the honest thing is to say so
 rather than find a reason it does not count.
 

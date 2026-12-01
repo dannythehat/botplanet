@@ -1,11 +1,11 @@
 **The short answer.** The Proteus DX4 Plus is a corded Maytronics machine that climbs
-walls, does the sun ledges and — according to Maytronics' own listing copy — scrubs
+walls, does the sun ledges and, according to Maytronics' own listing copy, scrubs
 the waterline too. It is the one Dolphin in this range that claims the full set of
 surfaces at a mid-range price.
 
 Two things you need before you buy it. It is rated for pools up to **33 ft**, which is
 shorter than most people assume and shorter than the Proteus DX4 it sits next to. And
-the waterline claim comes from a sales listing rather than a technical sheet — which
+the waterline claim comes from a sales listing rather than a technical sheet, which
 matters more than it sounds, because we have caught this exact manufacturer's
 listings and technical sheets disagreeing on this exact feature before.
 
@@ -27,7 +27,7 @@ on the listing, and they are exactly the shapes cheaper robots skip.
 ## Who should look elsewhere
 
 - **Your pool is longer than 33 ft.** This is the hard one, and the easiest to get
-  wrong — see the next section.
+  wrong, see the next section.
 - **Your pool is above ground.** In-ground only.
 - **The waterline is the entire reason you are buying.** Read the waterline section
   before you commit. We would not tell you not to buy it; we would tell you to get
@@ -44,13 +44,13 @@ listing: DX1, DX3, DX3 with Caddy, **DX4 Plus**, DX5 with Caddy and DX5i. They s
 a name, a shape and a product page, and they do not share a specification.
 
 The one that catches people is the plain Proteus **DX4**, which is rated for pools up
-to 50 ft. Ours — the **DX4 Plus** — is rated to 33. A model with "Plus" in its name
+to 50 ft. Ours, the **DX4 Plus**, is rated to 33. A model with "Plus" in its name
 covering a third less pool is not intuitive, and the two are one dropdown click apart
 on the same page.
 
 **So what to do with that.** Check the title of the exact listing you are buying says
 33 FT, and check the model number. Ours is 99996207-LESW on the US listing, though
-the same machine is also researched as 99996290-DX4 — Maytronics part numbers carry
+the same machine is also researched as 99996290-DX4, Maytronics part numbers carry
 market and retailer suffixes, so two genuine numbers can describe one product. If the
 listing you are on says 50 ft, you are looking at a different robot.
 
@@ -59,7 +59,7 @@ listing you are on says 50 ft, you are looking at a different robot.
 ## The waterline question, and why we are being careful
 
 Maytronics' listing bullet is unambiguous: this robot "actively scrubs your pool
-floor, walls, waterline, steps, and sun ledges". The product title is narrower — it
+floor, walls, waterline, steps, and sun ledges". The product title is narrower, it
 says "Wall & Sun-ledge Scrubbing" and does not mention the waterline at all.
 
 Both of those are Maytronics' own words on Maytronics' own listing, and they do not
@@ -90,7 +90,7 @@ wall-climbing machine on tracks rather than wheels, which is what gets it up a
 vertical surface and around the curve of a ledge.
 
 Corded, so the cycle never ends early. There is no battery to charge, nothing that
-degrades over five summers, and no runtime figure to plan around — which is the
+degrades over five summers, and no runtime figure to plan around, which is the
 quiet advantage corded machines keep over the cordless ones costing half again as
 much.
 
@@ -120,7 +120,7 @@ Eighteen and a half pounds dry, and 22.2 × 17.6 × 12.8 inches. Both figures co
 the listing's own details table.
 
 Eighteen pounds is a two-handed lift out of water, and it comes out heavier than it
-went in. There is no caddy in this configuration — one of the six siblings ships with
+went in. There is no caddy in this configuration, one of the six siblings ships with
 one and this is not that one.
 
 ---
@@ -153,7 +153,7 @@ kind of small thing you appreciate weekly for years.
 Buy it for floors, walls and ledges. Treat the waterline as a probable bonus rather
 than a guarantee until someone shows you a technical sheet, because we have watched
 this manufacturer's marketing and its own specifications part company on precisely
-that feature before — and it was our mistake to repeat the first time.
+that feature before, and it was our mistake to repeat the first time.
 
 And check the listing says 33 FT. Six machines share that page, and the one whose
 name looks most like this one is rated for a pool half as long again.

@@ -10,7 +10,7 @@ provided free of charge. At $1,099 for a quarter acre, that is the argument.
 ## Who should not buy this
 
 Anybody with mature trees over the lawn. This is a satellite-positioned machine
-and a canopy defeats satellite positioning — not slowly, not partially, but as
+and a canopy defeats satellite positioning, not slowly, not partially, but as
 a hard failure with no setting that fixes it. VisionFence helps it avoid things;
 it does not tell the mower where it is. Under trees the answer is a
 camera-navigated machine: the WORX Landroid Vision or the eufy E15
@@ -24,7 +24,7 @@ LUBA 3 AWD.
 
 Centimetre-accurate satellite positioning needs a fixed reference. The old
 answer was a physical antenna you mount on a pole or a roof, level, with a clear
-view of the sky and a cable run back to the base — an afternoon's work and a
+view of the sky and a cable run back to the base, an afternoon's work and a
 thing that has to stay put.
 
 Network RTK gets the correction over the mobile network instead. Segway's own
@@ -48,12 +48,12 @@ in your garden because of the second.
 
 ## The numbers, and the one Segway does not print
 
-A quarter acre — 10,890 square feet. Thirty per cent slope, which is seventeen
+A quarter acre, 10,890 square feet. Thirty per cent slope, which is seventeen
 degrees. Cutting height two to 3.6 inches, adjusted by hand rather than
 electrically.
 
-Two inches is a high floor. If you cut short — fine fescue, or a lawn you like
-scalped — this machine's lowest setting may be above where you want it, and
+Two inches is a high floor. If you cut short, fine fescue, or a lawn you like
+scalped, this machine's lowest setting may be above where you want it, and
 that is a specification worth checking against your mower's current height
 before you replace it.
 

@@ -10,7 +10,7 @@ real feedback than every other robot pet in this catalogue put together.
 An older person, and specifically one living with memory loss.
 
 Ageless Innovation has sold these into care settings for years and Amazon's own
-age field on the listing reads "Seniors" — a rare case of a manufacturer naming
+age field on the listing reads "Seniors", a rare case of a manufacturer naming
 its buyer instead of widening the net. The design follows from that. There is
 nothing to charge, nothing to pair, nothing to update, and nothing that stops
 working when a company changes its mind.

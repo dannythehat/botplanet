@@ -9,7 +9,7 @@ behind it: over 700 free lessons.
 The Evo Entry Kit ships with the markers. A child draws a track on printer
 paper, adds a blue-black-blue code, and the robot speeds up when it crosses it.
 
-There are dozens of those codes — turns, spins, timers, direction changes at a
+There are dozens of those codes, turns, spins, timers, direction changes at a
 junction. A program written this way is a drawing, which for a five-year-old is
 a far shorter route into the idea than a tablet.
 
@@ -19,7 +19,7 @@ ceiling.
 
 ## The 700 lessons are the reason to buy it over a toy
 
-Free, and organized — STEAM, computer science, and lessons pinned to ordinary
+Free, and organized, STEAM, computer science, and lessons pinned to ordinary
 school subjects.
 
 Every robot in this category claims an educational library. Most of them mean
@@ -34,7 +34,7 @@ honest defence against it anyone in this category offers.
 
 8.5 × 6.5 × 1.8 inches for the kit, 0.44 kg, sold as classroom-ready.
 
-Durable in the way school equipment is durable — designed to be dropped by
+Durable in the way school equipment is durable, designed to be dropped by
 somebody else's child. At a kitchen table that is simply a robot that survives.
 
 The trade is that the marketing, the packaging and the lesson library all

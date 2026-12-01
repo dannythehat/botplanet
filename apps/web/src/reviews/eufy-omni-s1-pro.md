@@ -5,7 +5,7 @@ on this site.
 Here is what we found when we went to look at it. The Amazon search row for
 this machine returns no price at all. Its rating is 3.2 stars from 776
 ratings, which is the lowest of the eleven vacuums in our catalogue by a
-distance — nothing else is below 4.3. And eufy's own current line has moved
+distance, nothing else is below 4.3. And eufy's own current line has moved
 past it.
 
 ## Read the price twice
@@ -65,6 +65,6 @@ buy. That is a narrower recommendation than a 33,100-a-month search term
 suggests, and the narrowness is the finding.
 
 Everybody else has two better answers from the same brand. The X10 Pro Omni at
-$449.99 does more of what most houses need — it lifts its pads onto carpet —
+$449.99 does more of what most houses need, it lifts its pads onto carpet —
 and has 39,206 ratings at 4.6 stars behind it. The C28 at $499.99 carries the
 roller mop into the current generation. Neither costs nine hundred dollars.

@@ -18,7 +18,7 @@ room to work out what the dog is chewing, buy the 2K.
 ## The size is the actual argument
 
 Enabot's own copy calls it "compact design, no hidden spots", and that is not
-marketing for once — it is 3.5 inches tall.
+marketing for once, it is 3.5 inches tall.
 
 The places a pet goes when you are out are under the bed, behind the sofa and
 into the gap beside the washing machine. A camera that cannot follow them there

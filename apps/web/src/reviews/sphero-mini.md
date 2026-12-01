@@ -5,7 +5,7 @@ whether a child likes coding, before anybody spends real money on the answer.
 
 ## Same software, quarter of the price
 
-Sphero Edu. Drawing, block coding and text — the identical app the BOLT uses.
+Sphero Edu. Drawing, block coding and text, the identical app the BOLT uses.
 
 The lessons are the same lessons. The programs a child writes here would run on
 the expensive robot with no changes. What $129 more buys on the BOLT is the LED
@@ -29,7 +29,7 @@ likely to be broken by an eight-year-old in a hurry.
 
 ## The size cuts both ways
 
-1.57 inches across — a ping-pong ball. 0.11 kg.
+1.57 inches across, a ping-pong ball. 0.11 kg.
 
 Small enough to live in a coat pocket and go to a grandparent's house, which is
 genuinely useful. Also small enough to roll under a bookcase and stay there,

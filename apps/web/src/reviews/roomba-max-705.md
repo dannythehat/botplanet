@@ -61,6 +61,6 @@ that empties itself and iRobot's navigation, and the anti-tangle brushes are
 the reason to choose it over the Shark PowerDetect at fifty dollars more.
 
 Anyone who wants mopping should look at the eufy X10 Pro Omni at $449.99
-before they look at the $799 Combo — it is cheaper than both, it mops, and it
+before they look at the $799 Combo, it is cheaper than both, it mops, and it
 lifts the pads onto carpet. Anyone reaching for the Combo on the strength of
 this review should know it is a different product with a lower rating.

@@ -16,7 +16,7 @@ Those are KEYi's own numbers, from the listing's questions and answers.
 
 It drives itself back to the dock when it runs low, and you can set different
 return routes for different rooms. KEYi's own top feature bullet is about
-having improved this — an "Automatic Recharge 2.0" shipped in the V28 update,
+having improved this, an "Automatic Recharge 2.0" shipped in the V28 update,
 introduced with the words "in response to Loona's charging problem". A maker
 leading its feature list with a fix is being unusually candid, and it also
 tells you the auto-return did not always work.
@@ -47,7 +47,7 @@ can check from the app while you are out.
 That last one is worth pausing on, because it makes Loona the only product in
 this category that also does the pet-camera job. If you were weighing a
 companion robot against a pet camera and could not decide, this is the machine
-that does not force the choice — though a dedicated pet camera does that half
+that does not force the choice, though a dedicated pet camera does that half
 better and costs a fraction of this.
 
 ## No subscription, with a caveat about how we know
@@ -60,7 +60,7 @@ machine-read a terms or pricing page from it. So this is **none published**
 rather than **none exists**. Given that "does loona robot require a
 subscription" is one of the most searched questions about this product, it is
 worth checking KEYi's own site before ordering rather than taking a review's
-word for it — including ours.
+word for it, including ours.
 
 ## Why Loona costs what it costs
 
@@ -77,7 +77,7 @@ promises to do anything.
 ## The accessory problem, and one warning about buying
 
 Search Amazon for Loona and the accessories rank above the robot. Wheel covers,
-clothes, screen protectors, replacement balls — several of these outrank the
+clothes, screen protectors, replacement balls, several of these outrank the
 $499 machine itself in the results.
 
 **This caught us out during research.** The first automated pass at finding

@@ -1,6 +1,6 @@
 There is one autonomous snow blower you can buy in the United States, and this
 is it. That is not a compliment. It is the reason this page has no ranking, no
-comparison table and no "best of" list attached to it — there is nothing to
+comparison table and no "best of" list attached to it, there is nothing to
 rank it against.
 
 ## The first thing to understand: it is not a snow blower
@@ -20,7 +20,7 @@ almost everybody meets this machine for the first time.
 ## Why you will see two prices, and which one is real
 
 The Snow Blower Module costs $1,299. That is the auger, the impeller and the
-chute — the part that throws snow. It is not a robot. Bolted to nothing, it
+chute, the part that throws snow. It is not a robot. Bolted to nothing, it
 does nothing.
 
 The product Yarbo calls the "Yarbo Snow Blower" costs $4,999. That is the Core,
@@ -54,7 +54,7 @@ Lowe's, which sells it, carries **zero** customer ratings.
 
 So there is owner evidence. It is simply not where you would look for it, and
 the loudest of it is unhappy. We are not going to summarise a Reddit thread as
-though it were a test result — one angry owner is not a failure rate, and we
+though it were a test result, one angry owner is not a failure rate, and we
 have not used this machine. What we will say is that anybody about to spend
 five thousand dollars should read those threads before ordering, and that a
 review which quoted only Yarbo's specification sheet would be contradicted by
@@ -66,7 +66,7 @@ Everything here is Yarbo's own figure, read from yarbo.com on 11 August 2026.
 
 A 24-inch clearing width and a 12-inch intake height, both at the useful end
 for a domestic driveway. Throw distance is 6 to 40 feet, adjustable. Two-stage,
-so an auger feeds an impeller rather than one paddle doing both jobs — the same
+so an auger feeds an impeller rather than one paddle doing both jobs, the same
 arrangement as a decent walk-behind machine.
 
 The battery is 38.4 Ah and runs approximately 90 minutes. It clears up to 6,000
@@ -110,7 +110,7 @@ Anybody with a slope past 36 per cent, which is the published ceiling.
 And anybody for whom a contractor is the honest comparison. A season of
 driveway clearing costs a fraction of five thousand dollars in most of the
 country, and the robot's argument is that you never go outside and never
-arrange anything — not that it is cheaper. If you would happily pay somebody, it
+arrange anything, not that it is cheaper. If you would happily pay somebody, it
 probably is not for you.
 
 ## Who it might be for
@@ -130,12 +130,12 @@ the year.
 
 Amazon's own details table. This page shipped without a buy link because the
 ASIN we held came from a search result title rather than from a listing anybody
-had read — the same rule that kept a link off the roborock S8 MaxV Ultra, where
+had read, the same rule that kept a link off the roborock S8 MaxV Ultra, where
 every result carrying the searched name turned out to be an accessory kit.
 
 The listing has since been read directly. It serves brand YARBO and a title
 naming this machine, printing two-stage, a 6 to 40 foot throw, a 12-inch intake
-and a 24-inch clearing width — four figures that match Yarbo's own site. That
+and a 24-inch clearing width, four figures that match Yarbo's own site. That
 is enough for the buy button now on this page.
 
 It is worth saying what still was not read: the details table itself, which is

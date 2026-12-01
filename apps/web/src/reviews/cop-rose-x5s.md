@@ -20,7 +20,7 @@ actually use one of these often enough to justify spending more.
 ## Who should look elsewhere
 
 **Anyone with frameless glass.** This is the hard one. Every ECOVACS in this
-catalogue — from the WINBOT Mini upwards — is rated for framed and unframed
+catalogue, from the WINBOT Mini upwards, is rated for framed and unframed
 panes. The Cop Rose is rated for framed glass only, and that is not a
 specification to argue with. A robot working an unframed pane has to detect an
 edge it cannot feel, and this machine does not claim to.
@@ -40,7 +40,7 @@ firmware updates, and any record of what the machine did.
 
 What you gain: nothing to pair, nothing to update, nothing to stop working when
 the manufacturer retires an app. That last one is not hypothetical in cheap
-consumer robotics — an app-dependent machine from a company that leaves the
+consumer robotics, an app-dependent machine from a company that leaves the
 market becomes considerably less useful, and a remote-controlled one does not
 change at all.
 
@@ -71,7 +71,7 @@ Buy it for framed windows, on a budget, if you actively do not want an app.
 Those three conditions together describe a real buyer and this is a sensible
 machine for them.
 
-Do not buy it for frameless glass — it does not claim it, and that is the one
+Do not buy it for frameless glass, it does not claim it, and that is the one
 line in this review that is not a matter of judgement. If your glass is
 unframed and your budget is tight, the WINBOT Mini is the cheapest machine here
 that is actually rated for the job, and on ECOVACS's own numbers it grips harder

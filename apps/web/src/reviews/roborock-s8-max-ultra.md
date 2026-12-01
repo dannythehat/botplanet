@@ -1,7 +1,7 @@
 If you came here looking for the roborock S8 MaxV Ultra, this is the page for
 you and this is not that machine. The S8 MaxV Ultra has no first-party listing
 on Amazon US. We looked on 10 August 2026 and every result carrying that exact
-string in its title was a third-party accessory kit — mop pads, dust bins,
+string in its title was a third-party accessory kit, mop pads, dust bins,
 filter bundles, twenty to thirty-five dollars apiece.
 
 Accessories outliving the machine they fit is what a superseded model looks
@@ -45,8 +45,8 @@ and a thin rug. Twenty clears those and gives you room for a thicker rug
 without the pad touching it.
 
 What it still does not clear is a deep or shag pile. Roborock makes no
-high-pile claim for this machine — its own Saros 10, five hundred dollars
-further up the range, is the one whose chassis lifts on high pile — so a house
+high-pile claim for this machine, its own Saros 10, five hundred dollars
+further up the range, is the one whose chassis lifts on high pile, so a house
 carpeted in deep pile throughout is not served by this machine either. The
 lift figure is about rugs, not about carpet you can lose a coin in.
 

@@ -2,8 +2,8 @@ Most people searching for this robot are not asking what it does. They are
 asking whether it still works.
 
 That is not a guess. The ten highest-ranking questions attached to this product
-are variations on one worry — is the Vector robot discontinued, does it still
-work, are they still being made, why was it discontinued — and Google puts the
+are variations on one worry, is the Vector robot discontinued, does it still
+work, are they still being made, why was it discontinued, and Google puts the
 same questions in its own answer box on three separate searches.
 
 So the history comes first, and the robot second.
@@ -15,7 +15,7 @@ shut down in 2019. Customers were left with a robot whose cleverness lived on
 servers that were about to be switched off.
 
 Digital Dream Labs bought the assets and kept the lights on. That company now
-trades as ANKI, LLC — the copyright line on the site reads exactly that — and
+trades as ANKI, LLC, the copyright line on the site reads exactly that, and
 it is who sells you a Vector today, including through the Digital Dream Labs
 storefront on Amazon.
 
@@ -28,8 +28,8 @@ Anyone telling you nothing happened is describing a different product.
 Vector's cloud features need a paid subscription. **$11.99 a month, or $99.99 a
 year**, read from Anki's own subscription page.
 
-The Amazon listing states the requirement in its own title — "ChatGPT
-Subscription Required" — which is more candid than most of this category
+The Amazon listing states the requirement in its own title, "ChatGPT
+Subscription Required", which is more candid than most of this category
 manages, and it is the single most important line on the page.
 
 Two practical details from the same source. The subscription is keyed to your
@@ -55,7 +55,7 @@ for a face and an arm that lifts. It drives around a desk, avoids the edge,
 recognizes faces, answers questions and goes back to its own charger.
 
 The character is the product and it is genuinely well done. Vector reacts,
-sulks, gets curious and notices you — the animation work came from people who
+sulks, gets curious and notices you, the animation work came from people who
 had done it professionally, and eight years on nothing at this size does it
 better.
 

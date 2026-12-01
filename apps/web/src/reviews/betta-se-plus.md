@@ -11,8 +11,8 @@ disappointing.
 
 ## Who this is for
 
-Anyone with trees. If your pool's real problem is what lands on it — leaves in
-autumn, pollen in spring, bugs all summer — this is the machine that solves it, and
+Anyone with trees. If your pool's real problem is what lands on it, leaves in
+autumn, pollen in spring, bugs all summer, this is the machine that solves it, and
 it solves it continuously rather than in a two-hour cycle you have to remember to
 start.
 
@@ -31,7 +31,7 @@ to 5,000 ppm.
 
 - **You want the floor cleaned.** It does not go underwater. Betta's own listing
   says "designed for surface cleaning only". If the bottom of your pool is the
-  problem, buy a floor robot — the WYBOT C1 does floors, walls and the waterline
+  problem, buy a floor robot, the WYBOT C1 does floors, walls and the waterline
   for about $500.
 - **You want the waterline scrubbed.** Also no. Nothing about this machine touches
   a wall. The Aiper Scuba S1 is the mid-range machine that does.
@@ -56,7 +56,7 @@ This one takes it off the top before it ever arrives.
 That ordering matters more than it sounds. A leaf on the surface is loose and easy;
 the same leaf on the floor is waterlogged, has started to stain, and now needs a
 robot with brushes to shift it. Organic debris that sinks also feeds the chemistry
-problem — more chlorine demand, more filter load, more of the work you did not want.
+problem, more chlorine demand, more filter load, more of the work you did not want.
 
 **So what to do with that.** If your complaint is "the pool always looks dirty on
 top", this is the right machine and a floor cleaner will not fix it. If your
@@ -69,7 +69,7 @@ for both categories works hard to blur it.
 ## Runtime, and the number that sounds like a typo
 
 Thirty hours, continuous, on a single charge. That is Betta's figure and it is not a
-misprint — it is a small motor moving a floating hull, not a heavy machine dragging
+misprint, it is a small motor moving a floating hull, not a heavy machine dragging
 itself up a wall.
 
 Charging is 5 to 6 hours in direct sunlight, or 3.5 hours on the supplied adapter.
@@ -91,7 +91,7 @@ A 200 micron fine-mesh basket with a handle on top.
 That is a genuinely useful figure, and worth pausing on: most pool robots publish no
 micron rating at all. Betta publishes one. Two
 hundred microns is coarse compared with a pressure filter, which is the right choice
-here — this basket is catching leaves and insects, not clarifying water, and a finer
+here, this basket is catching leaves and insects, not clarifying water, and a finer
 mesh would clog in an afternoon under a tree.
 
 What Betta does not publish is the basket's volume. It is described as large and
@@ -122,7 +122,7 @@ A wireless remote is named. A full box-contents list is not published, which is
 unusual and mildly annoying.
 
 The warranty is one year, and unlike most of this catalogue, that figure
-is stated twice — on the product page and in the manual — so it is not in doubt.
+is stated twice, on the product page and in the manual, so it is not in doubt.
 
 **No docking station is included.** Some of our own artwork on this page shows the
 machine sitting on one. Betta's listing describes no dock, no charging base and no
@@ -168,7 +168,7 @@ EcoSurfer S2 and the BRINBO SK01, and it is the one with the most documentation
 behind it.
 
 Do not buy it as your only robot unless the only thing that bothers you is the
-surface. It will not clean your floor and it does not claim to — Betta is unusually
+surface. It will not clean your floor and it does not claim to, Betta is unusually
 straight about that, and we would rather you heard it from us before the box arrives
 than after.
 

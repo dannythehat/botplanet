@@ -9,7 +9,7 @@ is what happens when it meets a cable on the floor.
 ## The gap in this page, stated first
 
 Dreame's own product pages for this machine returned a 404 or truncated
-content to a direct fetch on 10 August 2026 — we tried four different URLs.
+content to a direct fetch on 10 August 2026, we tried four different URLs.
 Everything below comes from the Amazon listing.
 
 That listing does not claim obstacle avoidance. It claims a lot of other

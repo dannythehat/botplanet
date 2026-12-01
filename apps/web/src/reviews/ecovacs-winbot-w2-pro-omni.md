@@ -5,7 +5,7 @@ else about it is a good mid-range window robot that costs flagship money.
 ## Who this is for
 
 You have windows the cable will not reach. A stairwell landing, a conservatory,
-a bedroom where the nearest socket is behind a wardrobe — the places that stay
+a bedroom where the nearest socket is behind a wardrobe, the places that stay
 dirty because getting power to them is a job in itself.
 
 The station holds a battery and the robot works off it. ECOVACS states 5.5 kg
@@ -20,8 +20,8 @@ preference rather than a problem and worth paying for if you feel it.
 
 If every window you own has a socket under it, you are paying several hundred
 dollars for a battery you will never use. The WINBOT W2 PRO is the same robot
-without the station — same WIN-SLAM 4.0 navigation, same six spray nozzles,
-same 60 ml ±5 tank — and ECOVACS rates it at 5,300 Pa ±500 against the Omni's
+without the station, same WIN-SLAM 4.0 navigation, same six spray nozzles,
+same 60 ml ±5 tank, and ECOVACS rates it at 5,300 Pa ±500 against the Omni's
 5,500 ±500. That difference is inside both tolerances. You would not be able to
 tell them apart on glass.
 
@@ -32,7 +32,7 @@ anything at all.
 ## The battery station is the product
 
 ECOVACS gives the robot 5,500 Pa ±500 of maximum suction and 2,800 Pa while it
-is moving, which is the number that matters — a robot only holds glass while
+is moving, which is the number that matters, a robot only holds glass while
 travelling if the moving figure is high enough. Six spray nozzles, a 60 ml ±5
 tank, seven cleaning modes and WIN-SLAM 4.0 navigation.
 
@@ -45,8 +45,8 @@ that it cleans where the others cannot go.
 
 Twelve stages of protection, and a power-off hold ECOVACS states at 30 minutes.
 
-That second figure is the one worth understanding. If the mains drop out — or
-the battery empties, which on this machine is the likelier event — the robot
+That second figure is the one worth understanding. If the mains drop out, or
+the battery empties, which on this machine is the likelier event, the robot
 holds the glass on reserve power for half an hour while you fetch it. Thirty
 minutes is enough to walk upstairs. It is not enough to leave the house.
 
@@ -91,8 +91,8 @@ elsewhere, and it is the single biggest open question about this purchase.
 ECOVACS sells a second station machine above this one, and it is the only real
 alternative to it.
 
-The W3 Omni is the same proposition — a robot that cleans a window nowhere near
-a plug — with a newer navigation generation and more suction. On ordinary
+The W3 Omni is the same proposition, a robot that cleans a window nowhere near
+a plug, with a newer navigation generation and more suction. On ordinary
 windows neither changes anything you can see. What they buy is distance: on
 sliding doors, picture windows or a whole wall of glass, the machine travels
 further before it turns, and a missed patch on a big pane shows in a way it does
@@ -104,7 +104,7 @@ keep the difference.
 
 We cannot tell you how much of the extra suction reaches the glass. ECOVACS
 publishes a maximum figure and a moving figure for both machines, and the two
-ranges overlap once tolerance is applied — which is the same reason this review
+ranges overlap once tolerance is applied, which is the same reason this review
 does not lean on the number for the W2 PRO Omni either.
 
 ## The verdict

@@ -19,7 +19,7 @@ schedule.
 
 And 360-degree LiDAR is mapping, not seeing. It builds an accurate plan of your
 rooms and drives it well. It does not recognize a charging cable, a sock or a
-dog's mess as objects to be avoided — Shark's own PowerDetect line adds 3D
+dog's mess as objects to be avoided, Shark's own PowerDetect line adds 3D
 object detection explicitly and this listing does not mention it, which is how
 you can tell the two apart.
 
@@ -53,7 +53,7 @@ Shark's own product page for this SKU redirected to a corporate landing page
 when we fetched it on 10 August 2026, so this is written from the Amazon
 listing.
 
-Suction is not published — Shark prints no Pascal figure on any of its
+Suction is not published, Shark prints no Pascal figure on any of its
 listings in this set. Runtime, bin capacity, water tank volume, noise,
 dimensions and weight are not published either, and all are recorded as not
 disclosed.

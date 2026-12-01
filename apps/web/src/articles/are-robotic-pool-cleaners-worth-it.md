@@ -18,7 +18,7 @@ in a garage.
 meaningful fraction of the pool. Most robots are not rated for a vinyl liner at
 all, and the ones that are tend to be floor-only. If the floor is genuinely the
 job, an above-ground rated machine like the Aiper Seagull SE is the honest
-purchase — but a net and twenty minutes is a legitimate answer here in a way it
+purchase, but a net and twenty minutes is a legitimate answer here in a way it
 is not for a 40 ft in-ground pool.
 
 **A pool already cleaned by a service you are keeping.** You are buying a machine
@@ -62,7 +62,7 @@ loosely.
   only one that scrubs the waterline.
 
 If your complaint is the ring of scum at the surface rather than what is on the
-floor, the waterline is a robot-only capability — and not every robot has it.
+floor, the waterline is a robot-only capability, and not every robot has it.
 
 ## What it costs to keep
 
@@ -88,10 +88,10 @@ the waterline is the real complaint, whether anything overhangs the water.
 The best robotic pool cleaner page ranks nine machines by the job each does best
 and names who should not buy each one. If you would rather answer questions than
 read a ranking, BotMatch asks eight about the pool itself and scores the whole
-catalogue against your answers — and it cannot see what anything pays us, which
+catalogue against your answers, and it cannot see what anything pays us, which
 is deliberate and explained in our editorial policy.
 
 The same arithmetic decides the other machines out there. A robot vacuum earns
-its place on the same test — how often the job comes round, and how much you
-resent doing it — and so does a grill-cleaning robot, which is the one people
+its place on the same test, how often the job comes round, and how much you
+resent doing it, and so does a grill-cleaning robot, which is the one people
 buy for the chore they put off longest.

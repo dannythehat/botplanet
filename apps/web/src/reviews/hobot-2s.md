@@ -20,7 +20,7 @@ is the clearest practical argument for this machine over a WINBOT.
 ## Who should look elsewhere
 
 Anyone choosing on documented specifications. HOBOT publishes less than ECOVACS
-does, and we have verified none of it — see the gaps below, which are the
+does, and we have verified none of it, see the gaps below, which are the
 longest part of this review for a reason.
 
 Anyone with sloped glass. That is the HUTT S55 Pro alone.
@@ -48,7 +48,7 @@ part of why two small tanks are enough.
 HOBOT's term, not ours, and it means path planning rather than anything that
 recognizes what it is looking at.
 
-Every machine here plans a route — the WINBOT range calls its version WIN-SLAM
+Every machine here plans a route, the WINBOT range calls its version WIN-SLAM
 and publishes a generation number for each model, which is more useful than a
 marketing phrase because you can at least tell a 5.0 from a 3.0. HOBOT gives no
 equivalent version, so there is nothing to compare against.
@@ -78,7 +78,7 @@ Buy it for the two tanks, which is a real and specific advantage nothing else
 here offers, if you have enough glass for refilling to be the annoying part.
 
 Do not buy it expecting to compare it properly against a WINBOT, because you
-cannot — the numbers that would let you are not published. That is not evidence
+cannot, the numbers that would let you are not published. That is not evidence
 the machine is worse. It is a reason to prefer a documented one if documentation
 matters to you, and a reason we would not put this at the top of a shortlist for
 a first-time buyer.

@@ -2,8 +2,8 @@
 cleaner that does a specific job reliably and does not pretend to do more. It plugs
 in, runs a two-hour cycle, climbs the walls, and never needs charging. If that is
 the job you have, it is one of the safest choices on the market. But it does **not**
-scrub the waterline, and a great deal of writing about this robot — including, until
-today, our own — implies that it does. If the greasy tide-mark at the tile line is
+scrub the waterline, and a great deal of writing about this robot, including, until
+today, our own, implies that it does. If the greasy tide-mark at the tile line is
 the thing bothering you, this is the wrong machine and no amount of scheduling will
 fix that.
 
@@ -29,7 +29,7 @@ because it is the single most likely reason someone buys this machine and ends u
 disappointed. The WYBOT C1 does the waterline for less than this costs, and the
 BuBlue Bubot 800P does it on mains power like this one.
 
-**If you want cordless**, obviously — this is a mains-powered cleaner with a 56 ft
+**If you want cordless**, obviously, this is a mains-powered cleaner with a 56 ft
 cable and a poolside power supply. That is a feature, not a compromise, but it is a
 choice you should make deliberately. The Polaris FREEDOM is the cordless machine at
 this end of the market.
@@ -48,7 +48,7 @@ Maytronics' technical specification for this model lists its cleaning coverage a
 
 This matters more than it sounds. "Climbs walls" and "cleans the waterline" get used
 interchangeably in product copy across the whole category, and they are not the same
-thing. A robot can drive up a wall — many do — without ever holding position at the
+thing. A robot can drive up a wall, many do, without ever holding position at the
 surface and brushing the narrow tile band where body oils, sunscreen and airborne
 grime collect into a visible ring. Waterline cleaning is a separate behavior, and
 it usually requires the machine to park itself at the surface deliberately.
@@ -74,7 +74,7 @@ A category page or a retailer listing may be describing a different variant.
 
 **Cycle:** a single default cycle of 120 minutes. There are no enhanced or
 alternative cleaning modes on this model, and no delay-start function is disclosed.
-You get one cycle, and it is a good length — two hours is enough for a thorough pass
+You get one cycle, and it is a good length, two hours is enough for a thorough pass
 on a pool at the upper end of its size range.
 
 **Brushes:** two, described by Maytronics as a Combine Brush. Note that this is a
@@ -103,7 +103,7 @@ The stated maximum pool length is **40 ft (12 m)**.
 
 The cable is **56 ft (17.1 m)**, with an anti-tangle swivel.
 
-Those two numbers do not match, and that is not an error — it is the normal
+Those two numbers do not match, and that is not an error, it is the normal
 relationship between the two. The cable has to reach from a poolside power supply,
 down into the water, and across the pool floor with slack to spare. The pool-size
 guidance is deliberately shorter than the cable length, because a robot that can
@@ -114,7 +114,7 @@ within a cycle.
 flagging that because you may encounter it. Where a manufacturer's own materials
 disagree, the technical specification is the number to trust, and the technical
 specification says 40 ft. If the specific product page for the SKU you are buying
-says otherwise, that page wins for that SKU — but do not assume it.
+says otherwise, that page wins for that SKU, but do not assume it.
 
 The anti-tangle swivel is worth a word. Corded cleaners twist their cable as they
 turn, and on a pool with corners or a freeform shape that twist accumulates over a
@@ -138,13 +138,13 @@ using a pool robot or quietly stop.
 
 Top-load means you lift the lid on top of the machine and pull the filter out from
 above, while the robot sits the right way up on the poolside. The alternative —
-bottom-access — means turning a wet, heavy machine over to get at the cartridge, and
+bottom-access, means turning a wet, heavy machine over to get at the cartridge, and
 it is the reason a lot of pool robots end up in a shed. Top-load is the better
 arrangement and it is a genuine reason to prefer this model.
 
 **The filter kit itself depends on which SKU you buy.** The current US listing
 specifies an Ultra-Fine Filter Kit. The global listing specifies a Fine Filter Kit.
-These are different products, and neither page is wrong — they describe different
+These are different products, and neither page is wrong, they describe different
 regional SKUs. We are not going to tell you which one is in the box, because that
 depends on the exact item the retailer ships. Check the listing.
 
@@ -169,7 +169,7 @@ feature that turns pool cleaning from a task into something that simply happens.
 
 **There is no physical remote control included**, and no remote is listed as
 available for this model. If you like the idea of manually steering the cleaner into
-a particular corner, that is not available here — the app is the only interface.
+a particular corner, that is not available here, the app is the only interface.
 
 Bluetooth support is not disclosed.
 
@@ -177,7 +177,7 @@ A general caution that applies to every app-controlled robot rather than this on
 specifically: an app is a dependency for as long as you own the machine. Ask what
 happens if the app stops being supported. On this model the answer is reassuring —
 the weekly timer is a scheduling function, and the cleaner is fundamentally a device
-that runs cycles — but it is the right question to ask of anything that connects.
+that runs cycles, but it is the right question to ask of anything that connects.
 
 ---
 
@@ -186,7 +186,7 @@ that runs cycles — but it is the right question to ask of anything that connec
 **Dry weight: 20.8 lb (9.45 kg).**
 
 That is the number on the box. It is not the number you lift. A pool robot comes out
-of the water full of water, and the working weight is meaningfully higher — the
+of the water full of water, and the working weight is meaningfully higher, the
 manufacturer does not publish a wet weight, and we are not going to invent one.
 Assume noticeably heavier than 21 lb and judge accordingly.
 
@@ -197,8 +197,8 @@ waterline parking function disclosed, and no retrieval hook is listed. In practi
 that means walking the cable to bring the machine to the side, then lifting it out
 by hand.
 
-If lifting a wet 10 kg machine out of a pool twice a week is a problem — and for
-some buyers it genuinely is — that is worth weighing before you buy, because it is
+If lifting a wet 10 kg machine out of a pool twice a week is a problem, and for
+some buyers it genuinely is, that is worth weighing before you buy, because it is
 the single most repeated physical interaction you will have with it.
 
 ---
@@ -210,7 +210,7 @@ the top-load filter system.
 
 **Warranty: 2.5 years.** Regional wording varies and the exact terms attach to the
 exact SKU, so confirm on the listing you are buying from. A caddy is not listed among
-the included items on the sources we checked — several retailers bundle one, and
+the included items on the sources we checked, several retailers bundle one, and
 several do not.
 
 ---
@@ -221,8 +221,8 @@ This is the part most reviews skip, and it is the part most likely to cost you.
 
 There are two SKUs in circulation:
 
-- **99996409-PCI** — the current US listing (UPC 850015249969)
-- **99996406-PCI** — the global listing
+- **99996409-PCI**, the current US listing (UPC 850015249969)
+- **99996406-PCI**, the global listing
 
 They are the same model family, and they are not identical on paper. Two documented
 differences:
@@ -238,7 +238,7 @@ you have an above-ground pool and you find a listing that explicitly confirms
 above-ground support for the exact item being shipped, that is your evidence. A
 global page describing a different SKU is not.
 
-This is not a criticism of Maytronics — regional variants are normal and the pages
+This is not a criticism of Maytronics, regional variants are normal and the pages
 are each accurate about their own product. It is a warning about buying from a
 review, including this one, without checking the listing in front of you.
 
@@ -248,13 +248,13 @@ review, including this one, without checking the listing in front of you.
 
 In the interest of not padding:
 
-- **Navigation technology** — not specified by the manufacturer
-- **Filter capacity** — not disclosed
-- **Surface-type compatibility** — not disclosed
-- **Bluetooth** — not disclosed
-- **Delay-start** — not disclosed
-- **Wet weight** — not published
-- **Whether a caddy is included** — depends on the retailer bundle
+- **Navigation technology**, not specified by the manufacturer
+- **Filter capacity**, not disclosed
+- **Surface-type compatibility**, not disclosed
+- **Bluetooth**, not disclosed
+- **Delay-start**, not disclosed
+- **Wet weight**, not published
+- **Whether a caddy is included**, depends on the retailer bundle
 
 Where a manufacturer does not publish a figure, we say so rather than borrowing one
 from a review site that borrowed it from another review site.
@@ -288,4 +288,4 @@ need to, because nothing on this robot is going to remind you.
 *Specifications from Maytronics' US and global product pages for SKUs 99996409-PCI
 and 99996406-PCI, accessed 3 August 2026. Manufacturer claims are attributed as
 such; judgements are BotPlanet's own. Prices, bundle contents and regional warranty
-terms change — confirm at the retailer before buying.*
+terms change, confirm at the retailer before buying.*

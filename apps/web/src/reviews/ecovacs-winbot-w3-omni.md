@@ -1,4 +1,4 @@
-10,000 Pa maximum and 3,300 Pa while moving — the strongest grip in this
+10,000 Pa maximum and 3,300 Pa while moving, the strongest grip in this
 catalogue, on the most expensive window robot we hold.
 
 The moving figure is the one that matters, and this is the only machine here
@@ -32,7 +32,7 @@ your glass looks the way it does. This is the honest rule-out and it applies to
 most people reading.
 
 **Anyone counting.** This is roughly double the W2 PRO. What the money
-buys is suction margin, a bigger tank and a newer navigation generation — not a
+buys is suction margin, a bigger tank and a newer navigation generation, not a
 cleaner pane.
 
 **Small panes.** 271 mm square is too big for glazing bars. The WINBOT Mini
@@ -56,7 +56,7 @@ maker will not tell you what it weighs.
 The newest generation ECOVACS ships, against 4.0 on the W2 machines and 3.0 on
 the W1 PRO.
 
-What that buys is route efficiency — fewer passes, less doubling back, a
+What that buys is route efficiency, fewer passes, less doubling back, a
 shorter cycle. What it does not buy is a different result at the end. A robot
 that takes eleven minutes and one that takes fourteen leave the same pane
 behind, and if you are not standing over it the difference is a number on a
@@ -72,7 +72,7 @@ an emergency lockout, an optocoupler sensor and a gravitational acceleration
 sensor among them.
 
 The tier count is the specification everybody quotes and it is close to
-meaningless on its own — ECOVACS publishes the number and not the breakdown, so
+meaningless on its own, ECOVACS publishes the number and not the breakdown, so
 twelve against ten tells you there are two more of something. The figure worth
 reading is the power-off hold, which is 30 minutes across this range, and the
 compound cable, which is what keeps the machine attached when the suction stops.

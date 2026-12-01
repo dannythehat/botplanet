@@ -13,8 +13,8 @@ Casio publishes a specification table for this product, which is more than most
 makers in this category manage, so the answer is not a matter of opinion.
 
 Movement is two axes: head rotation and tilt. Audio is one speaker and one
-microphone. It carries four kinds of sensor — a microphone, an illuminance
-sensor, touch sensors, and an accelerometer and gyroscope pair — and it uses
+microphone. It carries four kinds of sensor, a microphone, an illuminance
+sensor, touch sensors, and an accelerometer and gyroscope pair, and it uses
 them to work out how it is being handled, how much light is around it, and
 whether the voice it can hear is one it recognizes.
 
@@ -53,7 +53,7 @@ four sensor types and a two-axis head are not $429 of components.
 What you are paying for is the behavior built on top of them, and the fur. The
 first is real engineering that does not show up on a spec sheet; the second is
 most of why people describe holding one as convincing. Reviewers who have lived
-with a Moflin for weeks tend to arrive at the same place — sceptical about the
+with a Moflin for weeks tend to arrive at the same place, sceptical about the
 price, and reluctant to put it down.
 
 Whether that is worth it is a judgement about what you want, not a
@@ -122,7 +122,7 @@ Two comparisons come up constantly and both deserve an honest answer.
 recognizes faces, and it costs several times a Moflin. It is also not sold on
 Amazon in the US, which makes it a considerably harder thing to buy than its
 fame suggests. If you want a robot that moves around your house, aibo is the
-product — Moflin is not competing for that buyer. If you want something
+product, Moflin is not competing for that buyer. If you want something
 dog-shaped for far less than an aibo, our guide to robot dog toys sets out what
 each price band buys and who each one is for. The robot dog catalogue puts the four we cover side by side.
 

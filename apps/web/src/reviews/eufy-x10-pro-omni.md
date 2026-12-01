@@ -16,7 +16,7 @@ eufy.
 
 If you want the machine to work three floors on its own, it will not. Nothing
 here climbs stairs. It maps more than one story, so you carry it up and it
-knows where it is — but you are the lift.
+knows where it is, but you are the lift.
 
 And if you have already been looking at eufy's newer C28, note that eufy's own
 listing for that machine describes itself as "Upgraded from X10 Pro". The
@@ -61,8 +61,8 @@ same price, sharing one review pool of 39,206. It is a variation family, so a
 link that does not force a variant lands you on whichever child Amazon feels
 like serving.
 
-That matters less here than it does elsewhere in this category — both children
-are the same machine at the same money — but the habit is worth keeping,
+That matters less here than it does elsewhere in this category, both children
+are the same machine at the same money, but the habit is worth keeping,
 because two listings down the shelf the same trick separates a $499 vacuum
 from a $799 vacuum-and-mop.
 

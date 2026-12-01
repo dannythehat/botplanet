@@ -16,7 +16,7 @@ to it is the difference between a feature and a use.
 
 The dispenser is built in rather than an accessory. There is also an optional
 Interactive Module, sold separately, which Enabot does not price on the
-listing — budget for it as an unknown rather than a certainty.
+listing, budget for it as an unknown rather than a certainty.
 
 ## The rest of it
 
@@ -26,7 +26,7 @@ below the $359 Air 2 Plus.
 **Two-way talk**, driven manually from the app.
 
 **Auto-docking.** It takes itself back to charge, which on a treat robot
-matters more than on a plain camera — an empty battery means no treats.
+matters more than on a plain camera, an empty battery means no treats.
 
 **No subscription.** The listing answers the question outright: "Do I need a
 subscription to use ROLA PetPal? No."

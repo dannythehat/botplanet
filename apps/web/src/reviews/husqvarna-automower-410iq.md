@@ -37,8 +37,8 @@ network for centimetre accuracy, and the boundary can be a physical wire or a
 virtual one. That choice is worth more than it sounds.
 
 Every other wire-free mower in this catalogue is virtual-only. If satellite
-coverage in your garden turns out to be poor — a wall on one side, a mature
-canopy on the other — those machines have no fallback and you are returning
+coverage in your garden turns out to be poor, a wall on one side, a mature
+canopy on the other, those machines have no fallback and you are returning
 them. This one can fall back to wire, which is ugly, laborious and works.
 
 It also carries onboard radar for obstacles rather than a camera, along with
@@ -53,8 +53,8 @@ mowing on a 5 Ah battery and 108 minutes to charge. Sixty-two decibels.
 And a four-year warranty.
 
 That last one is the number to hold against the price. One year is the norm in
-this category — the Litter-Robot, the Casa Leo and most of these mowers ship
-with it — and four years on an outdoor machine with a drive train is a
+this category, the Litter-Robot, the Casa Leo and most of these mowers ship
+with it, and four years on an outdoor machine with a drive train is a
 different kind of commitment from a brand that has been building these since
 the nineties.
 

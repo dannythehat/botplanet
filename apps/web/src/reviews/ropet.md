@@ -22,7 +22,7 @@ Two honest readings of this. The generous one is that a relationship you have
 to build is worth more than one handed to you, which is exactly the argument
 for a real pet and the reason people find Ropet affecting. The unkind one is
 that a robot which withholds its headline feature for three weeks is well past
-most return windows by the time it delivers — Amazon's is thirty days, Ropet's
+most return windows by the time it delivers, Amazon's is thirty days, Ropet's
 is thirty days, and the unlock lands somewhere in the last week of both.
 
 Buy it knowing that. If you would be angry on day ten, this is the wrong
@@ -50,7 +50,7 @@ account, this is the machine built for that objection.
 Ropet's fur comes off and swaps. Nothing else in this category does that.
 
 Ropet's own store sells a Berry Blush Bunny fur at $39.00 and a Panda set —
-fur plus a sleeping mask — at $28.00. Amazon carries fur sets as separate
+fur plus a sleeping mask, at $28.00. Amazon carries fur sets as separate
 listings too.
 
 That makes Ropet the one robot pet here you can change your mind about. It also
@@ -65,7 +65,7 @@ it as "an allergy-free pet".
 That is an argument against a real animal, not against another robot, and it is
 the clearest use case here. A tenancy that forbids pets, a child who reacts to
 cats, a household where somebody is allergic and somebody else wants a
-companion — Ropet is a straightforward answer to all three, and warmer than the
+companion, Ropet is a straightforward answer to all three, and warmer than the
 alternatives because of the fur.
 
 ## Ropet against Moflin
@@ -87,8 +87,8 @@ interested in three weeks, that is an argument for Moflin, not for Ropet.
 
 ## Buying one
 
-Amazon's listing is the Pro configuration — its own packing list names the
-charging base that Ropet sells separately — and on the day we read it, **Amazon
+Amazon's listing is the Pro configuration, its own packing list names the
+charging base that Ropet sells separately, and on the day we read it, **Amazon
 was cheaper than Ropet's own store**: $299 against a $339 direct bundle. That
 is unusual and it may not hold, so it is worth checking both.
 
@@ -123,4 +123,4 @@ states it.
 **Whether the company lasts.** Ropet CO.LTD is new, sells mostly direct, and
 this category has already taught us what happens to a cloud-dependent robot
 when its maker stops trading. Most of Ropet runs offline, which is the best
-insurance available here — and it is insurance rather than a guarantee.
+insurance available here, and it is insurance rather than a guarantee.

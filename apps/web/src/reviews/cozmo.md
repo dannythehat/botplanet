@@ -69,7 +69,7 @@ are being asked to take.
 Vector's personality was never in the robot. Speech recognition and the
 conversational part ran on Anki's cloud, and when that infrastructure stopped
 being maintained the robots stopped answering. We tried the four old Anki
-endpoints — token, chipper, jdocs and accounts — on 8 August 2026 and got no
+endpoints, token, chipper, jdocs and accounts, on 8 August 2026 and got no
 response from any of them. We cannot tell you from that test alone whether the
 services are switched off, broken, or simply unreachable from where we sit; what
 we can tell you is that nothing answered.
@@ -84,7 +84,7 @@ functioning version of this ecosystem is the one maintained by volunteers.
 
 The community record says a judge in the Court of Common Pleas of Allegheny
 County appointed a receiver over Digital Dream Labs' and Anki's digital assets
-on **9 July 2026** — case GD-25-013191, with the receiver taking control of the
+on **9 July 2026**, case GD-25-013191, with the receiver taking control of the
 repositories, hosting accounts, domains, billing system and customer data.
 
 **We could not confirm that at the court.** It is reported by the Vector owner
@@ -116,16 +116,16 @@ performance review.
 Three coding robots that ship, from companies that are trading normally. Each
 one is reviewed here with its own rule-out.
 
-- **Sphero BOLT** — the one that grows with a child, from block coding into
+- **Sphero BOLT**, the one that grows with a child, from block coding into
   JavaScript. The closest thing to Cozmo's actual job, which was making
   programming feel like play.
-- **Makeblock mBot** — build it first, then code it. The cheapest real entry
+- **Makeblock mBot**, build it first, then code it. The cheapest real entry
   point here and the one for a child who wants to see the wiring.
-- **Ozobot Evo** — screen-free to start, with a marker pen and a line on paper,
+- **Ozobot Evo**, screen-free to start, with a marker pen and a line on paper,
   then app-based later. The right answer for a younger child.
 
 If what you actually wanted was the character rather than the coding, the
-companion robots category is the honest redirect — Vector 2.0 has its own review
+companion robots category is the honest redirect, Vector 2.0 has its own review
 here, with the same server problem stated plainly.
 
 ## The verdict

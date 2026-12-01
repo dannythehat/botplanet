@@ -11,7 +11,7 @@ navigation. Ten stages of protection and a stated 30-minute power-off hold.
 
 Read that against the WINBOT W2 PRO Omni and the interesting thing is how
 little separates them. The Omni is 5,500 Pa ±500 against this machine's 5,300
-±500 — two ranges that overlap almost completely. Same navigation, same nozzle
+±500, two ranges that overlap almost completely. Same navigation, same nozzle
 count, same tank, same modes. What the Omni adds is a 5.5 kg battery station.
 
 If your windows have power near them, that station is a large amount of money
@@ -20,7 +20,7 @@ for a problem you do not have.
 ## Who should look elsewhere
 
 Anyone whose windows are nowhere near a socket. That is the Omni's entire
-reason to exist and this machine cannot solve it — a cable is a cable, and
+reason to exist and this machine cannot solve it, a cable is a cable, and
 running one up a stairwell is exactly the chore that stops people cleaning
 those windows in the first place.
 
@@ -36,8 +36,8 @@ This is the one specification where the W2 PRO is genuinely behind its siblings
 rather than tied with them. ECOVACS gives the W2 PRO Omni and the W3 Omni twelve
 protection stages and this machine ten.
 
-We cannot tell you which two are missing — ECOVACS publishes the count and not
-the breakdown — so treat it as a difference on paper rather than a known
+We cannot tell you which two are missing, ECOVACS publishes the count and not
+the breakdown, so treat it as a difference on paper rather than a known
 weakness.
 
 The product artwork on this page prints **twelve**, and it is wrong. We are
@@ -60,7 +60,7 @@ substantially cheaper. That gap is most of the price difference between them.
 
 ## Weight, and why it is in the facts
 
-1.8 kg ±0.1, which makes this the heaviest robot in the WINBOT range — heavier
+1.8 kg ±0.1, which makes this the heaviest robot in the WINBOT range, heavier
 than the Omni's 1.6 kg, oddly, and well above the Mini's 1.3 kg.
 
 You lift it onto the glass and take it off again every time you use it, often at
@@ -97,7 +97,7 @@ complaint it is worth looking at; if you want to know what you are buying before
 you buy it, this one is documented and that one is not.
 
 **The Mini** is the small-pane machine, and it out-grips both of the models above
-it — a fact ECOVACS does not advertise, because it inverts the price ladder. On
+it, a fact ECOVACS does not advertise, because it inverts the price ladder. On
 glazing bars, bathroom windows and anywhere the machine has to live in a drawer,
 it is the better tool. On large glass its three cleaning modes and older
 navigation are the real limit, not its grip.
@@ -113,5 +113,5 @@ overlaps, minus a battery station most houses will never need.
 
 Buy the Omni instead only if you can name the windows with no socket near them.
 If you can, that is a real reason and the premium is fair. If you cannot, this
-is the machine, and BotMatch will tell you the same thing — it asks where the
+is the machine, and BotMatch will tell you the same thing, it asks where the
 power is before it asks about suction.

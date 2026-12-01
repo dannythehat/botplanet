@@ -70,8 +70,8 @@ where they do.
 Every published gradient figure is measured on dry grass, and no manufacturer we
 have read says so out loud.
 
-Grass that is wet with dew — which is exactly when these machines prefer to
-work, because nobody is on the lawn — carries perhaps two-thirds of the traction
+Grass that is wet with dew, which is exactly when these machines prefer to
+work, because nobody is on the lawn, carries perhaps two-thirds of the traction
 of the same slope at midday. If your maximum gradient sits within a few percent
 of a machine's rating, it will manage in July and spin in October.
 
@@ -87,7 +87,7 @@ machine that will be returned.
 Above roughly 50% on any part of the lawn, nothing in this category is a safe
 bet. A terraced garden with steps or retaining walls between levels is several
 lawns rather than one steep one, and it is a multi-zone problem before it is a
-gradient problem — an area the wire free robot lawn mower systems handle far
+gradient problem, an area the wire free robot lawn mower systems handle far
 better than a wired machine, because you can draw the zones instead of cabling
 them.
 
@@ -105,7 +105,7 @@ until nobody knows where the original figure came from, so every gradient below
 is the maker's own published figure.
 
 Two of the six climb properly: the Mammotion LUBA 3 AWD and the Dreame A3 AWD
-1000, both claiming eighty per cent — about 38.6 degrees — on four driven
+1000, both claiming eighty per cent, about 38.6 degrees, on four driven
 wheels. The Dreame is the cheaper of the two and its ceiling is a quarter acre;
 the Mammotion comes in two sizes and covers up to three quarters. Everything
 else here stops between eighteen degrees and forty-five per cent, and our

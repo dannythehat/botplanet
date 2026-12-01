@@ -7,8 +7,8 @@ This is a steep small garden's mower and it is built for nothing else.
 
 ## Who should not buy this
 
-Anybody with more than a quarter acre. Dreame rates it at 1,000 m² — about
-10,764 square feet — and the lawn matcher treats a rated area as a rule-out
+Anybody with more than a quarter acre. Dreame rates it at 1,000 m², about
+10,764 square feet, and the lawn matcher treats a rated area as a rule-out
 rather than a ranking, because a mower that cannot finish is not a slow mower,
 it is an unfinished lawn. Over that, the LUBA 3 AWD 1500H covers 0.37 acre and
 the 3000H covers 0.75.
@@ -26,7 +26,7 @@ Dreame's mowers are the A3 AWD 1000 and the A3 AWD Pro.
 We recorded the failure and did not silently substitute, because a successor is
 a different product and has to be judged on its own. This page is the judging.
 If you arrived here looking for an A1, that is what happened to it as far as we
-can see from outside — and we cannot tell you whether it was withdrawn or never
+can see from outside, and we cannot tell you whether it was withdrawn or never
 existed under that name.
 
 ## OmniSense 3.0, and why it suits a steep garden
@@ -36,8 +36,8 @@ existed under that name.
 That distinction decides more purchases in this category than any other, and
 almost nobody leads with it. A mower that finds itself by satellite is defeated
 by a canopy of mature trees or a tall building close by, and there is no setting
-that fixes it. Steep gardens are frequently wooded gardens — banks are where
-people plant things — so a machine that climbs but needs clear sky solves half
+that fixes it. Steep gardens are frequently wooded gardens, banks are where
+people plant things, so a machine that climbs but needs clear sky solves half
 the problem.
 
 Cutting height runs 1.2 to 3.9 inches, which is a wider range than the Segway,
@@ -49,10 +49,10 @@ long. It crosses obstacles up to 2.17 inches, and EdgeMaster trims to within
 
 38.7 degrees. To put it beside the rest of what we hold:
 
-- This machine and the Mammotion LUBA 3 AWD — 80%
-- Husqvarna Automower 410iQ — 45% inside the area, 15% at the boundary
-- Segway Navimow i110N and WORX Landroid Vision — 30%
-- eufy E15 — 18°
+- This machine and the Mammotion LUBA 3 AWD, 80%
+- Husqvarna Automower 410iQ, 45% inside the area, 15% at the boundary
+- Segway Navimow i110N and WORX Landroid Vision, 30%
+- eufy E15, 18°
 
 The Husqvarna's second figure is the one to think about if you are comparing:
 a machine can be rated to cut a slope and not rated to run along its edge, and
@@ -62,7 +62,7 @@ the edge is where a bank meets a fence.
 
 Dreame publishes slope, drive, coverage, cutting height, obstacle crossing,
 edge distance and the navigation stack. It does not publish a cutting width for
-the A3 AWD 1000 anywhere we could read — the 15.8-inch dual-blade figure in
+the A3 AWD 1000 anywhere we could read, the 15.8-inch dual-blade figure in
 circulation belongs to the Pro, which is a different and dearer machine, and we
 are not carrying it across.
 

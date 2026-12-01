@@ -36,7 +36,7 @@ in November should know that the warranty runs out in February.
 
 It reacts. Touch it and it responds, pick it up and it responds differently,
 leave it alone and it sulks. The face is a 1.54-inch OLED and the expressions
-are the product — four EM3 servos move the body, and the animation work is
+are the product, four EM3 servos move the body, and the animation work is
 better than the price suggests.
 
 **Two Eiliks interact with each other**, which is why Energize Lab sells a pair
@@ -45,7 +45,7 @@ small ongoing scene on your desk. Whether that is worth an extra $130 is a
 personal question, but the pair is not a gimmick.
 
 It does not hold conversations. There is no assistant here, no questions
-answered and no microphone listening to the room — which for a lot of buyers is
+answered and no microphone listening to the room, which for a lot of buyers is
 the feature rather than the gap.
 
 ## The range, and what the DQ actually is
@@ -53,21 +53,21 @@ the feature rather than the gap.
 Energize Lab sells five things and the names do not explain themselves. These
 are the maker's own prices, read the same day.
 
-**Eilik — $139.99.** The one this review is about and the one to buy first.
+**Eilik, $139.99.** The one this review is about and the one to buy first.
 
-**Eilik DQ — $199.98.** DQ is Desert Quester. It is the same hardware in a
+**Eilik DQ, $199.98.** DQ is Desert Quester. It is the same hardware in a
 desert color scheme, with an exclusive Monster Shooter game, a three-weapon
 accessory kit and its own animations. Sixty dollars for a skin, a game and some
 props. If you want the character, buy the base Eilik; if you have one already
 and want the other thing, that is what the premium buys.
 
-**Eilik AI Station — $99.** The dock that adds voice chat and face recognition,
+**Eilik AI Station, $99.** The dock that adds voice chat and face recognition,
 which is how you get conversation out of this range. Budget for it if talking
 is the point.
 
-**Panxer — $119.90.** A remote-control vehicle for Eilik to ride. Not a robot.
+**Panxer, $119.90.** A remote-control vehicle for Eilik to ride. Not a robot.
 
-**Eiliko — $59.90.** A smaller, different product rather than a cheap Eilik.
+**Eiliko, $59.90.** A smaller, different product rather than a cheap Eilik.
 
 The trap for a buyer is that Amazon lists most of these under one brand with
 similar artwork. Check the name before ordering: DQ, Station, Panxer and Eiliko
@@ -85,7 +85,7 @@ this product's audience it plainly is.
 ## Who this is for
 
 Someone who wants character on a desk without an account. No login, no cloud,
-no monthly charge, no microphone listening — Eilik is self-contained in a way
+no monthly charge, no microphone listening, Eilik is self-contained in a way
 almost nothing else in this category is.
 
 It suits a teenager or an adult more than a small child, despite the toy
@@ -115,7 +115,7 @@ daily by design, and no maker publishes a cycle count.
 **Whether the app keeps being updated.** Energize Lab promises regular updates
 through its cross-platform software and has delivered them so far. Nothing
 guarantees that continues, and unlike Vector there is no subscription revenue
-funding it — which cuts both ways.
+funding it, which cuts both ways.
 
 **How the Amazon colors differ from the store's.** Energize Lab lists Blue and
 Pink; Amazon carries more, and we have not verified each one against the

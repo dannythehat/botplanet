@@ -2,13 +2,13 @@ A four-year-old programs the Sphero indi by putting colored cards on the
 floor.
 
 No screen. No account. No app, unless you want one. It is one of three
-screen-free robots in this category — Botley and the Code and Go Robot Mouse
-are the other two — and $100 is what it costs.
+screen-free robots in this category, Botley and the Code and Go Robot Mouse
+are the other two, and $100 is what it costs.
 
 ## How a card becomes a program
 
 Lay the cards down. indi drives, reads the color under it, and does what that
-color means — turn, speed up, stop, celebrate.
+color means, turn, speed up, stop, celebrate.
 
 Green is go faster. Pink turns right. The child arranges a route, watches the
 robot take it, and changes a card when it goes wrong. That is a program: a
@@ -22,7 +22,7 @@ site sold as screen-free.
 
 Sphero sells a simplified drag-and-drop app for indi and it is optional.
 
-The reason to buy this over a $50 Sphero Mini is not capability — the Mini does
+The reason to buy this over a $50 Sphero Mini is not capability, the Mini does
 far more. It is that the Mini's entire experience lives inside a tablet, and a
 four-year-old with a tablet is doing something other than what you bought the
 robot for.

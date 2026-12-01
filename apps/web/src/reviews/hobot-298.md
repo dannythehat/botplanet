@@ -12,7 +12,7 @@ Someone who wants ultrasonic spray at the lower end of the range, and who is
 comfortable buying on a brand's reputation rather than on published numbers.
 
 HOBOT has been in this category a long time and the 298 has been sold for
-years, which is worth something — a machine that has been on the market that
+years, which is worth something, a machine that has been on the market that
 long and is still listed has not been quietly withdrawn after a wave of
 failures.
 

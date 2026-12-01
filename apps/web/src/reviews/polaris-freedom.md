@@ -2,7 +2,7 @@
 pools that cleans the floor, the walls and the waterline, runs for two and a half
 hours on a charge, and drops onto a contact dock afterwards with no plug to line up.
 There is no cable in the water and none to untangle. It is also one of the most
-expensive machines in this category, and the thing you are paying for — the battery —
+expensive machines in this category, and the thing you are paying for, the battery —
 is the one part of it guaranteed to be worse in five years than it is today.
 
 One number decides whether you should buy it at all, and Polaris publishes that
@@ -13,7 +13,7 @@ number in exactly one place: a marketing panel.
 ## Who this is for
 
 An in-ground pool, up to about 50 ft long, where the cord is the thing you actually
-hate. Not the cleaning, not the price — the cord. If you have spent a season
+hate. Not the cleaning, not the price, the cord. If you have spent a season
 unwinding a floating cable, walking a robot back to the shallow end, or fishing a
 tangle off the drain, the FREEDOM removes that entire category of annoyance rather
 than reducing it.
@@ -53,7 +53,7 @@ about its source, because we checked all four.
 
 The owner's manual does not state it. The quick start guide does not state it. The
 Polaris support page for SKU FFREEDOM does not state it. All three publish an
-operating **depth** range instead — minimum 15 in, maximum 13 ft — and say nothing
+operating **depth** range instead, minimum 15 in, maximum 13 ft, and say nothing
 at all about length.
 
 The only Polaris source that gives a length is the A+ content on the Amazon listing,
@@ -92,7 +92,7 @@ The battery is 9.6 Ah at 29.4 V DC, and it is the reason this machine exists. It
 also the reason it will not last like a corded one.
 
 Lithium-ion cells lose capacity with cycles and with heat, and a pool robot gets
-both. Nobody publishes a cycle life for this pack, us included — see the gaps
+both. Nobody publishes a cycle life for this pack, us included, see the gaps
 section. What is predictable is the direction: the runtime you get in year four will
 be shorter than the runtime you get in week one, and at some point the answer is a
 new battery rather than a new schedule.
@@ -115,7 +115,7 @@ is one source stated twice.
 
 Charging is four hours on the Easy-Charge dock. Polaris also says "under five hours"
 and "less than five hours" in two other places. Those are a ceiling rather than a
-rival figure — four falls inside five — and Polaris prints both itself, so we have
+rival figure, four falls inside five, and Polaris prints both itself, so we have
 not reconciled anything here that Polaris had not already.
 
 ---
@@ -142,7 +142,7 @@ one, and it handles mode selection, battery status and cycle-complete alerts. Th
 is no handset in the box. Control is the app or a slider on the unit itself.
 
 Here is the part worth reading twice. The owner's manual requires the **charging
-location** to have adequate Wi-Fi strength. Not the pool — the place the dock sits.
+location** to have adequate Wi-Fi strength. Not the pool, the place the dock sits.
 If your router is at the front of the house and your dock is going in a pump shed at
 the far end of the garden, you need to solve that before the robot arrives, not
 after. It is a genuine installation constraint and it appears in a manual almost
@@ -152,7 +152,7 @@ nobody reads before purchase.
 
 ## Weight, handling and getting it out
 
-Twenty pounds — 9.1 kg — for the cleaner itself. The manual states it plainly. The
+Twenty pounds, 9.1 kg, for the cleaner itself. The manual states it plainly. The
 packed weight is 33 lb and is a shipping figure, not a lifting one.
 
 **A correction, in the paragraph where the mistake lived.** Our own product record
@@ -172,7 +172,7 @@ are lifting it from the edge rather than reaching down for it. The unit measures
 The manual lists three things: the cleaner, the charging station, and a removal hook.
 
 The warranty is the honest gap on this page. Polaris references a Limited Warranty
-in the manual — inside an exclusion clause — and never states its term. The support
+in the manual, inside an exclusion clause, and never states its term. The support
 page states none. The A+ panels state none.
 
 **A second correction.** Our own product record claimed a two-year limited warranty
@@ -189,7 +189,7 @@ Polaris sells the FREEDOM, the FREEDOM SC, the FREEDOM LT and the FREEDOM Plus.
 Everything on this page describes the base FREEDOM, SKU **FFREEDOM**, also carrying
 the reference FR550CBR.
 
-The chassis designation in the manual is TYPE EB37 — and that code is shared with
+The chassis designation in the manual is TYPE EB37, and that code is shared with
 the FREEDOM Plus. So if you are checking a listing against a manual, the chassis code
 will not tell you which machine you are looking at. The SKU will.
 
@@ -223,7 +223,7 @@ most reviews of this machine will give you.
 ## The verdict
 
 The FREEDOM is the machine to buy if the cord is the problem and the budget can carry
-it. It cleans more surfaces than the corded mid-range — waterline included — and it
+it. It cleans more surfaces than the corded mid-range, waterline included, and it
 removes the single most irritating thing about owning a pool robot.
 
 What it does not do is escape physics. You are buying a wear part, at a premium, and

@@ -22,7 +22,7 @@ capability you will never use, from a brand we have verified less thoroughly
 than ECOVACS.
 
 Anyone who wants manufacturer-confirmed numbers before spending. Read the gaps
-section before you decide — it is longer here than on any other page in this
+section before you decide, it is longer here than on any other page in this
 category.
 
 ## The sloped-glass claim, and how much weight to put on it

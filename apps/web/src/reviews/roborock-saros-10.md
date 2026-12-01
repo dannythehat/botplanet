@@ -57,7 +57,7 @@ elsewhere.
 
 There is a second Amazon listing for the same model, B0DLH45139, carrying no
 price and 94 ratings against the pinned listing's 4,428. We cannot tell you
-what that listing is — a lapsed seller, a regional variant, a bundle — only
+what that listing is, a lapsed seller, a regional variant, a bundle, only
 that it exists and that it is not the one we pinned.
 
 ## Who should buy one

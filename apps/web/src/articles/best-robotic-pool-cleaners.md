@@ -11,7 +11,7 @@ figure, we say so instead of borrowing a number.
 
 The ranking is by job, not by score. A single ordered list would have to decide
 in advance whether your pool is above ground, whether your walls get dirty and
-whether leaves are your real problem — and it cannot, so it would quietly pick
+whether leaves are your real problem, and it cannot, so it would quietly pick
 for the largest group and be wrong for everyone else. Commission plays no part
 in the order; the reasoning behind that is in our editorial policy and our
 review methodology.
@@ -25,7 +25,7 @@ scum at the surface where sunscreen and body oils collect, and it is the one
 people buy a robot to fix.
 
 A robot can climb your wall and never touch that band. The Dolphin Nautilus CC
-Plus is exactly that machine — floor and walls, reliably, for years, and no
+Plus is exactly that machine, floor and walls, reliably, for years, and no
 waterline whatever the packaging suggests. If the ring is your complaint, the
 word to look for on the box is waterline, specifically, and the machines that
 claim it here are the Aiper Scuba S1, the WYBOT C1, the Aiper Scuba V3, the
@@ -38,7 +38,7 @@ An above-ground pool has a vinyl liner and a rounded join where the wall meets
 the floor. A machine built to grip plaster and drive up a vertical wall does not
 behave well in one, and most manufacturers simply do not rate their cleaners for
 it. Of the ten cleaners we hold, only four are rated for above-ground use, and
-the cheapest of them — the Aiper Seagull SE — is floor-only by design.
+the cheapest of them, the Aiper Seagull SE, is floor-only by design.
 
 That is not a compromise at that price. It is the correct product. A robot that
 promises to climb an above-ground liner and then fails to is worse than one that
@@ -53,7 +53,7 @@ means you run it twice.
 
 Longest reach here is the Aiper Scuba X1 Pro Max at 100 ft. The Aiper Scuba S1
 and the Polaris FREEDOM are both rated to about 50 ft, the Dolphin Nautilus CC
-Plus to 40, and the Dolphin Proteus DX4 Plus to 33 — shorter than most people
+Plus to 40, and the Dolphin Proteus DX4 Plus to 33, shorter than most people
 assume from a Maytronics machine at that price. Where a maker publishes area
 instead, the comparison table below shows the area rather than printing "not
 disclosed" against a rating that exists.
@@ -63,7 +63,7 @@ disclosed" against a rating that exists.
 If your pool sits under trees, the robot is not your first purchase. A floor
 cleaner deals with leaves after they have sunk, stained and started to break
 down. A skimmer takes them off the surface before any of that happens, and the
-two are different product classes doing different jobs — which is why the Betta
+two are different product classes doing different jobs, which is why the Betta
 SE Plus is in our catalogue but is not on this list. The solar pool skimmers have a
 page of their own, where the Betta sits beside the Aiper EcoSurfer S2 and the
 Beatbot iSkim.
@@ -94,7 +94,7 @@ manufacturer in four years. The Dolphin Nautilus CC Plus and the Dolphin Proteus
 DX4 Plus are both current products, and the BuBlue Bubot 800P makes the corded
 case in the upper mid-range with published figures several larger brands withhold.
 
-Buy cordless because the cable is the specific thing you hate — untangling it,
+Buy cordless because the cable is the specific thing you hate, untangling it,
 positioning the float, tripping over it. That is a real reason. "It is newer" is
 not, and the full argument, including the seven cordless machines ranked against
 each other, is on the cordless page.
@@ -109,7 +109,7 @@ record, and it is named in the corded section rather than given an award of its 
 
 Nothing has been left out because of what it pays. If you want the reasoning for
 your own pool rather than in general, BotMatch asks eight questions about the
-pool itself and scores the catalogue against your answers — and it cannot see
+pool itself and scores the catalogue against your answers, and it cannot see
 commission, by design.
 
 If you have not decided that you want one yet, start a level up:

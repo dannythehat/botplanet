@@ -1,7 +1,7 @@
 **The short answer.** The Bubot 800P Gen2 is the corded contrarian of our
 catalogue's upper half. While every flagship went cordless, BuBlue built a
 corded robotic pool cleaner that never runs out mid-clean, scrubs the waterline,
-climbs steps, and publishes more real numbers than several bigger brands — 3,566 GPH, a
+climbs steps, and publishes more real numbers than several bigger brands, 3,566 GPH, a
 150-watt motor, four brushes, two suction ports, six liters of basket. It costs
 about $800 and carries a stated one-year warranty, which half this catalogue
 cannot manage.
@@ -14,8 +14,8 @@ anything BuBlue actually states. Both get sections below.
 
 ## Who this is for
 
-A pool up to 1,076 sq ft whose owner wants every wet surface handled — floor,
-walls, waterline, plus steps and platforms — without owning a battery. Corded means
+A pool up to 1,076 sq ft whose owner wants every wet surface handled, floor,
+walls, waterline, plus steps and platforms, without owning a battery. Corded means
 the cycle never dies at the far end of the pool, nothing degrades over five
 summers, and the machine weighs whatever it weighs forever.
 
@@ -33,7 +33,7 @@ we cover. A young brand earning trust with numbers is worth encouraging.
   the same zones cordless for less.
 - **Your pool is much over 1,000 sq ft.** The Aiper Scuba X1 Pro Max carries a
   100 ft length rating; this machine is rated by area, and modestly.
-- **You want the surface skimmed.** Floor, walls, waterline — not floating leaves.
+- **You want the surface skimmed.** Floor, walls, waterline, not floating leaves.
 - **You want a decade-old brand behind the warranty.** BuBlue is new. The warranty
   is real and stated; the track record is short, and we will not pretend
   otherwise.
@@ -42,11 +42,11 @@ we cover. A young brand earning trust with numbers is worth encouraging.
 
 ## A correction about the brand, first
 
-Our own records said, until today, that BuBlue had no reachable website — that the
+Our own records said, until today, that BuBlue had no reachable website, that the
 only way to meet this manufacturer was its Amazon storefront. That was wrong, and
 the error was ours: we had recorded the wrong domain. BuBlue's real site resolves,
 carries a full product page for this machine, and answered half the questions this
-review needed — including the warranty, the suction figures and the filter
+review needed, including the warranty, the suction figures and the filter
 fineness, none of which the Amazon listing states.
 
 We flag it for two reasons. First, honesty: several caveats we might have written
@@ -60,12 +60,12 @@ who only knows the Amazon listing would never find them.
 
 BuBlue sells this machine on "unlimited corded power", and the phrase is fair: no
 runtime figure appears anywhere on this page because none exists. The cycle runs
-until it is done. Nothing charges overnight, nothing ages on a calendar — the
+until it is done. Nothing charges overnight, nothing ages on a calendar, the
 argument we made for the corded Dolphins, made here with more zones covered.
 
 One number needs guarding. Our research puts the cable at about fifty feet, and a
 fifty-foot cord is **not** a fifty-foot pool rating. BuBlue rates this machine by
-area — 1,076 sq ft — and the cord has to run from the wall socket, down the deck
+area, 1,076 sq ft, and the cord has to run from the wall socket, down the deck
 and across the water. The cable management is BuBlue's TangleEase system, and
 tangling is the honest historical weakness of every corded machine; we have not
 tested whether the trademark beats the physics.
@@ -81,19 +81,19 @@ suction". Tank-style tracks carry it up walls and over steps.
 Strip the branding and the plain numbers remain, and they are respectable: more
 claimed flow than the Dolphin Nautilus CC Plus, less than Aiper's cordless
 flagships, from a machine that never has to budget a battery. As always, GPH is
-the manufacturer's pump rating, not an independent measurement — but a maker that
+the manufacturer's pump rating, not an independent measurement, but a maker that
 states motor wattage and port count is showing more of its working than most.
 
 ---
 
 ## Four zones, and what "shallow" really means here
 
-Floor, walls, waterline and shallow areas — the same four-zone shape as the Aiper
+Floor, walls, waterline and shallow areas, the same four-zone shape as the Aiper
 Scuba S1, from the listing's own title, with steps and platforms claimed on top.
 
 Here is the nuance our own artwork gets ahead of. Our creative says the machine
 cleans in water as shallow as twelve inches. BuBlue's actual words are different:
-its smart sensors "**bypass** shallow zones and obstacles" — that is,
+its smart sensors "**bypass** shallow zones and obstacles", that is,
 it detects the shallow end and avoids getting stuck there. Detecting and surviving
 a shallow zone is not the same claim as cleaning one, no source we read states a
 minimum operating depth, and the twelve-inch figure appears nowhere but our own
@@ -127,7 +127,7 @@ a machine rated by area and able to climb walls serves either, with BuBlue's own
 emphasis on the above-ground case.
 
 If your pool is a large tiled in-ground one, nothing we read rules this machine
-out — but nothing puts BuBlue's weight behind it either, and the brands that state
+out, but nothing puts BuBlue's weight behind it either, and the brands that state
 in-ground ratings plainly are a click away.
 
 ---
@@ -172,6 +172,6 @@ $800 with nothing to charge and nothing to age.
 
 Buy it eyes-open on the two soft spots: the brand's track record is as new as the
 machine, and the shallow-water story is avoidance, not cleaning, whatever any
-picture — including ours — might suggest. If those are acceptable, this is the
+picture, including ours, might suggest. If those are acceptable, this is the
 strongest corded case on the site. If they are not, the Aiper Scuba S1 runs the
 same zones on a battery, and the Dolphin name costs about the same.

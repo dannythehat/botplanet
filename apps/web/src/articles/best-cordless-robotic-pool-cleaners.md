@@ -16,7 +16,7 @@ thing you give up in exchange is real and it is on a timer.
 ## Runtime is the spec that decides it
 
 A cordless robot has to finish your pool on one charge. One that stops at eighty
-per cent does not leave the pool eighty per cent clean — it leaves a visible
+per cent does not leave the pool eighty per cent clean, it leaves a visible
 stripe, and you run the whole cycle again tomorrow.
 
 Across this catalogue runtime runs from 90 minutes on the Aiper Seagull SE to
@@ -33,7 +33,7 @@ figure nobody stated.
 
 This was true and it is worth saying loudly that it has stopped being true. Six
 of the seven machines on this page climb walls and scrub the waterline. Two of
-them — the Aiper Scuba X1 Pro Max and the AquaSense 2 Ultra — also skim the
+them, the Aiper Scuba X1 Pro Max and the AquaSense 2 Ultra, also skim the
 surface, which no corded machine in our catalogue does at all.
 
 The exception is the Aiper Seagull SE, and it is the exception on purpose: floor
@@ -48,11 +48,11 @@ years than it is today, and on most of these it is not a part you can replace
 yourself.
 
 That single fact changes what you should compare. On a corded machine the
-warranty covers a motor, a gearbox and some seals — parts that either work or
+warranty covers a motor, a gearbox and some seals, parts that either work or
 have failed. On a cordless machine the warranty is the only commitment anybody
 makes about the part that fades gradually rather than breaking. The terms across
 this page are 2 years on the WYBOT C1, 3 years on the Aiper Scuba X1 Pro Max, and
-a 3-year full replacement term on the AquaSense 2 Ultra — which is the strongest
+a 3-year full replacement term on the AquaSense 2 Ultra, which is the strongest
 answer to this problem anyone in the catalogue offers. Aiper does not publish a
 warranty term for the Aiper Scuba V3 at all, and that absence is worth noticing
 on a machine whose whole premium is its electronics.
@@ -79,7 +79,7 @@ fire while charging, five of them with property damage, no injuries. Aiper
 states the affected batch numbers begin SN 61. Owners were given a free Scuba S1.
 
 Read those two together and the shape of the problem is charging, not swimming.
-Both hazards live in the mains side of the machine — one in a cord plugged in
+Both hazards live in the mains side of the machine, one in a cord plugged in
 without its adapter, one in the adapter itself. Neither describes a robot
 igniting in a pool.
 
@@ -88,13 +88,13 @@ igniting in a pool.
 The CPSC recall database holds two Aiper recalls and no others. Neither names
 any of these:
 
-- **Aiper Seagull SE** — not recalled. Read this one twice, because the machine
+- **Aiper Seagull SE**, not recalled. Read this one twice, because the machine
   that *was* recalled is the Seagull **Pro**, and the names are one word apart.
   Different model, different price, different product.
-- **Aiper Scuba S1** — not recalled, and it is the machine Aiper was required to
+- **Aiper Scuba S1**, not recalled, and it is the machine Aiper was required to
   ship to recalled Seagull Pro owners as the remedy.
-- **Aiper Scuba V3 AI Vision** — not recalled.
-- **Aiper Scuba X1 Pro Max** — not recalled.
+- **Aiper Scuba V3 AI Vision**, not recalled.
+- **Aiper Scuba X1 Pro Max**, not recalled.
 
 ### What we could not verify
 
@@ -127,7 +127,7 @@ it in the shed.
 
 **What we have not done is measure any of this.** We have not tested cell
 longevity on a single machine in this catalogue, and no manufacturer here
-publishes a cycle-life figure — not a number of charges, not a capacity-after-N
+publishes a cycle-life figure, not a number of charges, not a capacity-after-N
 -cycles curve, nothing. The warranty term is the only number anybody commits to,
 which is why it does so much work in the section above.
 
@@ -146,8 +146,8 @@ Three cases, plainly.
   for them.
 - **You do not want a large battery charging in your garage.** Both Aiper
   recalls were charging faults, and a corded machine has no charge cycle to get
-  wrong. If that risk is the one that bothers you — and for some owners it is
-  the whole decision — the Dolphin Nautilus CC Plus and the BuBlue Bubot 800P
+  wrong. If that risk is the one that bothers you, and for some owners it is
+  the whole decision, the Dolphin Nautilus CC Plus and the BuBlue Bubot 800P
   run on mains power and store with nothing in them.
 
 None of that makes cordless the wrong purchase. It makes "cordless" a preference
@@ -159,7 +159,7 @@ easier thing to decide honestly.
 Three machines on this page are rated for an above-ground pool: the Aiper Seagull
 SE, the Aiper Scuba S1 and the WYBOT C1. An above-ground liner is vinyl with a
 rounded join where the wall meets the floor, and a robot built to grip plaster
-and drive up a vertical wall does not behave well in one — which is why the other
+and drive up a vertical wall does not behave well in one, which is why the other
 four are rated for in-ground pools only.
 
 If yours is above ground, that is the whole shortlist: the Aiper Seagull SE if
@@ -170,7 +170,7 @@ well.
 ## Get the answer for your own pool
 
 Everything above is general, and a pool is not. BotMatch asks eight questions
-about the pool itself — length, type, what actually gets dirty, whether the cable
-is the thing you hate — and scores the whole catalogue against the answers. It
+about the pool itself, length, type, what actually gets dirty, whether the cable
+is the thing you hate, and scores the whole catalogue against the answers. It
 cannot see what anything pays, by design; the reasoning is in our editorial
 policy and our review methodology.

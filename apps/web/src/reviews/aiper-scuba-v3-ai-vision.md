@@ -6,14 +6,14 @@ the finest filter rating of anything we list.
 
 It is also a machine whose headline numbers are the manufacturer's own benchmarks,
 whose "7 days on one charge" means something different from what it sounds like, and
-which puts a camera in your pool — a sentence that deserves its own section, and
+which puts a camera in your pool, a sentence that deserves its own section, and
 gets one.
 
 ---
 
 ## Who this is for
 
-An in-ground pool that collects real debris — leaves, sand, twigs — where the owner
+An in-ground pool that collects real debris, leaves, sand, twigs, where the owner
 wants the robot to decide for itself what needs doing. The camera is not a gimmick
 aimed at that pool: a robot that can see a drift of sand goes where the sand is,
 and a blind one covers the same ground on a schedule whether it is dirty or not.
@@ -29,7 +29,7 @@ app pings your phone when the robot is waiting at the waterline to be lifted out
 - **Your pool is above ground.** Aiper lists this machine for in-ground pools.
 - **You want a stated maximum pool length.** Aiper publishes an area, not a length.
   If you want a manufacturer to tell you "rated to 50 ft", this manufacturer does
-  not do that — the Aiper Scuba X1 Pro Max and the Polaris FREEDOM both carry real
+  not do that, the Aiper Scuba X1 Pro Max and the Polaris FREEDOM both carry real
   length ratings.
 - **You are not comfortable with a camera in the water.** Reasonable. Read the
   privacy section, then decide.
@@ -40,19 +40,19 @@ app pings your phone when the robot is waiting at the waterline to be lifted out
 
 ## What the camera actually does
 
-Aiper's claim, from its own page: a 2-metre detection range — 6.6 ft — and more than
+Aiper's claim, from its own page: a 2-metre detection range, 6.6 ft, and more than
 twenty kinds of debris recognised, from leaves down to fine sand. The robot uses that
 to plan a route toward what it sees rather than sweeping blind, and Aiper says this
 cuts unnecessary movement and raises cleaning efficiency "up to 10×".
 
 Take those as what they are. The detection range and the debris list are design
 specifications, and we report them as Aiper's. The 10× figure is a marketing
-benchmark against an unnamed baseline — presumably Aiper's own non-camera robots —
+benchmark against an unnamed baseline, presumably Aiper's own non-camera robots —
 and no independent body has measured it. A camera robot being *faster to a visible
 mess* is mechanically plausible; a specific multiple is advertising.
 
 What the camera genuinely changes is night work. The V3 carries headlights, and
-Aiper markets a night-cleaning mode — a robot that navigates by sight needs to bring
+Aiper markets a night-cleaning mode, a robot that navigates by sight needs to bring
 its own light, and does.
 
 ---
@@ -62,7 +62,7 @@ its own light, and does.
 This is the claim most likely to be misread on this page, so we will spell it out.
 
 It does not mean 168 hours of runtime. It means the robot's AI Navium mode builds a
-weekly cleaning plan — sized to your pool, adjusted for weather and cleaning history
+weekly cleaning plan, sized to your pool, adjusted for weather and cleaning history
 — and spreads short autonomous cleans across seven days so that one charge covers
 the week. Aiper's own wording is "7 days on just one charge", and the plan is the
 mechanism.
@@ -94,7 +94,7 @@ gets used all season and one that stays in the shed.
 A multi-layer basket: a 180-micron mesh for leaves and grit, backed by a 3-micron
 layer that Aiper says traps sand, pollen and "invisible contaminants".
 
-Three microns is by far the finest filtration figure of anything we list — the WYBOT
+Three microns is by far the finest filtration figure of anything we list, the WYBOT
 C1 publishes 180, the Betta skimmer 200, and Maytronics publishes nothing at all for
 the two Dolphins we cover. Credit where due: Aiper puts a number on the thing most
 manufacturers leave vague.
@@ -113,7 +113,7 @@ pictures of your garden go?
 
 Aiper's answer, printed on its own product page, is TÜV-certified data privacy
 protection. That is a real third-party certification scheme and a stronger answer
-than silence — and it is also the entirety of what is published. What is processed
+than silence, and it is also the entirety of what is published. What is processed
 on the robot, what reaches Aiper's servers, and what the app can access are not
 spelled out anywhere we could read.
 
@@ -125,13 +125,13 @@ in our catalogue cleans without one.
 
 ## Weight, the dock, and daily handling
 
-18.1 lb — 8.2 kg — with a 955-gram battery inside, and 17.5 × 15 × 8.6 inches. All
+18.1 lb, 8.2 kg, with a 955-gram battery inside, and 17.5 × 15 × 8.6 inches. All
 three figures from the listing's details table, and the weight matches Aiper's own
 "Featherlight" page copy exactly, which is not something we get to write often.
 
 Charging is a wireless contact dock: set the robot on it, no cable to plug, and the
 dock lives outdoors. Between the dock, the waterline parking and the app alert, the
-daily routine is genuinely one-handed — which is the point of the weight.
+daily routine is genuinely one-handed, which is the point of the weight.
 
 ---
 
@@ -144,7 +144,7 @@ details table, is simply "Aiper Scuba V3".
 
 Aiper publishes no SKU or model number for any Scuba machine, so the models separate
 only by name and page. Two ASINs exist for the V3 and they are color variants —
-Gray and Blue — not different specifications. The machines to avoid confusing it
+Gray and Blue, not different specifications. The machines to avoid confusing it
 with are the Scuba S1, X1 and X1 Pro Max, which are different robots at different
 prices, and Aiper's naming does nothing to help you.
 
@@ -177,8 +177,8 @@ months, never charging in the sun.
 
 Written from published sources and no pool:
 
-- **A maximum pool length.** Aiper states an area — owner research holds roughly
-  1,614 sq ft — and no length at all.
+- **A maximum pool length.** Aiper states an area, owner research holds roughly
+  1,614 sq ft, and no length at all.
 - **Runtime and charge time, verified.** The 180-minute and 5-hour figures are
   research, not something we have re-read from Aiper's page.
 - **A warranty term.** Aiper's site has a warranty process; we could not find a
@@ -195,7 +195,7 @@ Written from published sources and no pool:
 
 The Scuba V3 is the most interesting machine in our catalogue: the only one that
 senses what it is cleaning, the lightest full cleaner we list, and the holder of the
-finest published filter rating — at the same price as a corded Dolphin that does not
+finest published filter rating, at the same price as a corded Dolphin that does not
 touch the waterline.
 
 Buy it if your pool actually generates debris and you want the robot deciding where
@@ -203,5 +203,5 @@ to work. The camera earns its keep on leaves and sand, the handling is the best
 here, and Aiper publishes more numbers than most of its rivals.
 
 Hold back if you need a stated pool-length rating, a stated warranty, or certainty
-about what a camera in your water does with what it sees — because on all three,
+about what a camera in your water does with what it sees, because on all three,
 Aiper's published answer is thinner than its engineering deserves.

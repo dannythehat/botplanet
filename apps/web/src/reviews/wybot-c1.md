@@ -1,11 +1,11 @@
 **The short answer.** The WYBOT C1 is the value argument of our cordless class: floor,
 wall and waterline cleaning for pools up to 1,615 sq ft, five modes, a real app with a
-weekly cycle timer, a 2-year warranty — for about $500 from WYBOT's own store, and
+weekly cycle timer, a 2-year warranty, for about $500 from WYBOT's own store, and
 often less on Amazon. That is Seagull SE money doubled, for a machine that does
 roughly what the $850 class does.
 
 Two things to know before the details. Our own catalogue under-sold this machine
-until today — WYBOT rates it for above-ground pools too, and our database said
+until today, WYBOT rates it for above-ground pools too, and our database said
 in-ground only. And its Amazon listing history is the messiest we cover: the listing
 our records started with is dead, and the one our buy button now points at is
 confirmed by us, not machine-read. Both get their own sections.
@@ -14,7 +14,7 @@ confirmed by us, not machine-read. Both get their own sections.
 
 ## Who this is for
 
-A small-to-mid pool — above-ground or in-ground, WYBOT rates it for both — where the
+A small-to-mid pool, above-ground or in-ground, WYBOT rates it for both, where the
 budget stops well short of four figures but the job list does not: walls climbed,
 waterline scrubbed, steps and slopes included, on a battery with no cable to snag.
 
@@ -31,7 +31,7 @@ with real schedules mostly cost hundreds more.
   roughly double the area rating.
 - **You want the finest filter going.** The C1's stated fineness is 180 microns; the
   Aiper Scuba S1 puts a 3-micron layer behind that for a bit more money.
-- **You want the surface skimmed.** Floor, walls, waterline — nothing floating. That
+- **You want the surface skimmed.** Floor, walls, waterline, nothing floating. That
   is a Betta SE Plus, or the X1 Pro Max doing both jobs.
 - **You want a camera.** The C1 plans paths; it does not see. The Aiper Scuba V3
   watches where it is going.
@@ -46,7 +46,7 @@ In-Ground", for all pool shapes. Our verification record has held those words si
 until the day this review was written.
 
 That mattered more than it sounds. An above-ground pool owner asking BotMatch for a
-budget cordless machine is exactly the buyer this product exists for — and until
+budget cordless machine is exactly the buyer this product exists for, and until
 today BotMatch would not have offered it, steering them at machines that do less for
 the same money. Same class of mistake we fixed on the Aiper Scuba S1's waterline and
 the Dolphin Nautilus's, in both directions. The catalogue now says what WYBOT says,
@@ -64,7 +64,7 @@ The value case is simple to state. Floor-wall-waterline coverage, app scheduling
 a stated 2-year warranty is the $850-class feature list, and the C1's spec sheet
 gives up mainly two things against those machines: filter fineness and runtime
 headroom. If your pool fits inside 1,615 sq ft, the cheaper machine covers it, and a
-2-year stated term is longer than several pricier brands manage — Aiper's own S1
+2-year stated term is longer than several pricier brands manage, Aiper's own S1
 page states no term at all.
 
 ---
@@ -76,7 +76,7 @@ dual PVC brushes doing the scrubbing, from what it calls a triple-motor system. 
 always, GPH is the maker's pump rating, not an independent measurement.
 
 Our artwork needs three footnotes here, and honesty says we print them. The
-11.5 m³/h flow figure on our creative is the same 3,038 GPH in metric clothing — a
+11.5 m³/h flow figure on our creative is the same 3,038 GPH in metric clothing, a
 unit conversion, not a second source. The "65W" motor figure appears nowhere in
 WYBOT's published material that we have read; treat it as unsourced. And the
 "four-wheel drive" panel describes a machine that WYBOT pictures running on treads —
@@ -87,7 +87,7 @@ brush figures are WYBOT's own; those three garnishes are not.
 
 ## Five modes, six paths, and the S-path brain
 
-Full, floor, wall, wall-then-floor and eco floor — five modes, against six cleaning
+Full, floor, wall, wall-then-floor and eco floor, five modes, against six cleaning
 paths, driven by WYBOT's S-path and N-path planning. No camera and no sonar: this is
 the planned-path middle class, the same tier as the Aiper Scuba S1's WavePath, a
 step above the Seagull SE's random walk and a step below the Scuba V3's camera.
@@ -108,7 +108,7 @@ the week. The app's own description says it divides the default runtime evenly a
 warns that a low battery stops a cycle early.
 
 One arithmetic note, because both numbers are WYBOT's. The splits in our artwork —
-and in WYBOT's app copy — sum to 120 minutes, while the product page's headline
+and in WYBOT's app copy, sum to 120 minutes, while the product page's headline
 runtime says up to 150. The likeliest reading is that the timer divides a standard
 eco cycle rather than the maximum, but WYBOT does not say so, and we will not
 pretend it does. Either number covers a 1,615 sq ft pool's cleaning week; just do
@@ -118,12 +118,12 @@ not plan the schedule on the bigger one.
 
 ## Charging, battery and retrieval
 
-Three hours to charge, from WYBOT's own comparison table — the figure our charging
+Three hours to charge, from WYBOT's own comparison table, the figure our charging
 creative carries. The 4,600 mAh battery capacity printed beside it is our research;
 WYBOT's page does not state a capacity, and we would rather tell you that than let
 the artwork imply a source that does not exist.
 
-At the end of a cycle the C1 self-parks at the waterline for retrieval — WYBOT's
+At the end of a cycle the C1 self-parks at the waterline for retrieval, WYBOT's
 claim, and the sane design for a 17.6 lb machine in a pool you would rather not
 swim. Wet lifting is the whole handling story: this is one of the lighter
 wall-climbers we cover, and one owner review on WYBOT's page describes a 60-minute
@@ -138,14 +138,14 @@ Our records started with an Amazon listing for this machine that no longer exist
 it returns Amazon's own "couldn't find that page", and our register retired it the
 day that was discovered rather than letting a buy button point at a ghost. A second
 candidate was worse: a listing titled "2026 WYBOT C1" whose identity fields read
-C1 PLUS — a different machine that would have passed any check that reads titles.
+C1 PLUS, a different machine that would have passed any check that reads titles.
 
 The listing our buy button points at now was confirmed by us on 3 August against
 WYBOT's C1 exactly. Amazon blocks automated reading of it, so its identity rests on
 that human confirmation rather than machine-read fields, and our price checker
 reads it on a daily watch until its first clean pass. WYBOT sells C1, C1 Pro and
 C1 Max with no published model number, so the honest advice stands: check the
-listing says C1 — alone, no suffix — before you pay.
+listing says C1, alone, no suffix, before you pay.
 
 ---
 
@@ -171,8 +171,8 @@ Written from published sources and no pool:
 The WYBOT C1 is the best budget case in our catalogue for a pool with walls worth
 climbing: it does the floor-wall-waterline job, adds a genuinely useful weekly cycle
 timer, states a 2-year warranty that pricier brands will not match, and costs about
-$500. The spec sheet's compromises — a 180-micron filter with no ultra-fine layer,
-mid-pack runtime — are the honest kind you can see before buying.
+$500. The spec sheet's compromises, a 180-micron filter with no ultra-fine layer,
+mid-pack runtime, are the honest kind you can see before buying.
 
 What needs eyes-open acceptance is everything around the machine rather than in it:
 a young brand, an Amazon listing that has to be identity-checked by a person, and

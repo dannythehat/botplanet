@@ -1,7 +1,7 @@
 Botley programs by remote control, and the remote is the whole idea.
 
-A child presses directional buttons on a detachable controller — forward,
-turn, repeat — building a sequence of up to 80 steps. Detach the remote,
+A child presses directional buttons on a detachable controller, forward,
+turn, repeat, building a sequence of up to 80 steps. Detach the remote,
 press go, and Botley drives that exact sequence back. No app opens at any
 point. No login, no screen, no reading required to use it.
 
@@ -39,7 +39,7 @@ Five to seven, per Learning Resources' own rating, and specifically a child
 who cannot yet read fluently enough to follow an app's on-screen instructions
 unassisted. The remote's buttons are pictures and directions, not menus.
 
-A first coding toy, in other words — the thing you buy before you know
+A first coding toy, in other words, the thing you buy before you know
 whether the interest is real, in the same slot the Sphero Mini fills for an
 older child.
 
@@ -51,7 +51,7 @@ BOLT through text-based Python on one shared app. Outgrow Botley and the next
 step is a different toy entirely, not an upgrade.
 
 **Anyone counting on a specific piece count.** Learning Resources sells this
-under more than one packaging — different sources list 46 pieces, 77 pieces
+under more than one packaging, different sources list 46 pieces, 77 pieces
 and 78 pieces for what appears to be the same core set. What is consistent
 across every listing is the robot, the remote and activity cards; the exact
 card count is not something we would state with confidence.
@@ -59,7 +59,7 @@ card count is not something we would state with confidence.
 ## What we can and cannot tell you
 
 **The price is confirmed, not estimated.** $99.99, read directly off the
-live Amazon listing on 27 September 2026 — 4.5 stars across 1,900 ratings,
+live Amazon listing on 27 September 2026, 4.5 stars across 1,900 ratings,
 in stock. Earlier search results for this set had quoted anywhere from $64
 to nearly $85, which is why we waited to print a number until someone had
 actually opened the page. The buy button below shows whatever price our

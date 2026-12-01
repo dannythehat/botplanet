@@ -1,6 +1,6 @@
 The X50 Ultra's listing claims something none of the other ten machines in our
-robot vacuum catalogue claim: it climbs. Dreame states 2.36 inches — six
-centimetres — of obstacle crossing, which is a threshold or a raised doorway
+robot vacuum catalogue claim: it climbs. Dreame states 2.36 inches, six
+centimetres, of obstacle crossing, which is a threshold or a raised doorway
 rather than a lip.
 
 At $999.99 with 20,000 Pa, obstacle avoidance, 360-degree navigation and a

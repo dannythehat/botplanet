@@ -10,7 +10,7 @@ than the box it undercuts, which is the catch.
 ## Who should not buy this
 
 Anyone with a big cat. PETKIT states 3.3 to 22 lb, which sounds close to the
-Litter-Robot's 3 to 25 — but the entrance is 10.51 inches wide and 10.03 inches
+Litter-Robot's 3 to 25, but the entrance is 10.51 inches wide and 10.03 inches
 high, against 15.75 inches square. A 22 lb cat that fits the weight sensor may
 still decide that hole is not for it, and a litter box a cat refuses is worse
 than no litter box at all.
@@ -30,7 +30,7 @@ a pound of each other are indistinguishable, so the visit log is a single
 smeared line and the early warning it promises never arrives.
 
 Face recognition fixes that, and it is the thing worth paying for here. PETKIT
-also records soft-stool instances and detects yowling — both of which are the
+also records soft-stool instances and detects yowling, both of which are the
 sort of feature that sounds like a gimmick until a vet asks you when it
 started.
 
@@ -46,12 +46,12 @@ free. Extended recording needs PETKIT Care+ at a monthly fee.
 
 That is a better free tier than Whisker's, which gives seven days of history
 and gates two years behind Whisker+. Both companies are selling the same thing
-in the end — the long view of your cat's habits is the paid product — and
+in the end, the long view of your cat's habits is the paid product, and
 PETKIT is at least clear about which part it is.
 
 ## Litter, safety and the things PETKIT publishes that others do not
 
-It takes 99% of clumping litters — clay, tofu or mixed — provided particles
+It takes 99% of clumping litters, clay, tofu or mixed, provided particles
 stay under 12 mm long and 3 mm across, and it ships with two sifters so you can
 switch between tofu and bentonite. That is the widest litter compatibility of
 the four boxes here, and the opposite end of the scale from the PetSafe, which
@@ -65,7 +65,7 @@ publishes a count at all.
 
 ## What we could not find out
 
-PETKIT publishes more than the rest of this category — weight range, entrance
+PETKIT publishes more than the rest of this category, weight range, entrance
 dimensions, cylinder volume, waste bin volume, litter particle limits, unit
 weight, model number, warranty. It does not publish a decibel figure or a cycle
 time, and those are recorded as not disclosed.

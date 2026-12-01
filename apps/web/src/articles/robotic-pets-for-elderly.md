@@ -55,7 +55,7 @@ can be enjoyed has already failed this reader.
 **Weight and where it sits.** A lap animal wants to be heavy enough to feel
 present and light enough to lift with one hand. A desktop companion robot that
 lives on a table is a completely different proposition and suits a different
-person — someone who wants something to look at rather than something to hold.
+person, someone who wants something to look at rather than something to hold.
 
 **Batteries, not charging docks.** A dock the person has to remember, aim at and
 plug in is a machine that runs flat and stays flat. Replaceable batteries
@@ -117,7 +117,7 @@ motion and touch with head and paw movements, meows and a purr you can feel
 through the fur.
 
 Ageless Innovation has been selling these into care settings for years, and the
-Amazon listing carries 12,307 ratings averaging 4.5 — the largest body of real
+Amazon listing carries 12,307 ratings averaging 4.5, the largest body of real
 feedback on anything in this category by a wide margin. The manufacturer's own
 age-range field reads "Seniors", which is unusual honesty in a product that
 could easily have been sold as a toy.

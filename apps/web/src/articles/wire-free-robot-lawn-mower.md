@@ -64,7 +64,7 @@ Flexibility. That is the whole of it, and it is worth more than it sounds.
 
 Moving a border, adding a bed, or fencing off a vegetable patch is a minute on a
 phone rather than an afternoon with a pegging tool. Splitting a garden into
-zones — front, back, the strip down the side — stops being a wiring problem and
+zones, front, back, the strip down the side, stops being a wiring problem and
 becomes a line you drag. If you are the sort of person who rearranges a garden,
 that is the argument.
 
@@ -86,7 +86,7 @@ The honest answer is that RTK holds a line to a few centimetres when it can see
 the sky, and drifts when it cannot. Manufacturers publish the good number and
 not the bad one. A machine that loses its fix will normally stop and complain
 rather than keep mowing, which is the right behavior, but it means a garden
-with patchy signal produces a mower that halts a lot — and a mower that halts a
+with patchy signal produces a mower that halts a lot, and a mower that halts a
 lot is one you end up pushing back to its dock by hand.
 
 Judge the claim by where the antenna has to go. If the installation guide wants
@@ -96,7 +96,7 @@ and the tree question applies to you.
 ## Which specific machines
 
 Six are in the catalogue, all of them wire-free, and none of them uses the same
-navigation as all the others — which is the whole point of this page.
+navigation as all the others, which is the whole point of this page.
 
 Satellite positioning: the Segway Navimow i110N, on Network RTK with no antenna
 to mount. Camera only: the WORX Landroid Vision WR320 and the eufy E15, neither
@@ -122,7 +122,7 @@ Stand in your garden and look up.
 
 Clear sky over most of the lawn, and a layout you might change: RTK satellite,
 and the extra money is well spent. Heavy tree cover: either LiDAR, a
-vision-based machine, or the wire — and the wire will be the cheapest of the
+vision-based machine, or the wire, and the wire will be the cheapest of the
 three by a distance. An acre or more of open ground with a shed roof to mount an
 antenna on is the best case wire-free has.
 

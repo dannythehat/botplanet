@@ -1,4 +1,4 @@
-**Moxie does not work.** Not "works with limitations" — the company that made it
+**Moxie does not work.** Not "works with limitations", the company that made it
 shut down, the servers it depended on went off, and the robot on the desk stopped
 talking. We hold no buy button for it and we will not add one.
 
@@ -17,8 +17,8 @@ to more robots than this one.
 
 ## What happened
 
-Embodied sold Moxie as a companion for children — conversation, daily missions,
-reading, social and emotional learning — at **$799**.
+Embodied sold Moxie as a companion for children, conversation, daily missions,
+reading, social and emotional learning, at **$799**.
 
 None of that lived in the robot. Speech recognition, the conversation, the
 emotional inference: all of it ran on Embodied's servers. In late 2024 the
@@ -51,14 +51,14 @@ on your own network so a Moxie can work without Embodied.
 Read what it needs before you treat it as a rescue. From the project's own
 documentation, you need three things:
 
-- a computer on the same wireless network — a PC, Mac, Linux box or a Raspberry
+- a computer on the same wireless network, a PC, Mac, Linux box or a Raspberry
   Pi 5, left running;
 - **an OpenAI account with credits**, because speech-to-text and the
   conversation are billed to you now;
 - Docker.
 
 And it is not the whole product. The project says plainly that much of the
-content is supported — Daily Missions, Reading, Wild Workout — while newer
+content is supported, Daily Missions, Reading, Wild Workout, while newer
 modules including Ocean Explorer, Animal Faces and Story Maker are missing.
 
 So the honest description of a working Moxie in 2026: a robot kept alive by
@@ -70,7 +70,7 @@ thing to hand a seven-year-old expecting the robot from the advert.
 
 Reporting at the time of the shutdown said Moxie needed an update installed
 before the servers went off in order to be pointed at a local server afterwards,
-with the instructions emailed to owners around 30 December 2024 — about a month
+with the instructions emailed to owners around 30 December 2024, about a month
 before the deadline.
 
 **We could not confirm that requirement in OpenMoxie's own documentation.** We
@@ -100,17 +100,17 @@ we are not going to hint at a rescue that nobody has announced.
 If the reason Moxie appealed was a child having something to talk to, these are
 reviewed here and their companies are trading.
 
-- **Miko 3** — the closest replacement for what Moxie was sold as: a
+- **Miko 3**, the closest replacement for what Moxie was sold as: a
   conversational robot aimed at children, with content behind it. Our review is
   blunt about what you get without the subscription, which is the thing to read
   before buying.
-- **Loona** — a petbot rather than a tutor. If the appeal was company and play
+- **Loona**, a petbot rather than a tutor. If the appeal was company and play
   rather than lessons, this is the livelier machine.
-- **Ropet** — a small furry desk companion for somebody who wanted a creature,
+- **Ropet**, a small furry desk companion for somebody who wanted a creature,
   not a curriculum.
 
 And read the Vector 2.0 review before any of them. Vector has the same
-architecture Moxie had — the personality on somebody else's servers — and its
+architecture Moxie had, the personality on somebody else's servers, and its
 review is where we explain what that exposure costs.
 
 If the child is anxious rather than bored, the guide on robotic pets for elderly

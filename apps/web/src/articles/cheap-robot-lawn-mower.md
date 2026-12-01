@@ -1,6 +1,6 @@
 ## The short answer
 
-The cheapest sensible robot mower is a small, wired, single-zone machine — and
+The cheapest sensible robot mower is a small, wired, single-zone machine, and
 the money you save is real, because the expensive part of this category is
 navigation rather than cutting.
 
@@ -64,7 +64,7 @@ machine lasts.
 ## What you do not give up
 
 The cut. A budget machine takes a few millimeters off, most days, and drops the
-clippings back as mulch — which is the same thing the flagship does. Grass kept
+clippings back as mulch, which is the same thing the flagship does. Grass kept
 at one height by frequent cutting looks better than grass cut weekly, and that
 result has nothing to do with what you paid.
 
@@ -95,7 +95,7 @@ by the two numbers that rule machines out.
 
 The best budget robot lawn mower on that list is the WORX Landroid Vision WR320. It is
 rated for half an acre and it is the cheapest machine here by a distance that no
-feature list closes — the next cheapest rated for the same ground costs nearly
+feature list closes, the next cheapest rated for the same ground costs nearly
 two and a half times as much. What it will not do is climb: past thirty per cent
 it is outside its rating, and at that point you are into the money the rest of
 this page is about.

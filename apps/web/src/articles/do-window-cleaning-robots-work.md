@@ -9,7 +9,7 @@ area. Then it will reach the last centimetre against the frame, and it will not
 do that part as well as you would with a cloth.
 
 Whether that is worth it depends entirely on how many windows you have. For four
-windows, no — the setup takes longer than the job. For a house with glass
+windows, no, the setup takes longer than the job. For a house with glass
 everywhere, or windows you cannot safely reach, it is the difference between a
 chore you keep putting off and one that happens.
 
@@ -39,7 +39,7 @@ Both work. Neither scrubs the way a hand does.
 Two things, and you should understand both before you put one above a doorway.
 
 **A battery that only exists for the fall.** Almost every machine here runs on
-mains power. The internal battery is not for cleaning — it is there so that when
+mains power. The internal battery is not for cleaning, it is there so that when
 the power cuts, the fan keeps turning long enough for you to get the machine
 down. Makers call this power-off protection, and the number that matters is how
 many minutes it holds. Some publish it. Many do not, and where a maker writes a
@@ -111,6 +111,6 @@ Our ranked shortlist names nine machines by the job each does best and says who
 should not buy each one. The category page explains suction, safety and
 navigation in more depth. If you would rather answer questions than read a
 ranking, BotMatch asks about your glass and whether the window opens inwards,
-then scores the whole catalogue against your answers — and it cannot see what
+then scores the whole catalogue against your answers, and it cannot see what
 anything pays us, which is deliberate and set out in our editorial policy. What
 we check before recommending anything is in our review methodology.

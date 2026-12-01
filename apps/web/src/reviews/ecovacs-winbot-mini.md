@@ -19,7 +19,7 @@ machine here does.
 ## Who should look elsewhere
 
 **Anyone with large glass.** Three cleaning modes against seven on the W2 PRO,
-and WIN-SLAM 3.0 navigation — two generations behind the W2 machines and three
+and WIN-SLAM 3.0 navigation, two generations behind the W2 machines and three
 behind the W3 Omni. On a big pane the limitation is the route it takes, not the
 grip it has.
 
@@ -36,8 +36,8 @@ as much.
 Here is what that does not mean. A smaller, lighter robot needs less force to
 hold the same glass, so a high figure on a small machine and a lower figure on
 a large one can describe the same real margin. ECOVACS does not publish a
-moving figure for the Mini — the number that actually decides whether a robot
-holds while it travels — and it does publish one for the WINBOT W2 PRO Omni and
+moving figure for the Mini, the number that actually decides whether a robot
+holds while it travels, and it does publish one for the WINBOT W2 PRO Omni and
 the W3 Omni.
 
 So: a strong grip for its size, on the evidence available, and not proof that

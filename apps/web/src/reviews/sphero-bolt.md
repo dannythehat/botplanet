@@ -9,7 +9,7 @@ worth testing before you spend the difference.
 Draw a path with a finger. Snap blocks together. Type Python or JavaScript.
 
 Most coding robots stop at the second step. BOLT keeps going into text, in the
-same Sphero Edu app, on the same machine — so the child who starts at eight
+same Sphero Edu app, on the same machine, so the child who starts at eight
 drawing shapes is still using it at twelve writing loops. Nothing else here
 does that.
 
@@ -22,7 +22,7 @@ A programmable 8×8 grid on the shell. It displays messages, animations and
 sensor data.
 
 This sounds like decoration and is not. The weakness of block coding on a
-plain robot is that every program produces the same output — the thing moves.
+plain robot is that every program produces the same output, the thing moves.
 A child writes ten programs and watches ten rolls. With a matrix, the output
 of a program can be a face, a number, a scrolling word, so the code and the
 result stop feeling like the same event twice.
@@ -37,7 +37,7 @@ a help page titled "BOLT vs BOLT+".
 
 They are different robots. The BOLT+ is larger, more expensive and newer. Our
 buy button points at the original BOLT, ASIN B07DLM5DL7, and if you are
-comparing prices across sites make sure both are quoting the same one — the
+comparing prices across sites make sure both are quoting the same one, the
 plus sign is easy to lose in a listing title.
 
 We have not tested the BOLT+ and do not sell it.
@@ -56,7 +56,7 @@ It is waterproof, so a pool or a puddle is a feature rather than an accident.
 ## Who this is for
 
 A child roughly eight to thirteen with an interest that has already shown
-itself. Not a test — a commitment.
+itself. Not a test, a commitment.
 
 Also the household that would rather buy once. Between the Mini at $50 and this
 at $179 there is a temptation to buy the cheap one twice, and if the interest

@@ -28,7 +28,7 @@ lives on its dock.
 **Two-way talk.** You hear the room, the room hears you.
 
 **It docks itself.** When the battery is low it drives back and charges. This
-is the feature that decides whether you actually use one of these — a camera
+is the feature that decides whether you actually use one of these, a camera
 you have to remember to plug in becomes a camera you stop using.
 
 **No subscription.** Not on this model, not on any Enabot we read. In a
@@ -70,7 +70,7 @@ A static camera shows you the room it points at; this shows you wherever the
 animal actually went.
 
 It also works as a house check. Enabot markets these as FamilyBots rather than
-pet cameras for a reason — the same machine that finds a cat will show you
+pet cameras for a reason, the same machine that finds a cat will show you
 whether you left the hob on.
 
 ## Who should look elsewhere
@@ -90,12 +90,12 @@ you imagine.
 
 Enabot sells seven machines and three of them are on this site. If you are not
 yet sure the Air 2 is the one, the Enabot range page sets all seven side by
-side and says which to buy — it is the shorter route than reading three
+side and says which to buy, it is the shorter route than reading three
 reviews.
 
 ## What we cannot tell you
 
-**Battery runtime.** Enabot publishes the capacity — 2,500 mAh — and no
+**Battery runtime.** Enabot publishes the capacity, 2,500 mAh, and no
 duration, on the listing or its own store. Every rival in this space publishes
 one.
 

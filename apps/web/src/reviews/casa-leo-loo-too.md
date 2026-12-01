@@ -14,7 +14,7 @@ Casa Leo's own words are "spacious drum accommodates cats up to 20 lbs (9 kg)".
 A male Maine Coon routinely passes twenty pounds. Until 10 August 2026 our
 catalogue had this box marked as suitable for large cats, and because it was
 tied on every other recorded attribute with the Litter-Robot and the PETKIT, it
-was the machine our matcher named for large-cat queries — on an alphabetical
+was the machine our matcher named for large-cat queries, on an alphabetical
 tie-break, against the maker's own stated ceiling. That was wrong, it is
 corrected, and if you were about to buy on the strength of that
 recommendation, the Litter-Robot 4 at 3 to 25 lb is where you should be
@@ -22,7 +22,7 @@ looking.
 
 Anyone who will not use clay. Casa Leo requires 100% clay-clumping litter and
 states that other litters void both the warranty and the 90-day trial. Any
-brand is fine — Dr. Elsey's Ultra is their own recommendation — but the type is
+brand is fine, Dr. Elsey's Ultra is their own recommendation, but the type is
 not negotiable, and voiding a trial by using walnut litter is an expensive way
 to find that out.
 
@@ -43,7 +43,7 @@ buying for a cat that will grow past twenty pounds.
 
 ## What $599 buys besides the sensor
 
-A 9.5-liter waste drawer, which is the largest of the four boxes here — bigger
+A 9.5-liter waste drawer, which is the largest of the four boxes here, bigger
 than the PETKIT's 8 liters, and a real figure rather than the Litter-Robot's
 "as low as once every 8 days", which depends on cats.
 
@@ -52,7 +52,7 @@ safety sensors, and a running noise Casa Leo puts at about 30 dB. A one-year
 warranty with a three-year extension sold separately, which is the same
 arrangement Whisker offers and the same thing it tells you.
 
-Four hundred and eleven Amazon ratings at 4.0, read 10 August 2026 — the
+Four hundred and eleven Amazon ratings at 4.0, read 10 August 2026, the
 largest review pool of the four, which for a single-product brand is worth
 something.
 
@@ -61,7 +61,7 @@ something.
 Casa Leo publishes a weight range, a drawer volume, a noise figure, a litter
 requirement and a warranty. It does not publish an entry diameter, a drum
 interior diameter or overall dimensions anywhere we could read on 10 August
-2026, and its main domain timed out entirely — everything here comes from
+2026, and its main domain timed out entirely, everything here comes from
 casaleopet.com.
 
 The entry size is the gap that matters. It is the specification that decides

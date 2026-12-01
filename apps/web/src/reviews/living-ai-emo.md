@@ -28,8 +28,8 @@ EMOPET and the manufacturer as EMOPET. The storefront above the buy box reads
 "Visit the EMOPET Store". Living.AI is not written anywhere on the page.
 
 **It costs more than the maker charges.** The listing asks $419.00. Living.AI's
-own store sells the EMO Go Home — which is what this listing's model number
-says it is — for $369.00. A legitimate reseller does not usually sit fifty
+own store sells the EMO Go Home, which is what this listing's model number
+says it is, for $369.00. A legitimate reseller does not usually sit fifty
 dollars above the manufacturer.
 
 **The maker will not vouch for Amazon at all.** Living.AI staff, posting on
@@ -46,8 +46,8 @@ from there, and check the box says Living.AI before you accept it.
 ## What the real EMO actually is
 
 A small bipedal robot that walks on two legs, wears headphones and rides a
-skateboard. The design is deliberately pop-culture — Living.AI describes street
-style, DJs and rappers — and it is a large part of why this product became the
+skateboard. The design is deliberately pop-culture, Living.AI describes street
+style, DJs and rappers, and it is a large part of why this product became the
 reference point for the category.
 
 **It sees.** An HD camera with face recognition that remembers you and other
@@ -71,7 +71,7 @@ takes over-the-air updates.
 Living.AI's own prices, read the same day: the Home Station is $99.00, a Corgi
 outfit is $19.00, and the EMO Smart Light is $15.00.
 
-The Home Station is the one that matters — it is the equivalent of Eilik's AI
+The Home Station is the one that matters, it is the equivalent of Eilik's AI
 Station in the sense that it extends what the robot does rather than dressing
 it up.
 
@@ -95,8 +95,8 @@ EMO.
 
 ## Who should hold out for the real thing
 
-Anyone who wants specifically this robot — the biped, the headphones, the
-skateboard — and is content to order direct and wait. Nothing else walks on two
+Anyone who wants specifically this robot, the biped, the headphones, the
+skateboard, and is content to order direct and wait. Nothing else walks on two
 legs at this size, and the imitations are not close on the hardware even when
 they are close on the photograph.
 

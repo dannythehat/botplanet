@@ -9,7 +9,7 @@ does the first half.
 Chassis, motors, sensor board, wheels. It goes together in roughly a quarter of
 an hour.
 
-Short enough that a child finishes it. That is the number that matters — a kit
+Short enough that a child finishes it. That is the number that matters, a kit
 that takes an afternoon gets abandoned two-thirds through and becomes a bag of
 parts on a shelf, and the mBot is deliberately on the right side of that line.
 
@@ -34,7 +34,7 @@ Drag-and-drop, Scratch-based. Standard, well documented, and the same visual
 language most schools already use.
 
 Which means a child who has met Scratch in a computing lesson is not learning a
-new environment to drive this — they are pointing something they already know
+new environment to drive this, they are pointing something they already know
 at hardware they just built. That is a shorter step than any proprietary app.
 
 The ceiling is the same as every block editor: no text programming. For Python

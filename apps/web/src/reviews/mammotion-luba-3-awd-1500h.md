@@ -11,25 +11,25 @@ same review twice and hoping you found the right copy.
 ## Who should not buy this
 
 Anybody with a flat lawn. Two thousand four hundred dollars against the WORX
-Landroid Vision at a fraction of the price, which covers a bigger area — half an acre against
-0.37 — and cuts flat grass just as well. If your garden is level, the
+Landroid Vision at a fraction of the price, which covers a bigger area, half an acre against
+0.37, and cuts flat grass just as well. If your garden is level, the
 all-wheel drive is dead weight you are financing, and that is true of the 3000H
 at $2,799 as well.
 
 Anybody under about an eighth of an acre. Both of these are large, heavy
 machines built for ground you do not have, and our matcher discounts a mower
-rated for far more area than the reader needs — not because it would fail, but
+rated for far more area than the reader needs, not because it would fail, but
 because you are paying for size, weight, noise and price you will never use.
 
 ## Which of the two, and the sum is simple
 
 Measure your lawn, then read this table:
 
-- 1500H — 0.37 acre (16,117 sq ft), $2,399
-- 3000H — 0.75 acre (32,670 sq ft), $2,799
+- 1500H, 0.37 acre (16,117 sq ft), $2,399
+- 3000H, 0.75 acre (32,670 sq ft), $2,799
 
 Four hundred dollars separates them and it buys twice the ground. If you are
-anywhere near the middle — say half an acre — the 1500H is rated for less than
+anywhere near the middle, say half an acre, the 1500H is rated for less than
 you have and is therefore not a candidate at all. Our matcher rules it out
 rather than ranking it lower, which is the right treatment for a machine that
 cannot finish: an unfinished lawn is not a slower lawn.
@@ -45,7 +45,7 @@ tables do not, and they are worth knowing before you decide the extra four
 hundred dollars is only about area:
 
 - **Navigation.** The 1500H reads "360° LiDAR + Dual-Camera AI Vision". The
-  3000H reads "360° LiDAR + NetRTK + AI Vision" — network RTK positioning on
+  3000H reads "360° LiDAR + NetRTK + AI Vision", network RTK positioning on
   top of the same LiDAR and cameras.
 - **Mowing rate.** 4,300 sq ft an hour against 5,400.
 - **Zones.** Fifteen multi-zone management against thirty.
@@ -56,7 +56,7 @@ the same 15 Ah battery and 215-minute run, the same cutting heights.
 The navigation difference is the interesting one and it cuts both ways. Network
 RTK is a real addition on open ground. Under a mature canopy it is the part
 that stops working, which is exactly the condition LiDAR and cameras were
-chosen to survive — so on a wooded slope the 1500H is not the lesser machine,
+chosen to survive, so on a wooded slope the 1500H is not the lesser machine,
 it is the one carrying less that can fail.
 
 ## What eighty per cent actually means
@@ -67,12 +67,12 @@ slope.
 Here is the comparison that matters, because "handles slopes" is a phrase four
 of these seven machines use and behind it sit numbers that are not close:
 
-- Mammotion LUBA 3 AWD — 80% (38.6°), all-wheel drive
-- Dreame A3 AWD 1000 — 80% (38.7°), all-wheel drive
-- Husqvarna Automower 410iQ — 45%, and 15% at the boundary
-- Segway Navimow i110N — 30% (17°)
-- WORX Landroid Vision WR320 — 30% (17°)
-- eufy E15 — 18°
+- Mammotion LUBA 3 AWD, 80% (38.6°), all-wheel drive
+- Dreame A3 AWD 1000, 80% (38.7°), all-wheel drive
+- Husqvarna Automower 410iQ, 45%, and 15% at the boundary
+- Segway Navimow i110N, 30% (17°)
+- WORX Landroid Vision WR320, 30% (17°)
+- eufy E15, 18°
 
 What to do with that: go and look at the steepest part of your lawn. If a
 wheelbarrow feels dangerous on it you are above thirty per cent and four of
@@ -102,15 +102,15 @@ and the machine is wrong for your lawn before it leaves the box. Warm-season
 grasses are cut at three inches and up, so a 2.7-inch ceiling scalps them every
 pass.
 
-Both of the listings this page links to are the high version — 2.2 to 4.0
-inches — and both model names carry the H that says so. Check the letter before
+Both of the listings this page links to are the high version, 2.2 to 4.0
+inches, and both model names carry the H that says so. Check the letter before
 you order, because the two versions differ by one character.
 
 ## What we could not find out
 
 Mammotion's product page gives coverage, slope, drive, cutting height, battery
 and runtime for both machines. It does not publish a cutting width for the
-LUBA 3 anywhere we could read — the 15.7-inch figure in circulation belongs to
+LUBA 3 anywhere we could read, the 15.7-inch figure in circulation belongs to
 the LUBA 2 series and we are not carrying it across, because a superseded
 model's number printed as this one's is exactly the mistake this site exists
 not to make.
@@ -130,11 +130,11 @@ Somebody with a genuine bank and, more often than not, trees. That is a narrow
 description, and these two are among only three machines here that answer it.
 
 Under 16,117 square feet of grass, buy the 1500H. Over it and up to 32,670,
-buy the 3000H — and if you are close to the line, buy the 3000H, because the
+buy the 3000H, and if you are close to the line, buy the 3000H, because the
 penalty for guessing high is $400 and the penalty for guessing low is a lawn
 that never gets finished.
 
 If your sloped garden is under 10,764 square feet, read the Dreame A3 AWD 1000
-first — same eighty per cent climb, $1,599.99, eight hundred dollars less than
+first, same eighty per cent climb, $1,599.99, eight hundred dollars less than
 the cheaper of these two. And if this much grass is flat, do not pay for
 all-wheel drive at all.
