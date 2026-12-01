@@ -2860,10 +2860,14 @@ export const KEYWORD_REGISTER: PageKeywords[] = [
     path: "/robots/robot-dogs/",
     primary: { term: "robot dog", volume: 74000, difficulty: 7, mustAppear: true },
     secondary: [
-      { term: "robot dog toys", volume: 14800, difficulty: 0, mustAppear: true },
       { term: "quadruped robot", volume: 1600, difficulty: 3, mustAppear: true },
     ],
     cededTo: [
+      {
+        term: "robot dog toys",
+        path: "/guides/robot-dog-toys/",
+        why: "The guide's primary term has the same 14,800 volume. Two of our pages for one query would compete with each other, so the guide keeps it and the hub chases robot dog.",
+      },
       {
         term: "best robot dog toys",
         path: "/guides/robot-dog-toys/",

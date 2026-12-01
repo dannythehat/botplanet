@@ -621,7 +621,6 @@ const HUB_SEEDS: HubSeed[] = [
     intent: "See which robot dogs we catalogue, from a remote-control toy to a programmable kit.",
     primary: { term: "robot dog", volume: 74000, difficulty: 7 },
     secondary: [
-      { term: "robot dog toys", volume: 14800, difficulty: 0 },
       { term: "quadruped robot", volume: 1600, difficulty: 3 },
     ],
     ceded: [],

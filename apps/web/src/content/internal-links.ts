@@ -1258,6 +1258,16 @@ export interface RetrofittedInbound {
    to, which is the failure this table exists to make visible. */
 export const RETROFITTED_INBOUND: RetrofittedInbound[] = [
   {
+    page: "/robots/robot-dogs/",
+    shipped: "2026-12-01",
+    categorySlug: "companion-robots",
+    anchor: "robot dog catalogue",
+    from: [
+      { prose: "moflin", shipped: "2026-08-08", why: "Sends a reader who wanted a dog to the guide, and now to the list of the four robot dogs we cover." },
+      { prose: "loona", shipped: "2026-08-08", why: "Loona is the closest thing to a robot dog, and its rule-outs now point a reader who wanted a toy or a coding kit at the catalogue." },
+    ],
+  },
+  {
     page: "/best-robots/robotic-pool-cleaners/solar-powered-skimmers/",
     shipped: "2026-10-01",
     categorySlug: "robotic-pool-cleaners",

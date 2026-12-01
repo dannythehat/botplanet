@@ -88,3 +88,5 @@ manufacturer figure exists for how many charge cycles it survives.
 
 **What the BOLT+ changes.** Named here because the search results will put it
 in front of you. Not reviewed, not sold, not compared.
+
+**A robot that walks.** BOLT rolls. If your child wants to code something with legs, our [robot dog catalogue](/robots/robot-dogs/) has two coding kits, the [Petoi Bittle X V2](/robots/robot-dogs/petoi-bittle-x-v2/) and the [MechDog Standard Kit](/robots/robot-dogs/mechdog-standard/).

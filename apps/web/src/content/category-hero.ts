@@ -552,7 +552,7 @@ export const CATEGORY_HERO: Record<string, CategoryHeroContent> = {
       "Here are the four we cover, what each is for, and who should buy something else.",
     seoTitle: "Robot Dogs: Toys and Coding Kits Compared | BotPlanet",
     metaDescription:
-      "Compare robot dog toys and coding kits side by side: Ruko 18011, Contixo R3, Petoi Bittle X V2 and MechDog. Prices, what each is for, and who should skip it.",
+      "Compare robot dogs side by side: remote-control toys and coding kits. Ruko 18011, Contixo R3, Petoi Bittle X V2 and MechDog, with prices and who should skip.",
     primaryCta: { label: "See the robot dogs", href: "#products" },
     secondaryCta: { label: "Coding kits", href: "#stem" },
     image: {

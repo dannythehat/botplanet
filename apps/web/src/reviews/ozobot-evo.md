@@ -87,3 +87,5 @@ setting.
 
 **What is in the box beyond the robot and markers.** The listing says
 "accessories" and does not enumerate them.
+
+**A robot with legs.** Evo follows lines on a screen or paper. For a robot dog you program, see the [Petoi Bittle X V2](/robots/robot-dogs/petoi-bittle-x-v2/) or the [MechDog Standard Kit](/robots/robot-dogs/mechdog-standard/) in our [robot dog catalogue](/robots/robot-dogs/).

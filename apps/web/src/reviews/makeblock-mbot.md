@@ -85,3 +85,5 @@ listing we read.
 our second read of this ASIN, so identity here rests on the search-result title
 and on the listing serving the ASIN we asked for. Both matched on 8 August
 2026. Check the title says mBot and not mBot2 before you order.
+
+**A robot that walks.** If your child wants to code something dog-shaped, the [Petoi Bittle X V2](/robots/robot-dogs/petoi-bittle-x-v2/) and the [MechDog Standard Kit](/robots/robot-dogs/mechdog-standard/) are the two coding kits in our [robot dog catalogue](/robots/robot-dogs/).
