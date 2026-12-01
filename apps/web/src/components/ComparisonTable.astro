@@ -26,6 +26,7 @@
 
 import SectionHead from "./SectionHead.astro";
 import ProductImage from "./ProductImage.astro";
+import { alternativeFor } from "../lib/unavailable";
 import { AFFILIATE_REL, affiliateTrack } from "../lib/outbound";
 
 /** What a manufacturer has not said. One wording, used everywhere. */
@@ -176,6 +177,14 @@ const COLUMNS = [
                 <a class="bp-cmp__price" href={`/go/${r.redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("comparison-table", r.productId, "amazon")}>
                   Check price
                 </a>
+              )}
+              {!r.redirectKey && alternativeFor(r.productId) && (
+                <>
+                  <span class="bp-cmp__unavail">Unavailable on Amazon</span>
+                  <a class="bp-cmp__price" href={`/go/${alternativeFor(r.productId)!.redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("comparison-table-alternative", r.productId, "amazon")}>
+                    Try {alternativeFor(r.productId)!.name}
+                  </a>
+                </>
               )}
               </div>
             </td>
@@ -598,4 +607,7 @@ const COLUMNS = [
       order: -1;
     }
   }
+</style>
+<style>
+  .bp-cmp__unavail { display: block; font-size: 0.75rem; color: var(--text-secondary); margin-bottom: 0.25rem; }
 </style>

@@ -14,6 +14,7 @@
 import RobotSilhouette from "./RobotSilhouette.astro";
 import ProductImage from "./ProductImage.astro";
 import { resolveImage } from "../lib/media-registry";
+import { alternativeFor } from "../lib/unavailable";
 import { AFFILIATE_REL, affiliateTrack } from "../lib/outbound";
 
 interface Props {
@@ -125,6 +126,14 @@ const bleed = productId ? Boolean(resolveImage(productId, "listing_card")?.bleed
     {priceNote && <span class="pcard__note">{priceNote}</span>}
   </div>
 </a>
+{!buyKey && alternativeFor(productId) && (
+  <>
+    <p class="pcard-unavail">Currently unavailable on Amazon.</p>
+    <a class="pcard-buy" href={`/go/${alternativeFor(productId)!.redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("product-card-alternative", productId || name, "amazon")}>
+      <span>Similar: {alternativeFor(productId)!.name}, check price on Amazon</span>
+    </a>
+  </>
+)}
 {buyKey && (
   <a class="pcard-buy" href={`/go/${buyKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("product-card", productId || name, "amazon")}>
     <span>Check price on Amazon</span>
@@ -352,4 +361,7 @@ const bleed = productId ? Boolean(resolveImage(productId, "listing_card")?.bleed
     color: var(--text-tertiary);
     letter-spacing: 0;
   }
+</style>
+<style>
+  .pcard-unavail { margin: 0.5rem 0 0; font-size: 0.85rem; color: var(--text-secondary); }
 </style>
