@@ -82,6 +82,7 @@ const DYNAMIC_KIND: Record<string, OutboundKind> = {
   "p.manualUrl": "external",
   "s.dashboardLink": "external",
   "c.link": "external",
+  "makerStore.url": "external",
   "product.amazon": "affiliate",
 };
 

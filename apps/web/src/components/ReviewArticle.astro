@@ -59,11 +59,13 @@ interface Props {
   productName: string;
   /** Live offers, already filtered to what may be published. */
   offers?: import("./BuyBox.astro").BuyOffer[];
+  /** Maker's own store, used when there is no Amazon offer. */
+  makerStore?: { name: string; url: string } | null;
   /** Sibling products, for answering the rule-outs. Catalogue facts only. */
   siblings?: import("../lib/alternatives").AlternativeCandidate[];
 }
 
-const { review, html, productName, offers = [], siblings = [] } = Astro.props;
+const { review, html, productName, offers = [], siblings = [], makerStore = null } = Astro.props;
 
 /**
  * What the specification table may honestly claim about its own sourcing.
@@ -221,7 +223,7 @@ const alternatives =
 {/* The buy box sits after the reasoning and before the specification detail:
     a reader who has decided does not have to scroll past a spec table to act,
     and one who has not is not asked to buy before the argument is made. */}
-<BuyBox productName={productName} offers={offers} image={review.image ?? null} />
+<BuyBox productName={productName} offers={offers} image={review.image ?? null} makerStore={makerStore} />
 
 <SpecTable
   id="specifications"

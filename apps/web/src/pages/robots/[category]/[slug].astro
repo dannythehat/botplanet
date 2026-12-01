@@ -1,4 +1,5 @@
 ---
+import { MAKER_STORES } from "../../../content/commerce/maker-stores";
 import { unavailableAmazonProducts } from "../../../content/commerce/owner-amazon-links";
 import { AFFILIATE_REL, EXTERNAL_REL, affiliateTrack } from "../../../lib/outbound";
 import { ROBOT_SUBHUBS } from "../../../content/robot-subhubs";
@@ -301,6 +302,7 @@ Astro.response.headers.set("cache-control", "public, max-age=300, stale-while-re
     review={displayReview!}
     html={reviewHtml!}
     productName={product.name}
+    makerStore={MAKER_STORES[product.id] ?? null}
     offers={engineOffers.map(({ offer, pub }) => ({
       retailerName: retailer(offer.retailerId)?.displayName ?? offer.retailerId,
       sellerIdentity: offer.destination.sellerIdentity ?? null,
