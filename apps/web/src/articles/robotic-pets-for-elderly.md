@@ -100,7 +100,7 @@ specification.
 Whether the person will find it charming or patronising.
 
 That is the one thing no specification answers and the one that decides whether
-a robotic pet gets used or put in a cupboard. Some people take to a pretend
+a robotic pet gets used or put in a closet. Some people take to a pretend
 animal immediately. Others find being handed one insulting, and they are not
 wrong to. Ask, if you can ask. If you cannot, weigh how the person has reacted
 to being helped before.

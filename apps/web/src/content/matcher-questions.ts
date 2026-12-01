@@ -582,7 +582,7 @@ const COMPANION_QUESTIONS: MatcherQuestion[] = [
     kicker: "Your concern",
     q: "What worries you most about buying one?",
     options: [
-      { label: "It'll be boring after a fortnight" },
+      { label: "It'll be boring after two weeks" },
       { label: "The company will shut down" },
       { label: "The monthly fees" },
       { label: "What it's listening to" },

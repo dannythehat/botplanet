@@ -5544,7 +5544,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
     verdict:
       "The cheapest entry to roborock's Qrevo line, with the FlexiArm edge reach that is the range's real argument and 10mm of mop lift. Fifty dollars more than the eufy X10 Pro Omni for the same four capabilities, a better edge reach and a review pool a twentieth the size. The trap is the name: Qrevo covers four machines across a $380 spread.",
     bestFor:
-      "Hard floor and ordinary carpet, where the strip of dust along the skirting board is the complaint.",
+      "Hard floor and ordinary carpet, where the strip of dust along the baseboard is the complaint.",
     notIdealFor:
       "Deep or shag pile, and anyone who would rather have 39,206 ratings behind their purchase than 1,625.",
     facts: [

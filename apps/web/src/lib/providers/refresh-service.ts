@@ -18,7 +18,7 @@
  *
  * Planning before spending is the whole reason a ceiling works. Discovering
  * halfway through that the month is exhausted leaves a half-refreshed
- * catalogue where some prices are current and some are a fortnight old, with
+ * catalogue where some prices are current and some are two weeks old, with
  * nothing on the page to tell them apart.
  *
  * IDEMPOTENCE. Every write is an upsert on a natural key: a run on (scope,

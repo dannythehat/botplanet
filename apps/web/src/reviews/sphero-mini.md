@@ -13,7 +13,7 @@ matrix, the sensors, the four-hour battery and the size; it does not buy a
 different curriculum.
 
 So the sensible order is this one first, and the BOLT later if the interest
-survives a fortnight.
+survives two weeks.
 
 ## One hour, and that is the thing people are annoyed by
 

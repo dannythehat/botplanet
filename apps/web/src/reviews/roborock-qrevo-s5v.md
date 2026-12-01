@@ -21,7 +21,7 @@ which end of the range you meant.
 ## The FlexiArm edge, and the ten millimetres
 
 Roborock's FlexiArm swings the side brush and the mop out past the body so the
-machine can reach a skirting board rather than leaving a stripe along it. That
+machine can reach a baseboard rather than leaving a stripe along it. That
 is the S5V's headline feature and it is a genuine one — the strip along the
 edge of the room is where a robot vacuum most obviously fails a visual
 inspection.

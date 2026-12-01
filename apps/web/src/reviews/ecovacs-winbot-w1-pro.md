@@ -9,7 +9,7 @@ Someone finding out whether they want one of these at all.
 
 That is a real buyer and nobody writes for them. A window robot is an odd
 purchase: you cannot judge from a specification whether it will change your
-Saturday or sit in a cupboard. The W1 PRO is the cheapest way to answer that
+Saturday or sit in a closet. The W1 PRO is the cheapest way to answer that
 question from a manufacturer with a proper service operation behind it, rather
 than from whatever is cheapest on Amazon this week.
 

@@ -117,8 +117,8 @@ const COLUMNS = [
   <div class="bp-cmp__frame">
     <table class="bp-cmp__table">
       <caption class="sr-only">
-        {rows.length} {title.toLowerCase()}, ordered by price band and then by name.
-        Cells reading “{NOT_DISCLOSED}” mean the manufacturer does not publish that figure.
+        Comparison of {rows.length} robots, ordered by price band and then by name.
+        {showSize && rows.some((r) => r.poolSize === NOT_DISCLOSED) && ` A dash in the size column means the maker does not publish a size.`}
       </caption>
       <thead>
         <tr>

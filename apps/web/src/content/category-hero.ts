@@ -81,7 +81,7 @@ export const CATEGORY_HERO: Record<string, CategoryHeroContent> = {
       "A coding robot teaches programming by making something physical happen, which works far " +
       "better than a screen for most children. Age is the whole decision: a button-driven floor " +
       "robot bores a twelve-year-old within a day, and a build-it-yourself kit defeats a " +
-      "five-year-old. Both end up in a cupboard, which is what failure looks like here.",
+      "five-year-old. Both end up in a closet, which is what failure looks like here.",
     seoTitle: "Coding Robots for Kids: Compare by Age | BotPlanet",
     metaDescription:
       "Compare coding robots for kids by age, screen-free or app-based, block or text coding, " +
@@ -144,7 +144,7 @@ export const CATEGORY_HERO: Record<string, CategoryHeroContent> = {
     image: {
       src: "/media/hubs/vacuums/hero.webp",
       alt:
-        "A round black robot vacuum crossing a sunlit open-plan living room, shot low at skirting height with a sofa and dining table behind.",
+        "A round black robot vacuum crossing a sunlit open-plan living room, shot low at baseboard height with a sofa and dining table behind.",
     },
     imageLayout: "above",
     primaryCta: { label: "Compare robot vacuums", href: "#products" },

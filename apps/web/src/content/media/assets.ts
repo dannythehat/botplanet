@@ -94,7 +94,7 @@ export const ORIGINAL_ASSETS: MediaAssetRecord[] = [
     height: 941,
     src: "/media/hubs/vacuums/hero.webp",
     altText:
-      "A round black robot vacuum crossing a sunlit open-plan living room, shot low at skirting height with a sofa and dining table behind.",
+      "A round black robot vacuum crossing a sunlit open-plan living room, shot low at baseboard height with a sofa and dining table behind.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: false,
@@ -190,7 +190,7 @@ export const ORIGINAL_ASSETS: MediaAssetRecord[] = [
     height: 1024,
     src: "/media/hubs/vacuums/row-corner.webp",
     altText:
-      "The corner where two skirting boards meet, clean and empty.",
+      "The corner where two baseboards meet, clean and empty.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: false,

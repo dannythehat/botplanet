@@ -1421,7 +1421,7 @@ export const LEGACY_REDIRECTS: { from: string; to: string; why: string }[] = [
  *
  * Two earlier sites lived on this domain. Google still holds their URLs and was
  * still crawling them on 8 August 2026, spending crawl budget on a site that
- * has almost none: two backlinks, ten Googlebot visits a fortnight, and
+ * has almost none: two backlinks, ten Googlebot visits two weeks, and
  * twenty-seven current pages it has never fetched.
  *
  * WHY 410 RATHER THAN 404. Both say "not here", but 404 means "maybe later" and

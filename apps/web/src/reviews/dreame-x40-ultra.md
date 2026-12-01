@@ -43,7 +43,7 @@ against a ridged surface with hot water rather than rinsing it in a tray,
 which is the difference between a clean pad and a wet one.
 
 What to do with that: if your complaint about a previous robot was the line of
-dust along the skirting board and a mop that spread dirt around after ten
+dust along the baseboard and a mop that spread dirt around after ten
 minutes, these two features are aimed exactly at you and they are the reason
 to consider this over the cheaper eufy.
 

@@ -326,7 +326,7 @@ export const DECISION_SECTION: Record<string, DecisionSectionContent> = {
         bestFor: "A desk, a home office, a quiet flat.",
         points: [
           "This is where the desktop companion robot sits — small, expressive, stays on the desk and reacts to you while you work.",
-          "Conversation quality is what you are paying for, and it is the thing most likely to disappoint after a fortnight.",
+          "Conversation quality is what you are paying for, and it is the thing most likely to disappoint after two weeks.",
           "Check the subscription before the price. Several of the best-known machines need one to keep talking.",
         ],
         image: {
@@ -646,7 +646,7 @@ export const COVERAGE_SECTION: Record<string, CoverageSectionContent> = {
     title: "Do coding robots actually teach coding?",
     intro:
       "Parents buy an educational robot hoping for a skill and often get a toy, and the " +
-      "difference is mostly down to what happens after the first fortnight. Being straight about " +
+      "difference is mostly down to what happens after the first two weeks. Being straight about " +
       "that is more useful than repeating a manufacturer's curriculum claim.",
     image: {
       src: "/media/hubs/coding/lead-track.webp",
@@ -717,7 +717,7 @@ export const COVERAGE_SECTION: Record<string, CoverageSectionContent> = {
       "More people buy a robot vacuum because of an animal than for any other single reason, and " +
       "the machines differ enormously at it. The thing that separates them is not suction — it " +
       "is what happens to long hair once it is inside, and whether you end up cutting it off a " +
-      "brush roll with scissors every fortnight.",
+      "brush roll with scissors every two weeks.",
     image: {
       src: "/media/hubs/vacuums/lead-mopped.webp",
       alt:
@@ -769,7 +769,7 @@ export const COVERAGE_SECTION: Record<string, CoverageSectionContent> = {
         image: {
           src: "/media/hubs/vacuums/row-corner.webp",
           alt:
-            "The corner where two skirting boards meet, clean and empty.",
+            "The corner where two baseboards meet, clean and empty.",
         },
       },
     ],
@@ -1771,7 +1771,7 @@ export const MATRIX_SECTION: Record<string, MatrixSectionContent> = {
         label: "Edges and corners",
         cells: [
           "Side brushes flick debris into the path, and machines with extending arms genuinely reach further into corners than they used to.",
-          "Still the weakest part. Every one of them leaves a margin along skirting boards and in tight corners, and no amount of money fixes it entirely.",
+          "Still the weakest part. Every one of them leaves a margin along baseboards and in tight corners, and no amount of money fixes it entirely.",
         ],
       },
       {
@@ -1918,7 +1918,7 @@ export const MATRIX_SECTION: Record<string, MatrixSectionContent> = {
         label: "Novelty and the long run",
         cells: [
           "The ones that move and behave like creatures hold attention for months rather than weeks. Physical behaviour beats a talking face for staying power.",
-          "Be honest about this before spending: a large share of these are used daily for a fortnight and monthly after that. The desk ones fare worst.",
+          "Be honest about this before spending: a large share of these are used daily for two weeks and monthly after that. The desk ones fare worst.",
         ],
       },
       {
@@ -2002,7 +2002,7 @@ export const MATRIX_SECTION: Record<string, MatrixSectionContent> = {
       {
         label: "Long or wet grass",
         cells: [
-          "Some machines cope with a fortnight's growth and a heavy dew; most have a rain sensor and simply wait.",
+          "Some machines cope with two weeks' growth and a heavy dew; most have a rain sensor and simply wait.",
           "This is the weak point. Long grass clogs and gets flattened rather than cut, and wet clippings clump on the lawn. After a holiday you may need to mow it yourself once before handing it back.",
         ],
       },
@@ -2239,7 +2239,7 @@ export const CHECK_SECTION: Record<string, CheckSectionContent> = {
         body:
           "Anti-tangle brush designs let long hair pass into the bin; traditional bristles wrap " +
           "it and hold it. This is the difference between never thinking about the machine and " +
-          "cutting hair off it with scissors every fortnight.",
+          "cutting hair off it with scissors every two weeks.",
         ask: "Is the main brush anti-tangle, and does it have a cutting comb?",
       },
       {
@@ -2265,7 +2265,7 @@ export const CHECK_SECTION: Record<string, CheckSectionContent> = {
           "A self-emptying, self-washing base is a piece of furniture. It needs a socket, a " +
           "permanent spot with clearance around it, and on the mopping models a place you do not " +
           "mind hearing it dry pads. People underestimate this and then keep the robot in a " +
-          "cupboard, which defeats it.",
+          "closet, which defeats it.",
         ask: "Where exactly is it going, and is there a socket there?",
       },
     ],
@@ -2387,7 +2387,7 @@ export const CHECK_SECTION: Record<string, CheckSectionContent> = {
       "Personality is what the listings sell and it is the thing you cannot check from a " +
       "product page. What you can check is what it costs to keep running, what it does when " +
       "the internet is off, and who is on the other end of it. These five separate a machine " +
-      "you keep from one that ends up in a cupboard.",
+      "you keep from one that ends up in a closet.",
     boxLabel: "Check these before buying",
     items: [
       {
@@ -2692,7 +2692,7 @@ export const PRICE_SECTION: Record<string, PriceSectionContent> = {
     title: "How much should a first coding robot cost?",
     intro:
       "A wide range, and the honest advice runs against the money: for a first robot, the cheap " +
-      "end is usually right. A child who takes to it will tell you within a fortnight, and that " +
+      "end is usually right. A child who takes to it will tell you within two weeks, and that " +
       "is a much better basis for spending real money than a hopeful guess in a shop. What " +
       "follows is what each step up buys.",
     rungs: [
