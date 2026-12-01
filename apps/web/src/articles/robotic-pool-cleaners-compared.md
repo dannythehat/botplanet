@@ -2,7 +2,7 @@
 
 Corded or cordless, and almost nothing else at the level of the badge.
 
-Every Aiper pool cleaner in this catalogue runs on a battery. Every Dolphin runs on mains
+Apart from the solar EcoSurfer S2, every Aiper in this catalogue runs on a battery. Every Dolphin runs on mains
 power. Polaris sits on the cordless side, BuBlue and its Bubot 800P on the corded
 side, and the two flagships from Beatbot and Aiper are both cordless. Once you
 know which side of that line you want to be on, the brand argument mostly answers
@@ -48,7 +48,7 @@ Dolphin Nautilus CC Plus stops at 40, and the Dolphin Proteus DX4 Plus at 33 —
 shorter than most people expect from a Maytronics machine at that price, and the
 single fact most likely to make an otherwise good purchase wrong.
 
-Above-ground is the other hard filter. Only four of the ten cleaners here are
+Above-ground is the other hard filter. Only four of the ten floor cleaners here are
 rated for a vinyl liner, and the cheapest of them is floor-only by design.
 
 ## Where the brands stop mattering

@@ -116,7 +116,7 @@ export const COMPARE_PAGES: Record<string, ComparePageContent> = {
         heading: "Beatbot vs Aiper — the flagship question",
         volume: 0,
         verdict:
-          "Beatbot for a big, complicated, debris-heavy pool. Aiper for everything else, at roughly half the outlay.",
+          "Beatbot for a big, complicated, debris-heavy pool. Aiper for everything else, for less money.",
         body:
           "At the top of the market the two are doing genuinely different jobs. The AquaSense 2 Ultra adds water clarification " +
           "to the four surfaces, maps the pool with a camera stack, and carries a 3-year full replacement warranty — the " +
