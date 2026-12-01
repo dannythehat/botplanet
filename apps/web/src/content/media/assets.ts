@@ -7,7 +7,7 @@
  * source that is not regenerated fails a test rather than shipping stale
  * dimensions and shifting the layout.
  *
- * `kind` is the one distinction that changes behaviour: a `placeholder` names
+ * `kind` is the one distinction that changes behavior: a `placeholder` names
  * a model and depicts nothing, so it stays out of Product structured data
  * where a consumer would read it as a photograph of the machine.
  */
@@ -1088,7 +1088,7 @@ export const ORIGINAL_ASSETS: MediaAssetRecord[] = [
        page says before a word is read.
 
        GENERIC ON PURPOSE, and this is why it is `illustration` rather than a
-       depiction: the page ranks six mowers, so a recognisable machine at the
+       depiction: the page ranks six mowers, so a recognizable machine at the
        top would be one brand's photograph heading a page about its rivals. The
        machine here carries no badge and no model lettering, and nothing but
        our own wordmark is set into the pixels — no year, no price, no claim. */
@@ -1189,7 +1189,7 @@ export const ORIGINAL_ASSETS: MediaAssetRecord[] = [
     },
     depictsRealProduct: false,
     presentation: "bleed",
-    notes: "Owner-created, supplied 3 August 2026. Both are authored compositions, not crops — the portrait version is recomposed so all six machines survive on a phone, which a centre crop of the wide file could not do.",
+    notes: "Owner-created, supplied 3 August 2026. Both are authored compositions, not crops — the portrait version is recomposed so all six machines survive on a phone, which a center crop of the wide file could not do.",
   })),
   ...(
     [
@@ -1207,7 +1207,7 @@ export const ORIGINAL_ASSETS: MediaAssetRecord[] = [
     height,
     src,
     altText:
-      "A BotMatch panel at the centre of six linked category tiles — pool cleaning, window cleaning, floor care, lawn and garden, security, and companion and service — showing a best-match result being confirmed.",
+      "A BotMatch panel at the center of six linked category tiles — pool cleaning, window cleaning, floor care, lawn and garden, security, and companion and service — showing a best-match result being confirmed.",
     altTextStatus: "approved",
     schema: {
       ...ORIGINAL_SCHEMA,
@@ -1420,7 +1420,7 @@ export const ORIGINAL_ASSETS: MediaAssetRecord[] = [
       ["dgm-slope", "components/diagrams/SlopePercentDegrees.astro", "Right-angled triangle showing that a slope rated at 45 percent is about 24 degrees, with the equivalent degrees for the ratings mowers are sold on"],
       ["dgm-window-adhesion", "components/diagrams/WindowAdhesion.astro", "Cross-section of a window-cleaning robot on glass showing the vacuum seal, the battery backup and the safety line, in the order they hold it up"],
       ["dgm-boundary", "components/diagrams/BoundaryMethods.astro", "The same garden bounded three ways — buried wire, satellite RTK and camera vision — with what each method needs and where each one fails"],
-      ["dgm-window-edges", "components/diagrams/WindowEdgeReach.astro", "A window pane showing the centre a robot cleans well, the border band that gets least contact because the machine turns before the frame, and the corners that get least of all"],
+      ["dgm-window-edges", "components/diagrams/WindowEdgeReach.astro", "A window pane showing the center a robot cleans well, the border band that gets least contact because the machine turns before the frame, and the corners that get least of all"],
       ["dgm-mowing-cadence", "components/diagrams/MowingCadence.astro", "Two weeks of grass height compared: one long cut on one day against a short cut on most days, showing that a mower's area rating is a weekly figure"],
       ["dgm-litter-cycle", "components/diagrams/LitterCycleSafety.astro", "The interlock cycle of an automatic litter box, with the two failure modes marked: a cat below the sensor's minimum, and a cat detected perfectly that still does not fit the chamber"],
     ] as const
@@ -2505,7 +2505,7 @@ const REVIEW_FIGURES: ReviewFigure[] = [
     width: 1254,
     height: 1254,
     scene:
-      "the robot on wet glass with detection arcs at its edge, beside the underside of the machine showing its yellow border pad and grey centre pad",
+      "the robot on wet glass with detection arcs at its edge, beside the underside of the machine showing its yellow border pad and grey center pad",
   },
   {
     slug: "bluetooth-remote",
@@ -3671,7 +3671,7 @@ export const AUGUST_UPLOAD_ASSETS: MediaAssetRecord[] = [
     height: 1086,
     src: "/media/companion/moflin/card.webp",
     altText:
-      "Moflin alone on a plain pale background, seen from the side: an oval of grey-tipped fur with one black eye and no visible face.",
+      "Moflin alone on a plain pale background, seen from the side: an oval of gray-tipped fur with one black eye and no visible face.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: true,
@@ -3719,7 +3719,7 @@ export const AUGUST_UPLOAD_ASSETS: MediaAssetRecord[] = [
     height: 1086,
     src: "/media/companion/miko-3/figure-2.webp",
     altText:
-      "A red Miko 3 and a blue Miko 3 side by side on a carpet, identical apart from the colour of the body.",
+      "A red Miko 3 and a blue Miko 3 side by side on a carpet, identical apart from the color of the body.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: true,
@@ -4047,7 +4047,7 @@ export const AUGUST_UPLOAD_ASSETS: MediaAssetRecord[] = [
   {
     ...base("ropet-figure-1", "illustration"),
     productId: "prod-ropet",
-    purpose: "Ropet review — covers and eye colours",
+    purpose: "Ropet review — covers and eye colors",
     exactModel: "Ropet KAMOMO pro",
     type: "promotional_panel",
     checksum: "sha256:43004ee49f342533df5e84cd3021db268e831df7b759e63f315e209675cf98f8",
@@ -4055,7 +4055,7 @@ export const AUGUST_UPLOAD_ASSETS: MediaAssetRecord[] = [
     height: 1254,
     src: "/media/companion/ropet/figure-1.webp",
     altText:
-      "A chart of Ropet's five plush covers in cream, panda, sage, lavender and pink, above five eye colours and nine face expressions.",
+      "A chart of Ropet's five plush covers in cream, panda, sage, lavender and pink, above five eye colors and nine face expressions.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: false,
@@ -4460,7 +4460,7 @@ export const CODING_UPLOAD_ASSETS: MediaAssetRecord[] = [
     height: 1254,
     src: "/media/coding/sphero-indi/panel-overview.webp",
     altText:
-      "A blue Sphero indi car above four colour cards marked drive, spin, sound and wait. The line calling it a beginner coding robot that teaches real skills is promotional copy, not a BotPlanet finding.",
+      "A blue Sphero indi car above four color cards marked drive, spin, sound and wait. The line calling it a beginner coding robot that teaches real skills is promotional copy, not a BotPlanet finding.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: false,
@@ -4476,7 +4476,7 @@ export const CODING_UPLOAD_ASSETS: MediaAssetRecord[] = [
     height: 1254,
     src: "/media/coding/sphero-indi/hero.webp",
     altText:
-      "A young child kneeling on a wooden floor laying a green colour card in front of a blue indi car, with a track of red, blue and green cards already down.",
+      "A young child kneeling on a wooden floor laying a green color card in front of a blue indi car, with a track of red, blue and green cards already down.",
     altTextStatus: "approved",
     schema: DEPICTION_SCHEMA,
     depictsRealProduct: true,
@@ -4484,7 +4484,7 @@ export const CODING_UPLOAD_ASSETS: MediaAssetRecord[] = [
   {
     ...base("sphero-indi-figure-1", "depiction"),
     productId: "prod-sphero-indi",
-    purpose: "Sphero indi review — the colour cards",
+    purpose: "Sphero indi review — the color cards",
     exactModel: "Sphero indi At-Home Learning Kit",
     type: "product_detail",
     checksum: "sha256:cbae2a87ef541a555baeebaa8064ab70d95915e496b39dd25337203383edfc35",
@@ -4540,7 +4540,7 @@ export const CODING_UPLOAD_ASSETS: MediaAssetRecord[] = [
     height: 1357,
     src: "/media/coding/ozobot-evo/hero.webp",
     altText:
-      "The Ozobot Evo Entry Kit as it ships: the retail box, a zipped case, a pack of washable colour-code markers, a Meet Evo booklet and the small white robot itself.",
+      "The Ozobot Evo Entry Kit as it ships: the retail box, a zipped case, a pack of washable color-code markers, a Meet Evo booklet and the small white robot itself.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: false,
@@ -4548,7 +4548,7 @@ export const CODING_UPLOAD_ASSETS: MediaAssetRecord[] = [
   {
     ...base("ozobot-evo-figure-1", "illustration"),
     productId: "prod-ozobot-evo",
-    purpose: "Ozobot Evo review — colour codes",
+    purpose: "Ozobot Evo review — color codes",
     exactModel: "Ozobot Evo Entry Kit",
     type: "promotional_panel",
     checksum: "sha256:6423cdab88bb432fa427684999520208da8ce507f78892a5add8ca109d092d92",
@@ -4556,7 +4556,7 @@ export const CODING_UPLOAD_ASSETS: MediaAssetRecord[] = [
     height: 1130,
     src: "/media/coding/ozobot-evo/figure-1.webp",
     altText:
-      "An Evo crossing a hand-drawn line on paper where a band of colours has been marked, with the words screen-free coding and colour codes set into the picture. That wording is Ozobot's own.",
+      "An Evo crossing a hand-drawn line on paper where a band of colors has been marked, with the words screen-free coding and color codes set into the picture. That wording is Ozobot's own.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: false,
@@ -4572,7 +4572,7 @@ export const CODING_UPLOAD_ASSETS: MediaAssetRecord[] = [
     height: 1289,
     src: "/media/coding/ozobot-evo/figure-2.webp",
     altText:
-      "A laptop screen showing an OzoBlockly program of stacked colour blocks, with a hand holding an Evo against the screen to load it.",
+      "A laptop screen showing an OzoBlockly program of stacked color blocks, with a hand holding an Evo against the screen to load it.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: false,
@@ -6065,7 +6065,7 @@ export const AUGUST_11_UPLOAD_ASSETS: MediaAssetRecord[] = [
     height: 1254,
     src: "/media/reviews/mammotion-luba-3-awd-1500h/obstacles.webp",
     altText:
-      "The Mammotion LUBA 3 AWD on a lawn at night at the centre of concentric " +
+      "The Mammotion LUBA 3 AWD on a lawn at night at the center of concentric " +
       "rings of light, with a dog, a football, two bicycles and a child's toy " +
       "scattered around it on the grass.",
     altTextStatus: "approved",
@@ -6935,7 +6935,7 @@ export const SOLAR_SKIMMER_RENDER_ASSETS: MediaAssetRecord[] = [
     width: 1672,
     height: 941,
     src: "/media/guides/robot-dog-toys/hero.webp",
-    altText: "An illustration of three robot dogs beside a golden retriever, from the buying guide. Not a photo of one listing.",
+    altText: "An illustration of three robot dogs beside a golden retriever, from the buying guide.",
     altTextStatus: "approved",
     schema: ORIGINAL_SCHEMA,
     depictsRealProduct: false,
@@ -6955,7 +6955,7 @@ export const SOLAR_SKIMMER_RENDER_ASSETS: MediaAssetRecord[] = [
     altTextStatus: "approved",
     schema: DEPICTION_SCHEMA,
     depictsRealProduct: true,
-    notes: "Self-hosted from ruko.net product photography on 1 December 2026. Studio backdrop cropped tight. Not a claim about colour variants of the ASIN.",
+    notes: "Self-hosted from ruko.net product photography on 1 December 2026. Studio backdrop cropped tight. Not a claim about color variants of the ASIN.",
   },
   {
     ...base("rd-contixo-r3-hero", "depiction"),

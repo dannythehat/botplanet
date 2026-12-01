@@ -42,7 +42,7 @@ Charging is solar, with a wall adapter as the second route. The listing also nam
 - **Runtime in practice.** The 35 hours is Aiper's number.
 - **The warranty term,** the weight and the largest pool it is rated for. None appear in what we read.
 - **Basket volume,** which decides how often you empty it.
-- **Colours.** Blue and Gray are separate listings at the same price. Renewed stock is also sold; ours is the new Blue.
+- **Colors.** Blue and Gray are separate listings at the same price. Renewed stock is also sold; ours is the new Blue.
 
 ## The verdict
 

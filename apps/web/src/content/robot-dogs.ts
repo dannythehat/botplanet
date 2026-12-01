@@ -69,7 +69,7 @@ export const ROBOT_DOG_REVIEWS = {
     bestFor:
       "A child who wants a cheap toy dog.",
     notIdealFor:
-      "Anyone who wants to code the robot, or wants a different colour.",
+      "Anyone who wants to code the robot, or wants a different color.",
     facts: [
       { label: "Evidence", value: "Researched. Not hands-on tested." },
       { label: "Amazon-reported price", value: "$27.99 on 1 December 2026" },

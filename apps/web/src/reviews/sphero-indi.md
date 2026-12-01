@@ -7,8 +7,8 @@ are the other two — and $100 is what it costs.
 
 ## How a card becomes a program
 
-Lay the cards down. indi drives, reads the colour under it, and does what that
-colour means — turn, speed up, stop, celebrate.
+Lay the cards down. indi drives, reads the color under it, and does what that
+color means — turn, speed up, stop, celebrate.
 
 Green is go faster. Pink turns right. The child arranges a route, watches the
 robot take it, and changes a card when it goes wrong. That is a program: a
@@ -31,7 +31,7 @@ Here the tablet stays in a drawer. The floor is the interface.
 
 ## What it teaches, honestly stated
 
-Cause and effect. Pattern recognition. Colours and directions.
+Cause and effect. Pattern recognition. Colors and directions.
 
 Not syntax, not logic gates, not loops. The claim on the box is early-years
 reasoning and that claim is accurate, which is rarer in this category than it
@@ -45,7 +45,7 @@ better exercise, and it arrives on its own.
 
 The age field on the listing reads 48 to 144 months.
 
-Twelve years is generous. In practice the colour-card idea runs out somewhere
+Twelve years is generous. In practice the color-card idea runs out somewhere
 around seven, because a child who can read can write instructions more precise
 than a pink tile. When that happens the answer is block coding on a Sphero
 Mini, and the money you spent here has done its job.
@@ -63,7 +63,7 @@ younger child can play with it while an older one uses something harder.
 ## Who should look elsewhere
 
 **Anyone over about seven.** They will be bored, and they should be. The
-Ozobot Evo starts screen-free with marker-pen colour codes and then keeps
+Ozobot Evo starts screen-free with marker-pen color codes and then keeps
 going into a block editor.
 
 **Anyone wanting the child to reach real code.** This has no path to text

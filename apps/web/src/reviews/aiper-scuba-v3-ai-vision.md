@@ -143,7 +143,7 @@ cleaner. The Amazon listing sells it as the **Scuba V3 AI Vision**. Same machine
 details table, is simply "Aiper Scuba V3".
 
 Aiper publishes no SKU or model number for any Scuba machine, so the models separate
-only by name and page. Two ASINs exist for the V3 and they are colour variants —
+only by name and page. Two ASINs exist for the V3 and they are color variants —
 Gray and Blue — not different specifications. The machines to avoid confusing it
 with are the Scuba S1, X1 and X1 Pro Max, which are different robots at different
 prices, and Aiper's naming does nothing to help you.

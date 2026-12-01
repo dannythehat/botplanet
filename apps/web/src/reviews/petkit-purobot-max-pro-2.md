@@ -1,6 +1,6 @@
 The Purobot Max Pro 2 is the only litter box in our catalogue that knows which
 cat just used it. A 210-degree camera and facial recognition give it individual
-profiles for up to fifteen animals, and it analyses the clump for urine pH
+profiles for up to fifteen animals, and it analyzes the clump for urine pH
 rather than only weighing what went in.
 
 It is $509.99, which is $190 less than the Litter-Robot 4. It carries a two-year

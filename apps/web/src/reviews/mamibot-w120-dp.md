@@ -36,7 +36,7 @@ about carefully rather than taking as a feature.
 Every window robot on the market ships with a safety rope, and above the ground
 floor you attach it every single time. What a high-rise rating means in
 practice is a combination of the power-off hold, the strength of the seal
-against glass and the machine's behaviour when it loses grip — and of those
+against glass and the machine's behavior when it loses grip — and of those
 three, the only one anybody publishes a number for is the hold time.
 
 We do not have a published hold figure for this machine. ECOVACS states 30

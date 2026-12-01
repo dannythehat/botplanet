@@ -85,7 +85,7 @@ specific worry: will it wander into next door's garden, or into the pond.
 The honest answer is that RTK holds a line to a few centimetres when it can see
 the sky, and drifts when it cannot. Manufacturers publish the good number and
 not the bad one. A machine that loses its fix will normally stop and complain
-rather than keep mowing, which is the right behaviour, but it means a garden
+rather than keep mowing, which is the right behavior, but it means a garden
 with patchy signal produces a mower that halts a lot — and a mower that halts a
 lot is one you end up pushing back to its dock by hand.
 

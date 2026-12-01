@@ -217,7 +217,7 @@ export function marketplaceFor(
    *
    * OPTIONAL ONLY SO EXISTING CALLERS COMPILE. Without it a non-US click has
    * nothing to search for, so it falls back to the US product page — the very
-   * behaviour this function exists to stop. The /go route always passes it;
+   * behavior this function exists to stop. The /go route always passes it;
    * `searchFallbackAvailable` below is what a test can assert on.
    */
   productName?: string | null,

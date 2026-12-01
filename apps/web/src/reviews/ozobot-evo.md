@@ -4,7 +4,7 @@ coloured dashes across that line and it obeys them as instructions.
 That is the trick, it costs $175, and the thing worth paying for is what sits
 behind it: over 700 free lessons.
 
-## Colour codes on paper, then a block editor
+## Color codes on paper, then a block editor
 
 The Evo Entry Kit ships with the markers. A child draws a track on printer
 paper, adds a blue-black-blue code, and the robot speeds up when it crosses it.
@@ -19,7 +19,7 @@ ceiling.
 
 ## The 700 lessons are the reason to buy it over a toy
 
-Free, and organised — STEAM, computer science, and lessons pinned to ordinary
+Free, and organized — STEAM, computer science, and lessons pinned to ordinary
 school subjects.
 
 Every robot in this category claims an educational library. Most of them mean
@@ -47,7 +47,7 @@ The listing's own age field reads Toddler. Its title says 5 to 11, and so does
 Ozobot.
 
 Believe the title. A toddler cannot draw a straight line in marker pen, let
-alone a three-dash colour code, and buying this for a three-year-old will end
+alone a three-dash color code, and buying this for a three-year-old will end
 with an expensive robot in a drawer. The Sphero indi is the screen-free option
 that genuinely works at four, and the Code and Go Robot Mouse is the cheaper,
 plainer one at $40.90.
@@ -69,7 +69,7 @@ device at all.
 **Anyone aiming at real text programming.** Evo's ceiling is Blockly. The
 Sphero BOLT goes to Python and JavaScript for $4 more.
 
-**Under-fives.** The colour codes need fine motor control the age does not
+**Under-fives.** The color codes need fine motor control the age does not
 have.
 
 **Anyone who wants a robot rather than a curriculum.** At $175 you are paying

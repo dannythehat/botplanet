@@ -21,7 +21,7 @@ sequence that works first try.
 
 Sphero's Mini is not the comparison: its whole experience lives inside a
 tablet app. The honest comparison is Sphero's indi, which is also screen-free
-— colour cards laid on the floor, with an app that exists but is optional.
+— color cards laid on the floor, with an app that exists but is optional.
 
 What separates Botley from indi is the interface, not the screen. indi reads
 cards a child lays down; Botley is programmed with buttons on a remote, in

@@ -315,7 +315,7 @@ export const DECISION_SECTION: Record<string, DecisionSectionContent> = {
     /* 84 words. */
     intro:
       "Nothing else about this category matters until this is settled. The same machine that " +
-      "delights a nine-year-old is patronising to an adult and unusable by somebody with " +
+      "delights a nine-year-old is patronizing to an adult and unusable by somebody with " +
       "arthritis and poor hearing. A robotic pet bought for a parent has to work without a " +
       "phone, without an account and without help. One bought for yourself can assume all " +
       "three. Decide who it is for first, and most of the catalogue rules itself out before " +
@@ -480,7 +480,7 @@ export const DECISION_SECTION: Record<string, DecisionSectionContent> = {
         title: "An acre and up",
         bestFor: "Large properties, paddocks, anything measured in acres rather than feet.",
         points: [
-          "Battery and charge-return behaviour decide this, not cutting width — the machine spends real time driving back to base.",
+          "Battery and charge-return behavior decide this, not cutting width — the machine spends real time driving back to base.",
           "All-wheel drive and larger wheels stop being a luxury once the ground is uneven.",
           "This is where the price climbs steeply, and where a second smaller mower sometimes beats one big one.",
         ],
@@ -1159,7 +1159,7 @@ export const COVERAGE_SECTION: Record<string, CoverageSectionContent> = {
     title: "Inside, outside or sloped: where can the robot go?",
     intro:
       "Inside and outside are not the same job. An indoor pane is forgiving — if the machine " +
-      "stalls, you lift it off. Outside, three storeys up, the same stall is a rescue " +
+      "stalls, you lift it off. Outside, three stories up, the same stall is a rescue " +
       "operation, and wind, rain and a wet frame all change the odds. Sloped glass is a third " +
       "claim again, and only one machine we list makes it. Check which of the three you " +
       "actually need before you compare anything else.",
@@ -1194,7 +1194,7 @@ export const COVERAGE_SECTION: Record<string, CoverageSectionContent> = {
           "inwards far enough for you to place the machine on the outer face and attach the " +
           "rope. No machine we hold does both sides at once. Beyond that the tether and its " +
           "anchor stop being a specification and become the whole safety case, and the " +
-          "power-cut behaviour matters more than the suction number: these hold for about 30 " +
+          "power-cut behavior matters more than the suction number: these hold for about 30 " +
           "minutes on a full charge, which is what gets the machine back to you rather than " +
           "onto the drive.",
       },
@@ -1917,7 +1917,7 @@ export const MATRIX_SECTION: Record<string, MatrixSectionContent> = {
       {
         label: "Novelty and the long run",
         cells: [
-          "The ones that move and behave like creatures hold attention for months rather than weeks. Physical behaviour beats a talking face for staying power.",
+          "The ones that move and behave like creatures hold attention for months rather than weeks. Physical behavior beats a talking face for staying power.",
           "Be honest about this before spending: a large share of these are used daily for two weeks and monthly after that. The desk ones fare worst.",
         ],
       },
@@ -2461,7 +2461,7 @@ export const CHECK_SECTION: Record<string, CheckSectionContent> = {
         body:
           "Small wheels and thick carpet do not mix, and rug edges strand these machines " +
           "routinely. Wheel diameter is usually buried in the specifications rather than on the " +
-          "listing, and it predicts real-world behaviour better than any other number on the " +
+          "listing, and it predicts real-world behavior better than any other number on the " +
           "page.",
         ask: "How big are the wheels, and what is on my floors?",
       },
@@ -2582,7 +2582,7 @@ export const CHECK_SECTION: Record<string, CheckSectionContent> = {
           "Every one of these ships a safety cord. The cord is only as good as what it is tied " +
           "to, and outside an upper-floor window that anchor is your problem, not the " +
           "manufacturer's.",
-        ask: "Where exactly am I anchoring this, three storeys up?",
+        ask: "Where exactly am I anchoring this, three stories up?",
       },
       {
         title: "Pads and solution — the running cost",
@@ -2883,7 +2883,7 @@ export const PRICE_SECTION: Record<string, PriceSectionContent> = {
     title: "How much does a companion robot cost?",
     intro:
       "A wide range, and unusually for a robot category the money does not buy capability so " +
-      "much as behaviour. Every machine here has a face, a speaker and some personality. What " +
+      "much as behavior. Every machine here has a face, a speaker and some personality. What " +
       "climbs with price is whether it moves, how well it holds a conversation, and how much " +
       "engineering went into making it feel like a creature rather than a device. Watch for " +
       "the subscription, which sits outside the price entirely.",
@@ -2912,7 +2912,7 @@ export const PRICE_SECTION: Record<string, PriceSectionContent> = {
       {
         label: "Top",
         what:
-          "Animal-grade engineering — recognisable behaviour, real materials, machines built to " +
+          "Animal-grade engineering — recognizable behavior, real materials, machines built to " +
           "be lived with for years rather than owned for a season. Also where care-focused and " +
           "therapeutic products sit, and where support risk matters most because the sums are " +
           "largest.",
@@ -3757,7 +3757,7 @@ export const FAQ_SECTION: Record<string, FaqSectionContent> = {
       {
         q: "How much does a companion robot cost?",
         a:
-          "A wide range, and unusually the money buys behaviour rather than capability. The " +
+          "A wide range, and unusually the money buys behavior rather than capability. The " +
           "cheapest desk machines are genuinely charming and have no account attached. Real " +
           "conversation costs more and usually adds a subscription. Machines that move around " +
           "the room cost more again, and that is the step most worth paying for if you want " +

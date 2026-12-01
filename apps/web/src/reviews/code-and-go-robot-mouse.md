@@ -8,7 +8,7 @@ That is the entire interface.
 
 ## The simplest coding toy in this category
 
-Botley uses a physical remote. Sphero's indi reads colour cards through a
+Botley uses a physical remote. Sphero's indi reads color cards through a
 sensor. This is the plainest of the three: cards on a mat and a mouse that
 follows whichever sequence is in front of it. Rated for age 4 and up, which
 ties Sphero's indi for the youngest floor in the coding-robot lineup, and the

@@ -209,7 +209,7 @@ export const SERPAPI_REJECTIONS: SerpApiRejection[] = [
     asin: "B0F9WN961G",
     observedTitle: "AIPER Pool Cleaner",
     reason:
-      "CURRENTLY UNAVAILABLE, and still unidentifiable. The listing has no buying option at all, and its model name, model number and manufacturer part number all read 'Blue' — a colour. Both gates fail independently: nothing to buy, and no way to confirm what it is.",
+      "CURRENTLY UNAVAILABLE, and still unidentifiable. The listing has no buying option at all, and its model name, model number and manufacturer part number all read 'Blue' — a color. Both gates fail independently: nothing to buy, and no way to confirm what it is.",
     rule: "unavailable",
   },
   {
@@ -225,7 +225,7 @@ export const SERPAPI_REJECTIONS: SerpApiRejection[] = [
 /** Products the run left with no usable destination, and why. */
 export const SERPAPI_UNRESOLVED: Record<string, string> = {
   "prod-wybot-c1":
-    "Six C1-titled listings were returned. The one read is a C1 PLUS. The others share the same price and photography and are colour variants of the same family, so none can be accepted until a details table names the base C1 exactly.",
+    "Six C1-titled listings were returned. The one read is a C1 PLUS. The others share the same price and photography and are color variants of the same family, so none can be accepted until a details table names the base C1 exactly.",
   "prod-aiper-scuba-s1":
     "Five Scuba S1-titled listings at five different prices ($319.99 to $559.99). The one read names X5 Pro 2026 in its identity fields. Ambiguous, so all are held for review.",
   "prod-aiper-scuba-x1": "The held ASIN is currently unavailable and names no model.",

@@ -116,7 +116,7 @@ different proposition at a different price.
 the limits. If a recurring charge is a dealbreaker on principle, buy something
 whose full feature set is included.
 
-## Buying one, and which colour
+## Buying one, and which color
 
 Red and Blue, at the same $299, sold as two separate Amazon listings. Our buy
 button points at the Red. Nothing else differs.

@@ -1177,10 +1177,10 @@ const VACUUM_QUESTIONS: MatcherQuestion[] = [
    * which threw away the one thing it tells us that the catalogue can answer.
    * `multi_floor_mapping` is a recorded capability — the Qrevo S5V does not
    * have it and the X10 Pro Omni does — and a reader who says the house has
-   * several storeys has told us they need it. Nothing else in the funnel asks.
+   * several stories has told us they need it. Nothing else in the funnel asks.
    *
    * "A typical house" is deliberately NOT scored. It is ambiguous about
-   * storeys in a way "several storeys" is not, and guessing on the reader's
+   * stories in a way "several stories" is not, and guessing on the reader's
    * behalf would rule out a machine on an answer they did not give.
    */
   {
@@ -1191,7 +1191,7 @@ const VACUUM_QUESTIONS: MatcherQuestion[] = [
       { label: "An apartment or one floor" },
       { label: "A typical house" },
       {
-        label: "A large house, several storeys",
+        label: "A large house, several stories",
         hint: "It has to remember more than one map",
         scores: { desired_cleans: ["multi_floor_mapping"] },
       },

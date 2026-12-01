@@ -56,7 +56,7 @@ are the maker's own prices, read the same day.
 **Eilik — $139.99.** The one this review is about and the one to buy first.
 
 **Eilik DQ — $199.98.** DQ is Desert Quester. It is the same hardware in a
-desert colour scheme, with an exclusive Monster Shooter game, a three-weapon
+desert color scheme, with an exclusive Monster Shooter game, a three-weapon
 accessory kit and its own animations. Sixty dollars for a skin, a game and some
 props. If you want the character, buy the base Eilik; if you have one already
 and want the other thing, that is what the premium buys.
@@ -73,12 +73,12 @@ The trap for a buyer is that Amazon lists most of these under one brand with
 similar artwork. Check the name before ordering: DQ, Station, Panxer and Eiliko
 are four different things.
 
-## Colours
+## Colors
 
 Energize Lab's own store sells Blue and Pink. Amazon carries more, and gold,
 silver, yellow, orange and green all get searched by name.
 
-Nothing about the machine changes with the colour. There are also outfit sets
+Nothing about the machine changes with the color. There are also outfit sets
 from $9.90 if dressing it up is part of the appeal, which for a large part of
 this product's audience it plainly is.
 
@@ -117,6 +117,6 @@ through its cross-platform software and has delivered them so far. Nothing
 guarantees that continues, and unlike Vector there is no subscription revenue
 funding it — which cuts both ways.
 
-**How the Amazon colours differ from the store's.** Energize Lab lists Blue and
+**How the Amazon colors differ from the store's.** Energize Lab lists Blue and
 Pink; Amazon carries more, and we have not verified each one against the
 maker's catalogue.

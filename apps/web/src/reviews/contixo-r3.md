@@ -16,6 +16,6 @@ The Ruko 18011 is the other remote-control toy we cover. It costs more and lists
 
 Skip it. Well, skip it if you want to write code for it, or want more than a remote and dance moves. We do not know how long the battery lasts.
 
-## Other colours
+## Other colors
 
-This page and its buy button are for the pink listing only. Other colours are separate Amazon listings and are not covered here.
+This page and its buy button are for the pink listing only. Other colors are separate Amazon listings and are not covered here.

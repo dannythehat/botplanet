@@ -213,7 +213,7 @@ const RAW: Record<string, Omit<ProductEditorial, "productId">> = {
       "TangleEase swivel management on the cable",
     ],
     limitations: [
-      "It is still a cable — reach and tangle behaviour bound the pool it suits",
+      "It is still a cable — reach and tangle behavior bound the pool it suits",
       "BuBlue is a young brand with a short track record",
       "'Shallow areas' means the sensors bypass shallow zones — cleaning them is not the claim",
       "Weight and confirmed cable length are not published",
@@ -409,7 +409,7 @@ const RAW: Record<string, Omit<ProductEditorial, "productId">> = {
       },
       {
         q: "Is the Scuba V3 the same as the Scuba V3 AI Vision?",
-        a: "Yes. Aiper's own site titles it 'Scuba V3 Cognitive AI' and Amazon sells it as 'AI Vision' — the model in Amazon's details table is simply Aiper Scuba V3. The Gray and Blue ASINs are colour variants of the same machine.",
+        a: "Yes. Aiper's own site titles it 'Scuba V3 Cognitive AI' and Amazon sells it as 'AI Vision' — the model in Amazon's details table is simply Aiper Scuba V3. The Gray and Blue ASINs are color variants of the same machine.",
       },
       {
         q: "Does it clean the waterline?",
@@ -1201,7 +1201,7 @@ export const ACTIVE_PRODUCTS: Record<string, ProductEditorial> = Object.fromEntr
 
    Explicit sets from here on. A product added without a category listed here
    lands in `pool` by default and the new test fails loudly, which is the
-   behaviour wanted. */
+   behavior wanted. */
 const WINDOW_SLUGS = new Set([
   "ecovacs-winbot-w2-pro-omni",
   "ecovacs-winbot-w3-omni",

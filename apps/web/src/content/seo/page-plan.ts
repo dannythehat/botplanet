@@ -1192,7 +1192,7 @@ const COMPANION_REVIEWS: PagePlan[] = [
       { term: "ai robot for kids", volume: 0, why: "Shares two of ten domains with 'miko 3'. The existing ruling that this term belongs to no BotPlanet page holds, and the measurement confirms Miko does not drag this category into a parenting SERP." },
     ],
     products: ["miko-3"],
-    productsNote: "Catalogued as prod-miko-3, 8 August 2026. Amazon US B0GV37M678 — $299, in stock. THE SECOND LISTING WAS NOT A DUPLICATE: B0GV2L2PDL carries a byte-identical title ending \'| Blue\', serves its own ASIN and is also in stock at $299. Two colours of one machine. Red is the one held. Specifications read from miko.ai/products/miko-3 the same day.",
+    productsNote: "Catalogued as prod-miko-3, 8 August 2026. Amazon US B0GV37M678 — $299, in stock. THE SECOND LISTING WAS NOT A DUPLICATE: B0GV2L2PDL carries a byte-identical title ending \'| Blue\', serves its own ASIN and is also in stock at $299. Two colors of one machine. Red is the one held. Specifications read from miko.ai/products/miko-3 the same day.",
     evidence: "4,400/mo at KD 3, with 'miko robot' at 8,100/KD 10 behind it. 'miko 3' and 'miko 3 review' share SIX of ten domains, so one page takes both. Cheapest large opportunity in the category and it was not in the plan at all.",
   },
   {
@@ -1258,7 +1258,7 @@ const COMPANION_REVIEWS: PagePlan[] = [
     ],
     products: ["eilik"],
     productsNote: "Catalogued as prod-eilik, 8 August 2026 — the BASE Eilik, B0C2C9LJNQ at $139.99, matching Energize Lab's own price. The DQ (B0DBVM5BCY, $199.98) turned out to be the Desert Quester: identical hardware in a desert colourway with an exclusive game and a weapon kit. It is described on the page and deliberately NOT seeded as a second offer, because one product row carrying two Amazon offers would print the DQ's price under the Eilik's name.",
-    evidence: "8,100/mo. Shares FIVE of ten domains with both 'eilik robot review' and 'eilik price', so one page takes all three. Eilik is a RANGE — DQ, AI Station, Panxer, Eiliko — and both engines complete the head term with seven colour variants at position 1.",
+    evidence: "8,100/mo. Shares FIVE of ten domains with both 'eilik robot review' and 'eilik price', so one page takes all three. Eilik is a RANGE — DQ, AI Station, Panxer, Eiliko — and both engines complete the head term with seven color variants at position 1.",
   },
   {
     ...companionReviewShell("loona"),
@@ -1470,7 +1470,7 @@ const PETCAM_REVIEWS: PagePlan[] = [
       { term: "ebo x", volume: 260, why: "KD 42, the hardest term in the category, on a model Enabot no longer sells. 'enabot ebo x' at 260 and KD 0 is the same dead product from the other direction. Neither is worth a page and neither has anything to sell behind it." },
     ],
     products: ["enabot-ebo-air-2"],
-    productsNote: "Catalogued as prod-enabot-ebo-air-2, 8 August 2026. Amazon US B0DZHDF7MD at $149.99, sold by Enabot Official Store. Three ASINs carry this title at this price — the other two are colours. The Air 2S and Air 2 Plus are different machines and are named on the page rather than sold from this row.",
+    productsNote: "Catalogued as prod-enabot-ebo-air-2, 8 August 2026. Amazon US B0DZHDF7MD at $149.99, sold by Enabot Official Store. Three ASINs carry this title at this price — the other two are colors. The Air 2S and Air 2 Plus are different machines and are named on the page rather than sold from this row.",
     evidence: "2,400/mo at KD 0 on 'ebo air 2', and it inherits the discontinued 'enabot ebo air' at 1,000 because the two share SIX of ten top-ten domains — Google has already merged the old model's term into the current range. Air 2 and Air 2 Plus share EIGHT, so one page covers the family.",
   },
   {
@@ -1598,14 +1598,14 @@ const ENABOT_RANGE: PagePlan = {
 
    THEY ARE THREE PAGES. bolt × mini shares FOUR of ten domains — sphero.com,
    amazon.com, help.sphero.com, youtube.com. Discount the universal two and the
-   remainder is the manufacturer's own site and its help centre. Third-party
+   remainder is the manufacturer's own site and its help center. Third-party
    editorial overlap is ZERO. bolt × indi shares three, of which one survives
    the discount. indi × mbot shares three and only geyerinstructional.com, a
    classroom supplier, survives.
 
    THE FINDING THAT MATTERS MORE: not one independent review site ranks in the
    top ten for ANY of the four product terms measured. The slots are the
-   manufacturer, its education arm, its help centre, YouTube, and school and
+   manufacturer, its education arm, its help center, YouTube, and school and
    library suppliers — geyerinstructional, schoolspecialty, gocivilairpatrol,
    a university libguide, a Utah .gov. The single real publisher anywhere is
    theisaacstandard.com at 14 for mBot. The brand SERPs had no editorial gap
@@ -1670,7 +1670,7 @@ const CODING_BUILT: PagePlan[] = [
       { term: "sphero mini golf", volume: 390, why: "390/mo at KD 0 with a $6.17 CPC — the highest cost-per-click measured in this category, which usually means a real buyer. We could not establish from the results whether it means a Sphero accessory kit or minigolf with a brand name in front of it. Refused until identified rather than guessed at." },
     ],
     products: ["sphero-mini"],
-    productsNote: "Catalogued as prod-sphero-mini, 8 August 2026. Amazon US B072B6QVVW at $50, the Blue. The productTitle element did not render on our read, so identity rests on the details table — Sub Brand 'Mini', Colour 'Blue' — and on the served-ASIN equality check. Sphero sells other colours as separate listings at prices we have not read.",
+    productsNote: "Catalogued as prod-sphero-mini, 8 August 2026. Amazon US B072B6QVVW at $50, the Blue. The productTitle element did not render on our read, so identity rests on the details table — Sub Brand 'Mini', Color 'Blue' — and on the served-ASIN equality check. Sphero sells other colors as separate listings at prices we have not read.",
     evidence: "2,900/mo at KD 15, the softest of the three Sphero terms, on the cheapest real product in the category. Its SERP shares four domains with the BOLT's and the two that survive the universal discount are sphero.com and help.sphero.com — the manufacturer, twice. No independent review ranks for either term, which is the whole opportunity.",
   },
   /* ------------------------------------------------------------------
@@ -1730,7 +1730,7 @@ const CODING_BUILT: PagePlan[] = [
     ],
     products: ["ozobot-evo"],
     productsNote: "Catalogued as prod-ozobot-evo, 8 August 2026. Amazon US B0CSR53WXV at $175, the Evo Entry Kit. The listing's own Age Range Description field reads 'Toddler', contradicting both its title and Ozobot's rating of 5 to 11; the page names the contradiction and uses the title.",
-    evidence: "1,300/mo at KD 5, and it carries 'ozobot color codes' at another 720/KD 0 because the colour codes are how the robot is programmed rather than an accessory — a reader searching the codes is a reader deciding whether the method suits their child. Combined that is over 2,000/mo at single-digit difficulty against a SERP with no independent review on it.",
+    evidence: "1,300/mo at KD 5, and it carries 'ozobot color codes' at another 720/KD 0 because the color codes are how the robot is programmed rather than an accessory — a reader searching the codes is a reader deciding whether the method suits their child. Combined that is over 2,000/mo at single-digit difficulty against a SERP with no independent review on it.",
   },
   {
     ...codingShell("makeblock mbot"),
@@ -2090,7 +2090,7 @@ const ROBOT_DOG_REVIEWS_PLANS: PagePlan[] = [
     category: "robot-dogs",
     type: "review",
     status: "built",
-    intent: "Decide whether the Pink Contixo R3 listing is the toy, not another colour.",
+    intent: "Decide whether the Pink Contixo R3 listing is the toy, not another color.",
     primary: { term: "contixo r3 robot dog", volume: 2900, difficulty: 0 },
     secondary: [
       { term: "contixo r3", volume: 30, difficulty: 0 },
@@ -2100,7 +2100,7 @@ const ROBOT_DOG_REVIEWS_PLANS: PagePlan[] = [
       { term: "robot dog", toPath: "/robots/robot-dogs/", why: "The category head term belongs to the catalogue hub. This page is the Pink listing only." },
     ],
     products: ["contixo-r3"],
-    productsNote: "Amazon US B08JJG6K85, Pink, as printed in the title. Other colours are not this row.",
+    productsNote: "Amazon US B08JJG6K85, Pink, as printed in the title. Other colors are not this row.",
     linksOut: ["/robots/robot-dogs/", "/guides/robot-dog-toys/", "/robots/robot-dogs/ruko-18011/"],
     images: [{ slot: "hero", shows: "Contixo manufacturer packshot of the pink R3", supplied: true }],
     schema: ["Review", "Article", "WebPage", "BreadcrumbList"],

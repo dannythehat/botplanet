@@ -83,7 +83,7 @@ export const ROBOT_SUBHUBS = [
       [
         "ozobot-evo",
         "Ozobot Evo",
-        "Screen-free colour-code activities and programming."
+        "Screen-free color-code activities and programming."
       ]
     ]
   }

@@ -23,7 +23,7 @@ That is the real test this product passes and most of the category fails.
 Sensors respond to touch and movement. It turns its head, moves a paw, meows,
 and purrs in a way you feel through the fur rather than hear.
 
-That is the whole behaviour list. It does not learn, it does not recognise
+That is the whole behavior list. It does not learn, it does not recognise
 faces, it does not have moods that develop over weeks, and it will not know
 your name. What it does instead is respond every single time, the same way,
 which for a person with dementia is the point rather than a limitation.
@@ -45,7 +45,7 @@ Nothing else in this category has understood that as clearly.
 
 ## Who should look elsewhere
 
-**Anyone who would find a pretend cat patronising.** This is a real reaction,
+**Anyone who would find a pretend cat patronizing.** This is a real reaction,
 it is more common than the marketing admits, and it is worth asking before you
 spend $159. Ask the person, not their family.
 
@@ -76,7 +76,7 @@ here that can be withdrawn later.
 
 **Which colourway you receive.** Ageless Innovation sells the cat in several
 and a dog as well. Our buy button points at B017JQQ00Q, the Silver with White
-Mitts, identified by part number B7594. Other colours are separate listings at
+Mitts, identified by part number B7594. Other colors are separate listings at
 prices we have not read.
 
 **How long it lasts.** Twelve thousand ratings tell you people like it. They do

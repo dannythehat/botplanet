@@ -54,6 +54,6 @@ export const CATEGORY_DIRECTORY_ART: Record<string, CategoryDirectoryArt> = {
   },
   "robot-dogs": {
     src: "/media/guides/robot-dog-toys/hero.webp",
-    alt: "An illustration of three robot dogs beside a golden retriever, from the buying guide. Not a photo of one listing.",
+    alt: "An illustration of three robot dogs beside a golden retriever, from the buying guide.",
   },
 };

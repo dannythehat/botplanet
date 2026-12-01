@@ -21,7 +21,7 @@ will stop you.
 Four detections, in Shark's own naming: DirtDetect, EdgeDetect, FloorDetect and
 NeverStuck. The first raises suction where the floor is dirty. The second
 turns the machine to run along a wall rather than past it. The third changes
-behaviour between hard floor and carpet. The fourth is Shark's name for the
+behavior between hard floor and carpet. The fourth is Shark's name for the
 wheels and clearance that get it off a threshold.
 
 3D object detection is the one worth paying attention to. It is the capability

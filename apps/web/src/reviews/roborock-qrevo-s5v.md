@@ -38,7 +38,7 @@ B0DSP8J476 and B0FX4SZ4KB are the same Qrevo S5V at the same $499.98, sharing
 one review pool of 1,625. A variation family again.
 
 Here that is worth more care than usual, because the family this listing sits
-in is a price range rather than a colour choice. A link that does not pin the
+in is a price range rather than a color choice. A link that does not pin the
 variant can move you along a shelf where the next machine along is three
 hundred dollars more. Check the model string on the page you land on, not the
 one you left.
@@ -58,7 +58,7 @@ specification.
 
 ## Who should buy one
 
-Somebody who wants the roborock dock and edge-reaching behaviour at the
+Somebody who wants the roborock dock and edge-reaching behavior at the
 cheapest point roborock sells it, on hard floor with ordinary carpet. Five
 hundred dollars buys the same four capabilities as the eufy X10 Pro Omni for
 fifty more, with a better edge reach and a smaller review pool behind it.

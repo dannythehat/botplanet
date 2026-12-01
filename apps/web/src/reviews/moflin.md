@@ -50,7 +50,7 @@ about before the price.
 The parts do not explain it. A 1,200 mAh battery, one speaker, one microphone,
 four sensor types and a two-axis head are not $429 of components.
 
-What you are paying for is the behaviour built on top of them, and the fur. The
+What you are paying for is the behavior built on top of them, and the fur. The
 first is real engineering that does not show up on a spec sheet; the second is
 most of why people describe holding one as convincing. Reviewers who have lived
 with a Moflin for weeks tend to arrive at the same place — sceptical about the
@@ -134,7 +134,7 @@ have not reviewed it and will not compare specifications we have not read.
 
 Casio sells it directly, and it is on Amazon in the US where our buy button
 points. The listing we hold is the Silver; Casio also sells a Gold, and the two
-differ in colour only.
+differ in color only.
 
 One thing to check before ordering: the box should contain the Moflin, its bed,
 an AC adapter and the startup guide. The bed is the charger, so a listing that

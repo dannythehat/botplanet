@@ -79,7 +79,7 @@ That is not automatically a disadvantage. If you want status and control on your
 
 Three questions are worth answering from owner reviews on the Amazon listing, because none of the four listings answers them: how long the machine runs after several cloudy days, how often the basket needs emptying in a real pool, and what the maker does if it fails after the first year. Only Betta commits to a warranty term on the pages we read.
 
-Whichever you choose, check that the listing title names the exact model and colour you want. Amazon sells colours, bundles and refurbished units as separate listings, and the iSkim in particular comes in several versions.
+Whichever you choose, check that the listing title names the exact model and color you want. Amazon sells colors, bundles and refurbished units as separate listings, and the iSkim in particular comes in several versions.
 
 > **BotPlanet takeaway**
 >

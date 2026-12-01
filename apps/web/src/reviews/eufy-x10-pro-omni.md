@@ -56,7 +56,7 @@ rank on.
 
 ## Two ASINs, one machine
 
-B0CPFBBHP4 and B0DG5G9HQM are the same X10 Pro Omni in two colours, at the
+B0CPFBBHP4 and B0DG5G9HQM are the same X10 Pro Omni in two colors, at the
 same price, sharing one review pool of 39,206. It is a variation family, so a
 link that does not force a variant lands you on whichever child Amazon feels
 like serving.

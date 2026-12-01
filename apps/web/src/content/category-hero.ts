@@ -529,7 +529,7 @@ export const CATEGORY_HERO: Record<string, CategoryHeroContent> = {
        branding, which is deliberate editorial media — do not crop it out or
        swap it for a plain packshot. Master supplied as PNG; the files below
        are the optimised WebP derivatives (133 KB / 85 KB).
-       Mobile is a 3:2 centre crop that keeps both the logo and the robot. */
+       Mobile is a 3:2 center crop that keeps both the logo and the robot. */
     image: {
       src: "/media/pool/hero-desktop.webp",
       mobileSrc: "/media/pool/hero-mobile.webp",
@@ -557,7 +557,7 @@ export const CATEGORY_HERO: Record<string, CategoryHeroContent> = {
     secondaryCta: { label: "Coding kits", href: "#stem" },
     image: {
       src: "/media/guides/robot-dog-toys/hero.webp",
-      alt: "An illustration of three robot dogs beside a golden retriever, from the buying guide. Not a photo of one listing.",
+      alt: "An illustration of three robot dogs beside a golden retriever, from the buying guide.",
       focal: "50% 50%",
     },
     imageLayout: "above",

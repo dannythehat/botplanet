@@ -110,7 +110,7 @@ export interface EditorialContent {
   heroMobileSrc?: string;
   /** Set when the real hero is not made yet: the template draws a correctly sized BotPlanet panel with this title. */
   heroPlaceholder?: { headline: string };
-  /** Centre the header and the reading column instead of hanging them from the left edge. */
+  /** Center the header and the reading column instead of hanging them from the left edge. */
   centered?: boolean;
   /** Leave out the generic side-by-side table, for a page whose own table says more. */
   hideComparisonTable?: boolean;
@@ -926,7 +926,7 @@ export const EDITORIAL: Record<string, EditorialContent> = {
           "Innovation has been selling these to care settings for years, and 12,307 Amazon ratings averaging 4.5 is the largest body " +
           "of real feedback on any product in this category.",
         wrongFor:
-          "Somebody who would find a pretend cat patronising rather than comforting — which is a real reaction and worth asking about " +
+          "Somebody who would find a pretend cat patronizing rather than comforting — which is a real reaction and worth asking about " +
           "first. Also anyone hoping for conversation, reminders or a way to check in from a distance: this machine does none of those " +
           "and is better for it.",
       },

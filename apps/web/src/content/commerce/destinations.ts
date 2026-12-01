@@ -191,7 +191,7 @@ export const IDENTITY_CHECKS: Record<string, IdentityCheck> = {
     asin: "B0F9WN961G",
     confirmed: false,
     evidence:
-      "NOT CONFIRMED, and now also CURRENTLY UNAVAILABLE. The listing publishes no model name — title 'AIPER Pool Cleaner', with model name, model number and manufacturer part number all 'Blue', a colour — and the SerpApi read of 2026-07-31 found no buying option at all. Two independent failures: nothing to buy, and no way to confirm what it is.",
+      "NOT CONFIRMED, and now also CURRENTLY UNAVAILABLE. The listing publishes no model name — title 'AIPER Pool Cleaner', with model name, model number and manufacturer part number all 'Blue', a color — and the SerpApi read of 2026-07-31 found no buying option at all. Two independent failures: nothing to buy, and no way to confirm what it is.",
     checkedOn: "2026-07-31",
   },
 };
@@ -256,7 +256,7 @@ const NO_AMAZON_DESTINATION = [
    scripts/amazon-identity-check.mjs: title, Brand, Item model number,
    the availability block, and the ASIN Amazon actually served against
    the ASIN requested. That last check is what protects the Mamibot,
-   which ships as a three-colour variant family.
+   which ships as a three-color variant family.
 
    exactModel IS WRITTEN OUT HERE rather than read from VERIFICATIONS.
    The verification ledger is pool-only, so model() would have returned
@@ -352,7 +352,7 @@ const WINDOW_ASINS: WindowDestination[] = [
     asin: "B0DC6B81Z2",
     exactModel: "Mamibot W120-DP (Blue)",
     evidence:
-      "Brand 'Mamibot', sold by 'Mamibot store', availability 'In Stock'. Title: 'Mamibot W120-DP Window Cleaning Robot, 7000Pa Strong Suction, 10 Cleaning Modes, 4-Spray Water Jet, Smart Edge Detection, App & Remote Control'. THIS IS A VARIANT FAMILY — Orange B0DC67MQ46 and Grey B0DC67QH41 are the same model in other colours — so the check that matters is that Amazon served B0DC6B81Z2 when B0DC6B81Z2 was requested. It did. The W120-T is a different machine the owner found unbuyable on 5 August and it is denied by name.",
+      "Brand 'Mamibot', sold by 'Mamibot store', availability 'In Stock'. Title: 'Mamibot W120-DP Window Cleaning Robot, 7000Pa Strong Suction, 10 Cleaning Modes, 4-Spray Water Jet, Smart Edge Detection, App & Remote Control'. THIS IS A VARIANT FAMILY — Orange B0DC67MQ46 and Grey B0DC67QH41 are the same model in other colors — so the check that matters is that Amazon served B0DC6B81Z2 when B0DC6B81Z2 was requested. It did. The W120-T is a different machine the owner found unbuyable on 5 August and it is denied by name.",
   },
   {
     productId: "prod-hutt-s55-pro",
@@ -387,7 +387,7 @@ const COMPANION_ASINS: WindowDestination[] = [
     asin: "B0GV37M678",
     exactModel: "Miko 3 (Red)",
     evidence:
-      "Title: 'Miko 3 AI Robot for Kids - Smart Educational & STEAM Learning Robot with Interactive Apps, Games, Stories & Activities for Girls & Boys Ages 5-10 | Red'. Served ASIN equals the one requested; availability reads 'In Stock' at $299 on 8 August 2026. A VARIANT FAMILY, AND THE SECOND ASIN WAS NEARLY RECORDED AS A DUPLICATE: B0GV2L2PDL carries a byte-identical title ending '| Blue', serves its own ASIN, and is also in stock at $299. Two listings for one machine in two colours, not two machines and not a stale row. Red is the one held; the served-ASIN equality check is what stops Blue's data being accepted in its place. Miko also sells a Mini and a Max, and neither name appears anywhere in this listing.",
+      "Title: 'Miko 3 AI Robot for Kids - Smart Educational & STEAM Learning Robot with Interactive Apps, Games, Stories & Activities for Girls & Boys Ages 5-10 | Red'. Served ASIN equals the one requested; availability reads 'In Stock' at $299 on 8 August 2026. A VARIANT FAMILY, AND THE SECOND ASIN WAS NEARLY RECORDED AS A DUPLICATE: B0GV2L2PDL carries a byte-identical title ending '| Blue', serves its own ASIN, and is also in stock at $299. Two listings for one machine in two colors, not two machines and not a stale row. Red is the one held; the served-ASIN equality check is what stops Blue's data being accepted in its place. Miko also sells a Mini and a Max, and neither name appears anywhere in this listing.",
   },
   /* EDUCATIONAL AND CODING ROBOTS, 8 August 2026. Five of the twelve planned.
      The other seven are not here on purpose: five had the wrong ASIN or the
@@ -408,14 +408,14 @@ const COMPANION_ASINS: WindowDestination[] = [
     asin: "B072B6QVVW",
     exactModel: "Sphero Mini (Blue)",
     evidence:
-      "Details give Sub Brand 'Mini', Colour 'Blue', Item Dimensions 1.57 x 1.57 x 1.57 inches, Item Weight 0.11 kg, Age Range Description '96 months to 1200 months', Battery Description 'Rechargeable battery, 1 hour play'. Served ASIN equals the one requested; $50, In Stock. A VARIANT FAMILY: Sphero sells the Mini in several colours and this ASIN is the Blue. The productTitle element did not render on the read, so identity rests on the details table rather than the title — weaker than the BOLT above and recorded as such.",
+      "Details give Sub Brand 'Mini', Color 'Blue', Item Dimensions 1.57 x 1.57 x 1.57 inches, Item Weight 0.11 kg, Age Range Description '96 months to 1200 months', Battery Description 'Rechargeable battery, 1 hour play'. Served ASIN equals the one requested; $50, In Stock. A VARIANT FAMILY: Sphero sells the Mini in several colors and this ASIN is the Blue. The productTitle element did not render on the read, so identity rests on the details table rather than the title — weaker than the BOLT above and recorded as such.",
   },
   {
     productId: "prod-sphero-indi",
     asin: "B094X6TV5V",
     exactModel: "Sphero indi At-Home Learning Kit",
     evidence:
-      "Title: 'sphero Indi At-Home Learning Kit Screenless Coding Robot | Ages 4+'. Served ASIN equals the one requested; $100, In Stock. Details give Age Range Description '4+', Manufacturer Minimum Age 48 months and Maximum 144 months, Item Weight 0.56 kg, Material Type 'Plastic, Silicone', Colour 'At Home Learning Starter Kit'. THE KIT MATTERS: Sphero also sells indi as a classroom pack, and the colour row is what identifies this as the at-home one.",
+      "Title: 'sphero Indi At-Home Learning Kit Screenless Coding Robot | Ages 4+'. Served ASIN equals the one requested; $100, In Stock. Details give Age Range Description '4+', Manufacturer Minimum Age 48 months and Maximum 144 months, Item Weight 0.56 kg, Material Type 'Plastic, Silicone', Color 'At Home Learning Starter Kit'. THE KIT MATTERS: Sphero also sells indi as a classroom pack, and the color row is what identifies this as the at-home one.",
   },
   {
     productId: "prod-ozobot-evo",
@@ -442,7 +442,7 @@ const COMPANION_ASINS: WindowDestination[] = [
     asin: "B0DZHDF7MD",
     exactModel: "Enabot EBO Air 2",
     evidence:
-      "Title: 'Enabot EBO Air 2 Mobile Pet Camera Robot: 2K FamilyBot with Two-Way Talk'. Served ASIN equals the one requested. Sold by 'Enabot Official Store', shipped by Amazon, In Stock at $149.99 on 8 August 2026. Details give Video Capture Resolution '1296p, 2k', Item Dimensions 3.74 x 3.74 x 3.51 inches, Item Weight 0.74 kg. A VARIANT FAMILY: B0DZHG7Y6T and B0DZHG4LZK carry identical titles at the same price and serve their own ASINs — colours of one machine. The Air 2S (B0FWK8BCXD, 2.5K, $299) and Air 2 Plus (B0FD9VNX5Y, 3K with GPT and Gemini, $359) are DIFFERENT machines in the same family and are named on the page rather than sold as this one.",
+      "Title: 'Enabot EBO Air 2 Mobile Pet Camera Robot: 2K FamilyBot with Two-Way Talk'. Served ASIN equals the one requested. Sold by 'Enabot Official Store', shipped by Amazon, In Stock at $149.99 on 8 August 2026. Details give Video Capture Resolution '1296p, 2k', Item Dimensions 3.74 x 3.74 x 3.51 inches, Item Weight 0.74 kg. A VARIANT FAMILY: B0DZHG7Y6T and B0DZHG4LZK carry identical titles at the same price and serve their own ASINs — colors of one machine. The Air 2S (B0FWK8BCXD, 2.5K, $299) and Air 2 Plus (B0FD9VNX5Y, 3K with GPT and Gemini, $359) are DIFFERENT machines in the same family and are named on the page rather than sold as this one.",
   },
   {
     productId: "prod-enabot-ebo-se",
@@ -946,7 +946,7 @@ for (const p of CODING_GIFT_ASINS) {
  * same grade as Botley and Code & Go: researched_exact, one transcribed field
  * short of verified_exact.
  *
- * ONE ASIN PER PRODUCT. Colours, bundles and Renewed stock are separate ASINs.
+ * ONE ASIN PER PRODUCT. Colors, bundles and Renewed stock are separate ASINs.
  * The Aiper has a Gray ASIN (B0DPG7L6QP) and a Renewed one (B0GKPXB186); the
  * iSkim has Ink Blue and Navy Blue listings and a larger iSkim Ultra; the owner
  * supplied the Navy Blue iSkim here and the Blue EcoSurfer.

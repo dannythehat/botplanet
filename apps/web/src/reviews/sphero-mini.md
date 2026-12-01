@@ -71,8 +71,8 @@ mBot is assembled from parts and costs $69.
 
 ## What we cannot tell you
 
-**Which colour you receive.** Sphero sells the Mini in several and our buy
-button points at the Blue, ASIN B072B6QVVW. Other colours are separate
+**Which color you receive.** Sphero sells the Mini in several and our buy
+button points at the Blue, ASIN B072B6QVVW. Other colors are separate
 listings at prices we have not checked.
 
 **How the shell holds up.** It opens for charging, it is the obvious failure

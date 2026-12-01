@@ -125,7 +125,7 @@ export const BANNED_PHRASES: BannedPhrase[] = [
   {
     pattern: /\b(game[- ]?changer|cutting[- ]edge|state[- ]of[- ]the[- ]art|revolutionary|seamlessly|effortlessly|robust)\b/i,
     label: "Marketing filler",
-    instead: "Replace with the measurement or behaviour the word is standing in for.",
+    instead: "Replace with the measurement or behavior the word is standing in for.",
   },
   {
     pattern: /\b(truly|incredibly|extremely|very) \w+/i,

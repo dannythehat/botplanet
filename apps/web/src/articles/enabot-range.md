@@ -25,7 +25,7 @@ to more places.
 The category is one idea: a camera you drive.
 
 A fixed camera shows you the room it points at. These show you wherever the
-animal actually went, which for anyone whose cat has a favourite hiding place
+animal actually went, which for anyone whose cat has a favorite hiding place
 is the difference between a useful device and a view of an empty rug. If what
 you actually want is company for the animal rather than a view of it, a robot
 pet is a different product and a different page.

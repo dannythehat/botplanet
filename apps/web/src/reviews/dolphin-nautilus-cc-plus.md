@@ -50,7 +50,7 @@ This matters more than it sounds. "Climbs walls" and "cleans the waterline" get 
 interchangeably in product copy across the whole category, and they are not the same
 thing. A robot can drive up a wall — many do — without ever holding position at the
 surface and brushing the narrow tile band where body oils, sunscreen and airborne
-grime collect into a visible ring. Waterline cleaning is a separate behaviour, and
+grime collect into a visible ring. Waterline cleaning is a separate behavior, and
 it usually requires the machine to park itself at the surface deliberately.
 
 The Nautilus CC Plus climbs. Per the specification, it does not do the second part.

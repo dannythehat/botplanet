@@ -919,7 +919,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
     ],
     skuNote:
       "Specifications describe the Aiper Scuba V3, Gray, ASIN B0GG97427D — the Blue B0GY8DDHTN is a " +
-      "colour variant, not a different specification. Sources: Aiper's own product page (which " +
+      "color variant, not a different specification. Sources: Aiper's own product page (which " +
       "titles the machine 'Scuba V3 Cognitive AI') and the Amazon listing (which sells it as 'AI " +
       "Vision'), both read 4 August 2026. Aiper publishes no SKU for any Scuba model, so check the " +
       "name on the listing: the Scuba S1, X1 and X1 Pro Max are different machines.",
@@ -1420,7 +1420,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       },
     ],
     skuNote:
-      "Specifications come from the Amazon listing title and Beatbot's listing panels, read on 1 October 2026 from images the owner supplied, and the ASIN B0GWF6FPPS is the Navy Blue listing. The iSkim is sold in more than one colour, with and without a charger, and a larger iSkim Ultra is a different machine; check the title says iSkim and not iSkim Ultra.",
+      "Specifications come from the Amazon listing title and Beatbot's listing panels, read on 1 October 2026 from images the owner supplied, and the ASIN B0GWF6FPPS is the Navy Blue listing. The iSkim is sold in more than one color, with and without a charger, and a larger iSkim Ultra is a different machine; check the title says iSkim and not iSkim Ultra.",
     lastReviewed: "2026-10-01",
   },
 
@@ -2877,7 +2877,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
                category's safety number — how long the robot stays on the glass
                after the power fails — and this page's own buying advice tells
                a reader to judge a machine on it. Publishing an unsourced
-               twenty minutes against a machine three storeys up is the worst
+               twenty minutes against a machine three stories up is the worst
                thing this site could print. HOBOT does not state it, so neither
                do we. */
           },
@@ -2906,7 +2906,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         afterHeading: "Ultrasonic spray at the cheap end",
         src: "/media/reviews/hobot-298/edge-detection.webp",
         caption:
-          "The underside, and the reason the edge matters: a yellow border pad around a grey centre pad. The border is the part doing the work at the frame, where every robot in this category is at its worst.",
+          "The underside, and the reason the edge matters: a yellow border pad around a grey center pad. The border is the part doing the work at the frame, where every robot in this category is at its worst.",
       },
       {
         afterHeading: "Who should look elsewhere",
@@ -3072,7 +3072,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
           { label: "Size in its bed", value: "140 × 120 × 190 mm" },
           { label: "Weight", value: "About 260 g" },
           { label: "Bed size", value: "140 × 100 × 190 mm, about 280 g" },
-          { label: "Colours", value: "Silver, Gold" },
+          { label: "Colors", value: "Silver, Gold" },
         ],
       },
       {
@@ -3086,7 +3086,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       },
     ],
     skuNote:
-      "Every figure read from casio.com/us/moflin/ on 8 August 2026, where Casio publishes a full specification table. Casio sells Silver and Gold; the ASIN behind our buy button is the Silver, and the two differ in colour only. Casio notes its specifications may change without notice.",
+      "Every figure read from casio.com/us/moflin/ on 8 August 2026, where Casio publishes a full specification table. Casio sells Silver and Gold; the ASIN behind our buy button is the Silver, and the two differ in color only. Casio notes its specifications may change without notice.",
     lastReviewed: "2026-08-08",
   },
 
@@ -3106,10 +3106,10 @@ export const REVIEWS: Record<string, ReviewContent> = {
           "The face is a screen, and the screen is the product. Everything Miko does happens on it.",
       },
       {
-        afterHeading: "Buying one, and which colour",
+        afterHeading: "Buying one, and which color",
         src: "/media/companion/miko-3/figure-2.webp",
         caption:
-          "Red and blue are two Amazon listings at the same $299. The colour is the only difference between them.",
+          "Red and blue are two Amazon listings at the same $299. The color is the only difference between them.",
       },
     ],
     image: {
@@ -3165,7 +3165,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
           { label: "Sensors", value: "Time-of-flight range, odometric" },
           { label: "Size", value: "6.3 × 5.5 × 8.67 in" },
           { label: "Weight", value: "2 lb" },
-          { label: "Colours", value: "Red, Blue" },
+          { label: "Colors", value: "Red, Blue" },
         ],
       },
       {
@@ -3190,7 +3190,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       },
     ],
     skuNote:
-      "Specifications and subscription tiers read from miko.ai/products/miko-3 on 8 August 2026. Miko sells the 3 in Red and Blue as separate Amazon listings at the same price; our buy button points at the Red. The Mini and the Max are different machines, not colours.",
+      "Specifications and subscription tiers read from miko.ai/products/miko-3 on 8 August 2026. Miko sells the 3 in Red and Blue as separate Amazon listings at the same price; our buy button points at the Red. The Mini and the Max are different machines, not colors.",
     lastReviewed: "2026-08-08",
   },
 
@@ -3317,7 +3317,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
           "The DQ beside a standard Eilik at the same scale. Same hardware, desert colourway, $60 more.",
       },
       {
-        afterHeading: "Colours",
+        afterHeading: "Colors",
         src: "/media/companion/eilik/figure-1.webp",
         caption:
           "Four of the colourways side by side. The trim is the only thing that changes.",
@@ -3763,7 +3763,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         afterHeading: "The fur is the point",
         src: "/media/companion/ropet/figure-1.webp",
         caption:
-          "The five plush covers and the eye colours. The names and the claims on this chart are Ropet's own marketing wording.",
+          "The five plush covers and the eye colors. The names and the claims on this chart are Ropet's own marketing wording.",
       },
       {
         afterHeading: "What we cannot tell you",
@@ -3829,7 +3829,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
           { label: "Weight", value: "1.3 lb" },
           { label: "Battery", value: "Rechargeable, included" },
           { label: "In the box", value: "KAMOMO, charging base, USB-C cable, manual" },
-          { label: "Fur", value: "Removable — sold separately in other colours" },
+          { label: "Fur", value: "Removable — sold separately in other colors" },
           { label: "Age rating", value: "Over 3 years" },
         ],
       },
@@ -3973,7 +3973,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       },
     ],
     skuNote:
-      "Read from the Amazon listing B0DZHDF7MD and Enabot's own comparison table on 8 August 2026. Three ASINs carry this title at this price — B0DZHG7Y6T and B0DZHG4LZK are the other colours. The Air 2S and Air 2 Plus are different machines, not colours. The original EBO Air is no longer listed.",
+      "Read from the Amazon listing B0DZHDF7MD and Enabot's own comparison table on 8 August 2026. Three ASINs carry this title at this price — B0DZHG7Y6T and B0DZHG4LZK are the other colors. The Air 2S and Air 2 Plus are different machines, not colors. The original EBO Air is no longer listed.",
     lastReviewed: "2026-08-08",
   },
 
@@ -4360,7 +4360,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       },
     ],
     skuNote:
-      "Read from the Amazon listing B072B6QVVW on 8 August 2026. The productTitle element did not render on our read, so identity rests on the details table — Sub Brand 'Mini', Colour 'Blue' — rather than on the title. Sphero sells the Mini in several colours and this ASIN is the Blue.",
+      "Read from the Amazon listing B072B6QVVW on 8 August 2026. The productTitle element did not render on our read, so identity rests on the details table — Sub Brand 'Mini', Color 'Blue' — rather than on the title. Sphero sells the Mini in several colors and this ASIN is the Blue.",
     lastReviewed: "2026-08-08",
   },
 
@@ -4369,14 +4369,14 @@ export const REVIEWS: Record<string, ReviewContent> = {
     image: {
       src: "/media/coding/sphero-indi/hero.webp",
       alt:
-        "A young child kneeling on a wooden floor laying a green colour card in front of a blue indi car, with a track of cards already down.",
+        "A young child kneeling on a wooden floor laying a green color card in front of a blue indi car, with a track of cards already down.",
     },
     figures: [
       {
         afterHeading: "How a card becomes a program",
         src: "/media/coding/sphero-indi/figure-1.webp",
         caption:
-          "Each colour is an instruction. The car reads the card it drives over and does what the colour says.",
+          "Each color is an instruction. The car reads the card it drives over and does what the color says.",
       },
       {
         afterHeading: "Screen-free is the actual product",
@@ -4405,18 +4405,18 @@ export const REVIEWS: Record<string, ReviewContent> = {
       "The Sphero indi is a $100 robot a four-year-old programs with coloured " +
       "cards and no screen. What indi teaches, and the age it stops working.",
     verdict:
-      "The one product here that teaches programming without a screen. A four-year-old lays coloured cards on the floor, indi drives over them and does what each colour says, and that is a program — cause, effect and sequence, with nothing to log into.",
+      "The one product here that teaches programming without a screen. A four-year-old lays coloured cards on the floor, indi drives over them and does what each color says, and that is a program — cause, effect and sequence, with nothing to log into.",
     bestFor:
       "Four to seven, and any household that would rather not add another screen to the day.",
     notIdealFor:
-      "Anyone over about seven. The colour-card idea has a ceiling and Sphero says so — its own age field stops at 144 months.",
+      "Anyone over about seven. The color-card idea has a ceiling and Sphero says so — its own age field stops at 144 months.",
     video: {
       url: "https://youtu.be/eW3Q33CK55A",
       title: "Unboxing My New Sphero indi Robot | Screenless Coding for Kids",
       channel: "The Snuggle Cailey",
       source: "independent",
       note:
-        "An independent owner's unboxing rather than Sphero's own film, and that is deliberate: the manufacturer's video is a polished classroom advert, and what a buyer needs to see is the colour cards going down on an ordinary floor.",
+        "An independent owner's unboxing rather than Sphero's own film, and that is deliberate: the manufacturer's video is a polished classroom advert, and what a buyer needs to see is the color cards going down on an ordinary floor.",
     },
     facts: [
       { label: "Ages", value: "4 to about 7" },
@@ -4430,7 +4430,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         rows: [
           { label: "Screenless mode", value: "Coloured cards laid on the floor, no device needed" },
           { label: "App mode", value: "Optional simplified drag-and-drop" },
-          { label: "What it teaches", value: "Cause and effect, pattern recognition, colours, directions" },
+          { label: "What it teaches", value: "Cause and effect, pattern recognition, colors, directions" },
           { label: "Play", value: "Children build mazes for it to navigate" },
         ],
       },
@@ -4452,7 +4452,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       },
     ],
     skuNote:
-      "Read from the Amazon listing B094X6TV5V on 8 August 2026. Sphero also sells indi as a classroom pack; the details table's colour row identifies this as the At-Home Learning Kit.",
+      "Read from the Amazon listing B094X6TV5V on 8 August 2026. Sphero also sells indi as a classroom pack; the details table's color row identifies this as the At-Home Learning Kit.",
     lastReviewed: "2026-08-08",
   },
 
@@ -4461,14 +4461,14 @@ export const REVIEWS: Record<string, ReviewContent> = {
     image: {
       src: "/media/coding/ozobot-evo/hero.webp",
       alt:
-        "The Ozobot Evo Entry Kit as it ships: the retail box, a zipped case, a pack of washable colour-code markers, a Meet Evo booklet and the small white robot.",
+        "The Ozobot Evo Entry Kit as it ships: the retail box, a zipped case, a pack of washable color-code markers, a Meet Evo booklet and the small white robot.",
     },
     figures: [
       {
-        afterHeading: "Colour codes on paper, then a block editor",
+        afterHeading: "Color codes on paper, then a block editor",
         src: "/media/coding/ozobot-evo/figure-1.webp",
         caption:
-          "A drawn line with a colour code in it. The words on this picture are Ozobot's own marketing wording.",
+          "A drawn line with a color code in it. The words on this picture are Ozobot's own marketing wording.",
       },
       {
         afterHeading: "The 700 lessons are the reason to buy it over a toy",
@@ -4491,7 +4491,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       "The Ozobot Evo is a $175 coding robot that reads lines drawn in felt-tip. " +
       "What the Evo Entry Kit includes, and why it is built for a classroom.",
     verdict:
-      "A robot that follows lines you draw and obeys colour codes written in marker pen, with a block-coding app behind it carrying five skill levels and over 700 free lessons. It is built for a classroom and it works at a kitchen table.",
+      "A robot that follows lines you draw and obeys color codes written in marker pen, with a block-coding app behind it carrying five skill levels and over 700 free lessons. It is built for a classroom and it works at a kitchen table.",
     bestFor:
       "Five to eleven, and any adult who wants a lesson plan rather than a toy — teacher or parent.",
     notIdealFor:
@@ -4502,11 +4502,11 @@ export const REVIEWS: Record<string, ReviewContent> = {
       channel: "Andru Edwards",
       source: "independent",
       note:
-        "Independent, and it shows the marker-pen colour codes working \u2014 the part of this product people do not believe until they see it. It does not go into the Blockly editor, where the older half of the age range spends its time.",
+        "Independent, and it shows the marker-pen color codes working \u2014 the part of this product people do not believe until they see it. It does not go into the Blockly editor, where the older half of the age range spends its time.",
     },
     facts: [
       { label: "Ages", value: "5 to 11" },
-      { label: "Programming", value: "Marker-pen colour codes, then Blockly" },
+      { label: "Programming", value: "Marker-pen color codes, then Blockly" },
       { label: "Lessons", value: "700+ free" },
       { label: "Skill levels", value: "Five" },
     ],
@@ -4514,7 +4514,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       {
         heading: "How it works",
         rows: [
-          { label: "Screen-free start", value: "Colour codes drawn on paper in the supplied markers" },
+          { label: "Screen-free start", value: "Color codes drawn on paper in the supplied markers" },
           { label: "Then", value: "Ozobot Blockly, five skill levels from beginner to master" },
           { label: "Lessons", value: "Over 700 free, covering STEAM, computer science and core subjects" },
           { label: "Kit", value: "Evo Entry Kit — robot, markers and accessories" },
@@ -4787,7 +4787,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
     bestFor:
       "An older person, especially one living with memory loss, and the relative buying from a distance who will not be there to fix anything.",
     notIdealFor:
-      "Anyone who would find a pretend cat patronising — a real reaction worth asking about first — and anyone expecting conversation or a personality that develops.",
+      "Anyone who would find a pretend cat patronizing — a real reaction worth asking about first — and anyone expecting conversation or a personality that develops.",
     video: {
       url: "https://youtu.be/TnO9hDWjUYM",
       title: "Joy for All Companion Pets Review (Tabby Cat): Therapeutic Pet for People Living With Dementia",

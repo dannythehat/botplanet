@@ -45,7 +45,7 @@ Through the app the machine can park itself after cleaning or on a single tap, w
 ## What we cannot tell you
 
 - **Runtime in hours,** and what it does after a week of cloud.
-- **Which listing you are buying.** The iSkim is sold in more than one colour, with and without a charger, and there is a larger iSkim Ultra. Ours is the Navy Blue listing; the Ink Blue set with a charger is a different one. Check the listing says iSkim and not iSkim Ultra.
+- **Which listing you are buying.** The iSkim is sold in more than one color, with and without a charger, and there is a larger iSkim Ultra. Ours is the Navy Blue listing; the Ink Blue set with a charger is a different one. Check the listing says iSkim and not iSkim Ultra.
 - **The warranty term,** the weight and the largest pool it is rated for. None appear in what we read.
 - **The comparisons in Beatbot's panels** are Beatbot's choice of competitor, unnamed.
 

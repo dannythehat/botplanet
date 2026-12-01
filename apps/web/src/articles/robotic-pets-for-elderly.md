@@ -97,7 +97,7 @@ specification.
 
 ## What we cannot tell you yet
 
-Whether the person will find it charming or patronising.
+Whether the person will find it charming or patronizing.
 
 That is the one thing no specification answers and the one that decides whether
 a robotic pet gets used or put in a closet. Some people take to a pretend

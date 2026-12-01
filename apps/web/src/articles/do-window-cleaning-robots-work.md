@@ -15,7 +15,7 @@ chore you keep putting off and one that happens.
 
 ## How they actually stay on the glass
 
-A fan. That is the surprise, and it explains most of the behaviour.
+A fan. That is the surprise, and it explains most of the behavior.
 
 The machine holds itself up by pulling air out from underneath, which creates
 lower pressure inside than outside, and the atmosphere presses it against the

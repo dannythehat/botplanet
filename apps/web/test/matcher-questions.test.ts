@@ -337,7 +337,7 @@ describe("capabilities accumulate across questions", () => {
       primary_need: "Yes — a shedding animal", // self_emptying, obstacle_avoidance
       clutter: "Children live here", // obstacle_avoidance
       emptying: "Yes — I do not want to think about it", // self_emptying
-      home_size: "A large house, several storeys", // multi_floor_mapping
+      home_size: "A large house, several stories", // multi_floor_mapping
       budget_tier: "$300 – $600",
     });
 

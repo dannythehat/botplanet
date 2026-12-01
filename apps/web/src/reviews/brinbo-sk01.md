@@ -41,7 +41,7 @@ Two cleaning speeds are set from one button, one press for slow and two for fast
 - **Runtime,** basket volume, mesh size, warranty, weight and the largest pool it is rated for. None appear in what we read.
 - **How it holds up.** 28 ratings is too few to tell a good machine from a lucky batch, and the product is marked as new for 2026.
 - **The brand.** We found no track record for BRINBO in pool robots, so support and parts are unknown.
-- **The colour.** Ours is the Black Blue listing.
+- **The color.** Ours is the Black Blue listing.
 
 ## The verdict
 

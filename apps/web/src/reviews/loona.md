@@ -31,7 +31,7 @@ different product, and at $499 that is an expensive misunderstanding.
 More capability than anything else in this category, and it is not close.
 
 **It sees.** An HD RGB camera drives face recognition, gesture recognition and
-the following behaviour. Point at something and it responds. It needs a
+the following behavior. Point at something and it responds. It needs a
 well-lit room to do any of this, which KEYi states plainly.
 
 **It talks.** Amazon Lex handles the voice commands and ChatGPT-4o handles the
@@ -70,7 +70,7 @@ carries all five.
 
 Whether that is worth three and a half Eiliks is a different question. The
 honest framing: Loona is the only one that behaves like an animal rather than
-like a toy with a face, and you are paying for the behaviours, the same way you
+like a toy with a face, and you are paying for the behaviors, the same way you
 pay for Moflin's fur. The difference is that Moflin costs $429 and never
 promises to do anything.
 
