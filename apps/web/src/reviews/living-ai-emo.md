@@ -79,7 +79,7 @@ it up.
 
 These three alternatives suit different uses. Check the linked reviews for the model and buying options.
 
-**Eilik** reacts to touch and to another Eilik. Pick it if you like the idea
+**Eilik** reacts to touch and to another Eilik without a subscription. Pick it if you like the idea
 of an expressive robot at your desk but do not need voice conversations or
 a robot that walks around.
 
