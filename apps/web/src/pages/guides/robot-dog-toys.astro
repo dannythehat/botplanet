@@ -269,152 +269,99 @@ const schema = [
   schema={schema}
   ogType="article"
 >
-  <article class="dog-guide">
-    <header class="dog-hero">
-      <div class="dog-hero__copy">
-        <p class="dog-kicker">2026 buying guide · updated 27 September</p>
+  <article class="board-guide">
+    <header class="board-hero">
+      <div class="board-hero__copy">
+        <p class="board-label">2026 buying guide</p>
         <h1>{H1}</h1>
-        <p class="dog-lede">
-          A “robot dog” can be a <strong>$70 toy</strong>, a <strong>$400 AI pet</strong>, a
-          <strong>coding platform</strong> or a serious <strong>ROS quadruped</strong>. The best one
-          depends on who is opening the box.
-        </p>
-        <div class="dog-hero__actions">
-          <a class="dog-btn dog-btn--primary" href="#quick-picks">See the winners</a>
-          <a class="dog-btn" href="#compare">Compare all six</a>
-        </div>
-        <p class="dog-method-note">
-          <strong>How we researched this:</strong> manufacturer documentation, current retailer
-          listings and BotPlanet's existing product research. We have not physically tested every
-          product on this page. <a href="/review-methodology/">Read our methodology.</a>
-        </p>
+        <p class="board-intro">Some robot dogs are remote-control toys. Others respond to people, and some are kits you build and program. We compare six models so you can see which kind suits you.</p>
+        <a class="board-button" href="#compare">Compare all six <span aria-hidden="true">↓</span></a>
       </div>
-      <figure class="dog-hero__media">
-        <img
-          src={IMAGE.hero}
-          srcset={srcsetFor(IMAGE.hero)}
-          sizes="(min-width: 900px) 46vw, 100vw"
-          width={sizeOf(IMAGE.hero)?.width}
-          height={sizeOf(IMAGE.hero)?.height}
-          alt="Several kinds of robot dog shown together in one buying guide."
-          loading="eager"
-          fetchpriority="high"
-          decoding="async"
-        />
+      <figure class="board-hero__art">
+        <img src={IMAGE.hero} srcset={srcsetFor(IMAGE.hero)} sizes="(max-width: 640px) 90vw, 46vw" width={sizeOf(IMAGE.hero)?.width} height={sizeOf(IMAGE.hero)?.height} alt="Several kinds of robot dog shown together in one buying guide." fetchpriority="high" decoding="async" />
       </figure>
     </header>
 
-    <section class="dog-section" id="quick-picks">
-      <header class="dog-section__head">
-        <p class="dog-kicker">Quick answer</p>
-        <h2>The best robot dog for each kind of buyer</h2>
-        <p>Do not pay for advanced robotics unless the person receiving it actually wants advanced robotics.</p>
-      </header>
-      <div class="dog-quick-grid">
-        {picks.map((pick) => (
-          <a class="dog-quick" href={`#${pick.id}`}>
-            <span>{pick.badge}</span>
-            <strong>{pick.name}</strong>
-            <small>{pick.bestFor}</small>
-          </a>
-        ))}
-      </div>
-    </section>
+    <nav class="board-jumps" aria-label="On this page">
+      <a href="#compare">Compare the robots</a>
+      <a href="#quick-picks">See the winners</a>
+      <a href="#reviews">The picks</a>
+      <a href="#before-buying">What to check</a>
+      <a href="#faq">FAQs</a>
+    </nav>
 
-    <section class="dog-section" id="compare">
-      <header class="dog-section__head">
-        <p class="dog-kicker">Side by side</p>
-        <h2>Robot dog comparison</h2>
-        <p>Prices are dated reference points. The useful comparison is what the robot is for, how much setup it needs and how far the programming goes.</p>
-      </header>
-      <div class="dog-table-wrap" role="region" aria-label="Robot dog comparison table" tabindex="0">
-        <table class="dog-table">
-          <thead>
-            <tr>
-              <th>Robot</th>
-              <th>Price reference</th>
-              <th>Best for</th>
-              <th>Controls</th>
-              <th>Programming</th>
-              <th>Setup</th>
-            </tr>
-          </thead>
-          <tbody>
-            {comparison.map((row) => <tr>{row.map((cell) => <td>{cell}</td>)}</tr>)}
-          </tbody>
+    <section id="compare" aria-labelledby="dog-compare-title" class="board-section">
+      <p class="board-label">01 / At a glance</p>
+      <h2 id="dog-compare-title">Robot dog comparison</h2>
+      <div class="board-table" role="region" aria-label="Robot dog comparison table" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Robot</th><th scope="col">Price reference</th><th scope="col">Best for</th><th scope="col">Controls</th><th scope="col">Programming</th><th scope="col">Setup</th></tr></thead>
+          <tbody>{comparison.map(([model, price, buyer, controls, coding, setup], i) => (
+            <tr><th scope="row"><a href={`#${picks[i].id}`}>{model}</a></th><td>{price}</td><td><span class="board-pill">{buyer}</span></td><td>{controls}</td><td>{coding}</td><td>{setup}</td></tr>
+          ))}</tbody>
         </table>
       </div>
-      <p class="dog-small">Checked 27 September 2026. Exact seller, bundle and kit configuration can change the price.</p>
+      <p class="board-note">Prices were checked on 27 September 2026. Sellers and kit configurations can differ.</p>
     </section>
 
-    <section class="dog-section dog-reviews" id="reviews">
-      <header class="dog-section__head">
-        <p class="dog-kicker">Our picks</p>
-        <h2>Why we chose these six</h2>
-        <p>Each recommendation answers a different job. That is more useful than forcing every robot into one fake overall score.</p>
-      </header>
+    <section id="quick-picks" aria-labelledby="dog-quick-title" class="board-section dog-quick-section">
+      <h2 id="dog-quick-title">The best robot dog for each kind of buyer</h2>
+      <nav class="board-jumps" aria-label="Jump to a recommendation">
+        {picks.map((pick) => <a href={`#${pick.id}`}>{pick.badge}: {pick.name}</a>)}
+      </nav>
+    </section>
 
-      {picks.map((pick) => (
-        <article class="dog-review" id={pick.id}>
-          {pickMedia[pick.id] ? (
-            <div class="dog-review__media dog-review__gallery">
-              <RobotMediaGallery model={pick.name} id={`dog-guide-${pick.id}`} images={pickMedia[pick.id]!.gallery} />
-            </div>
-          ) : (
-            <figure class="dog-review__media">
-              <img src={pick.image} srcset={srcsetFor(pick.image)} sizes="(min-width: 900px) 46vw, 100vw" width={sizeOf(pick.image)?.width} height={sizeOf(pick.image)?.height} alt={pick.imageAlt} loading="lazy" decoding="async" />
-            </figure>
-          )}
-          <div class="dog-review__copy">
-            <p class="dog-review__badge">{pick.badge}</p>
-            <h3>{pick.name}</h3>
-            <p class="dog-review__best"><strong>Best for:</strong> {pick.bestFor}</p>
-            <p class="dog-review__summary">{pick.summary}</p>
-
-            <div class="dog-review__facts">
-              <div><span>Price reference</span><strong>{pick.price}</strong></div>
-              <div>
-                <span>What matters</span>
-                <ul>{pick.keyFacts.map((fact) => <li>{fact}</li>)}</ul>
+    <section id="reviews" aria-labelledby="dog-picks-title" class="board-section">
+      <p class="board-label">02 / The shortlist</p>
+      <h2 id="dog-picks-title">Why we chose these six</h2>
+      <p class="board-small">We used manufacturer documentation, retailer listings and our existing product research. We haven’t tested every product ourselves. <a href="/review-methodology/">Read our methodology.</a></p>
+      <div class="board-picks">
+        {picks.map((pick) => {
+          const media = pickMedia[pick.id];
+          return (
+            <section id={pick.id} class="board-card">
+              <RobotMediaGallery model={pick.name} id={`dog-guide-${pick.id}`} images={media?.gallery ?? [{ src: pick.image, alt: pick.imageAlt }]} />
+              <div class="board-card__copy">
+                <p class="board-label">{pick.badge}</p>
+                <h3>{pick.name}</h3>
+                <p>{pick.summary}</p>
+                <p class="board-tradeoff"><strong>Best for:</strong> {pick.bestFor}</p>
+                <ul class="dog-facts" aria-label="Key features">{pick.keyFacts.map((fact) => <li class="board-pill">{fact}</li>)}</ul>
+                <p class="board-tradeoff"><strong>Before you buy:</strong> {pick.watch.join(" ")}</p>
+                <p class="board-tradeoff"><strong>Price reference:</strong> {pick.price}</p>
+                <ul class="board-card__links">
+                  {pick.buyHref && <li><a href={pick.buyHref} {...outboundAttrs(pick.buyHref, { placement: "guide-buy", product: pick.id, merchant: "amazon" })}>{pick.buyLabel}</a></li>}
+                  {pick.internalHref && <li><a href={pick.internalHref}>{pick.internalLabel}</a></li>}
+                  <li><a href={pick.sourceHref} {...outboundAttrs(pick.sourceHref)}>Manufacturer source →</a></li>
+                </ul>
+                {pick.note && <p class="board-note">{pick.note}</p>}
+                {media?.video && <RobotActionVideo model={pick.name} video={media.video} />}
               </div>
-            </div>
-
-            <div class="dog-watch">
-              <strong>Watch-outs</strong>
-              <ul>{pick.watch.map((item) => <li>{item}</li>)}</ul>
-            </div>
-
-            <div class="dog-links">
-              {pick.buyHref && <a class="dog-btn dog-btn--primary" href={pick.buyHref} {...outboundAttrs(pick.buyHref, { placement: "guide-buy", product: pick.id, merchant: "amazon" })}>{pick.buyLabel}</a>}
-              {pick.note && <p class="dog-small">{pick.note}</p>}
-              {pick.internalHref && <a class="dog-btn" href={pick.internalHref}>{pick.internalLabel}</a>}
-              <a class="dog-text-link" href={pick.sourceHref} {...outboundAttrs(pick.sourceHref)}>Manufacturer source →</a>
-            </div>
-            {pickMedia[pick.id]?.video && <RobotActionVideo model={pick.name} video={pickMedia[pick.id]!.video!} />}
-          </div>
-        </article>
-      ))}
+            </section>
+          );
+        })}
+      </div>
     </section>
 
-    <section class="dog-section">
-      <header class="dog-section__head">
-        <p class="dog-kicker">How to choose</p>
+    <section class="board-section" id="before-buying">
+      <header>
+        <p class="board-label">03 / Buyer’s checklist</p>
         <h2>Four questions decide almost everything</h2>
       </header>
-      <div class="dog-advice-grid">
-        <article><span>01</span><h3>Is this a toy, a pet or a project?</h3><p>Ruko, Loona and PuppyPi can all be called robot dogs, but they solve completely different problems. Start with the job, not the spec sheet.</p></article>
-        <article><span>02</span><h3>Will the recipient actually code?</h3><p>If the answer is no, do not buy ROS, LiDAR or a complex open-source kit just because it sounds impressive.</p></article>
-        <article><span>03</span><h3>How much software dependence is acceptable?</h3><p>Connected AI pets can depend on apps, accounts and cloud services. A simple remote-control toy has fewer moving parts outside the robot itself.</p></article>
+      <div class="board-tiles dog-advice-grid">
+        <article><span>01</span><h3>Is this a toy, a pet or a project?</h3><p>Ruko is for remote-control play, Loona responds to people, and PuppyPi is for building and testing robotics projects.</p></article>
+        <article><span>02</span><h3>Will the recipient actually code?</h3><p>For a gift someone can play with straight away, look at the remote-control toys. ROS and LiDAR are useful when the recipient wants to build robotics projects.</p></article>
+        <article><span>03</span><h3>How much software dependence is acceptable?</h3><p>Connected AI pets can depend on apps, accounts and cloud services. A simple remote-control toy does not need those services.</p></article>
         <article><span>04</span><h3>Which exact kit are you buying?</h3><p>MechDog, Bittle and PuppyPi are sold in multiple configurations. Cameras, sensors, servos and compute can change with the kit.</p></article>
       </div>
     </section>
 
-    <section class="dog-section">
-      <header class="dog-section__head">
-        <p class="dog-kicker">Also worth knowing</p>
+    <section class="board-section">
+      <header class="board-section__head">
+        <p class="board-label">Also worth knowing</p>
         <h2>Why some famous robot dogs are not in the top six</h2>
       </header>
-      <div class="dog-alt-list">
+      <div class="board-tiles dog-alt-list">
         <article><h3>Unitree Go2</h3><p>A serious quadruped with far greater physical capability — and a completely different budget. It is not a normal toy or home AI-pet purchase.</p><a href="https://www.unitree.com/go2/" {...outboundAttrs("https://www.unitree.com/go2/")}>See Unitree Go2 →</a></article>
         <article><h3>Sony aibo</h3><p>One of the defining robot pets, but current US availability and purchasing are less straightforward than the products above.</p><a href="https://electronics.sony.com/more/aibo" {...outboundAttrs("https://electronics.sony.com/more/aibo")}>Check Sony aibo →</a></article>
         <article><h3>WowWee Dog-E</h3><p>A mainstream toy worth considering when it is readily available. We have not promoted it above products with a clearer current buying route.</p><a href="https://wowwee.com/dog-e/" {...outboundAttrs("https://wowwee.com/dog-e/")}>Check Dog-E →</a></article>
@@ -422,17 +369,17 @@ const schema = [
       </div>
     </section>
 
-    <section class="dog-section dog-gift">
+    <section class="board-section board-tiles dog-gift">
       <div>
-        <p class="dog-kicker">Gift shortcut</p>
+        <p class="board-label">Gift shortcut</p>
         <h2>If you are buying this as a present</h2>
         <p><strong>Young child:</strong> Ruko. <strong>Family AI pet:</strong> Loona. <strong>Coder or maker:</strong> MechDog or Bittle. <strong>Advanced developer:</strong> PuppyPi. <strong>Older adult who wants a soft companion:</strong> Joy for All.</p>
       </div>
     </section>
 
-    <section class="dog-section dog-faq" id="faq">
-      <header class="dog-section__head">
-        <p class="dog-kicker">FAQ</p>
+    <section class="board-section board-faq" id="faq">
+      <header class="board-section__head">
+        <p class="board-label">FAQ</p>
         <h2>Robot dog questions</h2>
       </header>
       {faq.map((item) => (
@@ -443,7 +390,7 @@ const schema = [
       ))}
     </section>
 
-    <footer class="dog-footer">
+    <footer class="board-section board-related">
       <p>
         Research and buying guide by <a href={FOUNDER.path}>{FOUNDER.name}</a>. Prices and availability
         change, so retailer figures are snapshots rather than promises.
@@ -460,120 +407,71 @@ const schema = [
 </Base>
 
 <style>
-  .dog-guide {
-    --dog-line: rgba(255,255,255,.11);
-    --dog-panel: rgba(255,255,255,.035);
-    --dog-muted: rgba(247,249,252,.67);
-    --dog-soft: rgba(247,249,252,.48);
-    --dog-accent: #8fe6ff;
-    max-width: 1180px;
-    margin: 0 auto;
-    padding: 1.5rem 1.25rem 6rem;
-    color: #f7f9fc;
-  }
-  .dog-guide * { box-sizing: border-box; }
-  .dog-guide [id] { scroll-margin-top: 6.5rem; }
-  .dog-kicker { margin: 0 0 .7rem; color: var(--dog-accent); font-size: .72rem; font-weight: 850; letter-spacing: .14em; text-transform: uppercase; }
-  .dog-btn { display:inline-flex; min-height:46px; align-items:center; justify-content:center; padding:0 1rem; border:1px solid var(--dog-line); border-radius:999px; color:#fff; background:rgba(255,255,255,.025); text-decoration:none; font-weight:800; }
-  .dog-btn--primary { border-color:#fff; background:#fff; color:#050607; }
-  .dog-text-link { color:#c8f4ff; text-decoration:none; font-weight:800; }
-
-  .dog-hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.95fr); gap:2.5rem; align-items:center; padding:2.5rem 0 4.5rem; }
-  .dog-hero h1 { max-width: 10ch; margin:0; font-size:clamp(3rem,6vw,5.6rem); line-height:.96; letter-spacing:-.055em; }
-  .dog-lede { max-width:42rem; margin:1.25rem 0 0; color:var(--dog-muted); font-size:clamp(1.08rem,1.8vw,1.3rem); line-height:1.6; }
-  .dog-lede strong { color:#fff; }
-  .dog-hero__actions { display:flex; flex-wrap:wrap; gap:.7rem; margin-top:1.5rem; }
-  .dog-method-note { max-width:44rem; margin:1.35rem 0 0; color:var(--dog-soft); font-size:.82rem; line-height:1.55; }
-  .dog-method-note strong { color:rgba(255,255,255,.78); }
-  .dog-method-note a { color:#c8f4ff; }
-  .dog-hero__media { margin:0; overflow:hidden; border:1px solid var(--dog-line); border-radius:1.6rem; background:#090c10; }
-  .dog-hero__media img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; }
-
-  .dog-section { padding:4.25rem 0; border-top:1px solid var(--dog-line); }
-  .dog-section__head { max-width:760px; margin-bottom:1.75rem; }
-  .dog-section h2 { margin:0; max-width:16ch; font-size:clamp(2.1rem,4vw,3.8rem); line-height:1; letter-spacing:-.045em; }
-  .dog-section__head > p:not(.dog-kicker) { margin:.95rem 0 0; color:var(--dog-muted); font-size:1.02rem; line-height:1.65; }
-
-  .dog-quick-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.8rem; }
-  .dog-quick { min-height:150px; padding:1.2rem; border:1px solid var(--dog-line); border-radius:1.25rem; background:linear-gradient(145deg,rgba(255,255,255,.05),rgba(255,255,255,.018)); color:#fff; text-decoration:none; }
-  .dog-quick span { display:block; color:var(--dog-accent); font-size:.7rem; font-weight:850; letter-spacing:.09em; text-transform:uppercase; }
-  .dog-quick strong { display:block; margin:.55rem 0 .45rem; font-size:1.28rem; }
-  .dog-quick small { color:var(--dog-muted); line-height:1.5; }
-
-  .dog-table-wrap { overflow-x:auto; border:1px solid var(--dog-line); border-radius:1.25rem; background:#0b0f14; -webkit-overflow-scrolling:touch; }
-  .dog-table { width:100%; min-width:900px; border-collapse:collapse; }
-  .dog-table th,.dog-table td { padding:1rem .9rem; border-bottom:1px solid var(--dog-line); text-align:left; vertical-align:top; }
-  .dog-table th { color:var(--dog-accent); font-size:.68rem; letter-spacing:.08em; text-transform:uppercase; }
-  .dog-table td { color:var(--dog-muted); line-height:1.45; }
-  .dog-table td:first-child { color:#fff; font-weight:850; }
-  .dog-small { margin:.8rem 0 0; color:var(--dog-soft); font-size:.78rem; }
-
-  .dog-reviews { padding-bottom:2rem; }
-  .dog-review { display:grid; grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr); gap:2rem; align-items:start; padding:3rem 0; border-top:1px solid var(--dog-line); }
-  .dog-review:first-of-type { border-top:0; }
-  .dog-review__media { min-width:0; margin:0; overflow:hidden; border:1px solid var(--dog-line); border-radius:1.35rem; background:#090c10; }
-  .dog-review__media > img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; }
-  .dog-review__badge { margin:0 0 .55rem; color:var(--dog-accent); font-size:.72rem; font-weight:850; letter-spacing:.09em; text-transform:uppercase; }
-  .dog-review h3 { margin:0; font-size:clamp(2rem,3.5vw,3.25rem); line-height:1; letter-spacing:-.04em; }
-  .dog-review__best { margin:.9rem 0 0; color:#fff; }
-  .dog-review__summary { margin:.9rem 0 0; color:var(--dog-muted); font-size:1.02rem; line-height:1.7; }
-  .dog-review__facts { display:grid; grid-template-columns:.8fr 1.2fr; gap:.75rem; margin-top:1.25rem; }
-  .dog-review__facts > div { padding:1rem; border:1px solid var(--dog-line); border-radius:1rem; background:var(--dog-panel); }
-  .dog-review__facts span { display:block; margin-bottom:.35rem; color:var(--dog-soft); font-size:.72rem; font-weight:800; text-transform:uppercase; letter-spacing:.06em; }
-  .dog-review__facts strong { color:#fff; }
-  .dog-review__facts ul,.dog-watch ul { margin:.4rem 0 0; padding-left:1.15rem; color:var(--dog-muted); line-height:1.55; }
-  .dog-watch { margin-top:.8rem; padding:1rem; border-left:3px solid rgba(143,230,255,.45); background:rgba(143,230,255,.035); }
-  .dog-watch > strong { color:#fff; }
-  .dog-links { display:flex; flex-wrap:wrap; gap:.65rem; align-items:center; margin-top:1rem; }
-
-  .dog-advice-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.8rem; }
-  .dog-advice-grid article { padding:1.25rem; border:1px solid var(--dog-line); border-radius:1.15rem; background:var(--dog-panel); }
-  .dog-advice-grid span { color:var(--dog-accent); font-size:.72rem; font-weight:850; }
-  .dog-advice-grid h3 { margin:.55rem 0 0; font-size:1.25rem; }
-  .dog-advice-grid p { margin:.65rem 0 0; color:var(--dog-muted); line-height:1.6; }
-
-  .dog-alt-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.8rem; }
-  .dog-alt-list article { padding:1.25rem; border:1px solid var(--dog-line); border-radius:1.15rem; background:var(--dog-panel); }
-  .dog-alt-list h3 { margin:0; font-size:1.25rem; }
-  .dog-alt-list p { color:var(--dog-muted); line-height:1.6; }
-  .dog-alt-list a { color:#c8f4ff; font-weight:800; text-decoration:none; }
-
-  .dog-gift { padding:3rem; border:1px solid rgba(143,230,255,.24); border-radius:1.5rem; background:radial-gradient(circle at 100% 0,rgba(143,230,255,.09),transparent 40%),rgba(255,255,255,.02); }
-  .dog-gift h2 { max-width:18ch; }
-  .dog-gift p:last-child { max-width:780px; color:var(--dog-muted); line-height:1.7; }
-  .dog-gift strong { color:#fff; }
-
-  .dog-faq details { border-top:1px solid var(--dog-line); }
-  .dog-faq summary { padding:1.2rem 0; cursor:pointer; color:#fff; font-size:1.06rem; font-weight:800; }
-  .dog-faq details p { margin:0 0 1.25rem; max-width:760px; color:var(--dog-muted); line-height:1.65; }
-
-  .dog-footer { margin-top:3.5rem; padding-top:1.5rem; border-top:1px solid var(--dog-line); color:var(--dog-soft); font-size:.82rem; line-height:1.55; }
-  .dog-footer nav { display:flex; flex-wrap:wrap; gap:.9rem 1.2rem; margin-top:.8rem; }
-  .dog-footer a { color:#c8f4ff; }
-
-  @media (max-width: 900px) {
-    .dog-hero,.dog-review { grid-template-columns:1fr; }
-    .dog-hero__media { order:-1; }
-    .dog-review__media { max-width:720px; }
-    .dog-quick-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
-  }
-
+  .board-guide { --guide-accent: #ffd58a; --guide-ink: #fff5e3; --guide-muted: #c4cbd7; --guide-line: #ffffff24; color: var(--guide-ink); padding-block: 1.15rem 5rem; }
+  .board-hero { display: grid; align-items: center; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: clamp(1.3rem, 3vw, 3rem); background: radial-gradient(ellipse at 86% 9%, #3b2b21, transparent 62%), linear-gradient(132deg,#181d27,#0c1018 72%); border: 1px solid var(--guide-line); border-radius: 24px; overflow: hidden; }
+  .board-hero__copy { padding: clamp(1.25rem, 4vw, 3.8rem) 0 clamp(1.25rem, 4vw, 3.8rem) clamp(1.25rem, 4vw, 3.8rem); }
+  .board-label { margin: 0 0 .75rem; color: var(--guide-accent); font: 720 .76rem/1.5 var(--font-mono,monospace); letter-spacing: .12em; text-transform: uppercase; }
+  .board-hero h1 { font-size: clamp(2.4rem, 5.3vw, 5.15rem); line-height: .98; letter-spacing: -.055em; margin: 0 0 1.15rem; text-wrap: balance; }
+  .board-intro { font-size: clamp(.98rem, 1.65vw, 1.13rem); color: var(--guide-muted); line-height: 1.65; }
+  .board-button { display: inline-flex; gap: .75rem; align-items: center; margin-top: .65rem; min-height: 46px; padding: .65rem 1rem; border-radius: 10px; background: var(--guide-accent); color: #281a10; font-weight: 750; text-decoration: none; }
+  .board-button:hover { background: #ffe4b1; color: #281a10; }
+  .board-hero__art { margin: 0; padding: clamp(.7rem, 2vw, 1.75rem); }
+  .board-hero__art img { display: block; width: 100%; height: auto; aspect-ratio: 1.32; object-fit: cover; border-radius: 17px; }
+  .board-jumps { display: flex; flex-wrap: wrap; gap: .55rem; margin-block: 1.2rem 0; }
+  .board-jumps a { display: inline-flex; align-items: center; min-height: 43px; padding: .45rem .8rem; border-radius: 99px; border: 1px solid var(--guide-line); text-decoration: none; font-size: .88rem; color: var(--guide-ink); }
+  .board-jumps a:hover { border-color: var(--guide-accent); }
+  .board-section { margin-top: clamp(2.6rem,6vw,5.25rem); scroll-margin-top: 6rem; }
+  .board-section h2 { font-size: clamp(1.68rem, 3.4vw, 2.8rem); letter-spacing: -.035em; margin: 0 0 .95rem; line-height: 1.13; }
+  .board-section a:not(.board-button) { color: #ffddaa; text-underline-offset: .2em; }
+  .board-table { overflow-x: auto; border: 1px solid var(--guide-line); border-radius: 15px; background: #111823; }
+  table { width: 100%; border-collapse: collapse; }
+  td, th { text-align: left; padding: .9rem clamp(.68rem, 2vw, 1.23rem); vertical-align: middle; font-size: .92rem; }
+  thead { background: #242a36; }
+  tbody tr + tr { border-top: 1px solid var(--guide-line); }
+  tbody tr:nth-child(even) { background: #ffffff06; }
+  .board-pill { display: inline-block; border-radius: 8px; padding: .4rem .55rem; background: #293244; color: #e6ecf8; line-height: 1.24; font-size: .8rem; font-weight: 700; }
+  .board-pill.driving { background: #3a2a19; color: var(--guide-accent); }
+  .board-small { color: var(--guide-muted); margin: 0 0 1.35rem; max-width: 65ch; }
+  .board-picks { display: grid; gap: 1rem; }
+  .board-card { display: grid; grid-template-columns: minmax(0, .83fr) minmax(0, 1.17fr); border: 1px solid var(--guide-line); border-radius: 16px; background: linear-gradient(140deg,#1d2430,#121722); overflow: hidden; scroll-margin-top: 6rem; }
+  .board-card:not(:has(robot-media-gallery)) { grid-template-columns: minmax(0, 1fr); }
+  .board-card__copy { padding: clamp(1rem, 3vw, 2rem); align-self: center; }
+  .board-card__copy h3 { font-size: clamp(1.45rem, 3vw, 2rem); margin: 0 0 .65rem; }
+  .board-card__copy p:not(.board-label) { margin: 0 0 .68rem; line-height: 1.55; }
+  .board-tradeoff, .board-tiles p, .board-faq details p { color: var(--guide-muted); }
+  .board-card__links, .board-related ul { margin: .85rem 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .55rem 1rem; }
+  .board-card__links a { display: inline-flex; align-items: center; gap: .4rem; min-height: 39px; }
+  .board-tiles { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 240px),1fr)); gap: .85rem; }
+  .board-tiles section { padding: 1rem; border: 1px solid var(--guide-line); border-radius: 14px; background: #141a25; }
+  .board-tiles h3 { margin: 0 0 .55rem; font-size: 1.12rem; }
+  .board-tiles p { margin: 0 0 .5rem; line-height: 1.59; }
+  .board-faq details { border-top: 1px solid var(--guide-line); }
+  .board-faq details:last-child { border-bottom: 1px solid var(--guide-line); }
+  .board-faq summary { cursor: pointer; min-height: 46px; padding: .7rem 0; font-weight: 650; }
+  .board-faq details p { margin: 0 0 .9rem; }
+  .board-related { border-top: 1px solid var(--guide-line); padding-top: 1.35rem; }
+  @media (max-width: 840px) { .board-hero__art img { aspect-ratio: 1.12; } }
   @media (max-width: 640px) {
-    .dog-guide { padding:1rem .9rem 4rem; }
-    .dog-hero { gap:1.5rem; padding:1rem 0 3rem; }
-    .dog-hero h1 { max-width:11ch; font-size:clamp(2.65rem,13vw,4rem); line-height:.98; }
-    .dog-lede { font-size:1.05rem; }
-    .dog-hero__actions .dog-btn { width:100%; }
-    .dog-section { padding:3rem 0; }
-    .dog-section h2 { font-size:clamp(2rem,10vw,3rem); }
-    .dog-quick-grid,.dog-advice-grid,.dog-alt-list { grid-template-columns:1fr; }
-    .dog-quick { min-height:0; }
-    .dog-review { gap:1.25rem; padding:2.4rem 0; }
-    .dog-review__media > img { aspect-ratio:16/10; }
-    .dog-review__facts { grid-template-columns:1fr; }
-    .dog-links { align-items:stretch; flex-direction:column; }
-    .dog-links .dog-btn { width:100%; }
-    .dog-gift { padding:1.5rem; }
-    .dog-table { min-width:760px; }
+    .board-hero, .board-card { grid-template-columns: 1fr; gap: 0; }
+    .board-hero__copy { padding: 1.35rem 1rem .7rem; }
+    .board-hero__art img { aspect-ratio: 1.2; object-position: center 54%; }
+    .board-section { scroll-margin-top: 4.5rem; }
+    td,th { font-size: .85rem; }
+
   }
+  @media (max-width: 370px) { .board-pill { font-size: .74rem; padding: .27rem .32rem; } td,th { padding: .7rem .44rem; } }
+  .board-table table { min-width: 39rem; }
+  .board-table th[scope="row"] { font-weight: 650; }
+  .board-note { color: var(--guide-muted); margin: .65rem 0 0; font-size: .86rem; }
+  .dog-quick-section { margin-top: 1.65rem; }
+  .dog-quick-section h2 { font-size: 1.22rem; margin-bottom: .6rem; }
+  .dog-quick-section .board-jumps { margin: 0; }
+  .dog-facts { list-style: none; padding: 0; margin: .75rem 0; display: flex; flex-wrap: wrap; gap: .35rem; }
+  .board-card__links { margin-bottom: .5rem; }
+  .board-card__links li:first-child a { font-weight: 750; }
+  .board-tiles article, .dog-gift > div { padding: 1rem; border: 1px solid var(--guide-line); border-radius: 14px; background: #141a25; }
+  .dog-advice-grid span { color: var(--guide-accent); font-weight: 750; }
+  .board-related nav { display:flex; flex-wrap:wrap; gap:.65rem 1rem; }
+  .board-guide [id] { scroll-margin-top: 6rem; }
+  @media (max-width:640px) { .board-guide [id] { scroll-margin-top: 4.5rem; } }
 </style>
