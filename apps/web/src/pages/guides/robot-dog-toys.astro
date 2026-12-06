@@ -39,15 +39,9 @@ const IMAGE = {
   senior: `${MEDIA}senior.webp`,
 };
 
-// Compose the guide cover from exact product photos without altering them.
-const coverPhotos = [
-  { src: "/media/robot-dogs/ruko-18011/hero.webp", alt: "White and gold Ruko 18011 remote-control dog" },
-  { src: pickMedia.loona!.gallery[0].src.replace("width=640", "width=360"), alt: pickMedia.loona!.gallery[0].alt },
-  { src: "/media/robot-dogs/mechdog-standard/hero.webp", alt: "Yellow Hiwonder MechDog Standard Kit" },
-  { src: "/media/robot-dogs/petoi-bittle-x-v2/hero.webp", alt: "Black and yellow Petoi Bittle X V2" },
-  { src: guideOnlyMedia.puppypi.gallery[0].src.replace("width=640", "width=360"), alt: guideOnlyMedia.puppypi.gallery[0].alt },
-  { src: guideOnlyMedia.joy.gallery[0].src.replace("width=640", "width=360"), alt: guideOnlyMedia.joy.gallery[0].alt },
-];
+// Keep the verified product photos intact in the editorial shelf composite.
+// The existing metadata image is intentionally unchanged.
+const coverAlt = "Six products on a display shelf: Ruko 18011, Loona Petbot, Hiwonder MechDog Standard, Petoi Bittle X V2, Hiwonder PuppyPi and Joy for All Golden Pup.";
 
 const crumbs = [
   { name: "Buying Advice", path: "/guides/" },
@@ -287,12 +281,17 @@ const schema = [
         <p class="board-intro">Some robot dogs are remote-control toys. Others respond to people, and some are kits you build and program. We compare six models so you can see which kind suits you.</p>
         <a class="board-button" href="#compare">Compare all six <span aria-hidden="true">↓</span></a>
       </div>
-      <figure class="board-hero__art dog-cover" aria-label="All six robot dogs featured in this guide">
-        {coverPhotos.map((photo, index) => (
-          <div class="dog-cover__tile">
-            <img src={photo.src} srcset={srcsetFor(photo.src)} sizes="(max-width: 360px) 42vw, (max-width: 640px) 28vw, 16vw" alt={photo.alt} width={sizeOf(photo.src)?.width ?? 360} height={sizeOf(photo.src)?.height ?? 360} loading="eager" fetchpriority={index === 0 ? "high" : "auto"} decoding="async" referrerpolicy="no-referrer" />
-          </div>
-        ))}
+      <figure class="board-hero__art dog-cover">
+        <img
+          src={`${MEDIA}robot-dogs-shelf-1200.jpg`}
+          srcset={`${MEDIA}robot-dogs-shelf-540.jpg 540w, ${MEDIA}robot-dogs-shelf-1200.jpg 1200w`}
+          sizes="(max-width: 640px) 90vw, 46vw"
+          width="1200"
+          height="800"
+          alt={coverAlt}
+          fetchpriority="high"
+          decoding="async"
+        />
       </figure>
     </header>
 
@@ -474,9 +473,6 @@ const schema = [
 
   }
   @media (max-width: 370px) { .board-pill { font-size: .74rem; padding: .27rem .32rem; } td,th { padding: .7rem .44rem; } }
-  .dog-cover { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(.4rem,1vw,.8rem); }
-  .dog-cover__tile { min-width:0; overflow:hidden; background:#fff; border:1px solid #ffffff24; border-radius:12px; }
-  .dog-cover .dog-cover__tile img { width:100%; aspect-ratio:1.2; object-fit:contain; object-position:center; border-radius:0; padding:.25rem; }
   .board-table table { min-width: 39rem; }
   .board-table th[scope="row"] { font-weight: 650; }
   .board-note { color: var(--guide-muted); margin: .65rem 0 0; font-size: .86rem; }
@@ -491,5 +487,5 @@ const schema = [
   .board-related nav { display:flex; flex-wrap:wrap; gap:.65rem 1rem; }
   .board-guide [id] { scroll-margin-top: 6rem; }
   @media (max-width:640px) { .board-guide [id] { scroll-margin-top: 4.5rem; } }
-  @media (max-width:360px) { .dog-cover { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  .board-hero .dog-cover img { aspect-ratio:3/2; object-fit:contain; }
 </style>
