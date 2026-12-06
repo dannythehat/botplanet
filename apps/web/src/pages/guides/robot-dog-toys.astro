@@ -1,5 +1,8 @@
 ---
 import Base from "../../layouts/Base.astro";
+import RobotMediaGallery from "../../components/RobotMediaGallery.astro";
+import RobotActionVideo from "../../components/RobotActionVideo.astro";
+import { reviewMediaFor, type ReviewMedia } from "../../content/review-media";
 import {
   articleSchema,
   faqPageSchema,
@@ -12,6 +15,7 @@ import { outboundAttrs } from "../../lib/outbound";
 import { srcsetFor, sizeOf } from "../../lib/srcset";
 
 const PATH = "/guides/robot-dog-toys/";
+const pickMedia: Record<string, ReviewMedia | undefined> = { ruko: reviewMediaFor("ruko-18011"), loona: reviewMediaFor("loona") };
 const SEO_TITLE = "Best Robot Dog Toys & AI Robot Dogs 2026 | BotPlanet";
 const H1 = "Best robot dog toys & AI robot dogs in 2026";
 const DESCRIPTION =
@@ -345,9 +349,15 @@ const schema = [
 
       {picks.map((pick) => (
         <article class="dog-review" id={pick.id}>
-          <figure class="dog-review__media">
-            <img src={pick.image} srcset={srcsetFor(pick.image)} sizes="(min-width: 900px) 46vw, 100vw" width={sizeOf(pick.image)?.width} height={sizeOf(pick.image)?.height} alt={pick.imageAlt} loading="lazy" decoding="async" />
-          </figure>
+          {pickMedia[pick.id] ? (
+            <div class="dog-review__media dog-review__gallery">
+              <RobotMediaGallery model={pick.name} id={`dog-guide-${pick.id}`} images={pickMedia[pick.id]!.gallery} />
+            </div>
+          ) : (
+            <figure class="dog-review__media">
+              <img src={pick.image} srcset={srcsetFor(pick.image)} sizes="(min-width: 900px) 46vw, 100vw" width={sizeOf(pick.image)?.width} height={sizeOf(pick.image)?.height} alt={pick.imageAlt} loading="lazy" decoding="async" />
+            </figure>
+          )}
           <div class="dog-review__copy">
             <p class="dog-review__badge">{pick.badge}</p>
             <h3>{pick.name}</h3>
@@ -373,6 +383,7 @@ const schema = [
               {pick.internalHref && <a class="dog-btn" href={pick.internalHref}>{pick.internalLabel}</a>}
               <a class="dog-text-link" href={pick.sourceHref} {...outboundAttrs(pick.sourceHref)}>Manufacturer source →</a>
             </div>
+            {pickMedia[pick.id]?.video && <RobotActionVideo model={pick.name} video={pickMedia[pick.id]!.video!} />}
           </div>
         </article>
       ))}
@@ -493,8 +504,8 @@ const schema = [
   .dog-reviews { padding-bottom:2rem; }
   .dog-review { display:grid; grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr); gap:2rem; align-items:start; padding:3rem 0; border-top:1px solid var(--dog-line); }
   .dog-review:first-of-type { border-top:0; }
-  .dog-review__media { margin:0; overflow:hidden; border:1px solid var(--dog-line); border-radius:1.35rem; background:#090c10; }
-  .dog-review__media img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; }
+  .dog-review__media { min-width:0; margin:0; overflow:hidden; border:1px solid var(--dog-line); border-radius:1.35rem; background:#090c10; }
+  .dog-review__media > img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; }
   .dog-review__badge { margin:0 0 .55rem; color:var(--dog-accent); font-size:.72rem; font-weight:850; letter-spacing:.09em; text-transform:uppercase; }
   .dog-review h3 { margin:0; font-size:clamp(2rem,3.5vw,3.25rem); line-height:1; letter-spacing:-.04em; }
   .dog-review__best { margin:.9rem 0 0; color:#fff; }
@@ -551,7 +562,7 @@ const schema = [
     .dog-quick-grid,.dog-advice-grid,.dog-alt-list { grid-template-columns:1fr; }
     .dog-quick { min-height:0; }
     .dog-review { gap:1.25rem; padding:2.4rem 0; }
-    .dog-review__media img { aspect-ratio:16/10; }
+    .dog-review__media > img { aspect-ratio:16/10; }
     .dog-review__facts { grid-template-columns:1fr; }
     .dog-links { align-items:stretch; flex-direction:column; }
     .dog-links .dog-btn { width:100%; }

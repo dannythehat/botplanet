@@ -3,11 +3,14 @@ import { AFFILIATE_REL, EXTERNAL_REL, affiliateTrack } from "../lib/outbound";
 import { ROBOT_SUBHUBS } from "../content/robot-subhubs";
 import { REVIEWS } from "../content/reviews";
 import Base from "../layouts/Base.astro";
+import ReviewMediaShowcase from "./ReviewMediaShowcase.astro";
+import { reviewMediaFor } from "../content/review-media";
 import "../styles/prose.css";
 interface Props { item: typeof import("../content/new-robot-reviews").NEW_ROBOT_REVIEWS[number] }
 const { item } = Astro.props;
 const hub = ROBOT_SUBHUBS.find(h=>h.parent===item.category)!;
 const path = `/robots/${item.category}/${item.slug}/`;
+const reviewMedia = reviewMediaFor(item.slug);
 ---
 <Base title={item.title} description={item.description} path={path} ogImage={item.image}>
   <article class="new-robot">
@@ -15,9 +18,10 @@ const path = `/robots/${item.category}/${item.slug}/`;
     <p class="eyebrow">BotPlanet buying guide • US edition</p>
     <h1>{item.name} review</h1>
     <div class="robot-intro">
-      <figure><img src={item.image} alt={item.alt} width="800" height="680" fetchpriority="high" referrerpolicy="no-referrer"/><figcaption>Product imagery from the referenced product source.</figcaption></figure>
+      <figure><img src={item.image} alt={item.alt} width="800" height="680" fetchpriority="high" referrerpolicy="no-referrer"/>{!reviewMedia && <figcaption>Product imagery from the referenced product source.</figcaption>}</figure>
       <div><p>{item.intro}</p><h2>Our verdict</h2><p>{item.verdict}</p><a class="btn robot-buy" href={item.url} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("new-robot-buy", item.slug, "amazon")}>Check price on Amazon US</a><p class="disclosure">As an Amazon Associate, BotPlanet earns from qualifying purchases.</p><p>Research-based review. Not hands-on tested. Updated November 30, 2026.</p></div>
     </div>
+    {reviewMedia && <ReviewMediaShowcase model={item.name} slug={item.slug} media={reviewMedia} />}
     <h2>Key specifications</h2><dl class="robot-facts">{item.facts.map(([label,value])=><div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
     <div class="robot-columns"><section><h2>What we like</h2><ul>{item.pros.map(x=><li>{x}</li>)}</ul></section><section><h2>What to consider</h2><ul>{item.cons.map(x=><li>{x}</li>)}</ul></section></div>
     {item.sections.map(([heading,body])=><section><h2>{heading}</h2><p>{body}</p></section>)}

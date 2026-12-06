@@ -1,0 +1,140 @@
+{
+  "sphero-bolt": {
+    "gallery": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0306/6419/6141/products/Bolt0011_2_MAIN.jpg?v=1654532946&width=640",
+        "alt": "Transparent Sphero BOLT ball with its illuminated LED matrix"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0306/6419/6141/products/BOLT-waterproof_GALLERY.png?v=1678384678&width=640",
+        "alt": "Original Sphero BOLT submerged underwater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0306/6419/6141/products/BOLT-Matrix_GALLERY.png?v=1678384678&width=640",
+        "alt": "Students using tablets beside transparent Sphero BOLT robots"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0306/6419/6141/products/FloridaHR-0503_GALLERY.jpg?v=1678385086&width=640",
+        "alt": "Students work with Sphero BOLT in a classroom"
+      }
+    ],
+    "video": {
+      "id": "ZluyTRFn3OY",
+      "title": "Original Sphero BOLT in action",
+      "channel": "Sphero"
+    }
+  },
+  "sphero-mini": {
+    "gallery": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0306/6419/6141/products/Mini-Blue.png?v=1741829941&width=640",
+        "alt": "Blue and white Sphero Mini, the colour reviewed"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0306/6419/6141/products/MiNiLifeHR-6669_GALLERY.jpg?v=1706591468&width=640",
+        "alt": "A green Sphero Mini is programmed through a taped maze"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0306/6419/6141/products/MiNiHR--16_GALLERY.jpg?v=1706591468&width=640",
+        "alt": "A pink Sphero Mini used to control a game on a phone"
+      }
+    ],
+    "video": {
+      "id": "YxlLeiVo3gM",
+      "title": "Sphero Mini on the course and in the app",
+      "channel": "Sphero"
+    }
+  },
+  "ruko-18011": {
+    "gallery": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0582/6963/0633/files/18011.webp?v=1736230105&width=640",
+        "alt": "White-and-gold Ruko 18011 from the front at an angle"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0582/6963/0633/files/Ruko18011robotdog_2.webp?v=1757930132&width=640",
+        "alt": "White-and-gold Ruko 18011 beside a child"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0582/6963/0633/files/Ruko18011robotdog_4.webp?v=1757930132&width=640",
+        "alt": "Ruko 18011 sitting upright next to its handheld remote"
+      }
+    ],
+    "video": {
+      "id": "qVZmEkiStQY",
+      "title": "White-and-gold Ruko 18011 unboxing and controls",
+      "channel": "Toys Make Three"
+    }
+  },
+  "living-ai-emo": {
+    "gallery": [
+      {
+        "src": "https://i0.wp.com/living.ai/wp-content/uploads/2020/12/product1-3.jpg?w=640",
+        "alt": "Black Living.AI EMO angled on its skateboard-style charger"
+      },
+      {
+        "src": "https://i0.wp.com/living.ai/wp-content/uploads/2020/12/product1-2.jpg?w=640",
+        "alt": "Front view of the black EMO on its skateboard-style charging platform"
+      },
+      {
+        "src": "https://i0.wp.com/living.ai/wp-content/uploads/2025/04/2026010606.jpg?w=640",
+        "alt": "Living.AI EMO on its skateboard-style charger beside pictured accessories"
+      }
+    ],
+    "video": {
+      "id": "g4XQxfUlKJw",
+      "title": "Living.AI EMO desktop pet in action",
+      "channel": "Living.AI"
+    }
+  },
+  "eilik": {
+    "gallery": [
+      {
+        "src": "https://store.energizelab.com/cdn/shop/files/eilik_blue_new_first.png?width=640",
+        "alt": "Standard blue Eilik with cyan face and a raised arm"
+      },
+      {
+        "src": "https://www.energizelab.com/static/default/mb/assets/jpg/emotion-show-item-1-image-mobile.jpg",
+        "alt": "Four expressions on the standard Eilik display"
+      },
+      {
+        "src": "https://www.energizelab.com/static/default/mb/assets/jpg/emotion-show-item-2-image-mobile.jpg",
+        "alt": "Hands touch and interact with standard Eilik desktop robots"
+      },
+      {
+        "src": "https://www.energizelab.com/static/default/mb/assets/jpg/emotion-show-item-4-image-mobile.jpg",
+        "alt": "A hand lifts the standard Eilik desktop robot"
+      }
+    ],
+    "video": {
+      "id": "7N60oFtjBIA",
+      "title": "Standard Eilik interacting with people",
+      "channel": "Energize Lab"
+    }
+  },
+  "loona": {
+    "gallery": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0750/4170/2077/files/gallery-loona-petbot-premium-1-v2.webp?width=640",
+        "alt": "White Loona Petbot viewed at an angle with its amber face lit"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0750/4170/2077/files/gallery-loona-petbot-premium-3-v2.webp?width=640",
+        "alt": "Front view of Loona showing its display, ears and wheels"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0750/4170/2077/files/gallery-loona-petbot-premium-4-v2.webp?width=640",
+        "alt": "Side view of Loona’s shell and wheel base"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0750/4170/2077/files/gallery-loona-petbot-premium-5-v2.webp?width=640",
+        "alt": "Rear view of the original white Loona Petbot"
+      }
+    ],
+    "video": {
+      "id": "X3h9EWXPwaI",
+      "title": "KEYi Loona Petbot at play",
+      "channel": "LOONA PETBOT"
+    }
+  }
+}

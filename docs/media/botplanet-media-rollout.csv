@@ -1,0 +1,116 @@
+path,type,status,notes
+/,discovery,review-separately,Preserve paths and navigation; no heavy galleries
+/about/,utility,leave-as-is,Product demonstrations do not fit this page
+/affiliate-disclosure/,utility,leave-as-is,Product demonstrations do not fit this page
+/authors/,utility,leave-as-is,Product demonstrations do not fit this page
+/authors/danny/,utility,leave-as-is,Product demonstrations do not fit this page
+/authors/michelle-choa/,utility,leave-as-is,Product demonstrations do not fit this page
+/best-robots/robotic-lawn-mowers/,buying-guide,queued,"Show media on curated featured picks, not every card"
+/best-robots/robotic-pool-cleaners/,buying-guide,queued,"Show media on curated featured picks, not every card"
+/best-robots/robotic-pool-cleaners/above-ground-pools/,buying-guide,queued,"Show media on curated featured picks, not every card"
+/best-robots/robotic-pool-cleaners/cordless/,buying-guide,queued,"Show media on curated featured picks, not every card"
+/best-robots/robotic-pool-cleaners/solar-powered-skimmers/,buying-guide,queued,"Show media on curated featured picks, not every card"
+/botmatch/,utility,leave-as-is,Product demonstrations do not fit this page
+/compare/eilik-vs-emo/,comparison,review-separately,Preserve comparison intent and keep competing models distinct
+/contact/,utility,leave-as-is,Product demonstrations do not fit this page
+/editorial-policy/,utility,leave-as-is,Product demonstrations do not fit this page
+/guides/,discovery,review-separately,Preserve paths and navigation; no heavy galleries
+/guides/are-robotic-pool-cleaners-worth-it/,advice,review-separately,Avoid unnecessary galleries; use media only if relevant
+/guides/cheap-robot-lawn-mower/,advice,review-separately,Avoid unnecessary galleries; use media only if relevant
+/guides/do-window-cleaning-robots-work/,advice,review-separately,Avoid unnecessary galleries; use media only if relevant
+/guides/robot-dog-toys/,buying-guide,partial,Ruko and Loona completed; four featured picks to verify individually
+/guides/robot-lawn-mower-for-hills/,advice,review-separately,Avoid unnecessary galleries; use media only if relevant
+/guides/robotic-pets-for-elderly/,advice,review-separately,Avoid unnecessary galleries; use media only if relevant
+/guides/wire-free-robot-lawn-mower/,advice,review-separately,Avoid unnecessary galleries; use media only if relevant
+/how-botmatch-works/,utility,leave-as-is,Product demonstrations do not fit this page
+/privacy/,utility,leave-as-is,Product demonstrations do not fit this page
+/review-methodology/,utility,leave-as-is,Product demonstrations do not fit this page
+/robots/,discovery,review-separately,Preserve paths and navigation; no heavy galleries
+/robots/companion-robots/,category,review-separately,Use media only where it helps category browsing
+/robots/companion-robots/eilik/,review,complete,Verified exact-model gallery and click-to-play demo
+/robots/companion-robots/emopet-ai-desk-robot/,review,queued,Exact-model media
+/robots/companion-robots/joy-for-all-companion-pets/,review,queued,Exact-model media
+/robots/companion-robots/living-ai-emo/,review,complete,Verified exact-model gallery and click-to-play demo
+/robots/companion-robots/loona/,review,complete,Verified exact-model gallery and click-to-play demo
+/robots/companion-robots/miko-3/,review,queued,Exact-model media
+/robots/companion-robots/moflin/,review,queued,Exact-model media
+/robots/companion-robots/moxie/,review,queued,Exact-model media
+/robots/companion-robots/ropet/,review,queued,Exact-model media
+/robots/companion-robots/vector-2/,review,queued,Exact-model media
+/robots/desktop-robots/,category,review-separately,Use media only where it helps category browsing
+/robots/educational-coding-robots/,category,review-separately,Use media only where it helps category browsing
+/robots/educational-coding-robots/botley-the-coding-robot/,review,queued,Exact-model media
+/robots/educational-coding-robots/code-and-go-robot-mouse/,review,queued,Exact-model media
+/robots/educational-coding-robots/cozmo/,review,queued,Exact-model media
+/robots/educational-coding-robots/makeblock-mbot/,review,queued,Exact-model media
+/robots/educational-coding-robots/ozobot-evo/,review,queued,Exact-model media
+/robots/educational-coding-robots/senserobot-chess-lite/,review,complete,Verified exact-model gallery and click-to-play demo
+/robots/educational-coding-robots/sphero-bolt/,review,complete,Verified exact-model gallery and click-to-play demo
+/robots/educational-coding-robots/sphero-indi/,review,queued,Exact-model media
+/robots/educational-coding-robots/sphero-mini/,review,complete,Verified exact-model gallery and click-to-play demo
+/robots/game-robots/,buying-guide,complete,Chess gallery benchmark
+/robots/grill-cleaning-robots/,category,review-separately,Use media only where it helps category browsing
+/robots/grill-cleaning-robots/grillbot/,review,queued,Exact-model media
+/robots/pet-camera-robots/,category,review-separately,Use media only where it helps category browsing
+/robots/pet-camera-robots/enabot-ebo-air-2/,review,queued,Exact-model media
+/robots/pet-camera-robots/enabot-ebo-se/,review,queued,Exact-model media
+/robots/pet-camera-robots/enabot-rola-petpal/,review,queued,Exact-model media
+/robots/pet-camera-robots/enabot/,review,queued,Exact-model media
+/robots/robot-dogs/,category,review-separately,Use media only where it helps category browsing
+/robots/robot-dogs/contixo-r3/,review,queued,Exact-model media
+/robots/robot-dogs/mechdog-standard/,review,queued,Exact-model media
+/robots/robot-dogs/petoi-bittle-x-v2/,review,queued,Exact-model media
+/robots/robot-dogs/ruko-18011/,review,complete,Verified exact-model gallery and click-to-play demo
+/robots/robot-snow-blowers/yarbo-snow-blower/,review,queued,Exact-model media
+/robots/robot-vacuums/,category,review-separately,Use media only where it helps category browsing
+/robots/robot-vacuums/dreame-x40-ultra/,review,queued,Exact-model media
+/robots/robot-vacuums/dreame-x50-ultra/,review,queued,Exact-model media
+/robots/robot-vacuums/ecovacs-deebot-t90-pro-omni/,review,queued,Exact-model media
+/robots/robot-vacuums/eufy-omni-s1-pro/,review,queued,Exact-model media
+/robots/robot-vacuums/eufy-x10-pro-omni/,review,queued,Exact-model media
+/robots/robot-vacuums/roborock-qrevo-s5v/,review,queued,Exact-model media
+/robots/robot-vacuums/roborock-s8-max-ultra/,review,queued,Exact-model media
+/robots/robot-vacuums/roborock-saros-10/,review,queued,Exact-model media
+/robots/robot-vacuums/roomba-max-705/,review,queued,Exact-model media
+/robots/robot-vacuums/shark-matrix-plus-ur2650ws/,review,queued,Exact-model media
+/robots/robot-vacuums/shark-powerdetect-av2820s/,review,queued,Exact-model media
+/robots/robotic-lawn-mowers/,category,review-separately,Use media only where it helps category browsing
+/robots/robotic-lawn-mowers/dreame-a3-awd-1000/,review,queued,Exact-model media
+/robots/robotic-lawn-mowers/eufy-e15/,review,queued,Exact-model media
+/robots/robotic-lawn-mowers/husqvarna-automower-410iq/,review,queued,Exact-model media
+/robots/robotic-lawn-mowers/mammotion-luba-3-awd-1500h/,review,queued,Exact-model media
+/robots/robotic-lawn-mowers/segway-navimow-i110n/,review,queued,Exact-model media
+/robots/robotic-lawn-mowers/worx-landroid-vision-wr320/,review,queued,Exact-model media
+/robots/robotic-pool-cleaners/,category,review-separately,Use media only where it helps category browsing
+/robots/robotic-pool-cleaners/aiper-ecosurfer-s2/,review,queued,Exact-model media
+/robots/robotic-pool-cleaners/aiper-scuba-s1/,review,queued,Exact-model media
+/robots/robotic-pool-cleaners/aiper-scuba-v3-ai-vision/,review,queued,Exact-model media
+/robots/robotic-pool-cleaners/aiper-scuba-x1-pro-max/,review,queued,Exact-model media
+/robots/robotic-pool-cleaners/aiper-seagull-se/,review,queued,Exact-model media
+/robots/robotic-pool-cleaners/beatbot-aquasense-2-ultra/,review,queued,Exact-model media
+/robots/robotic-pool-cleaners/beatbot-iskim/,review,queued,Exact-model media
+/robots/robotic-pool-cleaners/betta-se-plus/,review,queued,Exact-model media
+/robots/robotic-pool-cleaners/brinbo-sk01/,review,queued,Exact-model media
+/robots/robotic-pool-cleaners/bublue-bubot-800p/,review,queued,Exact-model media
+/robots/robotic-pool-cleaners/dolphin-nautilus-cc-plus/,review,queued,Exact-model media
+/robots/robotic-pool-cleaners/dolphin-proteus-dx4-plus/,review,queued,Exact-model media
+/robots/robotic-pool-cleaners/polaris-freedom/,review,queued,Exact-model media
+/robots/robotic-pool-cleaners/wybot-c1/,review,queued,Exact-model media
+/robots/self-cleaning-litter-boxes/,category,review-separately,Use media only where it helps category browsing
+/robots/self-cleaning-litter-boxes/casa-leo-loo-too/,review,queued,Exact-model media
+/robots/self-cleaning-litter-boxes/litter-robot-4/,review,queued,Exact-model media
+/robots/self-cleaning-litter-boxes/petkit-purobot-max-pro-2/,review,queued,Exact-model media
+/robots/self-cleaning-litter-boxes/petsafe-scoopfree-crystal-pro/,review,queued,Exact-model media
+/robots/window-cleaning-robots/,category,review-separately,Use media only where it helps category browsing
+/robots/window-cleaning-robots/cop-rose-x5s/,review,queued,Exact-model media
+/robots/window-cleaning-robots/ecovacs-winbot-mini/,review,queued,Exact-model media
+/robots/window-cleaning-robots/ecovacs-winbot-w1-pro/,review,queued,Exact-model media
+/robots/window-cleaning-robots/ecovacs-winbot-w2-pro-omni/,review,queued,Exact-model media
+/robots/window-cleaning-robots/ecovacs-winbot-w2-pro/,review,queued,Exact-model media
+/robots/window-cleaning-robots/ecovacs-winbot-w2s/,review,queued,Exact-model media
+/robots/window-cleaning-robots/ecovacs-winbot-w3-omni/,review,queued,Exact-model media
+/robots/window-cleaning-robots/hobot-298/,review,queued,Exact-model media
+/robots/window-cleaning-robots/hobot-2s/,review,queued,Exact-model media
+/robots/window-cleaning-robots/hutt-s55-pro/,review,queued,Exact-model media
+/robots/window-cleaning-robots/mamibot-w120-dp/,review,queued,Exact-model media
+/terms/,utility,leave-as-is,Product demonstrations do not fit this page

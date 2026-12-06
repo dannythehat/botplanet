@@ -1,0 +1,25 @@
+---
+import RobotMediaGallery from "./RobotMediaGallery.astro";
+import RobotActionVideo from "./RobotActionVideo.astro";
+import type { ReviewMedia } from "../content/review-media";
+
+interface Props { model: string; slug: string; media: ReviewMedia }
+const { model, slug, media } = Astro.props;
+---
+<section class="review-media" aria-labelledby="media-showcase-heading">
+  <h2 id="media-showcase-heading">See {model} in action</h2>
+  <div class="review-media__stage">
+    <RobotMediaGallery model={model} id={slug} images={media.gallery} />
+    {media.video && <div class="review-media__demo">
+      <RobotActionVideo model={model} video={media.video} />
+      {media.video.channel && <p class="review-media__credit">Video by {media.video.channel}</p>}
+    </div>}
+  </div>
+</section>
+<style>
+  .review-media { margin:clamp(1.7rem,5vw,3rem) 0; min-width:0; }
+  .review-media h2 { font-size:clamp(1.35rem,3.8vw,2.1rem); line-height:1.16; margin:0 0 .76rem; }
+  .review-media__stage { border-radius:16px; border:1px solid #ffffff24; background:#141a25; overflow:hidden; }
+  .review-media__demo { padding:.1rem clamp(.8rem,3vw,1.4rem) .65rem; }
+  .review-media__credit { margin:.25rem .1rem 0; color:var(--text-secondary,#c6ced8); font-size:.8rem; }
+</style>
