@@ -1,0 +1,17 @@
+Category: chess-robots-smart-boards (docs/seo/seeds/chess-robots-smart-boards.json)
+Seeds after dedupe: 63 · leads 3 · SERP queries 7
+Cost cap: $2.00 (ceiling $2.00)
+search_volume: 1 task(s), cost $0.0900, total $0.0900, api 20000
+bulk_kd: 1 task(s), cost $0.0196, total $0.1096, api 20000
+related:self moving chess board: 1 task(s), cost $0.0131, total $0.1226, api 20000
+related:electronic chess board: 1 task(s), cost $0.0131, total $0.1357, api 20000
+related:smart chess board: 1 task(s), cost $0.0130, total $0.1487, api 20000
+related_keywords: 3 of 3 leads harvested, 26 long-tail terms.
+serp:best self moving chess board: 1 task(s), cost $0.0040, total $0.1527, api 20000
+serp:chess robot: 1 task(s), cost $0.0040, total $0.1567, api 20000
+serp:best electronic chess board: 1 task(s), cost $0.0040, total $0.1607, api 20000
+serp:best smart chess board: 1 task(s), cost $0.0040, total $0.1647, api 20000
+serp:electronic checkers board: 1 task(s), cost $0.0040, total $0.1687, api 20000
+serp:electronic go board: 1 task(s), cost $0.0040, total $0.1727, api 20000
+serp:monopoly against ai: 1 task(s), cost $0.0040, total $0.1767, api 20000
+DONE. Total spend $0.1767 of $2.00 cap.

@@ -1,0 +1,91 @@
+{
+  "category": "chess-robots-smart-boards",
+  "hardCapUsd": 2,
+  "totalCostUsd": 0.17668,
+  "batches": [
+    {
+      "label": "search_volume",
+      "path": "/keywords_data/google_ads/search_volume/live",
+      "tasks": 1,
+      "cost": 0.09,
+      "runningTotal": 0.09
+    },
+    {
+      "label": "bulk_kd",
+      "path": "/dataforseo_labs/google/bulk_keyword_difficulty/live",
+      "tasks": 1,
+      "cost": 0.01956,
+      "runningTotal": 0.10956
+    },
+    {
+      "label": "related:self moving chess board",
+      "path": "/dataforseo_labs/google/related_keywords/live",
+      "tasks": 1,
+      "cost": 0.01308,
+      "runningTotal": 0.12264
+    },
+    {
+      "label": "related:electronic chess board",
+      "path": "/dataforseo_labs/google/related_keywords/live",
+      "tasks": 1,
+      "cost": 0.01308,
+      "runningTotal": 0.13572
+    },
+    {
+      "label": "related:smart chess board",
+      "path": "/dataforseo_labs/google/related_keywords/live",
+      "tasks": 1,
+      "cost": 0.01296,
+      "runningTotal": 0.14868
+    },
+    {
+      "label": "serp:best self moving chess board",
+      "path": "/serp/google/organic/live/advanced",
+      "tasks": 1,
+      "cost": 0.004,
+      "runningTotal": 0.15268
+    },
+    {
+      "label": "serp:chess robot",
+      "path": "/serp/google/organic/live/advanced",
+      "tasks": 1,
+      "cost": 0.004,
+      "runningTotal": 0.15668
+    },
+    {
+      "label": "serp:best electronic chess board",
+      "path": "/serp/google/organic/live/advanced",
+      "tasks": 1,
+      "cost": 0.004,
+      "runningTotal": 0.16068
+    },
+    {
+      "label": "serp:best smart chess board",
+      "path": "/serp/google/organic/live/advanced",
+      "tasks": 1,
+      "cost": 0.004,
+      "runningTotal": 0.16468
+    },
+    {
+      "label": "serp:electronic checkers board",
+      "path": "/serp/google/organic/live/advanced",
+      "tasks": 1,
+      "cost": 0.004,
+      "runningTotal": 0.16868
+    },
+    {
+      "label": "serp:electronic go board",
+      "path": "/serp/google/organic/live/advanced",
+      "tasks": 1,
+      "cost": 0.004,
+      "runningTotal": 0.17268
+    },
+    {
+      "label": "serp:monopoly against ai",
+      "path": "/serp/google/organic/live/advanced",
+      "tasks": 1,
+      "cost": 0.004,
+      "runningTotal": 0.17668
+    }
+  ]
+}
