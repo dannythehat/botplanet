@@ -37,7 +37,29 @@
         "src": "https://www.senserobotchess.com/cdn/shop/files/20260623-110109.jpg?v=1782183688&width=640",
         "alt": "SenseRobot’s image of the RC6G-I portable chess robot sold as Vega",
         "caption": "SenseRobot product image."
-      }
+      },
+      "video": {
+        "id": "_5FMd1czS64",
+        "title": "SenseRobot Vega (Chess Mini) manufacturer demonstration"
+      },
+      "gallery": [
+        {
+          "src": "https://www.senserobotchess.com/cdn/shop/files/20260623-110109.jpg?v=1782183688&width=640",
+          "alt": "White SenseRobot Vega with its arm above the chessboard"
+        },
+        {
+          "src": "https://www.senserobotchess.com/cdn/shop/files/r6-1.png?v=1793930778&width=640",
+          "alt": "SenseRobot Vega robot, compact board, pieces and accessories laid out"
+        },
+        {
+          "src": "https://first-backercom.swipepages.media/2026/3/62da688063cd2f0010db897e/avideo-1-v1-copy_01_00_11_20-750.webp",
+          "alt": "A player seated opposite the white SenseRobot Vega during a game"
+        },
+        {
+          "src": "https://first-backercom.swipepages.media/2026/3/62da688063cd2f0010db897e/okb984cadc-876b-4f8f-a200-a90f04e97f27-750.webp",
+          "alt": "Side view of the white Vega with its arm above the board"
+        }
+      ]
     },
     {
       "id": "chessnut-move",
@@ -58,7 +80,34 @@
         "src": "https://www.chessnutech.com/cdn/shop/files/suliao.png?v=1780041675&width=640",
         "alt": "Chessnut’s product image shows the Move with plastic pieces and a Best Choice Award badge",
         "caption": "Chessnut product image."
-      }
+      },
+      "video": {
+        "id": "hTc3M0Ees_8",
+        "title": "Chessnut Move with plastic pieces manufacturer demonstration",
+        "vertical": true
+      },
+      "gallery": [
+        {
+          "src": "https://www.chessnutech.com/cdn/shop/files/suliao.png?v=1780041675&width=640",
+          "alt": "Chessnut Move set up with black and white plastic pieces"
+        },
+        {
+          "src": "https://www.chessnutech.com/cdn/shop/files/Chessnut_Move_plastic_pieces.gif?width=640&format=jpg",
+          "alt": "Angled overhead view of the Chessnut Move board and plastic pieces mid-game"
+        },
+        {
+          "src": "https://www.chessnutech.com/cdn/shop/files/ezgif-244ffe01ccd0f60e.gif?width=640&format=jpg",
+          "alt": "Close-up of black and white Chessnut Move pieces on the board"
+        },
+        {
+          "src": "https://www.chessnutech.com/cdn/shop/files/ezgif-76482822274130a4.gif?width=640&format=jpg",
+          "alt": "Chessnut Move beside a phone displaying a digital chessboard"
+        },
+        {
+          "src": "https://www.chessnutech.com/cdn/shop/files/ezgif-2fcb96a8e38ca51e.gif?width=640&format=jpg",
+          "alt": "Low-angle close-up of the Chessnut Move board edge and controls"
+        }
+      ]
     },
     {
       "id": "senserobot-chess-lite",
@@ -80,7 +129,29 @@
         "src": "https://www.senserobotchess.com/cdn/shop/files/2-in-One1.webp?v=1732680078&width=800",
         "alt": "SenseRobot Chess Lite with its robotic arm and physical playing board, shown by SenseRobot",
         "caption": "SenseRobot product image."
-      }
+      },
+      "video": {
+        "id": "m8lV_11zEH4",
+        "title": "SenseRobot Chess Lite manufacturer play demonstration"
+      },
+      "gallery": [
+        {
+          "src": "https://www.senserobotchess.com/cdn/shop/files/2-in-One1.webp?v=1732680078&width=800",
+          "alt": "SenseRobot Chess Lite with chess and draughts boards"
+        },
+        {
+          "src": "https://www.senserobotchess.com/cdn/shop/files/2-1.webp?v=1735557160&width=640",
+          "alt": "SenseRobot Chess Lite beside a chessboard set up for play"
+        },
+        {
+          "src": "https://www.senserobotchess.com/cdn/shop/files/2-in-One2.webp?v=1735557160&width=640",
+          "alt": "Front view of the Chess Lite robot and its moving arm"
+        },
+        {
+          "src": "https://www.senserobotchess.com/cdn/shop/files/2-in-One3.webp?v=1735557160&width=640",
+          "alt": "Side view of the Chess Lite arm reaching towards the board"
+        }
+      ]
     },
     {
       "id": "dgt-centaur",
@@ -105,7 +176,33 @@
         "src": "https://digital-game-technology-2021.imgix.net/media/Products/Chess-Computers/DGT-Centaur-Chess-Computer-370x370.jpg?auto=format&w=640",
         "alt": "The Centaur chess computer and pieces, shown by DGT",
         "caption": "DGT product image. Carry bag not shown."
-      }
+      },
+      "video": {
+        "id": "p0ytr_J9Xu4",
+        "title": "DGT Centaur official demonstration"
+      },
+      "gallery": [
+        {
+          "src": "https://digital-game-technology-2021.imgix.net/media/Products/Chess-Computers/DGT-Centaur-Chess-Computer-725x604.jpg?auto=format&w=640",
+          "alt": "DGT Centaur with its pieces in the starting position"
+        },
+        {
+          "src": "https://digital-game-technology-2021.imgix.net/media/Products/Chess-Computers/DGT-Centaur-Chess-Computer-4-670x646.jpg?auto=format&w=640",
+          "alt": "Close-up of black Centaur chess pieces on the board"
+        },
+        {
+          "src": "https://digital-game-technology-2021.imgix.net/media/Products/Chess-Computers/DGT-Centaur-Chess-Computer-2-670x646.jpg?auto=format&w=640",
+          "alt": "Centaur corner with the display and black pieces"
+        },
+        {
+          "src": "https://digital-game-technology-2021.imgix.net/media/Products/Chess-Computers/DGT-Centaur-Chess-Computer-3-670x646.jpg?auto=format&w=640",
+          "alt": "Overhead detail of the Centaur screen and controls"
+        },
+        {
+          "src": "https://digital-game-technology-2021.imgix.net/media/Products/Bags-and-Cases/Centaur-Travel-Bag-2-670x464.jpg?auto=format&w=640",
+          "alt": "Centaur board and pieces inside its open travel bag"
+        }
+      ]
     },
     {
       "id": "gochess-mini",
@@ -130,7 +227,29 @@
         "src": "https://particula-tech.com/cdn/shop/files/MINI_c401800c-8098-4ab9-a5b2-dc82740cd607.webp?v=1776162899&width=640",
         "alt": "Particula’s GoChess Mini board with light-up squares",
         "caption": "Particula product image."
-      }
+      },
+      "video": {
+        "id": "JUxKXfxDgXE",
+        "title": "GoChess Mini official walkthrough"
+      },
+      "gallery": [
+        {
+          "src": "https://particula-tech.com/cdn/shop/files/MINI_c401800c-8098-4ab9-a5b2-dc82740cd607.webp?v=1776162899&width=640",
+          "alt": "GoChess Mini board with the companion app on a nearby phone"
+        },
+        {
+          "src": "https://particula-tech.com/cdn/shop/files/Frame_2608664.webp?v=1776162899&width=640",
+          "alt": "A hand moves a white chess piece near an illuminated square"
+        },
+        {
+          "src": "https://particula-tech.com/cdn/shop/files/Frame_2608662_76a24da6-3189-4cba-ab64-daa1ee4fed21.webp?v=1776162899&width=640",
+          "alt": "A player at a table makes a move on the GoChess Mini board"
+        },
+        {
+          "src": "https://particula-tech.com/cdn/shop/files/Frame_4_a0c05956-d9e3-4afb-be82-7492395251a8.webp?v=1776162929&width=640",
+          "alt": "Side profile of the GoChess pieces against a warm background"
+        }
+      ]
     }
   ],
   "checks": [

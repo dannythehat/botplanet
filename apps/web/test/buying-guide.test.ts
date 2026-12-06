@@ -29,6 +29,20 @@ describe("game robots guide", () => {
     }
   });
 
+  it("has several distinct product photos and a distinct YouTube demo per board", () => {
+    const videoIds = new Set(guide.picks.map((p) => p.video?.id));
+    expect(videoIds.has(undefined)).toBe(false);
+    expect(videoIds.size).toBe(guide.picks.length);
+    for (const product of guide.picks) {
+      expect(product.gallery?.length).toBeGreaterThanOrEqual(3);
+      expect(new Set(product.gallery?.map((photo) => photo.src)).size).toBe(product.gallery?.length);
+      for (const photo of product.gallery ?? []) {
+        expect(photo.src).toMatch(/^https:\/\//);
+        expect(photo.alt.length).toBeGreaterThan(12);
+      }
+    }
+  });
+
   it("keeps all new Amazon links untagged until the owner supplies the exact links", () => {
     const amazon = guide.picks.flatMap((p) => p.sources).map((l) => new URL(l.href))
       .filter((u) => u.hostname === "www.amazon.com");

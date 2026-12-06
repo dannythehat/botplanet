@@ -1,0 +1,81 @@
+---
+interface Props { model: string; id: string; images: { src: string; alt: string }[] }
+const { model, id, images } = Astro.props;
+const railId = `${id}-photos`;
+---
+<robot-media-gallery class="robot-media-gallery" role="group" aria-label={`${model} product photos`}>
+  <ul id={railId} class="gallery-rail" aria-label="Product photos" tabindex={images.length > 1 ? 0 : undefined} data-rail>
+    {images.map((image) => <li class="gallery-slide">
+      <img src={image.src} alt={image.alt} width="640" height="460" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+    </li>)}
+  </ul>
+  {images.length > 1 && <>
+    <div class="gallery-arrows" aria-label="Gallery controls">
+      <button class="gallery-arrow" type="button" aria-label="Previous photo" aria-controls={railId} data-step="-1" disabled>
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 5-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="gallery-arrow" type="button" aria-label="Next photo" aria-controls={railId} data-step="1">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <div class="gallery-thumbs" aria-label="Choose a photo">
+      {images.map((image, i) => <button type="button" data-index={i} aria-label={`Photo ${i+1}: ${image.alt}`} aria-current={i===0 ? "true" : undefined} aria-controls={railId}>
+        <img src={image.src} alt="" width="58" height="46" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+      </button>)}
+    </div>
+  </>}
+</robot-media-gallery>
+
+<script>
+  class RobotMediaGallery extends HTMLElement {
+    connectedCallback() {
+      const rail = this.querySelector<HTMLElement>("[data-rail]");
+      if (!rail || rail.children.length < 2 || this.dataset.enhanced) return;
+      this.dataset.enhanced = "true";
+      const thumbs = [...this.querySelectorAll<HTMLButtonElement>("[data-index]")];
+      const prev = this.querySelector<HTMLButtonElement>('[data-step="-1"]');
+      const next = this.querySelector<HTMLButtonElement>('[data-step="1"]');
+      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+      let active = 0;
+      const sync = () => {
+        active = Math.max(0, Math.min(thumbs.length - 1, Math.round(rail.scrollLeft / (rail.clientWidth || 1))));
+        thumbs.forEach((thumb, i) => i === active ? thumb.setAttribute("aria-current", "true") : thumb.removeAttribute("aria-current"));
+        if (prev) prev.disabled = active <= 0;
+        if (next) next.disabled = active >= thumbs.length - 1;
+      };
+      const move = (index: number) => {
+        rail.scrollTo({ left: Math.max(0, Math.min(thumbs.length - 1, index)) * rail.clientWidth, behavior: reduced.matches ? "instant" : "smooth" });
+      };
+      prev?.addEventListener("click", () => move(active - 1));
+      next?.addEventListener("click", () => move(active + 1));
+      thumbs.forEach((button, i) => button.addEventListener("click", () => move(i)));
+      rail.addEventListener("scroll", sync, { passive: true });
+      rail.addEventListener("keydown", (event) => {
+        const to = { ArrowLeft: active - 1, ArrowRight: active + 1, Home: 0, End: thumbs.length - 1 }[event.key];
+        if (to !== undefined) { event.preventDefault(); move(to); }
+      });
+      sync();
+    }
+  }
+  if (!customElements.get("robot-media-gallery")) customElements.define("robot-media-gallery", RobotMediaGallery);
+</script>
+
+<style>
+  .robot-media-gallery{display:block;position:relative;min-width:0;background:#e9ecf1;color:#111;--gallery-stage:clamp(225px,27vw,365px)}
+  .gallery-rail{display:flex;position:relative;list-style:none;padding:0;margin:0;min-width:0;width:100%;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:thin}
+  [data-enhanced] .gallery-rail{scrollbar-width:none}
+  .gallery-slide{flex:0 0 100%;min-width:0;height:var(--gallery-stage);scroll-snap-align:start;padding:.55rem .95rem;display:grid;place-items:center}
+  .gallery-slide img{display:block;width:100%;height:100%;min-height:0;max-height:calc(var(--gallery-stage) - 1.1rem);object-fit:contain}
+  .gallery-arrows,.gallery-thumbs{display:none}
+  [data-enhanced] .gallery-arrows{display:block;pointer-events:none;position:absolute;inset:0 0 auto;height:var(--gallery-stage)}
+  .gallery-arrow{position:absolute;top:50%;transform:translateY(-50%);pointer-events:auto;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid #fff9;background:#112033e8;color:#fff;cursor:pointer}
+  .gallery-arrow[data-step="-1"]{left:.45rem}.gallery-arrow[data-step="1"]{right:.45rem}
+  .gallery-arrow:disabled{opacity:.35;cursor:default}
+  .gallery-arrow svg{width:21px;height:21px}
+  [data-enhanced] .gallery-thumbs{display:flex;justify-content:center;gap:.45rem;flex-wrap:wrap;padding:.55rem .5rem .65rem;background:#dce1ea;border-top:1px solid #cdd4e0}
+  .gallery-thumbs button{display:grid;place-items:center;width:52px;min-height:44px;background:#fff;border:2px solid transparent;border-radius:7px;overflow:hidden;padding:.15rem;cursor:pointer}
+  .gallery-thumbs button[aria-current="true"]{border-color:#283e66;box-shadow:0 0 0 1px #fff inset}
+  .gallery-thumbs img{width:100%;height:37px;object-fit:contain}
+  button:focus-visible,.gallery-rail:focus-visible{outline:2px solid #244788;outline-offset:-3px}
+  @media(max-width:640px){.robot-media-gallery{--gallery-stage:clamp(210px,67vw,355px)}}
+</style>

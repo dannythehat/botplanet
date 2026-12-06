@@ -1,5 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
+import RobotMediaGallery from "./RobotMediaGallery.astro";
+import RobotActionVideo from "./RobotActionVideo.astro";
 import { breadcrumbsFor } from "../lib/routing";
 import { articleSchema, faqPageSchema, itemListSchema, imageObjectSchema } from "../lib/seo";
 import { outboundAttrs } from "../lib/outbound";
@@ -40,7 +42,6 @@ const schema = [
           <source media="(max-width: 640px)" srcset={srcsetFor(guide.hero.mobile) ?? guide.hero.mobile} sizes="(max-width: 640px) 90vw, 46vw" width="900" height="1125" />
           <img src={guide.hero.src} srcset={srcsetFor(guide.hero.src)} sizes="(max-width: 640px) 90vw, 46vw" alt={guide.hero.alt} width="1672" height="941" fetchpriority="high" decoding="async" />
         </picture>
-        <figcaption>{guide.hero.caption}</figcaption>
       </figure>
     </header>
 
@@ -72,10 +73,7 @@ const schema = [
       <div class="board-picks">
         {guide.picks.map((p) => (
           <section id={p.id} class="board-card">
-            {p.image && <figure class="board-card__media">
-              <img src={p.image.src} alt={p.image.alt} width="640" height="430" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-              <figcaption>{p.image.caption}</figcaption>
-            </figure>}
+            {(p.gallery || p.image) && <RobotMediaGallery model={p.name} id={p.id} images={p.gallery ?? (p.image ? [p.image] : [])} />}
             <div class="board-card__copy">
               <p class="board-label">{p.badge}</p>
               <h3>{p.name}</h3>
@@ -85,6 +83,7 @@ const schema = [
                 {p.review && <li><a href={p.review}>Read our review <span aria-hidden="true">→</span></a></li>}
                 {p.sources.map((link) => <li><a href={link.href} {...outboundAttrs(link.href)}>{link.label} <span aria-hidden="true">↗</span></a></li>)}
               </ul>
+              {p.video && <RobotActionVideo model={p.name} video={p.video} />}
             </div>
           </section>
         ))}
@@ -127,7 +126,6 @@ const schema = [
   .board-button:hover { background: #ffe4b1; color: #281a10; }
   .board-hero__art { margin: 0; padding: clamp(.7rem, 2vw, 1.75rem); }
   .board-hero__art img { display: block; width: 100%; height: auto; aspect-ratio: 1.32; object-fit: cover; border-radius: 17px; }
-  figcaption { margin-top: .38rem; color: var(--guide-muted); font-size: .73rem; }
   .board-jumps { display: flex; flex-wrap: wrap; gap: .55rem; margin-block: 1.2rem 0; }
   .board-jumps a { display: inline-flex; align-items: center; min-height: 43px; padding: .45rem .8rem; border-radius: 99px; border: 1px solid var(--guide-line); text-decoration: none; font-size: .88rem; color: var(--guide-ink); }
   .board-jumps a:hover { border-color: var(--guide-accent); }
@@ -145,10 +143,7 @@ const schema = [
   .board-small { color: var(--guide-muted); margin: 0 0 1.35rem; max-width: 65ch; }
   .board-picks { display: grid; gap: 1rem; }
   .board-card { display: grid; grid-template-columns: minmax(0, .83fr) minmax(0, 1.17fr); border: 1px solid var(--guide-line); border-radius: 16px; background: linear-gradient(140deg,#1d2430,#121722); overflow: hidden; scroll-margin-top: 6rem; }
-  .board-card:not(:has(figure)) { grid-template-columns: minmax(0, 1fr); }
-  .board-card__media { margin: 0; padding: .65rem; background: #edf0f5; }
-  .board-card__media img { width: 100%; height: clamp(178px, 24vw, 282px); display: block; object-fit: contain; }
-  .board-card__media figcaption { color: #3c4656; padding-inline: .4rem; }
+  .board-card:not(:has(robot-media-gallery)) { grid-template-columns: minmax(0, 1fr); }
   .board-card__copy { padding: clamp(1rem, 3vw, 2rem); align-self: center; }
   .board-card__copy h3 { font-size: clamp(1.45rem, 3vw, 2rem); margin: 0 0 .65rem; }
   .board-card__copy p:not(.board-label) { margin: 0 0 .68rem; line-height: 1.55; }
