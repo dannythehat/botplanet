@@ -35,6 +35,7 @@ import Alternatives from "./Alternatives.astro";
 import VideoSection from "./VideoSection.astro";
 import ReviewMediaShowcase from "./ReviewMediaShowcase.astro";
 import { reviewMediaFor } from "../content/review-media";
+import { reviewHeroFor } from "../content/review-heroes";
 import SpecTable from "./SpecTable.astro";
 import SpecGlance from "./SpecGlance.astro";
 import { buildGlance } from "../lib/spec-glance";
@@ -68,6 +69,7 @@ interface Props {
 
 const { review, html, productName, offers = [], siblings = [], alternative = null } = Astro.props;
 const reviewMedia = reviewMediaFor(review.slug);
+const heroArt = reviewHeroFor(review.slug);
 const dogPhotoHero = review.categorySlug === "robot-dogs" &&
   review.eyebrow === "Researched · not hands-on tested";
 
@@ -135,9 +137,9 @@ const alternatives =
   verdict={review.verdict}
   bestFor={review.bestFor}
   notIdealFor={review.notIdealFor}
-  image={review.image}
+  image={heroArt ?? review.image}
   facts={heroFacts}
-  photoFirst={dogPhotoHero}
+  photoFirst={Boolean(heroArt) || dogPhotoHero}
 />
 
 {/* Before the long read, not after it: the reader who only wants the answer

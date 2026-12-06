@@ -24,7 +24,7 @@ interface Props {
   verdict: string;
   bestFor: string;
   notIdealFor: string;
-  image?: HeroImage;
+  image?: HeroImage & { width?: number; height?: number };
   /** Shown as a labelled row under the verdict. */
   facts?: { label: string; value: string }[];
 }
@@ -64,8 +64,8 @@ const { eyebrow, title, verdict, bestFor, notIdealFor, image, facts = [], photoF
             srcset={srcsetFor(image.src)}
             sizes="(min-width: 900px) 44vw, 100vw"
             alt={image.alt}
-            width={sizeOf(image.src)?.width}
-            height={sizeOf(image.src)?.height}
+            width={image.width ?? sizeOf(image.src)?.width}
+            height={image.height ?? sizeOf(image.src)?.height}
             loading="eager"
             fetchpriority="high"
             decoding="async"

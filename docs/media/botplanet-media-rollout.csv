@@ -27,11 +27,11 @@ path,type,status,notes
 /review-methodology/,utility,leave-as-is,Product demonstrations do not fit this page
 /robots/,discovery,review-separately,Preserve paths and navigation; no heavy galleries
 /robots/companion-robots/,category,review-separately,Use media only where it helps category browsing
-/robots/companion-robots/eilik/,review,complete,Verified exact-model gallery and click-to-play demo
+/robots/companion-robots/eilik/,review,complete,Verified exact-model gallery and click-to-play demo with original hero
 /robots/companion-robots/emopet-ai-desk-robot/,review,queued,Exact-model media
 /robots/companion-robots/joy-for-all-companion-pets/,review,queued,Exact-model media
-/robots/companion-robots/living-ai-emo/,review,complete,Verified exact-model gallery and click-to-play demo
-/robots/companion-robots/loona/,review,complete,Verified exact-model gallery and click-to-play demo
+/robots/companion-robots/living-ai-emo/,review,complete,Verified exact-model gallery and click-to-play demo with original hero
+/robots/companion-robots/loona/,review,complete,Verified exact-model gallery and click-to-play demo with original hero
 /robots/companion-robots/miko-3/,review,queued,Exact-model media
 /robots/companion-robots/moflin/,review,queued,Exact-model media
 /robots/companion-robots/moxie/,review,queued,Exact-model media
