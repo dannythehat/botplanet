@@ -1,0 +1,44 @@
+{
+  "puppypi": {
+    "gallery": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/PuppyPi_d08fa7b5-6449-4b27-a352-f1b15dd55c2f.png?v=1782202933&width=640",
+        "alt": "Black Hiwonder PuppyPi quadruped with its front camera"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/b415373c145bc8e6765ceaa5333993ff_ed9ba488-ef09-41bf-9b29-167712e69c8c.jpg?v=1747221208&width=640",
+        "alt": "PuppyPi Standard Kit with the robot, power supply and demo props"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/f153b3a57b609a454397063667b253f9_434e99ec-a195-440b-b992-287f97c09bb6.jpg?v=1747221208&width=640",
+        "alt": "PuppyPi front camera and examples of its vision-tracking tasks"
+      }
+    ],
+    "video": {
+      "id": "k44D6hzMsyo",
+      "title": "See the PuppyPi quadruped walk",
+      "channel": "Hiwonder"
+    }
+  },
+  "joy": {
+    "gallery": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/3004/1474/products/dog-pdp_1800x1800_56eefe18-c108-4941-9659-cf57fd3293de.jpg?v=1626359907&width=640",
+        "alt": "Joy for All Golden Pup sitting with its red bandana"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/3004/1474/products/CMC_0784copy.png?v=1626359920&width=640",
+        "alt": "Joy for All Companion Pet Pup in the Freckled colour"
+      },
+      {
+        "src": "https://media.pagefly.io/file/get/screen-shot-20180419-at-124710-pmpng-1524156480175.png",
+        "alt": "Golden Pup held against a person’s chest in the manufacturer’s heartbeat illustration"
+      }
+    ],
+    "video": {
+      "id": "1dhqmwb9hgs",
+      "title": "See the Golden Pup respond to petting",
+      "channel": "TTPM Toy Reviews"
+    }
+  }
+}

@@ -12,6 +12,10 @@ The starting [sitemap](https://botplanet.io/sitemap.xml) had 115 URLs: 75 produc
 - Keep the page’s lead asset and established product and editorial schema, index policy, canonical, H1, title, intent, internal links, disclosure and affiliate destinations. Do not alter keyword assignments, paths, redirects, offers, or prices as part of this visual rollout. Existing evidential imagery and attribution notes remain when they explain a claim.
 - Product pages first, ordered by search impressions and usable purchase links, not commission. This pilot covers coding robots and companions, with two sections of the robot-dog guide. Next finish that guide and move through ranked guides, reviews by category, head-to-head and hubs. Keep discovery and utility pages on the existing design system; do not make a category page compete with a buying guide for the same term.
 
+## Owner review gate
+
+No scheduled batches. Finish one batch, share the checked pages with Danny and wait for his explicit approval before starting another. The Golden Pup in the dog guide is not the Companion Pet Cat reviewed on the separate product page; keep their photos, videos and purchase links distinct.
+
 ## Release gate
 
 Before pushing a batch, capture production HTTP/title/H1/meta robots/canonical/Open Graph, existing links and JSON-LD for affected URLs. Run tests, typecheck, and Astro build as required by the production workflow. Exercise touch, arrows, thumbnails, keyboard, video activation and no preloaded iframe in desktop/mobile browser fixtures. Check the source links, image bytes, and exact US affiliate hrefs. Use a fast-forward or an ordinary tested merge from current main; never force-push. After the Cloudflare deploy, check live markup and compare against captures; investigate unexpected differences before moving on. If unrelated workflows or concurrent edits change the same page, rebase or defer the affected item. Only report changes actually verified live.

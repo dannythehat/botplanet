@@ -3,6 +3,7 @@ import Base from "../../layouts/Base.astro";
 import RobotMediaGallery from "../../components/RobotMediaGallery.astro";
 import RobotActionVideo from "../../components/RobotActionVideo.astro";
 import { reviewMediaFor, type ReviewMedia } from "../../content/review-media";
+import guideOnlyMedia from "../../content/pages/robot-dog-toys.media.json";
 import {
   articleSchema,
   faqPageSchema,
@@ -15,7 +16,13 @@ import { outboundAttrs } from "../../lib/outbound";
 import { srcsetFor, sizeOf } from "../../lib/srcset";
 
 const PATH = "/guides/robot-dog-toys/";
-const pickMedia: Record<string, ReviewMedia | undefined> = { ruko: reviewMediaFor("ruko-18011"), loona: reviewMediaFor("loona") };
+const pickMedia: Record<string, ReviewMedia | undefined> = {
+  ruko: reviewMediaFor("ruko-18011"),
+  loona: reviewMediaFor("loona"),
+  mechdog: reviewMediaFor("mechdog-standard"),
+  bittle: reviewMediaFor("petoi-bittle-x-v2"),
+  ...guideOnlyMedia,
+};
 const SEO_TITLE = "Best Robot Dog Toys & AI Robot Dogs 2026 | BotPlanet";
 const H1 = "Best robot dog toys & AI robot dogs in 2026";
 const DESCRIPTION =

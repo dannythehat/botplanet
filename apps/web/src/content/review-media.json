@@ -136,5 +136,47 @@
       "title": "KEYi Loona Petbot at play",
       "channel": "LOONA PETBOT"
     }
+  },
+  "mechdog-standard": {
+    "gallery": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/54fc70fa7607f6f9b55778de39dfa9f6.jpg?v=1723275374&width=640",
+        "alt": "Yellow Hiwonder MechDog from the front at an angle"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/2_c7ac9b94-918d-4124-b1b5-81a937ffe652.jpg?v=1722251468&width=640",
+        "alt": "Yellow MechDog held in two hands for scale"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/6-APP.jpg?v=1770453686&width=640",
+        "alt": "Hiwonder MechDog next to its phone controls"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/e9880aa1215cb949f4371f7b16fa6fcb_a68bc67e-dbd5-4455-bfa1-f0ca88889d8a.jpg?v=1770453778&width=640",
+        "alt": "MechDog Standard Kit with its controller, cable and hardware"
+      }
+    ],
+    "video": {
+      "id": "c7XJqjFmjto",
+      "title": "See the Hiwonder MechDog platform in motion",
+      "channel": "Hiwonder"
+    }
+  },
+  "petoi-bittle-x-v2": {
+    "gallery": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0550/2015/9160/files/BittleBlackYellowcleanbg.jpg?v=1782525667&width=640",
+        "alt": "Black-and-yellow Petoi Bittle X V2 standing on four legs"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0550/2015/9160/files/Black_YellowBittleXV2robotdog.jpg?v=1776028399&width=640",
+        "alt": "Petoi Bittle X V2 from the side in a walking pose"
+      }
+    ],
+    "video": {
+      "id": "bvZ3PwpkvzU",
+      "title": "Petoi Bittle X V2 walking and responding to voice commands",
+      "channel": "PetoiCamp"
+    }
   }
 }
