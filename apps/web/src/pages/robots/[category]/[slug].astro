@@ -21,6 +21,7 @@ import ReviewArticle from "../../../components/ReviewArticle.astro";
 import ProductImage from "../../../components/ProductImage.astro";
 import { reviewFor } from "../../../content/reviews";
 import { availabilityFor, reviewSchema, articleSchema, imageObjectSchema, webPageSchema } from "../../../lib/seo";
+import { reviewHeroFor } from "../../../content/review-heroes";
 import { FOUNDER, authorForReview } from "../../../content/team";
 import AuthorBox from "../../../components/AuthorBox.astro";
 import { deliveryLine, deliveryNote } from "../../../lib/delivery-wording";
@@ -124,6 +125,7 @@ const evidence = await db
 const crumbs = breadcrumbsFor(Astro.url.pathname, product.name);
 
 const review = reviewFor(product.slug);
+const registeredHero = reviewHeroFor(product.slug);
 const proseModule = review ? REVIEW_PROSE[`../../../reviews/${product.slug}.md`] : undefined;
 
 /* Every product page gets a real visual surface. A finished review keeps its
@@ -248,6 +250,9 @@ const reviewGraph = hasReview
          a picture; it does not assert that the picture is this product's
          photograph. What those panels stay out of is Product schema, which is
          shut on them at the registry by ORIGINAL_SCHEMA. */
+      ...(registeredHero && review!.image?.src === registeredHero.src && !MEDIA_ASSETS.some((a) => a.src === registeredHero.src)
+        ? [imageObjectSchema({ path: registeredHero.src, caption: registeredHero.alt, width: registeredHero.width, height: registeredHero.height })]
+        : []),
       ...[review!.image?.src, ...(review!.figures ?? []).map((f) => f.src)]
         .filter((src): src is string => Boolean(src))
         .map((src) => MEDIA_ASSETS.find((a) => a.src === src))

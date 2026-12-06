@@ -4565,7 +4565,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         afterHeading: "Original mBot, mBot2 and Ranger",
         src: "/media/coding/makeblock-mbot/card.webp",
         caption:
-          "The original mBot, head-on. Two ultrasonic sensors above a printed smile is how you tell it from the mBot2.",
+          "The original mBot, head-on. The two round openings above the printed smile are part of its ultrasonic distance sensor.",
       },
     ],
     categorySlug: "educational-coding-robots",
