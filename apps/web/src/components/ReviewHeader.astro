@@ -12,6 +12,7 @@
    ============================================================ */
 
 import type { HeroImage } from "./CategoryHero.astro";
+import type { EditorialAlternative } from "../content/review-editorial-alternatives";
 
 interface Props {
   /** e.g. "Robotic pool cleaner review". */
@@ -24,6 +25,7 @@ interface Props {
   verdict: string;
   bestFor: string;
   notIdealFor: string;
+  editorialAlternatives?: readonly EditorialAlternative[];
   image?: HeroImage & { width?: number; height?: number };
   /** Shown as a labelled row under the verdict. */
   facts?: { label: string; value: string }[];
@@ -31,7 +33,7 @@ interface Props {
 
 import { srcsetFor, sizeOf } from "../lib/srcset";
 
-const { eyebrow, title, verdict, bestFor, notIdealFor, image, facts = [], photoFirst = false } = Astro.props;
+const { eyebrow, title, verdict, bestFor, notIdealFor, image, facts = [], photoFirst = false, editorialAlternatives = [] } = Astro.props;
 ---
 
 <header class:list={["bp-rev", { "bp-rev--photo-first": photoFirst && image?.src }]}>
@@ -86,8 +88,13 @@ const { eyebrow, title, verdict, bestFor, notIdealFor, image, facts = [], photoF
       <p>{bestFor}</p>
     </div>
     <div class="bp-rev__suit bp-rev__suit--against">
-      <span class="bp-rev__suit-label">Look elsewhere if</span>
+      <span class="bp-rev__suit-label">{editorialAlternatives.length ? "When to choose something else" : "Look elsewhere if"}</span>
       <p>{notIdealFor}</p>
+      {editorialAlternatives.length > 0 && (
+        <ul class="bp-rev__alternatives">
+          {editorialAlternatives.map((item) => <li><a href={item.href}>{item.name}</a> {item.reason}</li>)}
+        </ul>
+      )}
     </div>
   </div>
 </header>
@@ -212,6 +219,10 @@ const { eyebrow, title, verdict, bestFor, notIdealFor, image, facts = [], photoF
     line-height: 1.6;
     color: var(--text-secondary);
   }
+
+  .bp-rev__alternatives { margin: .55rem 0 0; padding-left: 1.05rem; color: var(--text-secondary); font-size: .94rem; line-height: 1.55; }
+  .bp-rev__alternatives li + li { margin-top: .24rem; }
+  .bp-rev__alternatives a { color: #ffddaa; text-underline-offset: .16em; font-weight: 650; }
 
   .bp-rev--photo-first .bp-rev__inner {
     background: radial-gradient(ellipse at 85% 4%, #34281d, transparent 64%), #121923;

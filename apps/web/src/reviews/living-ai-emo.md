@@ -77,21 +77,18 @@ it up.
 
 ## What to buy instead, if you want one this week
 
-Three machines are genuinely available and each answers a different part of
-EMO's appeal.
+These three alternatives suit different uses. Check the linked reviews for the model and buying options.
 
-**Eilik, $139.99.** The closest thing in spirit at a fifth of the effort to
-obtain. Expressive, reactive, no account and no subscription, and two of them
-interact with each other. It does not converse and it runs 90 minutes. If what
-you liked about EMO was the character, this is the substitute.
+**Eilik** reacts to touch and to another Eilik. Pick it if you like the idea
+of an expressive robot at your desk but do not need voice conversations or
+a robot that walks around.
 
-**Loona, $499.** If what you liked about EMO was that it sees you, recognizes
-gestures and follows you around, Loona does all of that and more, with a camera
-that doubles as a home monitor. It charges longer than it plays.
+**Loona** follows people, responds to gestures and runs games. It makes more
+sense if you want a robot pet that moves around a room instead of staying
+on a desk.
 
-**Moflin, $429.** If what you actually wanted was something to look after
-rather than something clever, this is the honest answer, and it is nothing like
-EMO.
+**Moflin** is a soft companion you hold. It is the option to consider if
+you want something to cuddle rather than a robot that walks or talks.
 
 ## Who should hold out for the real thing
 
@@ -102,12 +99,9 @@ they are close on the photograph.
 
 ## Who should not
 
-Anyone buying a gift on a deadline. Direct ordering from a Shenzhen maker is a
-different proposition from Amazon returns, and a robot that arrives in January
-is not a Christmas present.
-
-Anyone who would end up buying whatever the search results offered. That is how
-you get an EMOPET.
+Choose Eilik if touch reactions are all you want. It stays in one spot on the
+desk. Choose Loona if you want a robot pet that follows you around the room
+rather than a companion that stays at your workstation.
 
 ## What we cannot tell you
 

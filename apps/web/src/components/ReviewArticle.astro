@@ -36,6 +36,7 @@ import VideoSection from "./VideoSection.astro";
 import ReviewMediaShowcase from "./ReviewMediaShowcase.astro";
 import { reviewMediaFor } from "../content/review-media";
 import { reviewHeroFor } from "../content/review-heroes";
+import { editorialAlternativesFor } from "../content/review-editorial-alternatives";
 import SpecTable from "./SpecTable.astro";
 import SpecGlance from "./SpecGlance.astro";
 import { buildGlance } from "../lib/spec-glance";
@@ -137,6 +138,7 @@ const alternatives =
   verdict={review.verdict}
   bestFor={review.bestFor}
   notIdealFor={review.notIdealFor}
+  editorialAlternatives={editorialAlternativesFor(review.slug)}
   image={heroArt ?? review.image}
   facts={heroFacts}
   photoFirst={Boolean(heroArt) || dogPhotoHero}

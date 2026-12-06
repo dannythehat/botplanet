@@ -24,6 +24,10 @@ The starting [sitemap](https://botplanet.io/sitemap.xml) had 115 URLs: 75 produc
 
 No scheduled batches. Finish one batch, share the checked pages with Danny and wait for his explicit approval before starting another. The Golden Pup in the dog guide is not the Companion Pet Cat reviewed on the separate product page; keep their photos, videos and purchase links distinct.
 
+## Editorial gate
+
+Read each rendered page from headline to footer on mobile and desktop. Review the verdict, suitability cards, every section, captions, and buttons. Remove jargon, patronising phrasing, contradictory recommendations, and vague references such as “two good ones”. Explain the actual product trade-off. When naming an alternative, link the exact product and explain in a few words why it fits the named use. Do not invent delivery or returns assumptions to justify a recommendation. Before leaving a dated number or absolute claim in place, confirm it against a suitable source or qualify it. A media-only pass does not complete this gate.
+
 ## Release gate
 
 Before pushing a batch, record the affected live URLs and their HTTP status, redirects, canonical, index/robots policy, SEO title, meta description, H1, Open Graph, JSON-LD, sitemap membership, internal links and exact affiliate destinations. Preserve search intent and keyword ownership. Run tests, typecheck, and Astro build as required by the production workflow. Exercise touch, arrows, thumbnails, keyboard, video activation and no preloaded iframe in desktop/mobile browser fixtures. Check the source links, image bytes, and exact US affiliate hrefs. Use a fast-forward or an ordinary tested merge from current main; never force-push. After the Cloudflare deploy, verify the live hero and galleries and compare the same SEO baseline and links on every affected URL. Investigate unexpected differences before moving on. Record the mobile and SEO checks beside the batch in the rollout ledger or Activity. If unrelated workflows or concurrent edits change the same page, rebase or defer the affected item. Only report changes actually verified live.

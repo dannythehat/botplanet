@@ -3338,9 +3338,9 @@ export const REVIEWS: Record<string, ReviewContent> = {
     verdict:
       "The most personality per dollar in this category and the shortest battery life in it. Eilik is a desk toy that reacts to being touched and to another Eilik, with no subscription and no cloud account, and it runs for about ninety minutes between charges.",
     bestFor:
-      "A desk, a bedroom shelf, or a gift for someone who wants something with character and does not want an account, an app subscription or a microphone in the room.",
+      "Someone who wants a small desk companion that reacts to touch without an account or subscription.",
     notIdealFor:
-      "Anyone expecting conversation, anyone who wants it to run all day, or anyone who needs more than 90 days of warranty cover at this price.",
+      "The standard Eilik doesn’t respond to spoken commands. Choose one of these if voice interaction matters.",
     video: {
       url: "https://youtu.be/4GoQHnFB8Sc",
       title: "Eilik Desktop Robot: CUTE OR SCARY? (Unbox & Review)",
@@ -3449,9 +3449,9 @@ export const REVIEWS: Record<string, ReviewContent> = {
     verdict:
       "The most capable machine in this category and the hardest to justify on paper. Loona sees, recognizes faces and gestures, follows you, talks back, plays fetch and doubles as a home camera — for 90 minutes, after which it needs 2.5 hours on its dock.",
     bestFor:
-      "Someone who wants the closest thing to a robot pet that exists, uses it in sessions rather than all day, and will get value from the camera as well as the character.",
+      "A household that wants a robot pet that moves around, follows people and plays games.",
     notIdealFor:
-      "Anyone wanting constant presence, anyone on a budget, or anyone buying primarily to watch a pet — a dedicated pet camera does that job for a fraction of this.",
+      "Loona makes less sense if your main goal is a companion for your desk. If you only need to check on a real pet, choose a dedicated pet camera.",
     video: {
       url: "https://youtu.be/ELE_sfFj3zU",
       title: "Loona Robot: Still Worth Buying In 2026? (UPDATED REVIEW)",
@@ -3688,9 +3688,9 @@ export const REVIEWS: Record<string, ReviewContent> = {
     verdict:
       "The desktop robot everything else in this category gets compared against, and the hardest one to actually buy. Living.AI sells EMO directly and does not list it on Amazon in the US, so searching for it there returns imitations rather than the product.",
     bestFor:
-      "Someone who wants the original, is willing to order from Living.AI directly, and will check what arrives against the real specification.",
+      "Someone who wants a walking desk robot that responds to voice commands, plays games and recognises faces.",
     notIdealFor:
-      "Anyone wanting it tomorrow from a familiar retailer with a familiar returns process. That is a different robot, and there are two good ones.",
+      "EMO walks around a desk but isn’t designed to follow you around the house.",
     video: {
       url: "https://youtu.be/sXz2JPeYBCw",
       title: "EMO Robot 1 Year Review - Desktop Pet",
