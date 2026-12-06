@@ -4376,37 +4376,36 @@ export const REVIEWS: Record<string, ReviewContent> = {
           "Each color is an instruction. The car reads the card it drives over and does what the color says.",
       },
       {
-        afterHeading: "Screen-free is the actual product",
+        afterHeading: "Screen-free play and the optional app",
         src: "/media/coding/sphero-indi/panel-overview.webp",
         caption:
-          "The four base instructions — drive, spin, sound, wait. The line calling it a robot that teaches real skills is promotional copy rather than our finding.",
+          "The colour commands change how indi moves or reacts.",
       },
       {
-        afterHeading: "What it teaches, honestly stated",
+        afterHeading: "What a route teaches",
         src: "/media/coding/sphero-indi/figure-2.webp",
         caption:
-          "A course built from books and blocks. The floor is the canvas, which is the whole idea and also the limit.",
+          "A sample course laid out with cards, books and blocks.",
       },
       {
         afterHeading: "Who this is for",
         src: "/media/coding/sphero-indi/card.webp",
         caption:
-          "No screen, no app required, and nothing to read. That is the age range it fits.",
+          "The first activities use colour cards without a screen.",
       },
     ],
     categorySlug: "educational-coding-robots",
     eyebrow: "Coding robot review",
     title: "Sphero indi review",
-    seoTitle: "Sphero indi Review — Coding With No Screen At All",
+    seoTitle: "Sphero indi Review: Colour Cards and Screen-Free Coding",
     metaDescription:
-      "The Sphero indi is a $100 robot a four-year-old programs with colored " +
-      "cards and no screen. What indi teaches, and the age it stops working.",
+      "Sphero indi review: how the colour cards work, what the At-Home Learning Kit includes and when to try the optional coding app.",
     verdict:
-      "The one product here that teaches programming without a screen. A four-year-old lays colored cards on the floor, indi drives over them and does what each color says, and that is a program — cause, effect and sequence, with nothing to log into.",
+      "A small car that reads coloured cards as it drives. Children can lay out a route without a screen, then try changing the colour commands in the optional Sphero Edu Jr app.",
     bestFor:
-      "Four to seven, and any household that would rather not add another screen to the day.",
+      "Learners aged four and up who like making paths and want to start without an app.",
     notIdealFor:
-      "Anyone over about seven. The color-card idea has a ceiling and Sphero says so — its own age field stops at 144 months.",
+      "Choose a different robot if you want to enter longer programmes on a remote or write code in a text editor.",
     video: {
       url: "https://youtu.be/eW3Q33CK55A",
       title: "Unboxing My New Sphero indi Robot | Screenless Coding for Kids",
@@ -4416,7 +4415,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         "An independent owner's unboxing rather than Sphero's own film, and that is deliberate: the manufacturer's video is a polished classroom advert, and what a buyer needs to see is the color cards going down on an ordinary floor.",
     },
     facts: [
-      { label: "Ages", value: "4 to about 7" },
+      { label: "Ages", value: "4+ (Sphero recommendation)" },
       { label: "Screen", value: "Not required" },
       { label: "Programming", value: "Coloured cards" },
       { label: "App", value: "Optional" },
@@ -4443,8 +4442,6 @@ export const REVIEWS: Record<string, ReviewContent> = {
         heading: "Ages",
         rows: [
           { label: "Manufacturer rating", value: "4+" },
-          { label: "Manufacturer age field", value: "48 to 144 months" },
-          { label: "The ceiling", value: "Real, and the reason to buy something else at eight" },
         ],
       },
     ],
@@ -4547,25 +4544,25 @@ export const REVIEWS: Record<string, ReviewContent> = {
     },
     figures: [
       {
-        afterHeading: "Fifteen minutes with a screwdriver",
+        afterHeading: "What assembly involves",
         src: "/media/coding/makeblock-mbot/figure-1.webp",
         caption:
-          "Assembled, with the booklet behind it. This is what fifteen minutes gets you.",
+          "The assembled robot with its booklet.",
       },
       {
-        afterHeading: "What the build teaches that the code does not",
+        afterHeading: "What the hardware adds",
         src: "/media/coding/makeblock-mbot/figure-2.webp",
         caption:
-          "The maker's own three-panel summary. The middle label is misspelt in the supplied artwork; the word is electronics.",
+          "A manufacturer illustration showing the frame, electronics and coding features.",
       },
       {
-        afterHeading: "Then it is block coding, in Scratch",
+        afterHeading: "mBlock and Arduino programming",
         src: "/media/coding/makeblock-mbot/panel-app.webp",
         caption:
-          "Driving it from the phone app, which is where most owners start before the Scratch editor.",
+          "The original mBot can be driven from the Makeblock app.",
       },
       {
-        afterHeading: "mBot2, mBot Ranger, and which one this is",
+        afterHeading: "Original mBot, mBot2 and Ranger",
         src: "/media/coding/makeblock-mbot/card.webp",
         caption:
           "The original mBot, head-on. Two ultrasonic sensors above a printed smile is how you tell it from the mBot2.",
@@ -4574,16 +4571,15 @@ export const REVIEWS: Record<string, ReviewContent> = {
     categorySlug: "educational-coding-robots",
     eyebrow: "Coding robot review",
     title: "Makeblock mBot review",
-    seoTitle: "Makeblock mBot Review — Build It, Then Code It",
+    seoTitle: "Makeblock mBot Review: Assembly, mBlock and Arduino",
     metaDescription:
-      "The Makeblock mBot is a $69 robot a child assembles in about 15 minutes " +
-      "and then programs in Scratch. The cheapest way into real electronics.",
+      "Original Makeblock mBot review: what assembly involves, how mBlock and Arduino work, and what batteries the kit needs.",
     verdict:
-      "The only one here that arrives in pieces, and that is the point. A child builds it in about a quarter of an hour, learns what the parts do while doing it, and then programs the result in Scratch. Nothing else at this price teaches the hardware as well as the code.",
+      "A build-it-yourself robot that lets learners connect the motors and sensors, then programme the finished machine using mBlock or Arduino.",
     bestFor:
-      "Eight to twelve, and a child who likes taking things apart as much as making them work.",
+      "Learners aged eight and up who want to assemble a robot and use its sensors in their own programmes.",
     notIdealFor:
-      "Anyone who wants it working out of the box, and anyone who would find a loose bag of components stressful rather than inviting.",
+      "mBot needs assembly before the first coding session. Choose a ready-assembled robot if you want to start with the software.",
     video: {
       url: "https://youtu.be/vbukZVWeLnY",
       title: "Makeblock mBot Educational Robot Kit STEM Coding Toy Review Build & Play",
@@ -4593,25 +4589,25 @@ export const REVIEWS: Record<string, ReviewContent> = {
         "Independent, not ours. The build is the whole argument for this robot and this video shows it start to finish, with a child doing it. Watch it before you buy: if the loose parts look like a bad evening rather than a good one, that is your answer.",
     },
     facts: [
-      { label: "Ages", value: "8 to 12" },
-      { label: "Build time", value: "About 15 minutes" },
-      { label: "Coding", value: "Scratch" },
+      { label: "Ages", value: "8+ (Makeblock recommendation)" },
+      { label: "Power", value: "4 AA batteries (not included)" },
+      { label: "Coding", value: "mBlock or Arduino" },
       { label: "Arrives", value: "In pieces" },
     ],
     specGroups: [
       {
         heading: "What makes it different",
         rows: [
-          { label: "Assembly", value: "Built from parts in about 15 minutes" },
+          { label: "Assembly", value: "Required; follow the Makeblock build guide" },
           { label: "Teaches", value: "Electronics, machinery and robotics components, not only code" },
-          { label: "Coding", value: "Scratch-based, drag and drop" },
+          { label: "Coding", value: "Scratch-style blocks in mBlock; text in Arduino IDE" },
           { label: "Level", value: "Entry — designed as a first robotics kit" },
         ],
       },
       {
         heading: "Ages",
         rows: [
-          { label: "Manufacturer rating", value: "8 to 12" },
+          { label: "Manufacturer recommendation", value: "8+" },
         ],
       },
     ],
@@ -4629,62 +4625,47 @@ export const REVIEWS: Record<string, ReviewContent> = {
   "botley-the-coding-robot": {
     slug: "botley-the-coding-robot",
     image: {
-      src: "/media/coding/botley-the-coding-robot/hero.webp",
+      src: "/media/review-heroes/botley-the-coding-robot.jpg",
       alt:
-        "The Botley 2.0 Activity Set retail box beside the robot, its detachable remote, activity cards, cones and flags laid out on a table.",
+        "Blue Botley 2.0 with its handheld remote programmer.",
     },
-    figures: [
-      {
-        afterHeading: "How the coding actually works",
-        src: "/media/coding/botley-the-coding-robot/figure-1.webp",
-        caption:
-          "Programming happens on the detachable remote, not on the robot itself.",
-      },
-      {
-        afterHeading: "Who this is for",
-        src: "/media/coding/botley-the-coding-robot/figure-2.webp",
-        caption:
-          "A course built from the set's own cones and flags. The cards are what turn it into a program.",
-      },
-    ],
     categorySlug: "educational-coding-robots",
     eyebrow: "Coding robot review",
     title: "Botley the Coding Robot (2.0) review",
-    seoTitle: "Botley the Coding Robot (2.0) Review — Screen-Free Coding",
+    seoTitle: "Botley 2.0 Review: Screen-Free Coding With a Remote",
     metaDescription:
-      "Botley the Coding Robot (2.0): a screen-free coding robot for ages 5 to 7, programmed " +
-      "with a remote and no app. What the activity set does and does not include.",
+      "Botley 2.0 review: programme up to 150 steps with a handheld remote. See how it compares with the original Botley and other screen-free robots.",
     verdict:
-      "A coding toy built for a child who cannot yet read fluently, let alone code on a screen. A detachable remote programs up to 80 moves at once by pressing directional buttons in sequence; Botley then drives that sequence back. No app, no login, no screen at any point.",
+      "A screen-free robot that runs sequences sent from its handheld remote. The 2.0 model supports up to 150 steps, including loops and responses to obstacles.",
     bestFor:
-      "A five to seven year old getting their first taste of sequencing and cause-and-effect, and a household that wants a coding toy with no screen involved anywhere.",
+      "Learners aged five and up who want to plan routes with a remote rather than use a phone or tablet.",
     notIdealFor:
-      "A child who has already outgrown screen-free sequencing — there is no coding-app tier to grow into here the way Sphero's lineup offers one.",
+      "Choose a different robot if the learner wants to edit a programme on a screen. Botley 2.0 does not have a coding app.",
     facts: [
-      { label: "Ages", value: "5 to 7 (manufacturer rating)" },
+      { label: "Ages", value: "5+ (manufacturer recommendation)" },
       { label: "Coding method", value: "Detachable remote, screen-free" },
-      { label: "Sequence length", value: "Up to 80 steps in one program" },
-      { label: "Price", value: "$99.99, confirmed 27 September 2026 by opening the live listing" },
+      { label: "Sequence length", value: "Up to 150 steps" },
+      { label: "Price", value: "$99.99 on 27 September 2026" },
     ],
     specGroups: [
       {
         heading: "What it does",
         rows: [
           { label: "Coding", value: "Remote-control button sequence, played back by the robot — no app or screen" },
-          { label: "Sequence length", value: "Up to 80 steps, per the manufacturer" },
-          { label: "Sensors", value: "Object detection to avoid driving off a mat edge, per the manufacturer" },
+          { label: "Sequence length", value: "Up to 150 steps, per Learning Resources" },
+          { label: "Sensors", value: "Object detection and a light sensor; do not rely on it to detect a table edge" },
           { label: "In the box", value: "Robot, detachable remote and activity cards/mats — exact count varies by listing" },
         ],
       },
       {
         heading: "Ages",
         rows: [
-          { label: "Manufacturer rating", value: "5 to 7" },
+          { label: "Manufacturer recommendation", value: "5+" },
         ],
       },
     ],
     skuNote:
-      "ASIN B083T58PKM, owner-confirmed 27 September 2026 by opening the live listing directly: brand 'Learning Resources', title 'Learning Resources Botley 2.0 The Coding Robot Activity Set', 4.5 stars (1,900 ratings), $99.99, In Stock. No expandable details table was captured on that check, so no Model Name or Model Number field is on record yet — one read that opens it raises this from researched_exact to verified_exact. Learning Resources also sells a materially more expensive Classroom Set; this ASIN is the standard retail activity set, not that one.",
+      "This review links to the Botley 2.0 Activity Set, ASIN B083T58PKM. On 27 September 2026 Amazon showed $99.99 and 4.5 stars from 1,900 ratings. We did not capture the model-number field or confirm the exact accessory count.",
     lastReviewed: "2026-09-27",
   },
 

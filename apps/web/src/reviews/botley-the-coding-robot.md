@@ -1,73 +1,27 @@
-Botley programs by remote control, and the remote is the whole idea.
-
-A child presses directional buttons on a detachable controller, forward,
-turn, repeat, building a sequence of up to 80 steps. Detach the remote,
-press go, and Botley drives that exact sequence back. No app opens at any
-point. No login, no screen, no reading required to use it.
+Botley 2.0 is a screen-free robot that you programme with a handheld remote. Press a series of buttons on the remote, point it at Botley, then transmit the sequence. No app.
 
 ## How the coding actually works
 
-This is sequencing, not programming in the sense Scratch or Sphero's block
-editor mean it. There is no if/then, no loop you can nest, no variable. You
-are teaching a five year old that a plan is a list of steps in order, that
-the order matters, and that the robot will do exactly what you told it and
-nothing you meant instead.
+Start with two moves. Send Botley forward and then turn it. The remote also supports loops and object detection, so a learner can repeat a short pattern or make the robot respond when it finds an obstacle.
 
-That last part is the actual lesson. The first time a sequence sends Botley
-into a wall because a turn was one step too early is worth more than the
-sequence that works first try.
+Learning Resources lists up to 150 steps for Botley 2.0. That is different from the original Botley’s 80-step limit; check the version before comparing kits.
 
-## What "screen-free" buys you here
+<span id="what-screen-free-buys-you-here"></span>
 
-Sphero's Mini is not the comparison: its whole experience lives inside a
-tablet app. The honest comparison is Sphero's indi, which is also screen-free
-— color cards laid on the floor, with an app that exists but is optional.
+## Remote buttons or colour cards?
 
-What separates Botley from indi is the interface, not the screen. indi reads
-cards a child lays down; Botley is programmed with buttons on a remote, in
-sequences of up to 80 steps, and never needs an app at all. The remote is a
-physical object a small child can hold and press without an adult unlocking a
-device first.
-
-For a household that wants no screen anywhere near a five year old, both
-qualify. The choice is cards on the floor from around four, or a remote and a
-longer sequence at five to seven.
+The remote lets a child plan the whole route before sending it to the robot. With Sphero indi, the child moves coloured cards on the floor and the robot responds as it drives over them. Both are screen-free. With the remote the sequence stays stored until you clear it, whereas with indi you can change the route by moving the cards in front of you.
 
 ## Who this is for
 
-Five to seven, per Learning Resources' own rating, and specifically a child
-who cannot yet read fluently enough to follow an app's on-screen instructions
-unassisted. The remote's buttons are pictures and directions, not menus.
+Learning Resources rates Botley 2.0 for ages five and up. It suits a learner who likes setting up obstacles and then adjusting one command at a time until the route works. The remote also makes it easy to enter a command without reaching for the robot itself.
 
-A first coding toy, in other words, the thing you buy before you know
-whether the interest is real, in the same slot the Sphero Mini fills for an
-older child.
+<span id="who-should-look-elsewhere"></span>
 
-## Who should look elsewhere
+## Alternatives if they want a different interface
 
-**A child who has already done screen-free sequencing.** There is no
-coding-app tier this grows into the way Sphero's lineup runs Mini through
-BOLT through text-based Python on one shared app. Outgrow Botley and the next
-step is a different toy entirely, not an upgrade.
-
-**Anyone counting on a specific piece count.** Learning Resources sells this
-under more than one packaging, different sources list 46 pieces, 77 pieces
-and 78 pieces for what appears to be the same core set. What is consistent
-across every listing is the robot, the remote and activity cards; the exact
-card count is not something we would state with confidence.
+Choose Sphero indi if they would rather lay out a path on the floor. If they want to see their sequence on a screen and learn with blocks, the Sphero Mini is a better next step.
 
 ## What we can and cannot tell you
 
-**The price is confirmed, not estimated.** $99.99, read directly off the
-live Amazon listing on 27 September 2026, 4.5 stars across 1,900 ratings,
-in stock. Earlier search results for this set had quoted anywhere from $64
-to nearly $85, which is why we waited to print a number until someone had
-actually opened the page. The buy button below shows whatever price our
-own price-check service has most recently confirmed and dated, which may
-move from this figure over time.
-
-**Battery life.** Not stated on the listing we read.
-
-**Whether this is the exact packaging you will receive.** See the piece-count
-note above. If the box contents matter to you, check the listing yourself
-before ordering.
+The Amazon listing for the Botley 2.0 Activity Set, ASIN B083T58PKM, showed $99.99 on 27 September 2026. Learning Resources sells different bundles, so check the pieces listed for the one you order. The robot and remote need five AAA batteries in total, not included. We have not measured battery runtime.

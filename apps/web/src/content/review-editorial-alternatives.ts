@@ -17,6 +17,19 @@ const emo = (reason: string): EditorialAlternative => ({
 });
 
 const ALTERNATIVES: Record<string, readonly EditorialAlternative[]> = {
+  "sphero-indi": [
+    { name: "Botley 2.0", href: "/robots/educational-coding-robots/botley-the-coding-robot/", reason: "for entering the route on a remote instead of laying out colour cards." },
+    { name: "Sphero Mini", href: "/robots/educational-coding-robots/sphero-mini/", reason: "for a learner ready to programme with blocks or JavaScript." },
+  ],
+  "botley-the-coding-robot": [
+    { name: "Sphero indi", href: "/robots/educational-coding-robots/sphero-indi/", reason: "if they’d rather lay out a path the robot reads as it drives." },
+    { name: "Sphero Mini", href: "/robots/educational-coding-robots/sphero-mini/", reason: "to see and edit a sequence in an app." },
+  ],
+  "makeblock-mbot": [
+    { name: "Sphero Mini", href: "/robots/educational-coding-robots/sphero-mini/", reason: "for a ready-assembled robot and short coding sessions." },
+    { name: "Sphero BOLT", href: "/robots/educational-coding-robots/sphero-bolt/", reason: "for programming a display without assembling a kit." },
+  ],
+
   "sphero-bolt": [
     { name: "Sphero Mini", href: "/robots/educational-coding-robots/sphero-mini/", reason: "for a first Sphero Edu robot without the extra display and sensors." },
     { name: "Sphero indi", href: "/robots/educational-coding-robots/sphero-indi/", reason: "for younger learners who want a screen-free activity." },

@@ -1,89 +1,41 @@
-The Makeblock mBot arrives in pieces, and that is what you are buying.
+The original Makeblock mBot is a wheeled robot you assemble before writing a programme. It makes sense if the build is part of the lesson: a learner can see where the motors and sensors go, then use them in code.
 
-$69, about fifteen minutes of assembly, and a child who has seen the inside of
-a robot before being asked to program one. No other machine in this category
-does the first half.
+<span id="fifteen-minutes-with-a-screwdriver"></span>
 
-## Fifteen minutes with a screwdriver
+## What assembly involves
 
-Chassis, motors, sensor board, wheels. It goes together in roughly a quarter of
-an hour.
+Fit the motors and wheels to the chassis, attach the control board and sensors, then connect the cables. Makeblock’s build guide shows where each part goes. Allow more time if it’s the learner’s first kit or they want to do the assembly themselves.
 
-Short enough that a child finishes it. That is the number that matters, a kit
-that takes an afternoon gets abandoned two-thirds through and becomes a bag of
-parts on a shelf, and the mBot is deliberately on the right side of that line.
+<span id="what-the-build-teaches-that-the-code-does-not"></span>
 
-They will also take it apart again, which is fine and is the point.
+## What the hardware adds
 
-## What the build teaches that the code does not
+Start with the line-following sensor. Once it’s mounted, try a short programme that changes the motor speed when the sensor sees a dark line. It’s a direct way to see the connection between an input, a decision in code and the wheels moving.
 
-You cannot assemble this without noticing that the sensor is a component, the
-motor is a component, and a wire runs between them.
+<span id="then-it-is-block-coding-in-scratch"></span>
 
-Sealed robots hide that. A Sphero is a ball; the relationship between the
-program and the machine is a black box a child accepts on faith. Here the
-line-follower a program reads is a part they screwed on themselves, and the
-connection between the two is obvious rather than magical.
+## mBlock and Arduino programming
 
-Makeblock's own framing is electronics, machinery and robotics rather than
-coding alone, and for once the marketing describes the product accurately.
+Start with blocks in Makeblock’s mBlock software. The blocks look familiar if you have used Scratch, but mBlock is the software that connects to this robot. For text programming, Makeblock also documents how to use the Arduino IDE with the original mCore board.
 
-## Then it is block coding, in Scratch
+<span id="mbot2-mbot-ranger-and-which-one-this-is"></span>
 
-Drag-and-drop, Scratch-based. Standard, well documented, and the same visual
-language most schools already use.
+## Original mBot, mBot2 and Ranger
 
-Which means a child who has met Scratch in a computing lesson is not learning a
-new environment to drive this, they are pointing something they already know
-at hardware they just built. That is a shorter step than any proprietary app.
-
-The ceiling is the same as every block editor: no text programming. For Python
-you want the Sphero BOLT.
-
-## mBot2, mBot Ranger, and which one this is
-
-Makeblock sells several. The mBot2 measures 720 searches a month on its own and
-the Ranger another 320, so a fair number of people arrive at the name meaning a
-different robot.
-
-This page is the original mBot, ASIN B00SK5RUQY, at $69. The mBot2 is newer and
-more expensive with a different controller board. The Ranger is a three-form
-kit aimed older. We have not read those listings and we do not sell them, so
-compare on the model name rather than the brand.
+This page covers the original mBot, ASIN B00SK5RUQY. It uses mCore. The mBot2 and mBot Ranger are different products, so compare the model names and controller boards rather than assuming lessons or add-ons carry over.
 
 ## Who this is for
 
-Eight to twelve, and specifically the child who takes things apart. If yours
-has ever unscrewed something they were not supposed to, this is the robot.
+Makeblock recommends mBot from around age eight. Choose it for a learner who wants to build a simple robot and then experiment with how it detects obstacles or follows a line. If you have bought it as a gift, set aside batteries and time for the build.
 
-Also the cheapest serious entry in the category. $69 against $175 for an Ozobot
-Evo, and the gap is the lesson library rather than the hardware.
+<span id="who-should-look-elsewhere"></span>
 
-## Who should look elsewhere
+## Alternatives if they want to code first
 
-**Anyone who wants it working out of the box.** It is a kit. Somebody has to
-build it, and if that somebody is you at eleven at night, buy something else.
-
-**A child who finds loose components stressful rather than inviting.** This is
-a real split and it shows up early. A Sphero Mini is $50, sealed, and works in
-a minute.
-
-**Under-eights.** Rated 8 to 12, and small screws set the floor there
-regardless of coding ability.
-
-**Anyone needing lesson plans.** Makeblock has resources; Ozobot has 700 of
-them sorted by subject.
+Choose Sphero Mini if you want a ready-assembled robot for short coding sessions, or Sphero BOLT for a robot with a programmable display. Ozobot Evo offers a different starting point with marker-drawn routes.
 
 ## What we cannot tell you
 
-**Battery life or power source.** The listing does not state it.
+Makeblock’s guide specifies four AA batteries for the robot, not included. Its product page also lists a compatible optional rechargeable battery. We do not know how long the robot runs on a set of batteries or which extras a particular retailer bundle includes.
 
-**What the box contains beyond the robot.** No enumerated parts list on the
-listing we read.
-
-**Which listing revision you get.** The productTitle element did not render on
-our second read of this ASIN, so identity here rests on the search-result title
-and on the listing serving the ASIN we asked for. Both matched on 8 August
-2026. Check the title says mBot and not mBot2 before you order.
-
-**A robot that walks.** If your child wants to code something dog-shaped, the [Petoi Bittle X V2](/robots/robot-dogs/petoi-bittle-x-v2/) and the [MechDog Standard Kit](/robots/robot-dogs/mechdog-standard/) are the two coding kits in our [robot dog catalogue](/robots/robot-dogs/).
+If you want to build a robot with legs instead of wheels, the [robot dog catalogue](/robots/robot-dogs/) includes the pre-assembled [Petoi Bittle X V2](/robots/robot-dogs/petoi-bittle-x-v2/) and the build-it-yourself [MechDog Standard Kit](/robots/robot-dogs/mechdog-standard/).

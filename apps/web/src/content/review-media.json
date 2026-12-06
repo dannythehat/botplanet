@@ -199,5 +199,68 @@
       "title": "Programming Jack with the buttons on its back",
       "channel": "Learning Resources UK"
     }
+  },
+  "sphero-indi": {
+    "gallery": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0260/9368/2754/products/980-0529_2.jpg?v=1632203437&width=640",
+        "alt": "Sphero indi At-Home kit with its paper colour cards"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0260/9368/2754/products/indiLifestyle13.jpg?v=1632203437&width=640",
+        "alt": "Blue Sphero indi starting a colour-card route"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0260/9368/2754/products/980-0529_5.jpg?v=1632203437&width=640",
+        "alt": "Sphero indi on a route with coloured cards"
+      }
+    ],
+    "video": {
+      "id": "HDgyk40yGyg",
+      "title": "Sphero indi responds to coloured cards",
+      "channel": "Sphero"
+    }
+  },
+  "botley-the-coding-robot": {
+    "gallery": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0675/0476/7192/files/LER2941_3.jpg?v=1731084205&width=640",
+        "alt": "Blue Botley 2.0 and handheld remote programmer"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0675/0476/7192/files/LER2941_5.jpg?v=1731084206&width=640",
+        "alt": "Close-up of the Botley 2.0 remote buttons"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0675/0476/7192/files/LER2941_4.jpg?v=1731084205&width=640",
+        "alt": "Botley 2.0 with its illuminated eyes"
+      }
+    ],
+    "video": {
+      "id": "jnMLhtGoj6E",
+      "title": "See Botley 2.0 run a programme",
+      "channel": "Learning Resources"
+    }
+  },
+  "makeblock-mbot": {
+    "gallery": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0070/5901/3716/products/1_2.png?v=1766999373&width=640",
+        "alt": "Original blue Makeblock mBot with its mCore board and two wheels"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0070/5901/3716/files/Kids_Visual_Programming_Tool.jpg?v=1766999373&width=640",
+        "alt": "Learner programmes the blue mBot beside a tablet"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0070/5901/3716/files/mBot_34e803ff-03ab-490e-a2c7-36236db50f26.jpg?v=1766999373&width=640",
+        "alt": "Original blue mBot being operated with a controller"
+      }
+    ],
+    "video": {
+      "id": "8-tYKjSC34s",
+      "title": "Original mBot in action, with the optional Coding Box",
+      "channel": "US Makeblock"
+    }
   }
 }

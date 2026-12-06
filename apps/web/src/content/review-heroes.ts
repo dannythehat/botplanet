@@ -16,6 +16,10 @@ const art = (slug: string, alt: string): ReviewHeroArt => ({
 });
 
 const HEROES: Record<string, ReviewHeroArt> = {
+  "sphero-indi": art("sphero-indi", "Blue Sphero indi with the At-Home Learning Kit’s colour cards and activities"),
+  "botley-the-coding-robot": art("botley-the-coding-robot", "Blue Botley 2.0 beside the handheld programmer, on a warm backdrop"),
+  "makeblock-mbot": art("makeblock-mbot", "Original blue Makeblock mBot with its mCore board and two wheels on a pale drafting grid"),
+
   "sphero-bolt": art("sphero-bolt", "Original clear Sphero BOLT with its 8 by 8 LED matrix visible, against a blue drafting grid"),
   "sphero-mini": art("sphero-mini", "Blue and white Sphero Mini on a mint backdrop"),
   "code-and-go-robot-mouse": art("code-and-go-robot-mouse", "Purple Jack Code & Go Robot Mouse beside its green direction cards, against a warm patterned backdrop"),
