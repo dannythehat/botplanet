@@ -516,7 +516,7 @@ export const ROUTES: RouteDef[] = [
     path: "/robots/game-robots/",
     label: "Game Robots",
     breadcrumbLabel: "Game Robots",
-    parent: "/robots/educational-coding-robots/",
+    parent: "/robots/",
     section: "shop",
     status: "live",
     navSurface: "none",
