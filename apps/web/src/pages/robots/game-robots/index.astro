@@ -1,5 +1,8 @@
 ---
-import RobotSubhub from "../../../components/RobotSubhub.astro";
-import { ROBOT_SUBHUBS } from "../../../content/robot-subhubs";
+import RobotBuyingGuide from "../../../components/RobotBuyingGuide.astro";
+import { buyingGuideSchema } from "../../../page-system/buying-guide";
+import page from "../../../content/pages/game-robots.guide.json";
+
+const guide = buyingGuideSchema.parse(page);
 ---
-<RobotSubhub hub={ROBOT_SUBHUBS[1]} />
+<RobotBuyingGuide guide={guide} />

@@ -1,4 +1,5 @@
 import { ROBOT_SUBHUBS } from "../content/robot-subhubs";
+import gameGuide from "../content/pages/game-robots.guide.json";
 import { NEW_ROBOT_REVIEWS } from "../content/new-robot-reviews";
 import type { APIRoute } from "astro";
 import { and, eq } from "drizzle-orm";
@@ -129,6 +130,8 @@ export const GET: APIRoute = async ({ locals }) => {
    */
   for (const r of NEW_ROBOT_REVIEWS) reviewed.set(`/robots/${r.category}/${r.slug}/`, "2026-11-30");
   const images = new Map<string, string[]>();
+  reviewed.set(gameGuide.path, gameGuide.updated);
+  images.set(gameGuide.path, [gameGuide.hero.src]);
   for (const r of Object.values(REVIEWS)) {
     const srcs = [r.image?.src, ...(r.figures ?? []).map((f) => f.src)].filter(
       (src): src is string => Boolean(src),

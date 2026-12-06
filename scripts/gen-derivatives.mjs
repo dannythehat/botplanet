@@ -239,6 +239,8 @@ const SOURCES = [
   "/media/reviews/cop-rose-x5s/spray-suction.webp",
   "/media/reviews/cop-rose-x5s/multiple-surfaces.webp",
   /* Editorial page heroes, 8 August 2026. */
+  "/media/editorial/game-robots-chess-hero.webp",
+  "/media/editorial/game-robots-chess-hero-mobile.webp",
   "/media/editorial/best-robotic-pool-cleaners.webp",
   "/media/editorial/best-cordless-pool-cleaners.webp",
   "/media/editorial/best-solar-pool-skimmers-v3.webp",

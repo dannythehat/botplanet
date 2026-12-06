@@ -258,7 +258,7 @@ describe("the URL carries the primary keyword", () => {
    * the suffix. Bolting `-review` onto eleven URLs would be worse than the gap.
    */
   /**
-   * ONE LIVE URL IS KNOWINGLY EXEMPT AND IT IS AN OPEN OWNER DECISION.
+   * EXISTING LIVE URLS THAT KEEP THEIR PUBLISHED PATHS.
    *
    * /robots/companion-robots/ targets "robot pet" — 8,100/mo at KD 0 — because
    * "companion robot" is only 4,400 and its SERP returns Wikipedia, Chinese
@@ -270,10 +270,13 @@ describe("the URL carries the primary keyword", () => {
    * pointing at the category. Renaming it is a redirect exercise with real
    * risk, and it is the owner's call rather than a builder's tidy-up.
    *
-   * Listed rather than pattern-matched, so a second one cannot join it by
-   * accident.
+   * /robots/game-robots/ already existed as the public Game Robots page when
+   * search research identified the stronger self-moving chess intent. Improve
+   * that page at its same canonical rather than creating a second competitor.
+   *
+   * Listed rather than pattern-matched, so no unrelated page is exempt.
    */
-  const LIVE_URL_DECISIONS = new Set(["/robots/companion-robots/"]);
+  const LIVE_URL_DECISIONS = new Set(["/robots/companion-robots/", "/robots/game-robots/"]);
 
   /**
    * URLS THAT DELIBERATELY DO NOT CARRY THEIR TERM, BECAUSE THE TERM NAMES A

@@ -1,3 +1,5 @@
+import gameGuide from "./pages/game-robots.guide.json";
+
 export const ROBOT_SUBHUBS = [
   {
     "slug": "desktop-robots",
@@ -47,8 +49,8 @@ export const ROBOT_SUBHUBS = [
     "slug": "game-robots",
     "parent": "educational-coding-robots",
     "name": "Game Robots",
-    "title": "Game Robots & AI Chess Robots",
-    "description": "Explore physical AI game robots, chess-playing robotic arms and alternatives for hands-on play. Compare board rules, difficulty, setup and educational purpose.",
+    "title": gameGuide.title,
+    "description": gameGuide.description,
     "intro": "Game robots bring physical interaction to play. A chess-playing robot moves pieces on a real board; a programmable toy instead turns coding into a game. These are different jobs, so we separate actual board-game opponents from related learning robots.",
     "checks": [
       [

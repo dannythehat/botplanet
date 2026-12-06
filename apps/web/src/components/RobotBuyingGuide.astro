@@ -1,0 +1,177 @@
+---
+import Base from "../layouts/Base.astro";
+import { breadcrumbsFor } from "../lib/routing";
+import { articleSchema, faqPageSchema, itemListSchema, imageObjectSchema } from "../lib/seo";
+import { outboundAttrs } from "../lib/outbound";
+import { srcsetFor } from "../lib/srcset";
+import { FOUNDER } from "../content/team";
+import type { BuyingGuide } from "../page-system/buying-guide";
+
+interface Props { guide: BuyingGuide }
+const { guide } = Astro.props;
+const crumbs = breadcrumbsFor(guide.path);
+const links = [
+  ["compare", "Compare boards"], ["picks", "The picks"], ["before-buying", "What to check"],
+  ...(guide.beyond?.length ? [["beyond-chess", "Beyond chess"]] : []), ["questions", "FAQs"],
+];
+const schema = [
+  articleSchema({
+    headline: guide.title, description: guide.description, path: guide.path,
+    datePublished: guide.published, dateModified: guide.updated, image: guide.hero.src,
+    authorName: FOUNDER.name, authorPath: FOUNDER.path,
+  }),
+  imageObjectSchema({ path: guide.hero.src, caption: guide.hero.alt, width: 1672, height: 941 }),
+  itemListSchema(guide.picks.map((p) => ({ name: p.name, path: p.review ?? `${guide.path}#${p.id}` })), guide.title),
+  faqPageSchema(guide.faq, guide.path),
+];
+---
+
+<Base title={guide.seoTitle} description={guide.description} path={guide.path} breadcrumbs={crumbs} ogImage={guide.hero.src} ogType="article" schema={schema}>
+  <article class="board-guide">
+    <header class="board-hero">
+      <div class="board-hero__copy">
+        <p class="board-label">{guide.eyebrow}</p>
+        <h1>{guide.title}</h1>
+        <p class="board-intro">{guide.intro}</p>
+        <a class="board-button" href="#compare">Compare the five boards <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="board-hero__art">
+        <picture>
+          <source media="(max-width: 640px)" srcset={srcsetFor(guide.hero.mobile) ?? guide.hero.mobile} sizes="(max-width: 640px) 90vw, 46vw" width="900" height="1125" />
+          <img src={guide.hero.src} srcset={srcsetFor(guide.hero.src)} sizes="(max-width: 640px) 90vw, 46vw" alt={guide.hero.alt} width="1672" height="941" fetchpriority="high" decoding="async" />
+        </picture>
+        <figcaption>{guide.hero.caption}</figcaption>
+      </figure>
+    </header>
+
+    <nav class="board-jumps" aria-label="On this page">
+      {links.map(([id,text]) => <a href={`#${id}`}>{text}</a>)}
+    </nav>
+
+    <section id="compare" aria-labelledby="compare-title" class="board-section">
+      <p class="board-label">01 / At a glance</p>
+      <h2 id="compare-title">Which boards move the pieces?</h2>
+      <div class="board-table">
+        <table>
+          <thead><tr><th scope="col">Model</th><th scope="col">Moves pieces?</th><th scope="col">Game</th><th scope="col">How you play</th></tr></thead>
+          <tbody>{guide.picks.map((p) => (
+            <tr>
+              <th scope="row"><a href={`#${p.id}`}>{p.name}</a></th>
+              <td><span class:list={["board-pill", { driving: p.moves.startsWith("Yes") }]}>{p.moves}</span></td>
+              <td>{p.game}</td><td>{p.play}</td>
+            </tr>
+          ))}</tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="picks" aria-labelledby="picks-title" class="board-section">
+      <p class="board-label">02 / The shortlist</p>
+      <h2 id="picks-title">Five boards, five reasons to buy</h2>
+      <p class="board-small">A research-based shortlist, not a hands-on test. Amazon listings are for the exact US models where we could confirm a match. Stock and prices can change.</p>
+      <div class="board-picks">
+        {guide.picks.map((p) => (
+          <section id={p.id} class="board-card">
+            {p.image && <figure class="board-card__media">
+              <img src={p.image.src} alt={p.image.alt} width="640" height="430" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+              <figcaption>{p.image.caption}</figcaption>
+            </figure>}
+            <div class="board-card__copy">
+              <p class="board-label">{p.badge}</p>
+              <h3>{p.name}</h3>
+              <p>{p.summary}</p>
+              <p class="board-tradeoff"><strong>Before you buy:</strong> {p.tradeoff}</p>
+              <ul class="board-card__links">
+                {p.review && <li><a href={p.review}>Read our review <span aria-hidden="true">→</span></a></li>}
+                {p.sources.map((link) => <li><a href={link.href} {...outboundAttrs(link.href)}>{link.label} <span aria-hidden="true">↗</span></a></li>)}
+              </ul>
+            </div>
+          </section>
+        ))}
+      </div>
+    </section>
+
+    <section id="before-buying" aria-labelledby="before-buying-title" class="board-section">
+      <p class="board-label">03 / Buyer’s checklist</p>
+      <h2 id="before-buying-title">What to check before you order</h2>
+      <div class="board-tiles">{guide.checks.map((point) => <section><h3>{point.title}</h3><p>{point.body}</p></section>)}</div>
+    </section>
+
+    {guide.beyond?.length && <section id="beyond-chess" aria-labelledby="beyond-title" class="board-section">
+      <p class="board-label">04 / Other tabletop games</p>
+      <h2 id="beyond-title">Are there robots for games other than chess?</h2>
+      <div class="board-tiles">{guide.beyond.map((game) => <section><h3>{game.title}</h3><p>{game.body}</p><a href={game.link.href} {...outboundAttrs(game.link.href)}>{game.link.label} <span aria-hidden="true">↗</span></a></section>)}</div>
+    </section>}
+
+    <section id="questions" aria-labelledby="questions-title" class="board-section board-faq">
+      <p class="board-label">05 / Common questions</p>
+      <h2 id="questions-title">Frequently asked questions</h2>
+      {guide.faq.map((item) => <details><summary>{item.q}</summary><p>{item.a}</p></details>)}
+    </section>
+
+    <aside class="board-section board-related" aria-labelledby="board-related-title">
+      <h2 id="board-related-title">Keep exploring BotPlanet</h2>
+      <ul>{guide.related.map((link) => <li><a href={link.href}>{link.label} <span aria-hidden="true">→</span></a></li>)}</ul>
+    </aside>
+  </article>
+</Base>
+
+<style>
+  .board-guide { --guide-accent: #ffd58a; --guide-ink: #fff5e3; --guide-muted: #c4cbd7; --guide-line: #ffffff24; color: var(--guide-ink); padding-block: 1.15rem 5rem; }
+  .board-hero { display: grid; align-items: center; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: clamp(1.3rem, 3vw, 3rem); background: radial-gradient(ellipse at 86% 9%, #3b2b21, transparent 62%), linear-gradient(132deg,#181d27,#0c1018 72%); border: 1px solid var(--guide-line); border-radius: 24px; overflow: hidden; }
+  .board-hero__copy { padding: clamp(1.25rem, 4vw, 3.8rem) 0 clamp(1.25rem, 4vw, 3.8rem) clamp(1.25rem, 4vw, 3.8rem); }
+  .board-label { margin: 0 0 .75rem; color: var(--guide-accent); font: 720 .76rem/1.5 var(--font-mono,monospace); letter-spacing: .12em; text-transform: uppercase; }
+  .board-hero h1 { font-size: clamp(2.4rem, 5.3vw, 5.15rem); line-height: .98; letter-spacing: -.055em; margin: 0 0 1.15rem; text-wrap: balance; }
+  .board-intro { font-size: clamp(.98rem, 1.65vw, 1.13rem); color: var(--guide-muted); line-height: 1.65; }
+  .board-button { display: inline-flex; gap: .75rem; align-items: center; margin-top: .65rem; min-height: 46px; padding: .65rem 1rem; border-radius: 10px; background: var(--guide-accent); color: #281a10; font-weight: 750; text-decoration: none; }
+  .board-button:hover { background: #ffe4b1; color: #281a10; }
+  .board-hero__art { margin: 0; padding: clamp(.7rem, 2vw, 1.75rem); }
+  .board-hero__art img { display: block; width: 100%; height: auto; aspect-ratio: 1.32; object-fit: cover; border-radius: 17px; }
+  figcaption { margin-top: .38rem; color: var(--guide-muted); font-size: .73rem; }
+  .board-jumps { display: flex; flex-wrap: wrap; gap: .55rem; margin-block: 1.2rem 0; }
+  .board-jumps a { display: inline-flex; align-items: center; min-height: 43px; padding: .45rem .8rem; border-radius: 99px; border: 1px solid var(--guide-line); text-decoration: none; font-size: .88rem; color: var(--guide-ink); }
+  .board-jumps a:hover { border-color: var(--guide-accent); }
+  .board-section { margin-top: clamp(2.6rem,6vw,5.25rem); scroll-margin-top: 6rem; }
+  .board-section h2 { font-size: clamp(1.68rem, 3.4vw, 2.8rem); letter-spacing: -.035em; margin: 0 0 .95rem; line-height: 1.13; }
+  .board-section a:not(.board-button) { color: #ffddaa; text-underline-offset: .2em; }
+  .board-table { overflow-x: auto; border: 1px solid var(--guide-line); border-radius: 15px; background: #111823; }
+  table { width: 100%; border-collapse: collapse; }
+  td, th { text-align: left; padding: .9rem clamp(.68rem, 2vw, 1.23rem); vertical-align: middle; font-size: .92rem; }
+  thead { background: #242a36; }
+  tbody tr + tr { border-top: 1px solid var(--guide-line); }
+  tbody tr:nth-child(even) { background: #ffffff06; }
+  .board-pill { display: inline-block; border-radius: 8px; padding: .4rem .55rem; background: #293244; color: #e6ecf8; line-height: 1.24; font-size: .8rem; font-weight: 700; }
+  .board-pill.driving { background: #3a2a19; color: var(--guide-accent); }
+  .board-small { color: var(--guide-muted); margin: 0 0 1.35rem; max-width: 65ch; }
+  .board-picks { display: grid; gap: 1rem; }
+  .board-card { display: grid; grid-template-columns: minmax(0, .83fr) minmax(0, 1.17fr); border: 1px solid var(--guide-line); border-radius: 16px; background: linear-gradient(140deg,#1d2430,#121722); overflow: hidden; scroll-margin-top: 6rem; }
+  .board-card:not(:has(figure)) { grid-template-columns: minmax(0, 1fr); }
+  .board-card__media { margin: 0; padding: .65rem; background: #edf0f5; }
+  .board-card__media img { width: 100%; height: clamp(178px, 24vw, 282px); display: block; object-fit: contain; }
+  .board-card__media figcaption { color: #3c4656; padding-inline: .4rem; }
+  .board-card__copy { padding: clamp(1rem, 3vw, 2rem); align-self: center; }
+  .board-card__copy h3 { font-size: clamp(1.45rem, 3vw, 2rem); margin: 0 0 .65rem; }
+  .board-card__copy p:not(.board-label) { margin: 0 0 .68rem; line-height: 1.55; }
+  .board-tradeoff, .board-tiles p, .board-faq details p { color: var(--guide-muted); }
+  .board-card__links, .board-related ul { margin: .85rem 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .55rem 1rem; }
+  .board-card__links a { display: inline-flex; align-items: center; gap: .4rem; min-height: 39px; }
+  .board-tiles { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 240px),1fr)); gap: .85rem; }
+  .board-tiles section { padding: 1rem; border: 1px solid var(--guide-line); border-radius: 14px; background: #141a25; }
+  .board-tiles h3 { margin: 0 0 .55rem; font-size: 1.12rem; }
+  .board-tiles p { margin: 0 0 .5rem; line-height: 1.59; }
+  .board-faq details { border-top: 1px solid var(--guide-line); }
+  .board-faq details:last-child { border-bottom: 1px solid var(--guide-line); }
+  .board-faq summary { cursor: pointer; min-height: 46px; padding: .7rem 0; font-weight: 650; }
+  .board-faq details p { margin: 0 0 .9rem; }
+  .board-related { border-top: 1px solid var(--guide-line); padding-top: 1.35rem; }
+  @media (max-width: 840px) { .board-hero__art img { aspect-ratio: 1.12; } }
+  @media (max-width: 640px) {
+    .board-hero, .board-card { grid-template-columns: 1fr; gap: 0; }
+    .board-hero__copy { padding: 1.35rem 1rem .7rem; }
+    .board-hero__art img { aspect-ratio: 1.2; object-position: center 54%; }
+    .board-section { scroll-margin-top: 4.5rem; }
+    td,th { font-size: .85rem; }
+    td:last-child, thead th:last-child { display: none; }
+  }
+  @media (max-width: 370px) { .board-pill { font-size: .74rem; padding: .27rem .32rem; } td,th { padding: .7rem .44rem; } }
+</style>

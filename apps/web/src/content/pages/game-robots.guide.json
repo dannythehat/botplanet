@@ -1,0 +1,224 @@
+{
+  "path": "/robots/game-robots/",
+  "title": "Best Self-Moving Chess Boards",
+  "seoTitle": "Best Self-Moving Chess Boards & Chess Robots | BotPlanet",
+  "description": "Compare self-moving chess boards and chess robots for solo play. See which models move real pieces, which need an app, and what to check before buying.",
+  "eyebrow": "BotPlanet buying guide · US edition",
+  "intro": "Play a real game against the computer without moving both sides yourself. These boards move the pieces for you. We also show two cheaper alternatives that light up the move instead, so you know exactly what you’re paying for.",
+  "published": "2026-12-06",
+  "updated": "2026-12-06",
+  "hero": {
+    "src": "/media/editorial/game-robots-chess-hero.webp",
+    "mobile": "/media/editorial/game-robots-chess-hero-mobile.webp",
+    "alt": "A concept illustration of a robotic arm lifting a white knight above a wooden chessboard",
+    "caption": "BotPlanet illustration, not a photograph of a featured product."
+  },
+  "picks": [
+    {
+      "id": "senserobot-vega",
+      "name": "SenseRobot Vega",
+      "badge": "Portable robotic chess",
+      "moves": "Yes · Robotic arms",
+      "game": "Chess",
+      "play": "Solo AI and connected play",
+      "summary": "The portable Vega uses robotic arms to make moves with physical pieces. Choose it if you want an automatic opponent in a more compact setup, and only need it for chess.",
+      "tradeoff": "Skip it if you’re happy following lights and moving both sides. A simpler board will do the job for less.",
+      "sources": [
+        {
+          "label": "View listing on Amazon US",
+          "href": "https://www.amazon.com/dp/B0HHHGGW5L"
+        },
+        {
+          "label": "View SenseRobot’s specifications",
+          "href": "https://www.senserobotchess.com/products/senserobot-chess-mini-portable-chess-set"
+        }
+      ],
+      "image": {
+        "src": "https://www.senserobotchess.com/cdn/shop/files/20260623-110109.jpg?v=1782183688&width=640",
+        "alt": "SenseRobot’s image of the RC6G-I portable chess robot sold as Vega",
+        "caption": "SenseRobot product image."
+      }
+    },
+    {
+      "id": "chessnut-move",
+      "name": "Chessnut Move",
+      "badge": "For study and board resets",
+      "moves": "Yes · Self-moving pieces",
+      "game": "Chess",
+      "play": "Study positions and connected play",
+      "summary": "Chessnut says the Move can reposition several pieces at once. That’s especially useful if you replay games, set up positions or reset the board often.",
+      "tradeoff": "Check the exact set before comparing prices. This pick refers to the version with plastic pieces.",
+      "sources": [
+        {
+          "label": "View Chessnut’s specifications",
+          "href": "https://www.chessnutech.com/products/chessnut-move-advanced-automatic-chess-board-with-plastic-pieces"
+        }
+      ],
+      "image": {
+        "src": "https://www.chessnutech.com/cdn/shop/files/suliao.png?v=1780041675&width=640",
+        "alt": "Chessnut’s product image shows the Move with plastic pieces and a Best Choice Award badge",
+        "caption": "Chessnut product image."
+      }
+    },
+    {
+      "id": "senserobot-chess-lite",
+      "name": "SenseRobot Chess Lite",
+      "badge": "For chess and draughts",
+      "moves": "Yes · Robotic arm",
+      "game": "Chess + 10×10 international draughts",
+      "play": "Solo AI and voice guidance",
+      "summary": "The arm picks up and places the pieces. This is the pick if you want two games on one robot rather than a chess-only board.",
+      "tradeoff": "The manufacturer lists 10×10 international draughts. Don’t buy it assuming it plays standard 8×8 American checkers.",
+      "review": "/robots/educational-coding-robots/senserobot-chess-lite/",
+      "sources": [
+        {
+          "label": "View SenseRobot’s specifications",
+          "href": "https://www.senserobotchess.com/products/senserobot-2-in-one"
+        }
+      ],
+      "image": {
+        "src": "https://www.senserobotchess.com/cdn/shop/files/2-in-One1.webp?v=1732680078&width=800",
+        "alt": "SenseRobot Chess Lite with its robotic arm and physical playing board, shown by SenseRobot",
+        "caption": "SenseRobot product image."
+      }
+    },
+    {
+      "id": "dgt-centaur",
+      "name": "DGT Centaur",
+      "badge": "Standalone chess computer",
+      "moves": "No · Lights indicate the move",
+      "game": "Chess",
+      "play": "Solo computer play without a phone",
+      "summary": "Pick this if you want a traditional-looking board and a computer opponent without reaching for a phone.",
+      "tradeoff": "You physically move the computer’s pieces. Don’t pay for this expecting an automatic board.",
+      "sources": [
+        {
+          "label": "View the Centaur + bag on Amazon US",
+          "href": "https://www.amazon.com/dp/B0837XT83W"
+        },
+        {
+          "label": "View DGT’s specifications",
+          "href": "https://www.dgtshop.com/products/chess-computers-2/centaur-chess-computer-2"
+        }
+      ],
+      "image": {
+        "src": "https://digital-game-technology-2021.imgix.net/media/Products/Chess-Computers/DGT-Centaur-Chess-Computer-370x370.jpg?auto=format&w=640",
+        "alt": "The Centaur chess computer and pieces, shown by DGT",
+        "caption": "DGT product image. Carry bag not shown."
+      }
+    },
+    {
+      "id": "gochess-mini",
+      "name": "GoChess Mini",
+      "badge": "Portable smart board",
+      "moves": "No · Lights indicate the move",
+      "game": "Chess",
+      "play": "Solo AI via the companion app",
+      "summary": "A compact alternative when you mainly want move hints, app-based practice and online play on a physical board.",
+      "tradeoff": "You move both sides. Match the exact Mini listing, not a self-moving GoChess model.",
+      "sources": [
+        {
+          "label": "View the Mini model on Amazon US",
+          "href": "https://www.amazon.com/dp/B0D65TJHCJ"
+        },
+        {
+          "label": "See how the Mini shows AI moves",
+          "href": "https://support.particula-tech.com/article/how-to-play-against-ai-on-gochess-move-the-opponent-s-pieces-gochess-lite-goches?product=gochess"
+        }
+      ],
+      "image": {
+        "src": "https://particula-tech.com/cdn/shop/files/MINI_c401800c-8098-4ab9-a5b2-dc82740cd607.webp?v=1776162899&width=640",
+        "alt": "Particula’s GoChess Mini board with light-up squares",
+        "caption": "Particula product image."
+      }
+    }
+  ],
+  "checks": [
+    {
+      "title": "Decide who moves the pieces",
+      "body": "A self-moving board executes the computer’s move. A light-up board indicates the squares, but your hand does the work. Look for an explicit demonstration of a real piece moving on the exact model you’re buying."
+    },
+    {
+      "title": "Decide whether you want a phone involved",
+      "body": "Standalone solo play, Wi-Fi setup and online matchmaking are three different features. If you want a phone-free evening, check what the board can do after setup with your phone switched off."
+    },
+    {
+      "title": "Check the space and the pace",
+      "body": "Leave clearance for an arm to sweep, and check where captured pieces go. If you mostly play quick games, watch a complete move and capture before assuming a mechanical board suits your pace."
+    },
+    {
+      "title": "Look past the brand name",
+      "body": "A brand can sell both a sensor board and an automatic one. Match the exact model and box contents, and check the US seller, returns and replacement pieces before ordering."
+    }
+  ],
+  "beyond": [
+    {
+      "title": "Go",
+      "body": "A SenseRobot Go model places real stones with an arm. It’s a separate machine, not a mode on the chess robots above.",
+      "link": {
+        "label": "See the SenseRobot Go range",
+        "href": "https://roboticchess.com/go/"
+      }
+    },
+    {
+      "title": "Reversi",
+      "body": "GiiKER Super Reversi has a computer opponent, but it’s an electronic strategy game, not a robot that handles loose pieces.",
+      "link": {
+        "label": "See the GiiKER game",
+        "href": "https://www.giiker.com/products/giiker-super-reversi"
+      }
+    },
+    {
+      "title": "Monopoly",
+      "body": "Hasbro’s physical App Banking edition handles the bank, not an opponent’s turns. The official digital Monopoly offers solo AI play, but that’s a separate app.",
+      "link": {
+        "label": "See Hasbro’s App Banking rules",
+        "href": "https://instructions.hasbro.com/en-us/instruction/monopoly-app-banking-board-game"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do self-moving chess boards really move the pieces?",
+      "a": "Yes, on true self-moving models. An automatic chess board makes the opponent’s move for you. Some move pieces without a visible arm, while others pick pieces up with a robotic arm. A smart board with LEDs shows a move but does not make it physically."
+    },
+    {
+      "q": "Does GoChess Mini move pieces by itself?",
+      "a": "No. Particula says the Mini shows the computer’s move with LED indicators. The player moves the piece on the board."
+    },
+    {
+      "q": "Can a chess robot play American checkers?",
+      "a": "Not necessarily. SenseRobot Chess Lite’s manufacturer lists 10×10 international draughts. Check specifically for 8×8 American checkers before you buy."
+    },
+    {
+      "q": "Can I play a computer opponent without my phone?",
+      "a": "Yes. A standalone chess computer such as the DGT Centaur lets you play the computer directly on the board. That does not mean the board moves the pieces for you."
+    }
+  ],
+  "related": [
+    {
+      "label": "SenseRobot Chess Lite review",
+      "href": "/robots/educational-coding-robots/senserobot-chess-lite/"
+    },
+    {
+      "label": "Browse all robot categories",
+      "href": "/robots/"
+    },
+    {
+      "label": "Explore educational and coding robots",
+      "href": "/robots/educational-coding-robots/"
+    },
+    {
+      "label": "Read BotPlanet’s buying guides",
+      "href": "/guides/"
+    },
+    {
+      "label": "Read our editorial policy",
+      "href": "/editorial-policy/"
+    },
+    {
+      "label": "Read our affiliate disclosure",
+      "href": "/affiliate-disclosure/"
+    }
+  ]
+}

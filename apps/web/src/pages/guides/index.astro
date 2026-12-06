@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import gameGuide from "../../content/pages/game-robots.guide.json";
 import { CATEGORIES } from "../../content/routes";
 import { editorialForCategory } from "../../content/editorial";
 import { breadcrumbsFor } from "../../lib/routing";
@@ -41,6 +42,16 @@ const categoryGuides = CATEGORIES
   );
 
 const guides = [
+  {
+    guide: {
+      path: gameGuide.path,
+      title: gameGuide.title,
+      standfirst: "See which chess boards actually move pieces and which just light up the next move.",
+      image: { ...gameGuide.hero, focal: undefined },
+    },
+    category: { name: "Game robots" },
+    imageSize: { width: 1672, height: 941 },
+  },
   robotDogGuide,
   ...categoryGuides.filter(({ guide }) => guide.path !== robotDogGuide.guide.path),
 ];

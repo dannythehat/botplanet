@@ -24,10 +24,10 @@
 export interface KeywordTarget {
   /** The exact term, lowercase, as researched. */
   term: string;
-  /** US monthly search volume at the time of the run. */
-  volume: number;
-  /** Keyword difficulty, 0-100. */
-  difficulty: number;
+  /** US monthly search volume at the time of the run; null if unavailable. */
+  volume: number | null;
+  /** Keyword difficulty, 0-100; null if unavailable. */
+  difficulty: number | null;
   /**
    * Must this term appear in the page's own copy? True for the term the page
    * is built around; false for a term we expect to pick up incidentally.
@@ -116,6 +116,38 @@ const RUN_AUGUST_10 = "2026-08-10";
  * somebody to bolt the phrases into the prose to satisfy a test.
  */
 export const KEYWORD_REGISTER: PageKeywords[] = [
+  {
+    path: "/robots/game-robots/",
+    // Google Ads was queried without a hyphen for the buying modifier. Keep
+    // normal spelling on-page. The two measured head variants share one
+    // series; 40,500 is not additive and is skewed by the February 2026 spike.
+    primary: { term: "best self-moving chess board", volume: 140, difficulty: 13, mustAppear: true },
+    secondary: [
+      { term: "self-moving chess board", volume: 40500, difficulty: 17, mustAppear: true },
+      { term: "automatic chess board", volume: 5400, difficulty: 16, mustAppear: false },
+      { term: "robotic chess board", volume: 1900, difficulty: 18, mustAppear: false },
+      { term: "chess board that moves itself", volume: 1300, difficulty: 17, mustAppear: false },
+    ],
+    cededTo: [{
+      term: "senserobot chess lite",
+      path: "/robots/educational-coding-robots/senserobot-chess-lite/",
+      why: "Exact model intent belongs to the existing review; the comparison names it only as one of the eligible models.",
+    }],
+    researchedOn: "2026-12-06",
+  },
+  {
+    path: "/robots/educational-coding-robots/senserobot-chess-lite/",
+    primary: { term: "senserobot chess lite", volume: null, difficulty: null, mustAppear: true },
+    secondary: [
+      { term: "chess and draughts robot", volume: null, difficulty: null, mustAppear: false },
+    ],
+    cededTo: [{
+      term: "best self-moving chess board",
+      path: "/robots/game-robots/",
+      why: "Generic hardware comparison belongs to the buying page; this review only helps readers evaluate the Chess Lite.",
+    }],
+    researchedOn: "2026-12-06",
+  },
   /* Window and lawn hubs were missing from this register until 6 August 2026 —
      both pages were live, neither had a row, so keywords.test.ts was asserting
      nothing about either. Found by scripts/extension-points.mjs, which is the

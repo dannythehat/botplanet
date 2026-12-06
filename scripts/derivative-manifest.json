@@ -4638,6 +4638,68 @@
     ]
   },
   {
+    "source": "/media/editorial/game-robots-chess-hero.webp",
+    "sourceWidth": 1672,
+    "sourceHeight": 941,
+    "derivatives": [
+      {
+        "id": "media-editorial-game-robots-chess-hero-webp-360",
+        "src": "/media/editorial/game-robots-chess-hero-360w.webp",
+        "width": 360,
+        "height": 203,
+        "bytes": 9984,
+        "checksum": "sha256:45d5cc369bf57006852d4c87087ed669a3422ac8818e713ddd3485e76f3af19c"
+      },
+      {
+        "id": "media-editorial-game-robots-chess-hero-webp-640",
+        "src": "/media/editorial/game-robots-chess-hero-640w.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 23814,
+        "checksum": "sha256:91990bff0c46b0785ab984930e998a4f936beb1a8d39b188b9f4ebf201aa8be0"
+      },
+      {
+        "id": "media-editorial-game-robots-chess-hero-webp-960",
+        "src": "/media/editorial/game-robots-chess-hero-960w.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 47842,
+        "checksum": "sha256:09fd3349cc254f2c461e4f3ad9f98d51fc15503ac0d1681c749da61b74beb9d4"
+      },
+      {
+        "id": "media-editorial-game-robots-chess-hero-webp-1440",
+        "src": "/media/editorial/game-robots-chess-hero-1440w.webp",
+        "width": 1440,
+        "height": 810,
+        "bytes": 75486,
+        "checksum": "sha256:a6fa59aa0716f5d15e3e87bdc6585ea51149560c779a48508863801058b20644"
+      }
+    ]
+  },
+  {
+    "source": "/media/editorial/game-robots-chess-hero-mobile.webp",
+    "sourceWidth": 900,
+    "sourceHeight": 1125,
+    "derivatives": [
+      {
+        "id": "media-editorial-game-robots-chess-hero-mobile-webp-360",
+        "src": "/media/editorial/game-robots-chess-hero-mobile-360w.webp",
+        "width": 360,
+        "height": 450,
+        "bytes": 14304,
+        "checksum": "sha256:1d1d055c6d6c2dcd8d824fd12a26b90c46af79f6682b6c889e5c80a73c90537c"
+      },
+      {
+        "id": "media-editorial-game-robots-chess-hero-mobile-webp-640",
+        "src": "/media/editorial/game-robots-chess-hero-mobile-640w.webp",
+        "width": 640,
+        "height": 800,
+        "bytes": 32834,
+        "checksum": "sha256:442a8099ac48b2cec8d6852557403e91ed5023569de3b08ff4e5dc2a655713a0"
+      }
+    ]
+  },
+  {
     "source": "/media/editorial/best-robotic-pool-cleaners.webp",
     "sourceWidth": 1536,
     "sourceHeight": 1024,

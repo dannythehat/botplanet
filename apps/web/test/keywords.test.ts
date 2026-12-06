@@ -13,11 +13,13 @@ import {
 } from "../src/content/category-sections";
 import { ROUTES } from "../src/content/routes";
 import { liveCategories } from "../src/content/nav";
+import gameRobotsGuide from "../src/content/pages/game-robots.guide.json";
+import { NEW_ROBOT_REVIEWS } from "../src/content/new-robot-reviews";
 
-/** Every category hub the register knows about, derived rather than typed. */
+/** The stock category-template hubs, which render category-hero/sections. */
 const HUB_SLUGS = KEYWORD_REGISTER.map((k) => k.path)
   .map((p) => /^\/robots\/([^/]+)\/$/.exec(p)?.[1])
-  .filter((s): s is string => Boolean(s));
+  .filter((s): s is string => Boolean(s && heroFor(s)));
 
 /**
  * Everything a category hub actually says, assembled the way the page assembles
@@ -116,6 +118,49 @@ describe("keyword register", () => {
     for (const cat of liveCategories()) {
       expect(keywordsFor(`/robots/${cat.slug}/`), `${cat.slug} has no keyword register row`)
         .toBeDefined();
+    }
+  });
+});
+
+
+describe("the adult chess buying page owns one search intent", () => {
+  const guidePath = "/robots/game-robots/";
+  const reviewPath = "/robots/educational-coding-robots/senserobot-chess-lite/";
+  const normalize = (s: string) => s.toLowerCase().replace(/[-‐-―]+/g, " ").replace(/\s+/g, " ").trim();
+
+  it("keeps the self-moving comparison and exact model terms on their owning URLs", () => {
+    const guide = keywordsFor(guidePath)!;
+    expect(guide.primary.term).toBe("best self-moving chess board");
+    for (const owner of [guide, keywordsFor(reviewPath)!]) {
+      const family = new Set([owner.primary, ...owner.secondary].map((k) => normalize(k.term)));
+      for (const other of KEYWORD_REGISTER.filter((k) => k.path !== owner.path)) {
+        const collisions = [other.primary, ...other.secondary].filter((k) => family.has(normalize(k.term)));
+        expect(collisions, other.path + " claims a term reserved for " + owner.path).toEqual([]);
+      }
+    }
+  });
+
+  it("gives the comparison and the model review different titles and connects the two", () => {
+    const review = NEW_ROBOT_REVIEWS.find((x) => x.slug === "senserobot-chess-lite");
+    expect(review).toBeDefined();
+    expect(gameRobotsGuide.path).toBe(guidePath);
+    expect(normalize(gameRobotsGuide.seoTitle)).toContain(normalize(keywordsFor(guidePath)!.primary.term));
+    expect(normalize(gameRobotsGuide.title)).toContain(normalize(keywordsFor(guidePath)!.primary.term));
+    expect(normalize(review!.title)).toContain(normalize(keywordsFor(reviewPath)!.primary.term));
+    expect(normalize(review!.title)).not.toContain(normalize(keywordsFor(guidePath)!.primary.term));
+    expect(gameRobotsGuide.related).toContainEqual(expect.objectContaining({ href: reviewPath }));
+  });
+
+  it("leaves exact model intent with the review and broad smart board intent unclaimed by the guide", () => {
+    const guide = keywordsFor(guidePath)!;
+    const review = keywordsFor(reviewPath)!;
+    expect(review.primary.term).toBe("senserobot chess lite");
+    expect(review.primary.volume).toBeNull();
+    expect(guide.cededTo).toEqual(expect.arrayContaining([expect.objectContaining({ term: review.primary.term, path: reviewPath })]));
+    expect(review.cededTo).toEqual(expect.arrayContaining([expect.objectContaining({ term: guide.primary.term, path: guidePath })]));
+    const targets = [guide.primary, ...guide.secondary].map((k) => normalize(k.term));
+    for (const term of ["senserobot chess lite", "best smart chess board", "best electronic chess board", "best chess computer"]) {
+      expect(targets).not.toContain(term);
     }
   });
 });

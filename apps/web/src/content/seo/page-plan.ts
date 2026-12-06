@@ -60,9 +60,10 @@ export type PageType =
 
 export interface PlanKeyword {
   term: string;
-  /** US monthly volume from the named research run. 0 means measured as nil. */
-  volume: number;
-  difficulty: number;
+  /** US monthly volume from the named research run. 0 means measured as nil; null means unavailable. */
+  volume: number | null;
+  /** DataForSEO organic difficulty, 0-100; null means unavailable. */
+  difficulty: number | null;
 }
 
 /** An image the page cannot be built without. */
@@ -2153,7 +2154,74 @@ const ROBOT_DOG_REVIEWS_PLANS: PagePlan[] = [
   },
 ];
 
+const CHESS_ROBOT_RESEARCH = "47673702789 · 2026-12-06 · DataForSEO Google US (en)";
+const CHESS_ROBOTS: PagePlan[] = [
+  {
+    path: "/robots/game-robots/",
+    category: "educational-coding-robots",
+    type: "best-of",
+    status: "built",
+    intent: "Compare adult chess boards that physically move the opponent’s pieces, with cheaper manual smart boards clearly identified as alternatives.",
+    primary: { term: "best self-moving chess board", volume: 140, difficulty: 13 },
+    secondary: [
+      { term: "self-moving chess board", volume: 40500, difficulty: 17 },
+      { term: "automatic chess board", volume: 5400, difficulty: 16 },
+      { term: "robotic chess board", volume: 1900, difficulty: 18 },
+      { term: "chess board that moves itself", volume: 1300, difficulty: 17 },
+    ],
+    ceded: [{
+      term: "senserobot chess lite",
+      toPath: "/robots/educational-coding-robots/senserobot-chess-lite/",
+      why: "Exact model review intent has its own existing page. The roundup makes a choice between different machines.",
+    }],
+    refused: [
+      { term: "best electronic chess board", volume: 480, why: "The result set favors a broader category; mention the manual boards for context, not as the core of this comparison." },
+      { term: "best smart chess board", volume: 170, why: "Manual smart boards serve a distinct search intent; do not make a competing URL in this release." },
+      { term: "chess robot", volume: 1000, why: "The unqualified query also surfaces DIY builds and demos; use the words naturally, but prioritize buyers looking for real self-moving products." },
+      { term: "electronic checkers board", volume: 10, why: "The result set mostly surfaced electronic chess and generic sets; cover the relevant draughts compatibility in the existing model review." },
+      { term: "monopoly against ai", volume: 10, why: "The query is mostly about software rather than a physical AI opponent, so this site’s board guide does not target it." },
+    ],
+    products: ["senserobot-vega", "senserobot-chess-lite", "chessnut-move", "dgt-centaur", "gochess-mini"],
+    linksOut: [
+      "/robots/educational-coding-robots/senserobot-chess-lite/",
+      "/robots/",
+      "/robots/educational-coding-robots/",
+      "/guides/",
+      "/editorial-policy/",
+      "/affiliate-disclosure/",
+    ],
+    images: [
+      { slot: "hero", shows: "An illustrative tabletop chess setup, visually distinct from photos of the individual models.", supplied: true },
+      { slot: "product cards", shows: "The exact five chess machines in credited maker images beside their buying notes.", supplied: true },
+    ],
+    schema: ["Article", "ImageObject", "ItemList", "FAQPage", "BreadcrumbList"],
+    research: CHESS_ROBOT_RESEARCH,
+    evidence: "140/mo at KD 13 for the shopping modifier. Its captured organic titles did not overlap with either broader best-board query. The 40,500/mo reported head estimate is February-spike-skewed; August–October ranged from 8,100 to 9,900.",
+  },
+  {
+    path: "/robots/educational-coding-robots/senserobot-chess-lite/",
+    category: "educational-coding-robots",
+    type: "review",
+    status: "built",
+    intent: "Decide whether the SenseRobot Chess Lite fits my chess and international draughts practice.",
+    primary: { term: "senserobot chess lite", volume: null, difficulty: null },
+    secondary: [{ term: "chess and draughts robot", volume: null, difficulty: null }],
+    ceded: [{
+      term: "best self-moving chess board",
+      toPath: "/robots/game-robots/",
+      why: "The generic term seeks purchase comparisons across several models, not the verdict on the Chess Lite.",
+    }],
+    products: ["senserobot-chess-lite"],
+    linksOut: ["/robots/game-robots/", "/robots/educational-coding-robots/"],
+    images: [{ slot: "product", shows: "The maker’s SenseRobot Chess Lite arm and board image used on the product review.", supplied: true }],
+    schema: ["Organization", "WebSite"],
+    research: CHESS_ROBOT_RESEARCH,
+    evidence: "The exact model query returned no volume or difficulty figure, not zero. Keep the existing review branded and give its verified two-game fit a distinct destination.",
+  },
+];
+
 export const PAGE_PLAN: PagePlan[] = [
+  ...CHESS_ROBOTS,
   ...POOL_ROUND_TWO,
   ...POOL,
   ...POOL_REVIEWS,
