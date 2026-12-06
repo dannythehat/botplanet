@@ -17,6 +17,19 @@ const emo = (reason: string): EditorialAlternative => ({
 });
 
 const ALTERNATIVES: Record<string, readonly EditorialAlternative[]> = {
+  "sphero-bolt": [
+    { name: "Sphero Mini", href: "/robots/educational-coding-robots/sphero-mini/", reason: "for a first Sphero Edu robot without the extra display and sensors." },
+    { name: "Sphero indi", href: "/robots/educational-coding-robots/sphero-indi/", reason: "for younger learners who want a screen-free activity." },
+  ],
+  "sphero-mini": [
+    { name: "Sphero BOLT", href: "/robots/educational-coding-robots/sphero-bolt/", reason: "for longer sessions and projects that use an LED display." },
+    { name: "Code & Go Robot Mouse", href: "/robots/educational-coding-robots/code-and-go-robot-mouse/", reason: "for a younger learner who can start with physical buttons instead of an app." },
+  ],
+  "code-and-go-robot-mouse": [
+    { name: "Botley", href: "/robots/educational-coding-robots/botley-the-coding-robot/", reason: "to enter commands on a separate remote, without a screen." },
+    { name: "Sphero Mini", href: "/robots/educational-coding-robots/sphero-mini/", reason: "to move on to drawing routes and coding in an app." },
+  ],
+
   "living-ai-emo": [
     eilik("for a simpler desk companion that reacts to touch."),
     loona("for a robot pet that follows you around the room."),

@@ -178,5 +178,26 @@
       "title": "Petoi Bittle X V2 walking and responding to voice commands",
       "channel": "PetoiCamp"
     }
+  },
+  "code-and-go-robot-mouse": {
+    "gallery": [
+      {
+        "src": "https://giodicart.it/imx/l/18753/learning-resources-jack-robot-mouse-code-go.webp",
+        "alt": "Purple Jack Code & Go Robot Mouse with direction cards"
+      },
+      {
+        "src": "https://luksusbaby.kr/cdn/shop/files/707283.jpg?v=1755599990&width=640",
+        "alt": "Colour-coded direction buttons on the back of the purple Jack mouse"
+      },
+      {
+        "src": "https://www.primaryict.co.uk/p/pr7741-4-large.jpg",
+        "alt": "Standalone Jack Code & Go Robot Mouse retail box, labelled ages four and up"
+      }
+    ],
+    "video": {
+      "id": "ZN2kgs9X2ck",
+      "title": "Programming Jack with the buttons on its back",
+      "channel": "Learning Resources UK"
+    }
   }
 }

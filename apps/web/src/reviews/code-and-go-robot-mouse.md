@@ -1,52 +1,25 @@
-There is no remote and no app. You lay cards on the floor and the mouse
-follows them.
+Jack, the purple Code & Go Robot Mouse, follows commands entered with the buttons on its back. Jack cannot read cards. The cards are there so a child can lay out a plan, then press the matching buttons on the mouse.
 
-Each card is a move, forward, turn left, turn right. A child lines a row of
-them up on a grid mat leading to a wedge of plastic cheese, then places the
-mouse on the sequence and lets it run. Change the cards, change the path.
-That is the entire interface.
+<span id="the-simplest-coding-toy-in-this-category"></span>
 
-## The simplest coding toy in this category
+## How the mouse is programmed
 
-Botley uses a physical remote. Sphero's indi reads color cards through a
-sensor. This is the plainest of the three: cards on a mat and a mouse that
-follows whichever sequence is in front of it. Rated for age 4 and up, which
-ties Sphero's indi for the youngest floor in the coding-robot lineup, and the
-mechanism is simple enough to justify it.
+Try three steps. Forward, forward, right. Lay out those cards as a reminder, press the three arrows on Jack, then press Go. If it turns in the wrong place, clear the stored steps and enter a different sequence.
 
-What that trades away is obvious. There is nothing to grow into here, no
-app, no block editor, no text mode waiting a year down the line. This is a
-toy for finding out whether the idea of "instructions in order" clicks at
-all, not a platform.
+The standalone mouse has no app or remote. You can make a course from books or blocks instead of buying a maze. This is the battery-powered purple Jack, not the rechargeable mouse or the larger Activity Set with blue Colby.
 
 ## Who this is for
 
-Four to seven, and specifically a household that wants the cheapest possible
-answer to "does my child like this kind of thing" before spending more.
-Against Sphero's Mini at $50 or Botley's activity set in the $60-80 range,
-this sits underneath both.
+Learning Resources rates it for ages four and up. It is a good fit for a child who likes to work things out by moving pieces around, especially if you want to teach sequencing without a screen. An adult can set a target and let the child work out the route.
 
-## Who should look elsewhere
+<span id="who-should-look-elsewhere"></span>
 
-**A child already coding with Sphero or Ozobot.** This is not a step down in
-quality, it is a step down in age band, a five-to-seven-year-old already
-driving a Sphero BOLT in Scratch has outgrown what a card sequence teaches.
+## Alternatives if they want more than button coding
 
-**Anyone who wants a growth path in the box.** See above. This is a single
-toy, not the entry point to a wider app or coding language.
+Choose Botley if you want to enter commands on a separate remote. For an older learner ready to programme on a screen, the Sphero Mini introduces the app, while Sphero BOLT adds a display and more sensors.
 
 ## What we can and cannot tell you
 
-**The price is confirmed, not estimated.** $40.90, read directly off the
-live Amazon listing on 27 September 2026, 4.6 stars across 1,736 ratings.
-The buy button below shows whatever figure our own price-check service has
-most recently confirmed and dated, which may move from this over time.
+Learning Resources lists Jack, 30 double-sided coding cards and an activity guide in the standalone set. It needs three AAA batteries, not included. The maze pieces and cheese are part of the separate Activity Set.
 
-**Exactly what ships in the box beyond the mouse and its card set.**
-Learning Resources also sells this as a larger Activity Set and as a
-Classroom Set under similar names, at meaningfully higher prices, this
-review is about the bare single-unit listing, not either of those, and the
-card count in that bare listing was not stated anywhere we could confirm it.
-
-**Battery type or charging method.** Not stated on any listing snippet we
-could read.
+Amazon showed $40.90 on 27 September 2026 for ASIN B01B14XK00. That's a dated price, not a current offer. We did not open a retail box or independently test runtime, and we do not know how long a set of batteries lasts.

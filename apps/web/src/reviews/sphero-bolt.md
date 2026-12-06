@@ -1,92 +1,41 @@
-$179 buys the one robot in this category a child does not outgrow inside a
-year.
+The original Sphero BOLT is a programmable ball with a clear shell and an 8 × 8 LED matrix. Choose it over the Sphero Mini if you want to build projects around the display or sensors, or if you need more time between charges. Both work with Sphero Edu.
 
-That is the entire argument for the Sphero BOLT over the $50 Mini, and it is
-worth testing before you spend the difference.
+<span id="three-ways-to-code-it-and-the-third-one-is-the-point"></span>
 
-## Three ways to code it, and the third one is the point
+## Three ways to code the original BOLT
 
-Draw a path with a finger. Snap blocks together. Type Python or JavaScript.
+Draw a route, build a program with blocks, or write JavaScript or Python in Sphero Edu. Start with a square. Trace it on the drawing canvas, use block coding to repeat the turns in a loop, then try writing the same sequence in a text program.
 
-Most coding robots stop at the second step. BOLT keeps going into text, in the
-same Sphero Edu app, on the same machine, so the child who starts at eight
-drawing shapes is still using it at twelve writing loops. Nothing else here
-does that.
+<span id="the-led-matrix-is-what-makes-block-coding-feel-like-something"></span>
 
-Whether your child reaches step three is unknowable in advance. If they do not,
-you have bought a $179 version of a $50 ball.
+## What the LED matrix adds
 
-## The LED matrix is what makes block coding feel like something
+Make it show a letter. Then try programming it to show a different symbol when the light sensor detects a change. The display is useful when you want an output you can see without relying on the ball's movement.
 
-A programmable 8×8 grid on the shell. It displays messages, animations and
-sensor data.
+<span id="bolt-exists-and-google-is-confused-about-it"></span>
 
-This sounds like decoration and is not. The weakness of block coding on a
-plain robot is that every program produces the same output, the thing moves.
-A child writes ten programs and watches ten rolls. With a matrix, the output
-of a program can be a face, a number, a scrolling word, so the code and the
-result stop feeling like the same event twice.
+## Original BOLT vs BOLT+
 
-That is the step where children usually quit, and it is the step this hardware
-is built to survive.
+The original uses an 8 × 8 LED matrix. The newer BOLT+ has a colour display. The purchase link here is for the original BOLT, ASIN B07DLM5DL7, so compare prices for that exact model rather than treating the two names as interchangeable.
 
-## BOLT+ exists and Google is confused about it
+<span id="four-hours-and-it-charges-without-a-socket"></span>
 
-Search the model name and Sphero's own site returns the BOLT+ three times, plus
-a help page titled "BOLT vs BOLT+".
+## Battery and charging
 
-They are different robots. The BOLT+ is larger, more expensive and newer. Our
-buy button points at the original BOLT, ASIN B07DLM5DL7, and if you are
-comparing prices across sites make sure both are quoting the same one, the
-plus sign is easy to lose in a listing title.
-
-We have not tested the BOLT+ and do not sell it.
-
-## Four hours, and it charges without a socket
-
-Lithium-ion polymer, 4+ hours of play, inductive charging.
-
-Set it on the base and walk away. There is no cable to lose and no lid to open,
-which sounds minor until you have owned the Mini, where the shell comes apart
-to reach the port. Four hours also means a rainy afternoon does not end halfway
-through.
-
-It is waterproof, so a pool or a puddle is a feature rather than an accident.
+The original BOLT was rated for four or more hours of play in the listing we checked. It charges on a powered inductive cradle, so there is no charging port to open on the ball. Sphero also describes it as waterproof.
 
 ## Who this is for
 
-A child roughly eight to thirteen with an interest that has already shown
-itself. Not a test, a commitment.
+A learner aged eight or over who wants to go beyond steering a ball and try projects with a display or sensor input. For group lessons, compare the education packs with the single robot before ordering.
 
-Also the household that would rather buy once. Between the Mini at $50 and this
-at $179 there is a temptation to buy the cheap one twice, and if the interest
-holds, you will have spent $229 to arrive here anyway.
+<span id="who-should-look-elsewhere"></span>
 
-## Who should look elsewhere
+## Alternatives for different projects
 
-**Under-eights.** Sphero rates it 8+ and the drawing mode does not rescue a
-five-year-old from an app-driven robot. The Sphero indi is screen-free and
-built for four.
-
-**Anyone finding out whether the interest is real.** The Mini runs the same
-app for a quarter of the money. Buy that, and buy this if it sticks.
-
-**Anyone who wants to see how a robot is put together.** BOLT is sealed. The
-Makeblock mBot arrives in pieces and teaches the hardware.
-
-**A classroom.** Sphero sells education packs directly and the single-robot
-listing is not the right purchase order.
+Start with the Sphero Mini if you just want to try the app and do not need a display. For screen-free activities with a younger learner, look at Sphero indi. Choose Makeblock mBot if building a robot is part of the project.
 
 ## What we cannot tell you
 
-**How far the text-coding step actually gets used.** It is the reason to pay
-$179 and we have no data on how many children reach it. Sphero does not
-publish that, and neither does anybody else.
+We have not measured runtime ourselves or compared the original with BOLT+ hands-on. We do not know how much battery capacity the original will retain after years of use.
 
-**Battery life over years.** The cell is not user-replaceable and no
-manufacturer figure exists for how many charge cycles it survives.
-
-**What the BOLT+ changes.** Named here because the search results will put it
-in front of you. Not reviewed, not sold, not compared.
-
-**A robot that walks.** BOLT rolls. If your child wants to code something with legs, our [robot dog catalogue](/robots/robot-dogs/) has two coding kits, the [Petoi Bittle X V2](/robots/robot-dogs/petoi-bittle-x-v2/) and the [MechDog Standard Kit](/robots/robot-dogs/mechdog-standard/).
+BOLT rolls. If you want to code a robot with legs, the [robot dog catalogue](/robots/robot-dogs/) includes the pre-assembled [Petoi Bittle X V2](/robots/robot-dogs/petoi-bittle-x-v2/) and the build-it-yourself [MechDog Standard Kit](/robots/robot-dogs/mechdog-standard/).

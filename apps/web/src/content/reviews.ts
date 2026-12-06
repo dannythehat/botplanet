@@ -4198,38 +4198,36 @@ export const REVIEWS: Record<string, ReviewContent> = {
     },
     figures: [
       {
-        afterHeading: "The LED matrix is what makes block coding feel like something",
+        afterHeading: "What the LED matrix adds",
         src: "/media/coding/sphero-bolt/figure-1.webp",
         caption:
-          "The matrix and the drive gear, seen through the shell. It is the one part of this robot that shows you what your program did.",
+          "The LED matrix and drive mechanism are visible through the clear shell.",
       },
       {
-        afterHeading: "Three ways to code it, and the third one is the point",
+        afterHeading: "Three ways to code the original BOLT",
         src: "/media/coding/sphero-bolt/figure-2.webp",
         caption:
-          "The third way: real JavaScript against the same ball, in a text editor rather than a block canvas.",
+          "Sphero Edu offers a text editor as well as a blocks canvas.",
       },
       {
-        afterHeading: "Four hours, and it charges without a socket",
+        afterHeading: "Battery and charging",
         src: "/media/coding/sphero-bolt/card.webp",
         caption:
-          "It charges by induction on the base, so there is no port to break and nothing to plug in.",
+          "The original BOLT charges on a powered inductive cradle.",
       },
     ],
     categorySlug: "educational-coding-robots",
     eyebrow: "Coding robot review",
     title: "Sphero BOLT review",
-    seoTitle: "Sphero BOLT Review — The One That Grows With Them",
+    seoTitle: "Sphero BOLT Review: LED Matrix, Coding and Battery",
     metaDescription:
-      "The Sphero BOLT is a $179 coding ball that starts with drawing and ends in " +
-      "Python. Whether it is worth three times a Sphero Mini, and who outgrows " +
-      "it.",
+      "Original Sphero BOLT review: how its LED matrix, sensors, coding options and battery compare with the Sphero Mini and BOLT+.",
     verdict:
-      "The one robot here a child does not outgrow in a year. BOLT starts with drawing a path on a screen and ends with real Python, and the LED matrix is what makes the middle step — block coding — feel like it produces something rather than just moving a ball.",
+      "The original BOLT adds a programmable LED matrix and extra sensors to the Sphero coding experience. It suits learners who want projects beyond steering a ball.",
     bestFor:
-      "A child around eight to thirteen who will still be interested in a year, and a household happy to spend once rather than replace.",
+      "Learners aged eight and over who want to use lights, motion and sensor data in their coding projects.",
     notIdealFor:
-      "Under-eights, and anybody who wants to find out cheaply whether their child likes coding. The Mini does that for a quarter of the price.",
+      "If you only need a first robot for short coding sessions, you may not need the BOLT’s display or extra sensors.",
     video: {
       url: "https://youtu.be/GM9uVo42-FI",
       title: "Robot Review: Five Activities with Sphero Bolt",
@@ -4269,7 +4267,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         heading: "Ages",
         rows: [
           { label: "Manufacturer rating", value: "8+, elementary through high school" },
-          { label: "Where it stops", value: "It does not — the text-coding step keeps going" },
+          { label: "Where it stops", value: "Draw, blocks and text provide different starting points" },
         ],
       },
     ],
@@ -4290,34 +4288,33 @@ export const REVIEWS: Record<string, ReviewContent> = {
         afterHeading: "The size cuts both ways",
         src: "/media/coding/sphero-mini/figure-1.webp",
         caption:
-          "The Mini beside a BOLT at the same scale. Roughly half the diameter, and a quarter of the price.",
+          "The Mini beside a BOLT at the same scale.",
       },
       {
-        afterHeading: "One hour, and that is the thing people are annoyed by",
+        afterHeading: "About 45 minutes of play per charge",
         src: "/media/coding/sphero-mini/figure-2.webp",
         caption:
-          "The shell lifts off to reach the charging port. An hour of play against about an hour on the cable.",
+          "Open the shell to reach the micro-USB port. Sphero’s support FAQ estimates 45 minutes of play and about an hour to charge.",
       },
       {
         afterHeading: "Who this is for",
         src: "/media/coding/sphero-mini/card.webp",
         caption:
-          "Small enough to be a desk object and a cat toy at once, which is most of its appeal.",
+          "The compact Mini is designed for short activities on a smooth surface.",
       },
     ],
     categorySlug: "educational-coding-robots",
     eyebrow: "Coding robot review",
     title: "Sphero Mini review",
-    seoTitle: "Sphero Mini Review — The Cheap Way to Find Out",
+    seoTitle: "Sphero Mini Review: Coding Modes, Size and Battery",
     metaDescription:
-      "The Sphero Mini is a $50 coding ball the size of a ping-pong ball, running " +
-      "the same app as the $179 BOLT. What the one-hour battery costs you.",
+      "Sphero Mini review: a small coding robot for short sessions. See how it uses Sphero Edu, how long the battery lasts and what the BOLT adds.",
     verdict:
-      "The cheapest honest way to find out whether a child likes coding. It runs the same Sphero Edu app as the BOLT — the same drawing, blocks and text — in a ball the size of a ping-pong ball, and it lasts about an hour between charges.",
+      "A small first robot for learning to steer and code. It uses Sphero Edu, but it does not have the BOLT’s display and Sphero’s support FAQ estimates about 45 minutes of play per charge.",
     bestFor:
-      "A first coding robot, a stocking present, or a household not yet sure the interest is real.",
+      "A first coding robot for ages eight and over, with a compatible device and room to roll on a smooth floor.",
     notIdealFor:
-      "Anyone who wants it to last an afternoon. One hour of play is the specification and it is the thing people are surprised by.",
+      "Choose something else if you need longer sessions, a display, or a screen-free activity.",
     video: {
       url: "https://youtu.be/Qu_TKpfSK20",
       title: "Sphero Mini Review: Big Fun in a Tiny Robot!",
@@ -4328,7 +4325,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
     },
     facts: [
       { label: "Size", value: "1.57 in — a ping-pong ball" },
-      { label: "Play time", value: "About 1 hour" },
+      { label: "Play time", value: "About 45 minutes (Sphero support)" },
       { label: "Same app as BOLT", value: "Yes" },
       { label: "Doubles as", value: "A game controller" },
     ],
@@ -4348,7 +4345,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         rows: [
           { label: "Diameter", value: "1.57 in" },
           { label: "Weight", value: "0.11 kg" },
-          { label: "Battery", value: "Rechargeable, about 1 hour of play" },
+          { label: "Battery", value: "Rechargeable, about 45 minutes of play per Sphero support" },
           { label: "Shell", value: "Opens for charging" },
         ],
       },
@@ -4705,7 +4702,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
     },
     figures: [
       {
-        afterHeading: "The simplest coding toy in this category",
+        afterHeading: "How the mouse is programmed",
         src: "/media/coding/code-and-go-robot-mouse/figure-1.webp",
         caption:
           "No remote, no app — the buttons on top set the sequence directly on the mouse itself.",
@@ -4720,28 +4717,27 @@ export const REVIEWS: Record<string, ReviewContent> = {
     categorySlug: "educational-coding-robots",
     eyebrow: "Coding robot review",
     title: "Code and Go Robot Mouse review",
-    seoTitle: "Code and Go Robot Mouse Review — Coding With Cards, Ages 4+",
+    seoTitle: "Code and Go Robot Mouse Review: Screen-Free Coding, Ages 4+",
     metaDescription:
-      "The Code and Go Robot Mouse is a $40.90 screen-free coding toy: a child places " +
-      "direction cards to guide it to the cheese. What the bare unit includes.",
+      "Code and Go Robot Mouse review: programme the purple Jack with buttons, use cards to plan the route and check what the standalone set includes.",
     verdict:
-      "The youngest-rated coding toy in this category and the only card-based one: a child lays directional cards in a sequence and the mouse follows them, with no remote, no app and no screen. Cheaper and simpler than Botley, aimed at a child a couple of years younger.",
+      "A screen-free introduction to sequencing. Children plan a route with direction cards and enter the steps using the buttons on the purple mouse.",
     bestFor:
-      "A four to seven year old, and anyone who wants the cheapest honest way to find out whether screen-free sequencing holds a child's attention before spending more on a coding toy.",
+      "Children aged four and up who want to plan short routes and try them without a screen.",
     notIdealFor:
-      "A child who already codes with Sphero's block or text editors — this is a step below that, by age and by design, not an upgrade path to it.",
+      "Jack teaches short button sequences. Choose an app-based robot if the learner wants to write blocks or text.",
     facts: [
       { label: "Ages", value: "4 and up (manufacturer rating)" },
-      { label: "Coding method", value: "Physical direction cards, screen-free" },
-      { label: "Included", value: "Robot mouse and card set, per the manufacturer's standard listing" },
-      { label: "Price", value: "$40.90, confirmed 27 September 2026 by opening the live listing" },
+      { label: "Coding method", value: "Buttons on the mouse; cards help plan the sequence" },
+      { label: "Included", value: "Purple Jack, 30 double-sided cards and an activity guide" },
+      { label: "Price", value: "$40.90 on 27 September 2026" },
     ],
     specGroups: [
       {
         heading: "What it does",
         rows: [
-          { label: "Coding", value: "Sequence of physical direction cards, read and followed by the mouse — no app or screen" },
-          { label: "Objective", value: "Navigate a maze or grid to reach a wedge of cheese, per the manufacturer" },
+          { label: "Coding", value: "Press the direction buttons on the mouse. The cards are planning prompts, not a sensor input." },
+          { label: "Objective", value: "Programme a route through your own obstacle course; the maze set is sold separately." },
         ],
       },
       {
@@ -4752,7 +4748,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       },
     ],
     skuNote:
-      "ASIN B01B14XK00, owner-confirmed 27 September 2026 by opening the live listing directly: brand 'Learning Resources', title 'Learning Resources Code & Go Robot Mouse', 4.6 stars (1,736 ratings), $40.90. No expandable details table was captured on that check, so no Model Name or Model Number field is on record yet — one read that opens it raises this from researched_exact to verified_exact. Learning Resources also sells a $71.99 Activity Set and a $270.99 Classroom Set under similar names; this ASIN is neither.",
+      "The linked Amazon listing, B01B14XK00, is for the standalone Learning Resources mouse, not the Activity Set or Classroom Set. The listing showed $40.90 and 4.6 stars from 1,736 ratings on 27 September 2026. Learning Resources identifies the purple Jack as LER2841; we did not capture a model-number field on Amazon.",
     lastReviewed: "2026-09-27",
   },
 
