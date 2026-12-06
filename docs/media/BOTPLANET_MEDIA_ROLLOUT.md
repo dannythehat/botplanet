@@ -12,6 +12,12 @@ The starting [sitemap](https://botplanet.io/sitemap.xml) had 115 URLs: 75 produc
 - Keep the page’s lead asset and established product and editorial schema, index policy, canonical, H1, title, intent, internal links, disclosure and affiliate destinations. Do not alter keyword assignments, paths, redirects, offers, or prices as part of this visual rollout. Existing evidential imagery and attribution notes remain when they explain a claim.
 - Product pages first, ordered by search impressions and usable purchase links, not commission. This pilot covers coding robots and companions, with two sections of the robot-dog guide. Next finish that guide and move through ranked guides, reviews by category, head-to-head and hubs. Keep discovery and utility pages on the existing design system; do not make a category page compete with a buying guide for the same term.
 
+## Hero coverage
+
+Include a relevant hero in each owner-approved batch. Use the existing exact-model manufacturer or retailer image when accurate, with a mobile-first composition so it appears beside the title or immediately beneath it. For multi-product guides, use a curated exact-product photo lineup or clearly editorial art. Use page-relevant art on navigation and informational pages, not an unrelated product or the same stock photo everywhere. Preserve Open Graph, schema image and existing paths unless a separate metadata update is intended. Verify image bytes, responsive dimensions, alt text and mobile placement. Track existing hero quality and missing images as each batch is reviewed, rather than starting unapproved downstream batches.
+
+The robot-dog hero batch covers the buying guide and the four dog reviews. Review disclosure stays once in the prose; do not repeat it as a hero badge and an evidence fact.
+
 ## Owner review gate
 
 No scheduled batches. Finish one batch, share the checked pages with Danny and wait for his explicit approval before starting another. The Golden Pup in the dog guide is not the Companion Pet Cat reviewed on the separate product page; keep their photos, videos and purchase links distinct.

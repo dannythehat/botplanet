@@ -15,7 +15,9 @@ import type { HeroImage } from "./CategoryHero.astro";
 
 interface Props {
   /** e.g. "Robotic pool cleaner review". */
-  eyebrow: string;
+  eyebrow?: string;
+  /** Keep the product photo near the title on a small screen. */
+  photoFirst?: boolean;
   /** The H1 — the exact model name plus "review". */
   title: string;
   /** One or two sentences. The answer, before the reasoning. */
@@ -29,17 +31,17 @@ interface Props {
 
 import { srcsetFor, sizeOf } from "../lib/srcset";
 
-const { eyebrow, title, verdict, bestFor, notIdealFor, image, facts = [] } = Astro.props;
+const { eyebrow, title, verdict, bestFor, notIdealFor, image, facts = [], photoFirst = false } = Astro.props;
 ---
 
-<header class="bp-rev">
+<header class:list={["bp-rev", { "bp-rev--photo-first": photoFirst && image?.src }]}>
   <div class="bp-rev__inner" data-has-image={image?.src ? "true" : "false"}>
     <div class="bp-rev__copy">
-      <span class="bp-rev__eyebrow">{eyebrow}</span>
+      {eyebrow && <span class="bp-rev__eyebrow">{eyebrow}</span>}
       <h1 class="bp-rev__title">{title}</h1>
       <p class="bp-rev__verdict">{verdict}</p>
 
-      {facts.length > 0 && (
+      {!photoFirst && facts.length > 0 && (
         <ul class="bp-rev__facts">
           {facts.map((f) => (
             <li><span>{f.label}</span><strong>{f.value}</strong></li>
@@ -70,6 +72,11 @@ const { eyebrow, title, verdict, bestFor, notIdealFor, image, facts = [] } = Ast
           />
         </picture>
       </figure>
+    )}
+    {photoFirst && facts.length > 0 && (
+      <ul class="bp-rev__facts bp-rev__facts--below">
+        {facts.map((f) => <li><span>{f.label}</span><strong>{f.value}</strong></li>)}
+      </ul>
     )}
   </div>
 
@@ -206,7 +213,34 @@ const { eyebrow, title, verdict, bestFor, notIdealFor, image, facts = [] } = Ast
     color: var(--text-secondary);
   }
 
+  .bp-rev--photo-first .bp-rev__inner {
+    background: radial-gradient(ellipse at 85% 4%, #34281d, transparent 64%), #121923;
+    border: 1px solid #ffffff24;
+    border-radius: 22px;
+    padding: clamp(.85rem, 3vw, 2rem);
+    column-gap: clamp(1.2rem,4vw,2.4rem);
+    row-gap: 1.05rem;
+  }
+
+  .bp-rev--photo-first .bp-rev__figure {
+    border: 1px solid #fff9;
+    background: #fff;
+    box-shadow: none;
+  }
+
+  .bp-rev--photo-first .bp-rev__figure img {
+    width: 100%;
+    aspect-ratio: 1.36;
+    object-fit: contain;
+  }
+
+  .bp-rev--photo-first .bp-rev__verdict { margin-top: .65rem; }
+  .bp-rev__facts--below { margin: 0; padding: .8rem 0 0; border-top: 1px solid #ffffff24; }
+
   @media (min-width: 900px) {
+    .bp-rev--photo-first .bp-rev__inner[data-has-image="true"] { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: end; }
+    .bp-rev--photo-first .bp-rev__figure { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+    .bp-rev--photo-first .bp-rev__facts--below { grid-column: 1; align-self: start; }
     .bp-rev__inner[data-has-image="true"] { grid-template-columns: 1.1fr 0.9fr; }
     .bp-rev__suits { grid-template-columns: repeat(2, 1fr); }
   }
