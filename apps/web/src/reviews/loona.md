@@ -2,7 +2,7 @@ Loona is the closest thing to an actual robot pet that anybody sells. It sees
 you, recognizes your face and your hand gestures, follows you across a room,
 talks back, chases a laser pen and brings a ball.
 
-It costs $499 and runs for ninety minutes.
+KEYi rates Loona for up to 90 minutes of continuous play. Compare the new and refurbished US bundles and their warranties in [Where to buy](#buy).
 
 Recharging takes two and a half hours, which means a Loona spends more of its
 day on the dock than off it. That is the fact to settle before any of the rest
@@ -23,12 +23,11 @@ tells you the auto-return did not always work.
 
 What this shapes is how you own one. Loona is a thing you get out, play with
 and put back, in the way you would with a games console rather than a cat.
-Anyone imagining a companion that is simply around all day is imagining a
-different product, and at $499 that is an expensive misunderstanding.
+If you want a robot that stays off its dock most of the day, the short runtime is likely to matter more than the extras.
 
-## What $499 actually buys
+## What Loona can do
 
-More capability than anything else in this category, and it is not close.
+Loona combines a mobile robot pet and an app-controlled camera.
 
 **It sees.** An HD RGB camera drives face recognition, gesture recognition and
 the following behavior. Point at something and it responds. It needs a
@@ -78,7 +77,7 @@ promises to do anything.
 
 Search Amazon for Loona and the accessories rank above the robot. Wheel covers,
 clothes, screen protectors, replacement balls, several of these outrank the
-$499 machine itself in the results.
+robot itself in the results.
 
 **This caught us out during research.** The first automated pass at finding
 this product returned "Play Ball for Loona Pet Robot" as the Loona, because an
@@ -121,10 +120,6 @@ that, at $429, with no camera and no expectations.
 **How well the auto-return works now.** KEYi shipped a fix and described the
 original as a problem. We have not tested the current firmware and will not
 report a maker's fix as though we had verified it.
-
-**What KEYi's warranty term is.** Its site advertises "premium warranty
-protection" and "lifetime customer service" without publishing a term we could
-read.
 
 **How long the battery holds up.** 1,350 mAh cycled through a full charge most
 days is a lot of cycles in a year, and no maker in this category publishes a
