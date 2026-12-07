@@ -84,3 +84,5 @@ anywhere we could read.
 
 **How it holds up.** 4.0 stars from 26 ratings. That is a new product and not
 enough feedback to draw a conclusion from.
+
+If you want the robot to start games rather than wait for you to open the app, see our coverage of [Cozio’s dog-companion robot](/blog/cozio-dog-companion-robot-kickstarter/), which is still on Kickstarter.

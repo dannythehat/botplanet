@@ -129,3 +129,5 @@ read.
 **How long the battery holds up.** 1,350 mAh cycled through a full charge most
 days is a lot of cycles in a year, and no maker in this category publishes a
 degradation figure.
+
+Comparing rolling robot pets? Our [OlloNi SS1 pre-order coverage](/blog/olloni-ss1-preorder-january-2027/) separates the new model’s advertised features from its availability.

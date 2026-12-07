@@ -101,3 +101,5 @@ one.
 
 **How well the auto-docking works in a cluttered room.** It is the feature that
 matters most and no maker states a success rate.
+
+For hands-off games rather than remote check-ins, see what [Cozio’s dog-companion robot](/blog/cozio-dog-companion-robot-kickstarter/) is promising and what it still has to prove.

@@ -1,5 +1,127 @@
 [
   {
+    "slug": "cozio-dog-companion-robot-kickstarter",
+    "headline": "Cozio wants to play with your dog while you’re out",
+    "description": "The wheeled AI pet robot can follow a dog, start a game and dispense treats, according to its maker. Here’s what the Kickstarter pitch leaves to prove.",
+    "category": "Pet robots",
+    "published": "2026-12-07",
+    "image": {
+      "src": "/media/blog/cozio-dog-companion-robot.webp",
+      "alt": "Cozio’s dark wheeled robot with a raised play arm next to a brown dog",
+      "credit": "BotPlanet artwork using Cozio’s product imagery",
+      "creditUrl": "https://coziobot.com/"
+    },
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Most pet cameras let you see what your dog is doing. Cozio wants to give the dog something to do. The wheeled robot, which launched on Kickstarter on 18 November, is designed to find a dog, start a game and hand out treats without someone steering from a phone. It’s a robot for a real dog, not a robot dog."
+        ]
+      },
+      {
+        "heading": "What Cozio says it can do",
+        "paragraphs": [
+          "Cozio’s demos show movable play arms. The maker also promises live video and two-way audio for checking in remotely, plus an app summary of activity. The first version is for dogs; cat support is still in development.",
+          "The important test is whether your dog wants to play with it. Cozio recommends staying nearby during the first introduction and letting the dog approach on its own. I’d want to see it handle an ordinary room and a dog that decides to walk away before relying on it for unsupervised play."
+        ]
+      },
+      {
+        "heading": "Before you back it",
+        "paragraphs": [
+          "Check the room where you’d actually use it. The maker warns against deep-pile rugs and says to keep the robot away from stairs. Its FAQ also says live video isn’t saved, but photos from tasks you authorise may go to the cloud. Check those controls before setting up the camera in a shared room.",
+          "The campaign FAQ targets February 2027 for shipping. That’s the maker’s estimate, not a delivery commitment. If your main goal is to see and talk to your dog, compare an existing pet camera first. If you need someone to exercise or look after your dog, this doesn’t replace them."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cozio product page and home-use FAQ",
+        "href": "https://coziobot.com/"
+      },
+      {
+        "label": "Cozio’s Kickstarter campaign",
+        "href": "https://www.kickstarter.com/projects/coziobot/cozio-pet-companion-robot"
+      },
+      {
+        "label": "Campaign FAQ and shipping estimate",
+        "href": "https://www.kickstarter.com/projects/coziobot/cozio-pet-companion-robot/faqs"
+      },
+      {
+        "label": "Cozio’s campaign demonstration",
+        "href": "https://www.youtube.com/watch?v=cdXLcG1RV88"
+      }
+    ],
+    "related": [
+      {
+        "label": "Enabot EBO Air 2 review",
+        "href": "/robots/pet-camera-robots/enabot-ebo-air-2/",
+        "description": "A rolling camera to compare if you mainly want to check in remotely."
+      },
+      {
+        "label": "Pet camera robot comparisons",
+        "href": "/robots/pet-camera-robots/",
+        "description": "See which models focus on video, two-way audio or play."
+      }
+    ]
+  },
+  {
+    "slug": "olloni-ss1-preorder-january-2027",
+    "headline": "OlloNi SS1 pre-orders are planned for January 4",
+    "description": "OlloBot has set a date for deposits on its family companion robot. Here’s what the SS1 is designed to do and what US buyers should check before paying.",
+    "category": "Companion robots",
+    "published": "2026-12-07",
+    "image": {
+      "src": "/media/blog/olloni-ss1-companion-robot.webp",
+      "alt": "OlloNi SS1 with its purple plush front and animated eyes, alongside OlloBot’s living-room scene",
+      "credit": "BotPlanet artwork using OlloBot’s product and press imagery",
+      "creditUrl": "https://ollobot.com/products/ollo-bot"
+    },
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "OlloBot plans to open global deposits for its OlloNi SS1 companion robot on January 4, 2027, just before CES. The company says balance payments are due to begin on February 14. Neither is a shipping date. For now, the product page offers a notification sign-up, not a way to buy the robot."
+        ]
+      },
+      {
+        "heading": "A robot pet that moves around",
+        "paragraphs": [
+          "The SS1 is a wheeled companion, not a robot for household chores. Its two eye screens sit above a separate display. OlloBot says the robot can recognise members of a household, start interactions and support video calls as it moves around the home.",
+          "The maker also describes an optional feature that records moments and turns them into short clips. That’s the feature I’d check first: who can start a remote viewing session, what gets sent to the cloud and whether you can disable capture without losing the features you want."
+        ]
+      },
+      {
+        "heading": "What to check before paying",
+        "paragraphs": [
+          "OlloBot’s announcement didn’t give the deposit amount, refund terms, final US price or home delivery date. The product page’s $0 display is not a purchase price. Wait for the total, cancellation terms and a delivery estimate for your address before you put money down.",
+          "If you want a rolling pet robot you can compare today, start with Loona. If the camera is the part you don’t want, Casio Moflin is a soft, stationary alternative."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "OlloBot’s 27 November announcement",
+        "href": "https://www.globenewswire.com/news-release/2026/11/27/3411350/0/en/holiday-gift-guide-2026-ollobot-introduces-olloni-ss1-bringing-emotionally-responsive-ai-companionship-home-ahead-of-ces-2027.html"
+      },
+      {
+        "label": "OlloBot’s OlloNi SS1 product page",
+        "href": "https://ollobot.com/products/ollo-bot"
+      }
+    ],
+    "related": [
+      {
+        "label": "Loona robot pet review",
+        "href": "/robots/companion-robots/loona/",
+        "description": "Compare a rolling robot pet with a camera and animated face."
+      },
+      {
+        "label": "Casio Moflin review",
+        "href": "/robots/companion-robots/moflin/",
+        "description": "A quiet, camera-free companion you can hold."
+      }
+    ]
+  },
+  {
     "slug": "beatbot-aquasense-3-sora-neo-r",
     "headline": "Beatbot’s AquaSense 3 and Sora Neo R solve different pool problems",
     "description": "One checks for missed debris. The other floats back to the edge for retrieval. Here’s what Beatbot has confirmed for US buyers.",
@@ -12,27 +134,56 @@
       "creditUrl": "https://www.prnewswire.com/news-releases/beatbot-unveils-worlds-first-in-pool-sense-to-act-pool-cleaner-alongside-a-segment-exclusive-dual-pump-cleaner-with-autonomous-surface-return-302942187.html"
     },
     "sections": [
-      { "heading": "", "paragraphs": [
-        "Beatbot showed two cordless pool cleaners in November: the AquaSense 3, which uses a camera to spot debris, and the Sora Neo R, designed primarily for above-ground pools. The choice comes down to two different frustrations: a leaf the cleaner missed, or a heavy robot that’s awkward to retrieve."
-      ] },
-      { "heading": "AquaSense 3 checks the floor again", "paragraphs": [
-        "Beatbot says the AquaSense 3 maps the floor, targets debris it sees and does a final camera check that can send it back to a missed spot. There’s also a shorter mode for visible debris when you don’t want to run the full floor cycle.",
-        "If you have a sun shelf, measure its depth first. Beatbot says the AquaSense 3 can clean compatible ledges in about seven inches of water. It does not skim floating leaves off the surface."
-      ] },
-      { "heading": "Sora Neo R floats back for pickup", "paragraphs": [
-        "Beatbot is aiming this model at above-ground pools and simple, flat-bottom in-ground pools. The company says it rises when the cycle ends or the battery runs low, then parks at the edge for retrieval. If you have to lift a cleaner over a raised wall, that’s the feature worth watching.",
-        "Both US previews were marked coming soon when we checked. Beatbot lists a $599 suggested US price for the Sora Neo R but gives no US price or shipping date on the AquaSense 3 preview. The cleaning and retrieval features above are Beatbot’s claims, not our test results."
-      ] }
+      {
+        "heading": "",
+        "paragraphs": [
+          "Beatbot showed two cordless pool cleaners in November: the AquaSense 3, which uses a camera to spot debris, and the Sora Neo R, designed primarily for above-ground pools. The choice comes down to two different frustrations: a leaf the cleaner missed, or a heavy robot that’s awkward to retrieve."
+        ]
+      },
+      {
+        "heading": "AquaSense 3 checks the floor again",
+        "paragraphs": [
+          "Beatbot says the AquaSense 3 maps the floor, targets debris it sees and does a final camera check that can send it back to a missed spot. There’s also a shorter mode for visible debris when you don’t want to run the full floor cycle.",
+          "If you have a sun shelf, measure its depth first. Beatbot says the AquaSense 3 can clean compatible ledges in about seven inches of water. It does not skim floating leaves off the surface."
+        ]
+      },
+      {
+        "heading": "Sora Neo R floats back for pickup",
+        "paragraphs": [
+          "Beatbot is aiming this model at above-ground pools and simple, flat-bottom in-ground pools. The company says it rises when the cycle ends or the battery runs low, then parks at the edge for retrieval. If you have to lift a cleaner over a raised wall, that’s the feature worth watching.",
+          "Both US previews were marked coming soon when we checked. Beatbot lists a $599 suggested US price for the Sora Neo R but gives no US price or shipping date on the AquaSense 3 preview. The cleaning and retrieval features above are Beatbot’s claims, not our test results."
+        ]
+      }
     ],
     "sources": [
-      { "label": "Beatbot’s 18 November announcement", "href": "https://www.prnewswire.com/news-releases/beatbot-unveils-worlds-first-in-pool-sense-to-act-pool-cleaner-alongside-a-segment-exclusive-dual-pump-cleaner-with-autonomous-surface-return-302942187.html" },
-      { "label": "AquaSense 3 US preview", "href": "https://beatbot.com/pages/aquasense-3" },
-      { "label": "Sora Neo R US preview", "href": "https://beatbot.com/pages/sora-neo-r" },
-      { "label": "Beatbot’s AquaSense 3 explainer", "href": "https://beatbot.com/blogs/buying-guide/beatbot-aquasense-3-robotic-pool-cleaner" }
+      {
+        "label": "Beatbot’s 18 November announcement",
+        "href": "https://www.prnewswire.com/news-releases/beatbot-unveils-worlds-first-in-pool-sense-to-act-pool-cleaner-alongside-a-segment-exclusive-dual-pump-cleaner-with-autonomous-surface-return-302942187.html"
+      },
+      {
+        "label": "AquaSense 3 US preview",
+        "href": "https://beatbot.com/pages/aquasense-3"
+      },
+      {
+        "label": "Sora Neo R US preview",
+        "href": "https://beatbot.com/pages/sora-neo-r"
+      },
+      {
+        "label": "Beatbot’s AquaSense 3 explainer",
+        "href": "https://beatbot.com/blogs/buying-guide/beatbot-aquasense-3-robotic-pool-cleaner"
+      }
     ],
     "related": [
-      { "label": "Best robotic pool cleaners", "href": "/best-robots/robotic-pool-cleaners/", "description": "Compare options you can buy now." },
-      { "label": "Above-ground pool cleaners", "href": "/best-robots/robotic-pool-cleaners/above-ground-pools/", "description": "See when a simpler floor cleaner is enough." }
+      {
+        "label": "Best robotic pool cleaners",
+        "href": "/best-robots/robotic-pool-cleaners/",
+        "description": "Compare options you can buy now."
+      },
+      {
+        "label": "Above-ground pool cleaners",
+        "href": "/best-robots/robotic-pool-cleaners/above-ground-pools/",
+        "description": "See when a simpler floor cleaner is enough."
+      }
     ]
   },
   {
@@ -48,23 +199,43 @@
       "creditUrl": "https://miko.ai/products/miko-3"
     },
     "sections": [
-      { "heading": "", "paragraphs": [
-        "Miko published a help guide for Role Play on the Miko 3 on 4 December. It describes short, voice-led stories where children talk to a character and figure out what to do next. That’s the date of the instructions, not a confirmed release date for the feature."
-      ] },
-      { "heading": "What a session looks like", "paragraphs": [
-        "Miko says the stories take two to four minutes. An ice-cream-shop chef or an ocean explorer is pitched at the younger end. Older children can try running a pizza shop or solving a detective scenario. The child answers aloud as the scene unfolds, rather than watching a story play on the screen."
-      ] },
-      { "heading": "How to open Role Play", "paragraphs": [
-        "Ask Miko 3 to open Role Play, or find it under Apps on the robot. Pick a story the child already likes and try a round together. A quick conversation will tell you more about whether they enjoy it than the number of activities in the catalogue.",
-        "If you’re buying Miko 3 specifically for Role Play, check that it’s available on the unit and plan you’re considering. Miko’s guide explains how to open it but doesn’t say whether it requires Miko Max."
-      ] }
+      {
+        "heading": "",
+        "paragraphs": [
+          "Miko published a help guide for Role Play on the Miko 3 on 4 December. It describes short, voice-led stories where children talk to a character and figure out what to do next. That’s the date of the instructions, not a confirmed release date for the feature."
+        ]
+      },
+      {
+        "heading": "What a session looks like",
+        "paragraphs": [
+          "Miko says the stories take two to four minutes. An ice-cream-shop chef or an ocean explorer is pitched at the younger end. Older children can try running a pizza shop or solving a detective scenario. The child answers aloud as the scene unfolds, rather than watching a story play on the screen."
+        ]
+      },
+      {
+        "heading": "How to open Role Play",
+        "paragraphs": [
+          "Ask Miko 3 to open Role Play, or find it under Apps on the robot. Pick a story the child already likes and try a round together. A quick conversation will tell you more about whether they enjoy it than the number of activities in the catalogue.",
+          "If you’re buying Miko 3 specifically for Role Play, check that it’s available on the unit and plan you’re considering. Miko’s guide explains how to open it but doesn’t say whether it requires Miko Max."
+        ]
+      }
     ],
     "sources": [
-      { "label": "Miko’s Role Play guide, 4 December", "href": "https://help.miko.ai/hc/en-us/articles/35430538969373-How-to-Use-Role-Play-on-Miko-3" }
+      {
+        "label": "Miko’s Role Play guide, 4 December",
+        "href": "https://help.miko.ai/hc/en-us/articles/35430538969373-How-to-Use-Role-Play-on-Miko-3"
+      }
     ],
     "related": [
-      { "label": "Miko 3 review", "href": "/robots/companion-robots/miko-3/", "description": "See which activities are included without Miko Max." },
-      { "label": "Sphero indi review", "href": "/robots/educational-coding-robots/sphero-indi/", "description": "An alternative for children who’d rather build a route than talk to a robot." }
+      {
+        "label": "Miko 3 review",
+        "href": "/robots/companion-robots/miko-3/",
+        "description": "See which activities are included without Miko Max."
+      },
+      {
+        "label": "Sphero indi review",
+        "href": "/robots/educational-coding-robots/sphero-indi/",
+        "description": "An alternative for children who’d rather build a route than talk to a robot."
+      }
     ]
   }
 ]

@@ -49,3 +49,5 @@ The Amazon US button here points to **Silver**. Casio also lists Gold and Pink i
 ## Sources and what is still unknown
 
 We compared [Casio's US specifications](https://www.casio.com/us/moflin/) with its [MofLife support notes](https://www.casio.com/us/support/moflin/faq/category.moflin%40moflife%40main/) and independent footage for this review. Casio gives a battery estimate. It does not say how the fur holds up after a year of daily handling, and we could not establish that from the available footage. Browse our [companion robot reviews](/robots/companion-robots/) for other kinds of robot pets.
+
+For a robot pet that moves around and can make video calls, see our [OlloNi SS1 pre-order coverage](/blog/olloni-ss1-preorder-january-2027/). It is not shipping yet.

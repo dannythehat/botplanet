@@ -485,6 +485,7 @@ export const CATEGORY_ANCHORS: Record<string, InternalAnchor[]> = {
      to watch their dog has arrived in the wrong place, and the fastest honest
      fix is a link rather than a paragraph explaining the SERP evidence. */
   "companion-robots": [
+    { anchor: "OlloNi SS1 pre-order coverage", href: "/blog/olloni-ss1-preorder-january-2027/", why: "An upcoming alternative to the rolling robot pet.", status: "live" },
     /* ADDED 1 OCTOBER 2026 — the robot dog guide shipped on 27 September linked
        from the guides index and nothing else. Moflin, Loona and the seniors
        guide are the three places a reader is already thinking "dog". */
@@ -637,6 +638,7 @@ export const CATEGORY_ANCHORS: Record<string, InternalAnchor[]> = {
   ],
 
   "pet-camera-robots": [
+    { anchor: "Cozio’s dog-companion robot", href: "/blog/cozio-dog-companion-robot-kickstarter/", why: "An upcoming robot aimed at starting play rather than only monitoring.", status: "live" },
     {
       anchor: "self-cleaning litter box",
       href: "/robots/self-cleaning-litter-boxes/",
@@ -1257,6 +1259,20 @@ export interface RetrofittedInbound {
    the commit that ships it. A page with no entry is a page nothing older links
    to, which is the failure this table exists to make visible. */
 export const RETROFITTED_INBOUND: RetrofittedInbound[] = [
+  {
+    page: "/blog/olloni-ss1-preorder-january-2027/",
+    shipped: "2026-12-07",
+    categorySlug: "companion-robots",
+    anchor: "OlloNi SS1 pre-order coverage",
+    from: [{ prose: "loona", shipped: "2026-08-08", why: "Links to coverage of an upcoming alternative with a different buyer use case." }, { prose: "moflin", shipped: "2026-08-08", why: "Contrasts a quiet lap pet with a mobile camera-equipped alternative." }],
+  },
+  {
+    page: "/blog/cozio-dog-companion-robot-kickstarter/",
+    shipped: "2026-12-07",
+    categorySlug: "pet-camera-robots",
+    anchor: "Cozio’s dog-companion robot",
+    from: [{ prose: "enabot-ebo-air-2", shipped: "2026-08-08", why: "Links to coverage of an upcoming alternative with a different buyer use case." }, { prose: "enabot-rola-petpal", shipped: "2026-08-08", why: "Compares owner-controlled check-ins with a robot designed to start play." }],
+  },
   {
     page: "/robots/robot-dogs/",
     shipped: "2026-12-01",
