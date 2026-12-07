@@ -3016,7 +3016,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
     slug: "loona",
     figures: [
       {
-        afterHeading: "What $499 actually buys",
+        afterHeading: "What Loona can do",
         src: "/media/companion/loona/figure-1.webp",
         caption:
           "The face is a screen and the expressions are the product. This is one frame of a range that does not sit still.",
@@ -3042,10 +3042,10 @@ export const REVIEWS: Record<string, ReviewContent> = {
     categorySlug: "companion-robots",
     eyebrow: "Companion robot review",
     title: "Loona robot review",
-    seoTitle: "Loona Robot Review — 90 Minutes of Play for $499",
+    seoTitle: "Loona Robot Review: Battery Life, Features and Where to Buy",
     metaDescription:
       "The Loona robot is the most capable robot pet you can buy, and it charges " +
-      "longer than it plays. What $499 gets you, and the battery nobody mentions.",
+      "longer than it plays. Compare new and refurbished US options, features and warranty.",
     verdict:
       "The most capable machine in this category and the hardest to justify on paper. Loona sees, recognizes faces and gestures, follows you, talks back, plays fetch and doubles as a home camera — for 90 minutes, after which it needs 2.5 hours on its dock.",
     bestFor:
@@ -3058,7 +3058,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       channel: "Eric's Tech World",
       source: "independent",
       note:
-        "Independent, and it asks the only question that matters at $499 — whether the thing is still in use rather than whether it is impressive on day one. Updated rather than a launch review.",
+        "An independent follow-up on how Loona fits into everyday use after the novelty wears off.",
     },
     facts: [
       { label: "Battery", value: "1.5 h play, 2.5 h charge" },
