@@ -32,7 +32,7 @@ Look for **KAMOMO Pro** if you want the white robot and its charging base, rathe
 <span id="who-should-look-elsewhere"></span>
 ## What to buy instead
 
-- **[Living.AI EMO](/robots/companion-robots/living-ai-emo/)** if you want a desktop robot that walks and responds to voice commands rather than a plush pet you hold.
+- **[Living.AI EMO](/robots/companion-robots/living-ai-emo/)** if you want a desktop robot that walks and responds to voice commands rather than a plush pet you hold. Want it to roam? Try [Loona](/robots/companion-robots/loona/).
 - **[Joy For All Companion Pet Cat](/robots/companion-robots/joy-for-all-companion-pets/)** if you want a recognisable animal with simple petting responses and no app to learn. Our [guide to robotic pets for older adults](/guides/robotic-pets-for-elderly/) explains what to check before buying a gift.
 - **[Casio Moflin](/robots/companion-robots/moflin/)** if the idea of a furry robot appeals but you do not want a camera.
 
