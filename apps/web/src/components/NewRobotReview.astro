@@ -5,21 +5,23 @@ import { REVIEWS } from "../content/reviews";
 import Base from "../layouts/Base.astro";
 import ReviewMediaShowcase from "./ReviewMediaShowcase.astro";
 import { reviewMediaFor } from "../content/review-media";
+import { reviewHeroFor } from "../content/review-heroes";
 import "../styles/prose.css";
 interface Props { item: typeof import("../content/new-robot-reviews").NEW_ROBOT_REVIEWS[number] }
 const { item } = Astro.props;
 const hub = ROBOT_SUBHUBS.find(h=>h.parent===item.category)!;
 const path = `/robots/${item.category}/${item.slug}/`;
 const reviewMedia = reviewMediaFor(item.slug);
+const heroArt = reviewHeroFor(item.slug);
 ---
 <Base title={item.title} description={item.description} path={path} ogImage={item.image}>
   <article class="new-robot">
     <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/robots/">Robots</a> / <a href={`/robots/${item.category}/`}>{item.category==="companion-robots"?"Companion robots":"Educational robots"}</a> / <a href={`/robots/${hub.slug}/`}>{hub.name}</a></nav>
     <p class="eyebrow">BotPlanet buying guide • US edition</p>
     <h1>{item.name} review</h1>
-    <div class="robot-intro">
-      <figure><img src={item.image} alt={item.alt} width="800" height="680" fetchpriority="high" referrerpolicy="no-referrer"/>{!reviewMedia && <figcaption>Product imagery from the referenced product source.</figcaption>}</figure>
-      <div><p>{item.intro}</p><h2>Our verdict</h2><p>{item.verdict}</p><a class="btn robot-buy" href={item.url} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("new-robot-buy", item.slug, "amazon")}>Check price on Amazon US</a><p class="disclosure">As an Amazon Associate, BotPlanet earns from qualifying purchases.</p><p>Research-based review. Not hands-on tested. Updated November 30, 2026.</p></div>
+    <div class:list={["robot-intro", { "robot-intro--art": heroArt }]}>
+      <figure><img src={heroArt?.src ?? item.image} alt={heroArt?.alt ?? item.alt} width={heroArt?.width ?? 800} height={heroArt?.height ?? 680} fetchpriority="high" referrerpolicy="no-referrer"/>{!reviewMedia && <figcaption>Product imagery from the referenced product source.</figcaption>}</figure>
+      <div><p>{item.intro}</p><h2>Our verdict</h2><p>{item.verdict}</p>{item.slug === "senserobot-chess-lite" && <p><a href="/robots/game-robots/">Compare self-moving chess boards</a></p>}<a class="btn robot-buy" href={item.url} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("new-robot-buy", item.slug, "amazon")}>Check price on Amazon US</a><p class="disclosure">As an Amazon Associate, BotPlanet earns from qualifying purchases.</p>{!heroArt && <p>Research-based review. Not hands-on tested. Updated November 30, 2026.</p>}</div>
     </div>
     {reviewMedia && <ReviewMediaShowcase model={item.name} slug={item.slug} media={reviewMedia} />}
     <h2>Key specifications</h2><dl class="robot-facts">{item.facts.map(([label,value])=><div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
@@ -52,4 +54,7 @@ const reviewMedia = reviewMediaFor(item.slug);
 .related-grid section{padding:0}.related-grid h3{margin:1rem 1rem 0;font-size:1rem;line-height:1.35}.related-grid p{margin:.7rem 1rem 1rem}.related-grid section>a:last-child{margin:auto 1rem 1rem;font-size:.85rem;font-weight:650}
 @media(max-width:950px){.subgrid.related-four,.related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.featured-robot{grid-template-columns:1fr}}
+.robot-intro--art{padding:clamp(.85rem,3vw,2rem);gap:clamp(.85rem,3vw,2rem);background:radial-gradient(ellipse at 85% 4%,#34281d,transparent 64%),#121923;border:1px solid #ffffff24;border-radius:22px;align-items:center}
+.robot-intro--art img{display:block;max-height:none;aspect-ratio:900/650}
+.robot-intro--art h2{margin:.85rem 0 .4rem}
 </style>

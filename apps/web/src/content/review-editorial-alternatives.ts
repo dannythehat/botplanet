@@ -17,6 +17,11 @@ const emo = (reason: string): EditorialAlternative => ({
 });
 
 const ALTERNATIVES: Record<string, readonly EditorialAlternative[]> = {
+  "ozobot-evo": [
+    { name: "Sphero indi", href: "/robots/educational-coding-robots/sphero-indi/", reason: "for building routes with physical cards instead of markers." },
+    { name: "Makeblock mBot", href: "/robots/educational-coding-robots/makeblock-mbot/", reason: "if assembling the robot and its sensors is part of the lesson." },
+  ],
+
   "sphero-indi": [
     { name: "Botley 2.0", href: "/robots/educational-coding-robots/botley-the-coding-robot/", reason: "for entering the route on a remote instead of laying out colour cards." },
     { name: "Sphero Mini", href: "/robots/educational-coding-robots/sphero-mini/", reason: "for a learner ready to programme with blocks or JavaScript." },

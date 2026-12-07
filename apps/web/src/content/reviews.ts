@@ -4465,31 +4465,30 @@ export const REVIEWS: Record<string, ReviewContent> = {
           "A drawn line with a color code in it. The words on this picture are Ozobot's own marketing wording.",
       },
       {
-        afterHeading: "The 700 lessons are the reason to buy it over a toy",
+        afterHeading: "How to use the lesson library",
         src: "/media/coding/ozobot-evo/figure-2.webp",
         caption:
-          "The block editor, and the way a program gets loaded — the robot is held against the screen and reads it as flashing light.",
+          "The block editor. Evo supports Bluetooth loading on compatible devices.",
       },
       {
-        afterHeading: "Amazon says \"Toddler\" and Amazon is wrong",
+        afterHeading: "Which age guidance to use",
         src: "/media/coding/ozobot-evo/card.webp",
         caption:
-          "The kit as it ships. Its own heading says ages 4 and up; this page uses 5 to 11, which is what Ozobot's product title and age fields say. Amazon's category label reads Toddler. Three sources, three answers.",
+          "The Evo Entry Kit. Ozobot recommends this model for kindergarten through fifth grade.",
       },
     ],
     categorySlug: "educational-coding-robots",
     eyebrow: "Coding robot review",
     title: "Ozobot Evo review",
-    seoTitle: "Ozobot Evo Review — 700 Lessons and a Marker Pen",
+    seoTitle: "Ozobot Evo Review: Colour Codes, Blocks and Python",
     metaDescription:
-      "The Ozobot Evo is a $175 coding robot that reads lines drawn in felt-tip. " +
-      "What the Evo Entry Kit includes, and why it is built for a classroom.",
+      "Ozobot Evo review: follow hand-drawn lines, try block coding or Python, and see what the Evo Entry Kit includes.",
     verdict:
-      "A robot that follows lines you draw and obeys color codes written in marker pen, with a block-coding app behind it carrying five skill levels and over 700 free lessons. It is built for a classroom and it works at a kitchen table.",
+      "Evo follows tracks you draw on paper. Start with colour codes without a screen, then use a compatible device for blocks or Python.",
     bestFor:
-      "Five to eleven, and any adult who wants a lesson plan rather than a toy — teacher or parent.",
+      "Learners who enjoy drawing routes, with the option to try programmes on a screen later.",
     notIdealFor:
-      "Anyone who wants the child to reach real text programming. Evo's ceiling is Blockly; the Sphero BOLT is where you go for Python.",
+      "The paper activities depend on drawing lines and colour patterns. Choose a different robot if the learner would rather lay out cards or build the hardware.",
     video: {
       url: "https://youtu.be/opGHngaF7_s",
       title: "Ozobot Evo Review",
@@ -4499,9 +4498,9 @@ export const REVIEWS: Record<string, ReviewContent> = {
         "Independent, and it shows the marker-pen color codes working \u2014 the part of this product people do not believe until they see it. It does not go into the Blockly editor, where the older half of the age range spends its time.",
     },
     facts: [
-      { label: "Ages", value: "5 to 11" },
-      { label: "Programming", value: "Marker-pen color codes, then Blockly" },
-      { label: "Lessons", value: "700+ free" },
+      { label: "Recommended grades", value: "K–5 (Ozobot)" },
+      { label: "Programming", value: "Colour codes, blocks and Python" },
+      { label: "Lessons", value: "Free activities in Ozobot Classroom" },
       { label: "Skill levels", value: "Five" },
     ],
     specGroups: [
@@ -4509,9 +4508,9 @@ export const REVIEWS: Record<string, ReviewContent> = {
         heading: "How it works",
         rows: [
           { label: "Screen-free start", value: "Color codes drawn on paper in the supplied markers" },
-          { label: "Then", value: "Ozobot Blockly, five skill levels from beginner to master" },
-          { label: "Lessons", value: "Over 700 free, covering STEAM, computer science and core subjects" },
-          { label: "Kit", value: "Evo Entry Kit — robot, markers and accessories" },
+          { label: "Then", value: "Ozobot Blockly or the newer Ozobot Editor, which also supports Python" },
+          { label: "Lessons", value: "Free activities covering STEAM and other school subjects" },
+          { label: "Kit", value: "One Evo, charging cable, five dual-tip markers, activities and zip case" },
         ],
       },
       {
@@ -4519,19 +4518,18 @@ export const REVIEWS: Record<string, ReviewContent> = {
         rows: [
           { label: "Kit size", value: "8.5 × 6.5 × 1.8 in" },
           { label: "Weight", value: "0.44 kg" },
-          { label: "Build", value: "Durable, sold as classroom-ready" },
+          { label: "Build", value: "Polycarbonate shell" },
         ],
       },
       {
         heading: "Ages",
         rows: [
-          { label: "Title and maker", value: "5 to 11" },
-          { label: "Amazon's category field", value: "Reads 'Toddler', which is wrong — believe the title" },
+          { label: "Maker recommendation", value: "Kindergarten through fifth grade" },
         ],
       },
     ],
     skuNote:
-      "Read from the Amazon listing B0CSR53WXV on 8 August 2026. Amazon's Age Range Description field reads 'Toddler', contradicting both the listing title and Ozobot's own rating; the title is believed and this page uses 5 to 11.",
+      "The linked listing, B0CSR53WXV, is the Evo Entry Kit. Kit contents, recommended grades and Python support were checked against Ozobot’s own documentation.",
     lastReviewed: "2026-08-08",
   },
 

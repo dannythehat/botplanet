@@ -1,0 +1,6 @@
+# Ozobot Evo and SenseRobot Chess Lite audit
+
+Checked 7 December 2026. Preserve both page URLs and affiliate destinations, and retain existing deep-link targets. Hero compositions use exact maker product photos and original editorial backdrops.
+
+- **Ozobot Evo Entry Kit:** [maker listing and kit contents](https://ozobot.com/products/evo-entry-kit-1), [runtime and charging](https://ozobot.com/pages/technical-support), [Editor and Python compatibility](https://static.ozobot.com/assets/f305d7c8-ozobot-blockly-and-editor-compatibility-chart.pdf), and the [manufacturer’s colour-code demo](https://www.youtube.com/watch?v=FYKdeiixqKM). The product is not limited to Blockly. Distinguish the Entry Kit from multi-robot Classroom Kits and K–5 guidance from prior retailer catalogue labels.
+- **SenseRobot Chess Lite:** [maker specifications](https://www.senserobotchess.com/products/senserobot-2-in-one) and the [manufacturer’s Lite action demo](https://www.youtube.com/watch?v=m8lV_11zEH4). Chess and 10×10 international draughts are supported; do not imply 8×8 American checkers support. Keep the existing buying link and add a useful comparison link to the self-moving chess guide. Advertised Elo is not measured by BotPlanet.

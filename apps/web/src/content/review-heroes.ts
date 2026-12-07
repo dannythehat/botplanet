@@ -16,6 +16,9 @@ const art = (slug: string, alt: string): ReviewHeroArt => ({
 });
 
 const HEROES: Record<string, ReviewHeroArt> = {
+  "ozobot-evo": art("ozobot-evo", "Ozobot Evo Entry Kit and its activity materials against a mint drafting pattern"),
+  "senserobot-chess-lite": art("senserobot-chess-lite", "SenseRobot Chess Lite robotic arm with the boards for chess and international draughts"),
+
   "sphero-indi": art("sphero-indi", "Blue Sphero indi with the At-Home Learning Kit’s colour cards and activities"),
   "botley-the-coding-robot": art("botley-the-coding-robot", "Blue Botley 2.0 beside the handheld programmer, on a warm backdrop"),
   "makeblock-mbot": art("makeblock-mbot", "Original blue Makeblock mBot with its mCore board and two wheels on a pale drafting grid"),

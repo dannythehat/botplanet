@@ -1,91 +1,39 @@
-Draw a line in felt-tip and the Ozobot Evo follows it. Draw a short sequence of
-colored dashes across that line and it obeys them as instructions.
-
-That is the trick, it costs $175, and the thing worth paying for is what sits
-behind it: over 700 free lessons.
+Draw a black track. Ozobot Evo follows it, and if you add a short pattern of coloured marks it reads the pattern as an instruction. The Entry Kit is for one learner, with the markers included.
 
 ## Color codes on paper, then a block editor
 
-The Evo Entry Kit ships with the markers. A child draws a track on printer
-paper, adds a blue-black-blue code, and the robot speeds up when it crosses it.
+Start with a line. Once Evo follows it reliably, try a colour code at a junction and see whether the car takes the turn you expected. Ozobot’s colour guide gives the exact patterns. Direction matters. Place each pattern in the order Evo will read it as it moves down the line.
 
-There are dozens of those codes, turns, spins, timers, direction changes at a
-junction. A program written this way is a drawing, which for a five-year-old is
-a far shorter route into the idea than a tablet.
+The same robot works with Ozobot Blockly for block coding. Ozobot also supports Python for Evo through its newer Editor on compatible devices. Check the browser and connection requirements before choosing it specifically for text coding.
 
-Then it moves into Ozobot Blockly, a block coding editor with five skill
-levels running from beginner to master. Same robot, same afternoon, different
-ceiling.
+<span id="the-700-lessons-are-the-reason-to-buy-it-over-a-toy"></span>
 
-## The 700 lessons are the reason to buy it over a toy
+## How to use the lesson library
 
-Free, and organized, STEAM, computer science, and lessons pinned to ordinary
-school subjects.
+Ozobot Classroom has free activities that give you somewhere to start after the first track. Before buying for home, [look at the coding robot guide’s advice on lessons](/robots/educational-coding-robots/#does-it-teach) and pick a few you could do with one robot. A classroom activity can assume equipment you do not have at the kitchen table.
 
-Every robot in this category claims an educational library. Most of them mean
-twelve activity cards. Ozobot's is built for teachers with a scheme of work to
-fill, which means somebody has already answered the question you will hit in
-month six: what do we do with it now.
+<span id="it-is-built-for-a-classroom-and-that-shows"></span>
 
-That question is where these robots die. A shelf of lesson plans is the most
-honest defence against it anyone in this category offers.
+## What the Entry Kit includes
 
-## It is built for a classroom and that shows
+Ozobot lists one Evo, a charging cable, five dual-tip colour-code markers, starter activities and a zip case. One kit, one robot. The larger Classroom Kits are separate products for groups that need more than one Evo.
 
-8.5 × 6.5 × 1.8 inches for the kit, 0.44 kg, sold as classroom-ready.
+<span id="amazon-says-toddler-and-amazon-is-wrong"></span>
 
-Durable in the way school equipment is durable, designed to be dropped by
-somebody else's child. At a kitchen table that is simply a robot that survives.
+## Which age guidance to use
 
-The trade is that the marketing, the packaging and the lesson library all
-address a teacher. A parent buying one is using a school product at home, which
-works fine and occasionally feels like it.
-
-## Amazon says "Toddler" and Amazon is wrong
-
-The listing's own age field reads Toddler. Its title says 5 to 11, and so does
-Ozobot.
-
-Believe the title. A toddler cannot draw a straight line in marker pen, let
-alone a three-dash color code, and buying this for a three-year-old will end
-with an expensive robot in a drawer. The Sphero indi is the screen-free option
-that genuinely works at four, and the Code and Go Robot Mouse is the cheaper,
-plainer one at $40.90.
-
-We are naming the contradiction rather than picking the flattering number,
-because it is the kind of field that gets copied across a dozen sites without
-anybody opening the box.
+Ozobot recommends kindergarten through fifth grade. Ignore the old “Toddler” tag. That was a retailer category label rather than a recommendation from the maker about which children should use this kit. If a younger learner would rather move cards than draw a line, compare Sphero indi and the Code and Go Robot Mouse for a screen-free start.
 
 ## Who this is for
 
-Five to eleven. Ideally an adult who wants a plan rather than a present —
-teacher, tutor, or a parent happy to run a lesson.
+A learner who likes drawing or making maps, with an adult who can help with the first track or browser setup. Keep the same robot. A learner can start with a paper route in the morning and recreate the turns with blocks later, without learning a new robot’s controls.
 
-Also the household where a screen is the argument. The first weeks here need no
-device at all.
+<span id="who-should-look-elsewhere"></span>
 
-## Who should look elsewhere
+## Alternatives for different projects
 
-**Anyone aiming at real text programming.** Evo's ceiling is Blockly. The
-Sphero BOLT goes to Python and JavaScript for $4 more.
-
-**Under-fives.** The color codes need fine motor control the age does not
-have.
-
-**Anyone who wants a robot rather than a curriculum.** At $175 you are paying
-for the lesson library as much as the hardware, and if nobody is going to open
-it, the Makeblock mBot does the coding half for $69.
+Sphero BOLT suits projects that need an LED display or more room to drive. Choose Makeblock mBot if building the robot and connecting its sensors are part of the lesson. For a robot with legs, the [robot dog catalogue](/robots/robot-dogs/) includes [Petoi Bittle X V2](/robots/robot-dogs/petoi-bittle-x-v2/) and the [MechDog Standard Kit](/robots/robot-dogs/mechdog-standard/).
 
 ## What we cannot tell you
 
-**Battery life.** No runtime figure appears on the listing, in the title, or in
-the specification table.
-
-**How many of the 700 lessons a home user can actually use.** Many assume a
-class, a projector and forty minutes. Ozobot does not split the library by
-setting.
-
-**What is in the box beyond the robot and markers.** The listing says
-"accessories" and does not enumerate them.
-
-**A robot with legs.** Evo follows lines on a screen or paper. For a robot dog you program, see the [Petoi Bittle X V2](/robots/robot-dogs/petoi-bittle-x-v2/) or the [MechDog Standard Kit](/robots/robot-dogs/mechdog-standard/) in our [robot dog catalogue](/robots/robot-dogs/).
+Ozobot estimates about an hour of play and an hour to recharge. We have not measured either. We do not know how many of the lessons will fit your setup, and we have not independently checked the contents of the Amazon box for ASIN B0CSR53WXV.

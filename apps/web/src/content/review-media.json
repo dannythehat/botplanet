@@ -262,5 +262,26 @@
       "title": "Original mBot in action, with the optional Coding Box",
       "channel": "US Makeblock"
     }
+  },
+  "ozobot-evo": {
+    "gallery": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/1059/8266/files/Evo-Entry-Kit.jpg?v=1752601307&width=640",
+        "alt": "Ozobot Evo Entry Kit box and activity materials"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/1059/8266/files/Evo-Entry-Kit-Slide-2.jpg?v=1771887776&width=640",
+        "alt": "Open Evo carrying case showing the included items"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/1059/8266/files/Ozobot-Evo-Entry-kit-Spring-Migration-free-lesson.jpg?v=1771887776&width=640",
+        "alt": "Ozobot Evo with a paper line-following activity"
+      }
+    ],
+    "video": {
+      "id": "FYKdeiixqKM",
+      "title": "Ozobot Evo follows hand-drawn colour codes",
+      "channel": "Ozobot"
+    }
   }
 }

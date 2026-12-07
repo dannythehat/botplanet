@@ -89,14 +89,14 @@ export const NEW_ROBOT_REVIEWS = [
     "category": "educational-coding-robots",
     "name": "SenseRobot Chess Lite 2-in-1 Chess & Draughts",
     "title": "SenseRobot Chess Lite Review: AI Chess & Draughts Robot",
-    "description": "Explore SenseRobot Chess Lite, an AI chess robot with a physical robotic arm, adjustable difficulty and international draughts. Compare features and check the US price.",
+    "description": "SenseRobot Chess Lite review: a robotic arm moves physical chess pieces and supports 10×10 international draughts, not 8×8 American checkers.",
     "image": "https://www.senserobotchess.com/cdn/shop/files/2-in-One1.webp?v=1732680078&width=800",
     "alt": "SenseRobot Chess Lite robotic arm over a physical chess and draughts board",
     "url": "https://link.amazon/A0iBg8Wky",
     "source": "https://www.senserobotchess.com/products/senserobot-2-in-one",
     "sourceLabel": "SenseRobot Chess Lite official specifications",
-    "intro": "SenseRobot Chess Lite is an AI-powered board-game opponent that moves physical pieces with a robotic arm. Unlike a chess app, it gives players the experience of playing across an actual board. The two-in-one version supports chess and international draughts.",
-    "verdict": "A compelling option for households that want a physical chess partner and adjustable challenges. Choose it for board-game practice, not coding lessons or general conversation.",
+    "intro": "SenseRobot Chess Lite plays on a physical board. You move your piece, and the robotic arm moves the computer’s reply. The Lite model plays chess and 10×10 international draughts.",
+    "verdict": "Choose Chess Lite if you want to practise at a real board and play both games. For chess only, compare it with boards that move the pieces without a visible arm.",
     "facts": [
       [
         "Games",
@@ -118,30 +118,30 @@ export const NEW_ROBOT_REVIEWS = [
     "sections": [
       [
         "How the AI chess robot plays",
-        "The robotic arm picks up and places physical pieces, while vision and software track the game. The manufacturer advertises voice-guided play and a range of chess difficulty levels, including a separate high-strength challenge. These are manufacturer claims, not BotPlanet's measured playing strength."
+        "The arm picks up and places the flat pieces while the camera tracks the board. SenseRobot lists 25 chess levels and a separate stronger mode. Treat the advertised Elo figures as guidance, not ratings we measured."
       ],
       [
         "Chess and draughts: which rules are supported?",
-        "This version supports international draughts on a 10×10 board. The manufacturer explicitly distinguishes it from American checkers on an 8×8 board, which is not supported at launch. Do not buy assuming a future software update will add your preferred rules."
+        "International draughts uses a 10×10 board. American checkers uses 8×8. Buy this model for the rules it supports now, not a possible future update."
       ],
       [
         "Is it a good educational robot?",
-        "For a player who wants repeated practice without relying on another person being available, adjustable computer opposition and a physical board can be useful. The manufacturer also advertises chess learning content. It is not a programmable coding kit; for hands-on programming, see our educational coding robot guide."
+        "It gives you a physical opponent for solo practice. You can try different difficulty levels, or use the maker’s built-in lessons and endgames. It is designed to teach chess, not programming."
       ],
       [
         "Space, setup and buying considerations",
-        "The official specifications list an assembled footprint of about 22.44 by 18.5 inches, height 15.16 inches and net weight 10.71 pounds. Allow a stable, clear tabletop and keep hands away from the moving arm. Confirm the bundle, connectivity requirements, returns and software support before purchasing."
+        "Allow about 22.4 × 18.5 inches of table space and clearance above for the arm. SenseRobot lists a one-time app setup, followed by voice-guided play. Leave room around the board so the arm can reach the pieces."
       ]
     ],
     "pros": [
-      "Physical robotic opponent",
+      "The arm moves the computer’s pieces",
       "Adjustable chess difficulty",
       "Two board games in one device"
     ],
     "cons": [
       "International draughts rather than US checkers",
       "Needs a stable tabletop and initial setup",
-      "More specialised than a general learning robot"
+      "Flat pieces rather than traditional upright chess pieces"
     ],
     "faq": [
       [
@@ -150,7 +150,7 @@ export const NEW_ROBOT_REVIEWS = [
       ],
       [
         "Does it play American checkers?",
-        "The manufacturer's current specification states international draughts on a 10×10 board, not American checkers at launch."
+        "No. SenseRobot lists international draughts on a 10×10 board, not American checkers on an 8×8 board."
       ],
       [
         "Does it teach children to code?",
