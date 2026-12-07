@@ -1,6 +1,4 @@
-The Contixo R3 is cheap. It is a remote-control robot dog toy for children, and for the price it is hard to argue with. This page covers the pink one.
-
-Amazon's title says it is a "Robot Dog Toy for Children" for "Ages 3-12". It also mentions remote control and dancing. That age range comes from the seller, not from our testing, and we have not held the toy ourselves.
+The pink Contixo R3 is a basic remote-control robot dog. Choose it for a child who wants to steer a toy and make it dance, not for someone who wants to code their own tricks. This review and its buying links cover the pink model with the handheld remote.
 
 ## What it costs and what buyers say
 
@@ -14,7 +12,7 @@ The Ruko 18011 is the other remote-control toy we cover. It costs more and lists
 
 ## Who should skip it
 
-Skip it. Well, skip it if you want to write code for it, or want more than a remote and dance moves. We do not know how long the battery lasts.
+If the child wants to program the robot, choose a coding kit instead. For gesture controls in a toy, compare the Ruko 18011. We do not know the R3’s battery runtime.
 
 ## Other colors
 

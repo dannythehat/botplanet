@@ -11,6 +11,7 @@
    run. "Best for" and "not ideal for" say more anyway.
    ============================================================ */
 
+import BuyStrip from "./BuyStrip.astro";
 import type { HeroImage } from "./CategoryHero.astro";
 import type { EditorialAlternative } from "../content/review-editorial-alternatives";
 
@@ -29,14 +30,15 @@ interface Props {
   image?: HeroImage & { width?: number; height?: number };
   /** Shown as a labelled row under the verdict. */
   facts?: { label: string; value: string }[];
+  quickOffer?: { retailer: string; key: string; line: string; label: string; product: string } | null;
 }
 
 import { srcsetFor, sizeOf } from "../lib/srcset";
 
-const { eyebrow, title, verdict, bestFor, notIdealFor, image, facts = [], photoFirst = false, editorialAlternatives = [] } = Astro.props;
+const { eyebrow, title, verdict, bestFor, notIdealFor, image, facts = [], photoFirst = false, editorialAlternatives = [], quickOffer = null } = Astro.props;
 ---
 
-<header class:list={["bp-rev", { "bp-rev--photo-first": photoFirst && image?.src }]}>
+<header class:list={["bp-rev", { "bp-rev--photo-first": photoFirst && image?.src, "bp-rev--with-offer": Boolean(quickOffer) }]}>
   <div class="bp-rev__inner" data-has-image={image?.src ? "true" : "false"}>
     <div class="bp-rev__copy">
       {eyebrow && <span class="bp-rev__eyebrow">{eyebrow}</span>}
@@ -75,6 +77,10 @@ const { eyebrow, title, verdict, bestFor, notIdealFor, image, facts = [], photoF
         </picture>
       </figure>
     )}
+    {quickOffer && <div class="bp-rev__offer">
+      <BuyStrip retailerName={quickOffer.retailer} redirectKey={quickOffer.key} line={quickOffer.line}
+        label={quickOffer.label} placement="review-hero-buy" product={quickOffer.product} paidLink />
+    </div>}
     {photoFirst && facts.length > 0 && (
       <ul class="bp-rev__facts bp-rev__facts--below">
         {facts.map((f) => <li><span>{f.label}</span><strong>{f.value}</strong></li>)}
@@ -248,7 +254,14 @@ const { eyebrow, title, verdict, bestFor, notIdealFor, image, facts = [], photoF
   .bp-rev--photo-first .bp-rev__verdict { margin-top: .65rem; }
   .bp-rev__facts--below { margin: 0; padding: .8rem 0 0; border-top: 1px solid #ffffff24; }
 
+  .bp-rev__offer { min-width: 0; }
+  .bp-rev__offer .bp-strip { margin: 0; padding: .8rem; gap: .55rem; grid-template-columns: minmax(0, 1fr); }
+  .bp-rev__offer .bp-strip__line { line-height: 1.4; }
+  .bp-rev__offer .bp-strip__cta { white-space: normal; line-height: 1.3; }
+
   @media (min-width: 900px) {
+    .bp-rev--with-offer .bp-rev__offer { grid-column: 1; }
+    .bp-rev--photo-first.bp-rev--with-offer .bp-rev__figure { grid-row: 1 / span 3; }
     .bp-rev--photo-first .bp-rev__inner[data-has-image="true"] { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: end; }
     .bp-rev--photo-first .bp-rev__figure { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
     .bp-rev--photo-first .bp-rev__facts--below { grid-column: 1; align-self: start; }

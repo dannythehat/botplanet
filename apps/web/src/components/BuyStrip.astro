@@ -26,17 +26,21 @@ interface Props {
   line: string;
   /** Compact enough to sit inside prose. */
   tone?: "inline" | "strong";
+  label?: string;
+  placement?: string;
+  product?: string;
+  paidLink?: boolean;
 }
 
 import { AFFILIATE_REL, affiliateTrack } from "../lib/outbound";
 
-const { retailerName, redirectKey, line, tone = "inline" } = Astro.props;
+const { retailerName, redirectKey, line, tone = "inline", label, placement = "buy-strip", product, paidLink = false } = Astro.props;
 ---
 
 <aside class="bp-strip" data-tone={tone}>
   <p class="bp-strip__line">{line}</p>
-  <a class="bp-strip__cta" href={`/go/${redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack("buy-strip", null, retailerName)}>
-    <span>Check price on {retailerName}</span>
+  <a class="bp-strip__cta" href={`/go/${redirectKey}`} target="_blank" rel={AFFILIATE_REL} {...affiliateTrack(placement, product, retailerName)}>
+    <span>{label ? label : <>Check price on {retailerName}</>}{paidLink && <small class="bp-strip__paid"> (paid link)</small>}</span>
     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </a>
 </aside>
@@ -82,6 +86,7 @@ const { retailerName, redirectKey, line, tone = "inline" } = Astro.props;
     transition: transform 0.16s ease, box-shadow 0.16s ease;
   }
 
+  .bp-strip__paid { font-size: .75rem; font-weight: 500; }
   .bp-strip__cta svg { width: 1rem; height: 1rem; flex: 0 0 auto; }
   .bp-strip__cta:hover { transform: translateY(-1px); box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 10px 22px rgba(16,60,130,.5); }
   .bp-strip__cta:focus-visible { outline: var(--focus-ring, 2px solid #dfe4ec); outline-offset: 3px; }
