@@ -3047,7 +3047,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       "The Loona robot is the most capable robot pet you can buy, and it charges " +
       "longer than it plays. Compare new and refurbished US options, features and warranty.",
     verdict:
-      "The most capable machine in this category and the hardest to justify on paper. Loona sees, recognizes faces and gestures, follows you, talks back, plays fetch and doubles as a home camera — for 90 minutes, after which it needs 2.5 hours on its dock.",
+      "The most capable machine in this category and the hardest to justify on paper. Loona sees, recognizes faces and gestures, follows you, talks back, plays fetch and doubles as a home camera — with regular breaks at the dock to recharge.",
     bestFor:
       "A household that wants a robot pet that moves around, follows people and plays games.",
     notIdealFor:
@@ -3061,7 +3061,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         "An independent follow-up on how Loona fits into everyday use after the novelty wears off.",
     },
     facts: [
-      { label: "Battery", value: "1.5 h play, 2.5 h charge" },
+      { label: "Battery", value: "Up to 2 h play (current KEYi listing)" },
       { label: "Camera", value: "HD RGB — doubles as home monitor" },
       { label: "Voice", value: "Amazon Lex + ChatGPT-4o" },
       { label: "Dock", value: "Included, auto-returns" },
@@ -3071,7 +3071,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         heading: "Power — read this first",
         rows: [
           { label: "Battery", value: "1,350 mAh" },
-          { label: "Continuous playtime", value: "Up to 1.5 hours" },
+          { label: "Continuous playtime", value: "Up to 2 hours (current KEYi listing); earlier listing: 90 minutes" },
           { label: "Charge time", value: "About 2.5 hours" },
           { label: "Auto-return to dock", value: "Yes — preset routes per room" },
           { label: "Dock", value: "Included" },
