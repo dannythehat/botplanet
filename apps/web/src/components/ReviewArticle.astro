@@ -73,6 +73,10 @@ const reviewMedia = reviewMediaFor(review.slug);
 const heroArt = reviewHeroFor(review.slug);
 const sameVideo = Boolean(reviewMedia?.video && review.video?.url.endsWith(`/${reviewMedia.video.id}`));
 const isMoflin = review.slug === "moflin";
+const loonaDirect = review.slug === "loona" ? {
+  newHref: "https://keyirobot.com/en-us/products/petbot",
+  refurbishedHref: "https://keyirobot.com/en-us/products/loona-petbot-official-refurbished",
+} : null;
 const dogPhotoHero = review.categorySlug === "robot-dogs" &&
   review.eyebrow === "Researched · not hands-on tested";
 
@@ -160,6 +164,7 @@ const alternatives =
 
 {/* Before the long read, not after it: the reader who only wants the answer
     gets it here, and the reader who wants the reasoning scrolls on. */}
+{loonaDirect && <p><a href="#buy">Compare new and refurbished Loona</a></p>}
 {snapshot && (
   <BotMatchSnapshot snapshot={snapshot} productName={productName} categorySlug={review.categorySlug} />
 )}
@@ -258,7 +263,35 @@ const alternatives =
 {/* The buy box sits after the reasoning and before the specification detail:
     a reader who has decided does not have to scroll past a spec table to act,
     and one who has not is not asked to buy before the argument is made. */}
-<BuyBox productName={productName} offers={offers} image={review.image ?? null} alternative={alternative} />
+{loonaDirect ? (
+  <section class="bp-buy" id="buy" aria-labelledby="buy-heading">
+    <div class="bp-buy__plate">
+      <p class="bp-buy__eyebrow">Where to buy</p>
+      <h2 id="buy-heading">Loona Petbot</h2>
+      <div class="loona-offers">
+        <div>
+          <h3>New: Loona Petbot Premium</h3>
+          <p>KEYi lists it at <strong>$429</strong> with a one-year warranty. Includes the charging dock and game prop kit.</p>
+          <a class="bp-buy__cta" href={loonaDirect.newHref} target="_blank" rel="noopener">See new Loona at KEYi</a>
+        </div>
+        <div>
+          <h3>Officially refurbished</h3>
+          <p>KEYi lists it at <strong>$299</strong> with a 180-day warranty. Includes the dock, cable and game prop kit. Minor scuffs are possible.</p>
+          <a class="bp-buy__cta" href={loonaDirect.refurbishedHref} target="_blank" rel="noopener">See refurbished Loona at KEYi</a>
+        </div>
+      </div>
+      <p>US prices checked 7 December 2026. Confirm price and delivery with KEYi.</p>
+    </div>
+  </section>
+) : <BuyBox productName={productName} offers={offers} image={review.image ?? null} alternative={alternative} />}
+
+<style>
+  .loona-offers { display: grid; gap: 1.25rem; }
+  .loona-offers > div { border: 1px solid var(--cs-line-soft); border-radius: 0.875rem; padding: 1rem; }
+  .loona-offers h3 { margin-top: 0; }
+  .loona-offers .bp-buy__cta { max-width: 100%; }
+  @media (min-width: 760px) { .loona-offers { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>
 
 <SpecTable
   id="specifications"
@@ -297,7 +330,7 @@ const alternatives =
 {/* Fixed to the viewport, not the article flow — it has to survive every
     scroll position, which is the one thing nothing above it does. Renders
     nothing when there is no lead offer, same guard as the strips above. */}
-{lead?.redirectKey && (
+{!loonaDirect && lead?.redirectKey && (
   <StickyBuyBar productName={productName} retailerName={lead.retailerName} redirectKey={lead.redirectKey} />
 )}
 
