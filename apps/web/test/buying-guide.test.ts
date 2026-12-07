@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import page from "../src/content/pages/game-robots.guide.json";
 import { buyingGuideSchema } from "../src/page-system/buying-guide";
 import { breadcrumbsFor } from "../src/lib/routing";
+import { classifyHref, outboundAttrs } from "../src/lib/outbound";
 
 const guide = buyingGuideSchema.parse(page);
 
@@ -43,13 +44,19 @@ describe("game robots guide", () => {
     }
   });
 
-  it("keeps all new Amazon links untagged until the owner supplies the exact links", () => {
-    const amazon = guide.picks.flatMap((p) => p.sources).map((l) => new URL(l.href))
-      .filter((u) => u.hostname === "www.amazon.com");
-    expect(amazon).toHaveLength(3);
-    for (const u of amazon) {
-      expect(u.pathname).toMatch(/^\/dp\/[A-Z0-9]{10}$/);
-      expect(u.search).toBe("");
+  it("preserves the four owner-supplied affiliate destinations on their exact picks", () => {
+    const links = Object.fromEntries(guide.picks.map(p => [
+      p.id, p.sources.filter(link => classifyHref(link.href) === "affiliate").map(link => link.href),
+    ]));
+    expect(links).toEqual({
+      "senserobot-vega": ["https://link.amazon/B06xh6vAy"],
+      "chessnut-move": [],
+      "senserobot-chess-lite": ["https://link.amazon/B01pF4XYa"],
+      "dgt-centaur": ["https://link.amazon/B0h9dEqib"],
+      "gochess-mini": ["https://link.amazon/B0e3vBMCF"],
+    });
+    for (const href of Object.values(links).flat()) {
+      expect(outboundAttrs(href)).toMatchObject({ target: "_blank", rel: "sponsored nofollow noopener" });
     }
     expect(guide.picks.find((p) => p.id === "senserobot-chess-lite")?.review)
       .toBe("/robots/educational-coding-robots/senserobot-chess-lite/");

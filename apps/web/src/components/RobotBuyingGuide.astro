@@ -4,7 +4,7 @@ import RobotMediaGallery from "./RobotMediaGallery.astro";
 import RobotActionVideo from "./RobotActionVideo.astro";
 import { breadcrumbsFor } from "../lib/routing";
 import { articleSchema, faqPageSchema, itemListSchema, imageObjectSchema } from "../lib/seo";
-import { outboundAttrs } from "../lib/outbound";
+import { classifyHref, outboundAttrs } from "../lib/outbound";
 import { srcsetFor } from "../lib/srcset";
 import { FOUNDER } from "../content/team";
 import type { BuyingGuide } from "../page-system/buying-guide";
@@ -70,6 +70,8 @@ const schema = [
       <p class="board-label">02 / The shortlist</p>
       <h2 id="picks-title">Five boards, five reasons to buy</h2>
       <p class="board-small">A research-based shortlist, not a hands-on test. Amazon listings are for the exact US models where we could confirm a match. Stock and prices can change.</p>
+      {guide.picks.some(p => p.sources.some(l => classifyHref(l.href) === "affiliate")) &&
+        <p class="board-small">As an Amazon Associate I earn from qualifying purchases.</p>}
       <div class="board-picks">
         {guide.picks.map((p) => (
           <section id={p.id} class="board-card">
@@ -81,7 +83,7 @@ const schema = [
               <p class="board-tradeoff"><strong>Before you buy:</strong> {p.tradeoff}</p>
               <ul class="board-card__links">
                 {p.review && <li><a href={p.review}>Read our review <span aria-hidden="true">→</span></a></li>}
-                {p.sources.map((link) => <li><a href={link.href} {...outboundAttrs(link.href)}>{link.label} <span aria-hidden="true">↗</span></a></li>)}
+                {p.sources.map((link) => <li><a href={link.href} {...outboundAttrs(link.href, { placement: "guide-product", product: p.name, merchant: "Amazon" })}>{link.label}{classifyHref(link.href) === "affiliate" && " (paid link)"} <span aria-hidden="true">↗</span></a></li>)}
               </ul>
               {p.video && <RobotActionVideo model={p.name} video={p.video} />}
             </div>
