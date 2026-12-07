@@ -17,6 +17,15 @@ const emo = (reason: string): EditorialAlternative => ({
 });
 
 const ALTERNATIVES: Record<string, readonly EditorialAlternative[]> = {
+  moflin: [
+    loona("if you want a robot pet that moves around the room."),
+    { name: "Ropet KAMOMO", href: "/robots/companion-robots/ropet/", reason: "for animated eyes and optional spoken replies." },
+  ],
+  ropet: [
+    { name: "Casio Moflin", href: "/robots/companion-robots/moflin/", reason: "if you want a furry robot with no camera or spoken conversation." },
+    emo("for a desktop robot that walks and responds to voice commands."),
+  ],
+
   "ozobot-evo": [
     { name: "Sphero indi", href: "/robots/educational-coding-robots/sphero-indi/", reason: "for building routes with physical cards instead of markers." },
     { name: "Makeblock mBot", href: "/robots/educational-coding-robots/makeblock-mbot/", reason: "if assembling the robot and its sensors is part of the lesson." },

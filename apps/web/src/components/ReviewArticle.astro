@@ -71,6 +71,8 @@ interface Props {
 const { review, html, productName, offers = [], siblings = [], alternative = null } = Astro.props;
 const reviewMedia = reviewMediaFor(review.slug);
 const heroArt = reviewHeroFor(review.slug);
+const sameVideo = Boolean(reviewMedia?.video && review.video?.url.endsWith(`/${reviewMedia.video.id}`));
+const isMoflin = review.slug === "moflin";
 const dogPhotoHero = review.categorySlug === "robot-dogs" &&
   review.eyebrow === "Researched · not hands-on tested";
 
@@ -160,15 +162,16 @@ const alternatives =
   <BuyStrip
     retailerName={lead.retailerName}
     redirectKey={lead.redirectKey}
-    line="Read the snapshot and it already sounds right? The current price and delivery are one tap away."
+    line={isMoflin ? "See the Silver Moflin listing on Amazon US." : "Read the snapshot and it already sounds right? The current price and delivery are one tap away."}
   />
 )}
 
 {/* Video sits here, not at the foot of the page. Someone deciding wants to see
     the machine handled BEFORE working through two thousand words, and a
     section nobody scrolls to may as well not exist. */}
+{sameVideo && <span id="video-heading"></span>}
 {reviewMedia && <ReviewMediaShowcase model={productName} slug={review.slug} media={reviewMedia} />}
-{review.video && (reviewMedia ? (
+{review.video && !sameVideo && (reviewMedia ? (
   <details class="review-more-video">
     <summary>More footage and context</summary>
     <VideoSection video={review.video} productName={productName} />
@@ -209,7 +212,7 @@ const alternatives =
     tone="strong"
     retailerName={lead.retailerName}
     redirectKey={lead.redirectKey}
-    line="That is the whole case, good and bad. If it still fits, here is where to get it."
+    line={isMoflin ? "Check the current price for Silver Moflin." : "That is the whole case, good and bad. If it still fits, here is where to get it."}
   />
 )}
 

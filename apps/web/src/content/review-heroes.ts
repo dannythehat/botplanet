@@ -16,6 +16,9 @@ const art = (slug: string, alt: string): ReviewHeroArt => ({
 });
 
 const HEROES: Record<string, ReviewHeroArt> = {
+  moflin: art("moflin", "Silver Casio Moflin on a warm cream backdrop"),
+  ropet: art("ropet", "White Ropet KAMOMO with blue eyes on a soft lilac backdrop"),
+
   "ozobot-evo": art("ozobot-evo", "Ozobot Evo Entry Kit and its activity materials against a mint drafting pattern"),
   "senserobot-chess-lite": art("senserobot-chess-lite", "SenseRobot Chess Lite robotic arm with the boards for chess and international draughts"),
 

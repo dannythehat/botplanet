@@ -1,4 +1,50 @@
 {
+  "moflin": {
+    "gallery": [
+      {
+        "src": "https://www.casio.com/content/dam/casio/product-info/locales/us/en/moflin/product/P/PE/PEM/PE-M10SR/assets/pe-m10sr_001.png.transform/main-visual-sp/image.png",
+        "alt": "Silver Casio Moflin, showing its small body and silver fur"
+      },
+      {
+        "src": "https://www.casio.com/content/casio/locales/us/en/products/moflin/_jcr_content/root/responsivegrid/container/container_847828903_/container/container/container_2004498952/container/container_copy/container/image.casiocoreimg.png/1795019435493/always-bg-02-us.png",
+        "alt": "Someone strokes a silver Moflin resting on a table"
+      },
+      {
+        "src": "https://www.casio.com/content/casio/locales/us/en/products/moflin/_jcr_content/root/responsivegrid/container/container_847828903_/container_1986295450/container/container_copy/container_copy/container_copy_86927493/image.casiocoreimg.png/1774452877053/support-img-01--1-.png",
+        "alt": "Casio MofLife app screens showing journal and companion status"
+      }
+    ],
+    "video": {
+      "id": "gIdDClL4cu0",
+      "title": "Moflin Robot Unboxing and Review",
+      "channel": "Silvolf"
+    }
+  },
+  "ropet": {
+    "gallery": [
+      {
+        "src": "https://ropetai.com/cdn/shop/files/rp-v2-pdp-look-01.png?width=900",
+        "alt": "White Ropet KAMOMO with blue eyes"
+      },
+      {
+        "src": "https://ropetai.com/cdn/shop/files/ropetaicompanionpet.png?width=900",
+        "alt": "White Ropet KAMOMO held above its charging base"
+      },
+      {
+        "src": "https://ropetai.com/cdn/shop/files/ropetaicompanionrobot.png?width=900",
+        "alt": "White Ropet KAMOMO resting on its illuminated base with sleepy eyes"
+      },
+      {
+        "src": "https://ropetai.com/cdn/shop/files/ropetAicompanionrobotpet.png?width=900",
+        "alt": "White Ropet KAMOMO looking up from its base"
+      }
+    ],
+    "video": {
+      "id": "Hl_SFV3NNLw",
+      "title": "Ropet Is FINALLY Here! | Full Pet Robot Test + Review",
+      "channel": "Eric’s Tech World"
+    }
+  },
   "sphero-bolt": {
     "gallery": [
       {

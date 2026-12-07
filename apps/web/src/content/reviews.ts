@@ -2979,115 +2979,70 @@ export const REVIEWS: Record<string, ReviewContent> = {
     lastReviewed: "2026-08-06",
   },
 
-  /* ============================================================
-     COMPANION ROBOTS — first review in the category, 8 August 2026.
-
-     EVERY FIGURE BELOW COMES FROM casio.com/us/moflin/, read on
-     8 August 2026. Casio publishes a full specification table for
-     this product, which is more than most makers in this category
-     do, so nothing here is null and nothing is borrowed.
-
-     The specification settles the question the search data says
-     people actually arrive with. "does moflin walk" and "can
-     moflin walk" are both Google's first suggestion for their
-     prefix; the answer is in the Movement row, which reads two
-     axes, head rotation and tilt. It has no legs and no wheels.
-     Casio does not hide this — it is simply the last thing anyone
-     reads, and it is the first thing this page says.
-     ============================================================ */
+  // Casio US model PE-M10SR; see the companion review source notes.
   moflin: {
     slug: "moflin",
-    figures: [
-      {
-        afterHeading: "What Moflin actually does",
-        src: "/media/companion/moflin/figure-2.webp",
-        caption:
-          "Stroking its back is the whole interaction. There are no legs, no wheels and no screen — the response to touch is what you are buying.",
-      },
-      {
-        afterHeading: "Battery life, and what happens when it runs out",
-        src: "/media/companion/moflin/figure-1.webp",
-        caption:
-          "It sleeps in the nest to charge. The panel wording in this artwork is Casio's own promotional copy rather than a BotPlanet finding.",
-      },
-    ],
     image: {
-      src: "/media/companion/moflin/hero.webp",
-      alt:
-        "Moflin held in two cupped hands in a lamplit living room. The supplied artwork carries Casio's own promotional panels; the wording on them is the maker's, not a BotPlanet finding.",
+      src: "/media/review-heroes/moflin.jpg",
+      alt: "Silver Casio Moflin with its head turned towards the camera",
     },
     categorySlug: "companion-robots",
     eyebrow: "Companion robot review",
     title: "Casio Moflin review",
-    seoTitle: "Moflin Review — What a $429 AI Pet Actually Does",
+    seoTitle: "Casio Moflin Review: What the Furry Robot Pet Does",
     metaDescription:
-      "A $429 companion robot with no legs, no speech and two axes of movement. What Moflin " +
-      "actually does, what Casio publishes, and who it is genuinely for.",
+      "Does Casio Moflin walk or talk? See how this soft robot pet responds to touch, how its charging bed and app work, and how it compares with Ropet.",
     verdict:
-      "A 260-gram ball of fur that moves its head, makes sounds and learns to respond to how you handle it. It does not walk, does not talk and does nothing useful, and every one of those is a design decision rather than a shortfall. Whether that is worth $429 depends entirely on whether you want a pet or a gadget.",
+      "Moflin is a soft robot pet to hold. It makes small sounds and moves its head when you stroke it or speak nearby. It stays where you put it and does not speak.",
     bestFor:
-      "Someone who wants something to look after in a home where a real animal is not possible — a rented flat, an allergy, a care setting, a schedule that will not carry a dog.",
+      "Someone who wants a quiet, furry companion to hold, with no screen or spoken conversations.",
     notIdealFor:
-      "Anyone expecting it to move around the room, hold a conversation, run an app on a screen or do a job. It does none of those and is not sold as though it does.",
+      "Moflin stays put and makes sounds instead of speaking.",
     video: {
       url: "https://youtu.be/gIdDClL4cu0",
       title: "Moflin Robot Unboxing and Review",
       channel: "Silvolf",
       source: "independent",
-      note:
-        "An independent owner's video, not Casio's and not ours. Moflin has no face and no screen, so the whole product is texture and movement \u2014 this is the closest you will get to handling one before you buy.",
     },
     facts: [
-      { label: "Movement", value: "2 axes — head only" },
-      { label: "Weight", value: "260 g" },
-      { label: "Battery life", value: "5 h, 3.5 h to charge" },
-      { label: "Subscription", value: "None" },
+      { label: "Movement", value: "Head turns and tilts" },
+      { label: "Weight", value: "About 260 g" },
+      { label: "Battery life", value: "About 5 hours" },
+      { label: "Subscription", value: "None listed by Casio" },
     ],
     specGroups: [
       {
-        heading: "What it does",
+        heading: "How it responds",
         rows: [
-          { label: "Movement", value: "2 axes (head rotation and tilt)" },
-          { label: "Walks or rolls", value: "No — it has no legs and no wheels" },
-          { label: "Speech", value: "No — sounds only, no words" },
-          { label: "Audio", value: "1 speaker, 1 microphone" },
-          { label: "Sensors", value: "Microphone, illuminance, touch, accelerometer/gyroscope" },
-          { label: "App", value: "MofLife — naming, journal, volume, battery, updates" },
+          { label: "Movement", value: "Head rotation and tilt; no walking or rolling" },
+          { label: "Sound", value: "Pet-like sounds, not spoken words" },
+          { label: "Audio", value: "One speaker and one microphone" },
+          { label: "Sensors", value: "Sound, light, touch and motion; no camera listed" },
+          { label: "App", value: "MofLife: names, journal, volume, battery and updates; internet required for the app" },
         ],
       },
       {
-        heading: "Power",
+        heading: "Power and size",
         rows: [
-          { label: "Battery", value: "Li-ion 3.7 V, 1,200 mAh" },
-          { label: "Runtime", value: "About 5 hours at 25 °C / 77 °F" },
-          { label: "Charge time", value: "About 3 hours 30 minutes" },
-          { label: "Power consumption", value: "About 4.7 W" },
-          { label: "Charging", value: "In its bed, and it still responds while charging" },
-        ],
-      },
-      {
-        heading: "Physical",
-        rows: [
+          { label: "Runtime", value: "About 5 hours of typical use at 25 °C / 77 °F" },
+          { label: "Charge time", value: "About 3 hours 30 minutes at 25 °C / 77 °F" },
+          { label: "Charging", value: "Included bed; can still respond while charging" },
           { label: "Size", value: "130 × 90 × 180 mm" },
-          { label: "Size in its bed", value: "140 × 120 × 190 mm" },
           { label: "Weight", value: "About 260 g" },
-          { label: "Bed size", value: "140 × 100 × 190 mm, about 280 g" },
-          { label: "Colors", value: "Silver, Gold" },
+          { label: "US colours", value: "Silver, Gold and Pink" },
         ],
       },
       {
-        heading: "Ownership",
+        heading: "In the box and care",
         rows: [
-          { label: "Subscription", value: "None published for the US" },
-          { label: "Warranty", value: "One year from the day it arrives" },
-          { label: "In the box", value: "Moflin, bed, AC adapter, startup guide" },
-          { label: "Fur care", value: "Soft brush; damp cloth if it gets dirty" },
+          { label: "In the box", value: "Moflin, bed, AC adaptor and startup guide" },
+          { label: "Fur care", value: "Soft brush for grooming; a lightly damp cloth for cleaning" },
         ],
       },
     ],
     skuNote:
-      "Every figure read from casio.com/us/moflin/ on 8 August 2026, where Casio publishes a full specification table. Casio sells Silver and Gold; the ASIN behind our buy button is the Silver, and the two differ in color only. Casio notes its specifications may change without notice.",
-    lastReviewed: "2026-08-08",
+      "Casio's US specifications and MofLife support pages were checked in December 2026. The linked Amazon US model is Silver (PE-M10SR).",
+    lastReviewed: "2026-12-07",
   },
 
   /* Miko 3. Specifications from miko.ai/products/miko-3, read 8 August 2026,
@@ -3742,110 +3697,60 @@ export const REVIEWS: Record<string, ReviewContent> = {
     lastReviewed: "2026-08-08",
   },
 
-  /* Ropet KAMOMO. The last companion product built, and the only one found
-     because searchers named it themselves — "moflin vs ropet" turned up in a
-     free harvest and nothing in the plan knew the product existed.
-
-     TWO FACTS THE MARKETING DOES NOT LEAD WITH, both from the maker's own
-     listing: the AI conversation is gated behind roughly 20 to 25 days of
-     bonding, and Amazon sells the Pro bundle for $40 less than Ropet's own
-     store. Both are on the page. */
+  // Ropet KAMOMO Pro, checked against the maker's current listing and FAQ.
   ropet: {
     slug: "ropet",
-    figures: [
-      {
-        afterHeading: "What it does while you wait, and after",
-        src: "/media/companion/ropet/figure-2.webp",
-        caption:
-          "Asleep on its base on a bedside table. This is what it does for most of the day.",
-      },
-      {
-        afterHeading: "The fur is the point",
-        src: "/media/companion/ropet/figure-1.webp",
-        caption:
-          "The five plush covers and the eye colors. The names and the claims on this chart are Ropet's own marketing wording.",
-      },
-      {
-        afterHeading: "What we cannot tell you",
-        src: "/media/companion/ropet/panel-diary-privacy.webp",
-        caption:
-          "Ropet's own privacy panel, supplied with the artwork. Every claim on it — encryption, no data sharing, camera off by default — is the maker's, and BotPlanet has tested none of them.",
-      },
-    ],
     image: {
-      src: "/media/companion/ropet/hero.webp",
-      alt:
-        "Ropet on a desk under a hand resting on its head, a round white robot in a cream fur cover with large blue eyes. The feature panels are Ropet's own marketing wording.",
+      src: "/media/review-heroes/ropet.jpg",
+      alt: "White Ropet KAMOMO with blue animated eyes",
     },
     categorySlug: "companion-robots",
     eyebrow: "Companion robot review",
     title: "Ropet KAMOMO review",
-    seoTitle: "Ropet Review — The AI Pet That Makes You Wait",
+    seoTitle: "Ropet KAMOMO Review: Battery, AI Chat and Offline Use",
     metaDescription:
-      "A $299 companion robot with swappable fur and no allergies, whose conversation " +
-      "unlocks after three weeks of bonding. What Ropet does, and what it withholds.",
+      "What the Ropet KAMOMO robot pet does offline, when AI chat unlocks, how long the battery lasts, and how it compares with Casio Moflin.",
     verdict:
-      "A furry desk pet built around a deliberate delay: it learns you first and talks later, with the AI conversation arriving after roughly three weeks of daily handling. The fur comes off and swaps, most of it runs offline, and it costs $130 less than a Moflin.",
+      "KAMOMO is a warm, furry robot pet with animated eyes and swappable covers. It reacts to touch and nearby voices offline. Spoken AI chat unlocks later and uses online services.",
     bestFor:
-      "Someone who wants a warm, furry companion, cannot have an animal because of allergies or a tenancy, and is willing to spend three weeks earning the conversation.",
+      "Adults who want a soft robot pet with animated expressions, a camera and the option of AI conversation.",
     notIdealFor:
-      "Anyone who wants it talking on day one, anyone who wants something with a long track record, or anyone who would resent buying fur separately.",
+      "Spoken chat is not available on day one. Ropet does not intend KAMOMO for under-18s.",
     video: {
       url: "https://youtu.be/Hl_SFV3NNLw",
       title: "Ropet Is FINALLY Here! | Full Pet Robot Test + Review",
-      channel: "Eric's Tech World",
+      channel: "Eric’s Tech World",
       source: "independent",
-      note:
-        "Independent, not Ropet's. A shipped-unit test rather than Kickstarter footage, which matters on a product this new — most of what is online for Ropet is still the campaign film.",
     },
     facts: [
-      { label: "AI conversation", value: "After ~20–25 days" },
+      { label: "AI conversation", value: "After 7 days, per Ropet" },
+      { label: "Battery life", value: "2.5–3.5 hours, per Ropet" },
       { label: "Fur", value: "Removable and swappable" },
-      { label: "Offline", value: "Most features, local chips" },
-      { label: "Warranty", value: "1 year" },
+      { label: "Intended age", value: "18+ per manufacturer" },
     ],
     specGroups: [
       {
-        heading: "The three-week wait",
+        heading: "Interaction and internet access",
         rows: [
-          { label: "AI conversation unlocks", value: "After around 20 to 25 days of bonding" },
-          { label: "Before that", value: "Responds to voice, touch and gestures" },
-          { label: "Long-term memory", value: "Yes — recognizes its owner and adapts" },
-          { label: "AI Diary", value: "Captures photos and records daily activity" },
+          { label: "Basic reactions", value: "Responds to touch, voice, faces and gestures" },
+          { label: "Offline use", value: "Basic reactions, recognition and personality development, per Ropet" },
+          { label: "Spoken AI chat", value: "After 7 days of care, according to the current maker FAQ" },
+          { label: "Internet", value: "Required for app features; some AI features use cloud services" },
+          { label: "Camera", value: "Used for recognition and photo-based features" },
         ],
       },
       {
-        heading: "Privacy, which is the unusual part",
+        heading: "What comes with KAMOMO Pro",
         rows: [
-          { label: "Offline operation", value: "Most features, using local processing chips" },
-          { label: "Maker's claim", value: "No account needed for the core experience" },
-          { label: "Subscription", value: "None published" },
-        ],
-      },
-      {
-        heading: "Physical",
-        rows: [
-          { label: "Size", value: "9.92 × 5.91 × 5.91 in" },
-          { label: "Weight", value: "1.3 lb" },
-          { label: "Battery", value: "Rechargeable, included" },
-          { label: "In the box", value: "KAMOMO, charging base, USB-C cable, manual" },
-          { label: "Fur", value: "Removable — sold separately in other colors" },
-          { label: "Age rating", value: "Over 3 years" },
-        ],
-      },
-      {
-        heading: "What the extras cost, at Ropet's own prices",
-        rows: [
-          { label: "Berry Blush Bunny Fur", value: "$39.00" },
-          { label: "Panda fur and sleeping mask", value: "$28.00" },
-          { label: "Pro bundle, direct from Ropet", value: "$339.00" },
-          { label: "Warranty and returns", value: "1 year; 30 days" },
+          { label: "Battery life", value: "2.5 to 3.5 hours, depending on activity" },
+          { label: "Included", value: "KAMOMO, charging base, USB-C cable, white fur and grey mask" },
+          { label: "Age guidance", value: "Not intended for users under 18, per Ropet" },
         ],
       },
     ],
     skuNote:
-      "Hardware and packing list from the Amazon listing B0GTPZ4N4M, accessory and bundle pricing from ropetai.com, both read 8 August 2026. The listing is the Pro configuration — its own packing list names the charging base Ropet sells separately. A NEW PRODUCT: 4.1 stars from 47 ratings, against 12,307 on the Joy For All cat.",
-    lastReviewed: "2026-08-08",
+      "The maker's current product listing and FAQ describe KAMOMO Pro. Older retailer listings may show a different conversation wait or age recommendation.",
+    lastReviewed: "2026-12-07",
   },
 
   /* ============================================================

@@ -18,7 +18,7 @@ export const UNAVAILABLE_ALTERNATIVES: Readonly<Record<string, UnavailableAltern
   "prod-eilik": { productId: "prod-vector-2", name: "Vector 2", slug: "vector-2", categorySlug: "companion-robots", because: "Another desk robot with real character, and it is in stock." },
   "prod-living-ai-emo": { productId: "prod-vector-2", name: "Vector 2", slug: "vector-2", categorySlug: "companion-robots", because: "Another desk robot with real character, and it is in stock." },
   "prod-cozmo": { productId: "prod-vector-2", name: "Vector 2", slug: "vector-2", categorySlug: "companion-robots", because: "A small desk robot with the same kind of character." },
-  "prod-ropet": { productId: "prod-moflin", name: "Moflin", slug: "moflin", categorySlug: "companion-robots", because: "A furry companion for people who cannot keep a real pet." },
+  "prod-ropet": { productId: "prod-moflin", name: "Moflin", slug: "moflin", categorySlug: "companion-robots", because: "A soft robot pet that responds when held, without a camera or spoken chat." },
   "prod-miko-3": { productId: "prod-makeblock-mbot", name: "Makeblock mBot", slug: "makeblock-mbot", categorySlug: "educational-coding-robots", because: "A learning robot for children that you can buy today." },
   "prod-moxie": { productId: "prod-makeblock-mbot", name: "Makeblock mBot", slug: "makeblock-mbot", categorySlug: "educational-coding-robots", because: "A learning robot for children that is still supported and on sale." },
   "prod-cop-rose-x5s": { productId: "prod-ecovacs-winbot-w1-pro", name: "ECOVACS WINBOT W1 Pro", slug: "ecovacs-winbot-w1-pro", categorySlug: "window-cleaning-robots", because: "A low-priced window robot from a brand with real support." },
