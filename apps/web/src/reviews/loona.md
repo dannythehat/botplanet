@@ -2,7 +2,7 @@ Loona is the closest thing to an actual robot pet that anybody sells. It sees
 you, recognizes your face and your hand gestures, follows you across a room,
 talks back, chases a laser pen and brings a ball.
 
-KEYi rates Loona for up to 90 minutes of continuous play. Compare the new and refurbished US bundles and their warranties in [Where to buy](#buy).
+KEYi’s current US product page advertises two hours of continuous play; the earlier listing quoted 90 minutes. Compare the new and refurbished US bundles and their warranties in [Where to buy](#buy).
 
 Recharging takes two and a half hours, which means a Loona spends more of its
 day on the dock than off it. That is the fact to settle before any of the rest
@@ -10,9 +10,7 @@ of this matters.
 
 ## The battery, and what ninety minutes actually feels like
 
-1,350 mAh. Up to 1.5 hours of continuous play. About 2.5 hours to charge.
-
-Those are KEYi's own numbers, from the listing's questions and answers.
+The earlier listing gave a 1,350 mAh battery, up to 90 minutes of play and about 2.5 hours to recharge. [KEYi’s current US product page](https://keyirobot.com/en-us/products/petbot) advertises two hours of continuous play. Treat those runtimes as estimates, not a guarantee.
 
 It drives itself back to the dock when it runs low, and you can set different
 return routes for different rooms. KEYi's own top feature bullet is about
@@ -97,8 +95,7 @@ wants a home camera and a companion and would rather buy one thing.
 
 ## Who should look elsewhere
 
-**Anyone who wants constant presence.** Ninety minutes on, two and a half
-hours off.
+**Anyone who wants constant presence.** Expect regular breaks at the charging dock.
 
 **Anyone on a budget.** Eilik is $139.99 and has a fraction of the capability
 but none of the charging problem, because you never expected it to roam. If
