@@ -16,6 +16,7 @@
     "typecheck": "tsc --build --pretty",
     "test": "vitest run",
     "test:watch": "vitest",
+    "blog:check": "vitest run apps/web/test/blog.test.ts",
     "db:generate": "cd packages/db && drizzle-kit generate",
     "gen:media-mapping": "tsx scripts/gen-media-mapping.ts",
     "gen:derivatives": "node scripts/gen-derivatives.mjs",

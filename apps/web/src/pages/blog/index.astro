@@ -22,7 +22,7 @@ const description = 'New robots, software updates and the changes that matter if
       {BLOG_POSTS.map((post, index) => (
         <article class:list={['bp-news-card', { 'bp-news-lead': index === 0 }]}>
           <a class="bp-news-card-link" href={blogPath(post.slug)}>
-            <img src={post.image.src} alt={post.image.alt} width="1200" height="675"
+            <img src={post.image.src} alt={post.image.alt} width={post.image.width} height={post.image.height}
               loading={index === 0 ? 'eager' : 'lazy'} fetchpriority={index === 0 ? 'high' : undefined} decoding="async" />
             <div class="bp-news-card-copy">
               <p class="bp-news-meta"><span>{post.category}</span> <time datetime={post.published}>{blogDate(post.published)}</time></p>

@@ -1,4 +1,4 @@
-import { BLOG_POSTS, blogPath } from "../content/blog";
+import { BLOG_POSTS, blogImages, blogPath } from "../content/blog";
 import { ROBOT_SUBHUBS } from "../content/robot-subhubs";
 import gameGuide from "../content/pages/game-robots.guide.json";
 import { NEW_ROBOT_REVIEWS } from "../content/new-robot-reviews";
@@ -133,8 +133,8 @@ export const GET: APIRoute = async ({ locals }) => {
   const images = new Map<string, string[]>();
   for (const post of BLOG_POSTS) {
     const path = blogPath(post.slug);
-    reviewed.set(path, post.published);
-    images.set(path, [post.image.src, ...(post.media?.gallery.map(photo => photo.src) ?? [])]);
+    reviewed.set(path, post.updated ?? post.published);
+    images.set(path, blogImages(post).map(image => image.src));
   }
   reviewed.set(gameGuide.path, gameGuide.updated);
   images.set(gameGuide.path, [gameGuide.hero.src]);

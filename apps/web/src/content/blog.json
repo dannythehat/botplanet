@@ -10,7 +10,9 @@
       "src": "/media/blog/cozio-dog-companion-robot.webp",
       "alt": "Cozio’s wheeled companion robot moving a play arm beside a dog",
       "credit": "BotPlanet artwork using Cozio’s product imagery",
-      "creditUrl": "https://coziobot.com/"
+      "creditUrl": "https://coziobot.com/",
+      "width": 1200,
+      "height": 675
     },
     "highlights": [
       {
@@ -35,23 +37,38 @@
       "gallery": [
         {
           "src": "/media/blog/cozio/play.webp",
-          "alt": "Cozio beside a brown dog with one play arm extended"
+          "alt": "Cozio beside a brown dog with one play arm extended",
+          "width": 680,
+          "height": 680,
+          "credit": "Cozio"
         },
         {
           "src": "/media/blog/cozio/treat-dispenser.webp",
-          "alt": "Small treats falling from the dispenser near the base of Cozio"
+          "alt": "Small treats falling from the dispenser near the base of Cozio",
+          "width": 960,
+          "height": 466,
+          "credit": "Cozio"
         },
         {
           "src": "/media/blog/cozio/laser-module.webp",
-          "alt": "Cozio’s laser attachment projects a red pattern onto the floor near a dog"
+          "alt": "Cozio’s laser attachment projects a red pattern onto the floor near a dog",
+          "width": 960,
+          "height": 466,
+          "credit": "Cozio"
         },
         {
           "src": "/media/blog/cozio/live-camera.webp",
-          "alt": "Cozio’s live camera view on a phone showing a dog on the floor"
+          "alt": "Cozio’s live camera view on a phone showing a dog on the floor",
+          "width": 680,
+          "height": 680,
+          "credit": "Cozio"
         },
         {
           "src": "/media/blog/cozio/activity-app.webp",
-          "alt": "Cozio maker’s preview of the app’s activity summaries and report screens"
+          "alt": "Cozio maker’s preview of the app’s activity summaries and report screens",
+          "width": 680,
+          "height": 680,
+          "credit": "Cozio"
         }
       ],
       "video": {
@@ -169,7 +186,17 @@
         "href": "/robots/pet-camera-robots/",
         "description": "Compare cameras, treat dispensers and moving monitors already on the market."
       }
-    ]
+    ],
+    "seo": {
+      "primary": "Cozio robot",
+      "supporting": [
+        "Cozio Kickstarter price",
+        "Cozio shipping",
+        "Cozio vs Enabot ROLA PetPal"
+      ],
+      "intent": "Research the announced model and decide whether to back it.",
+      "basis": "US Search Console via Windsor, December 2026: no Cozio rows in a 14-day filtered check. The pet camera robot hub owns the category term."
+    }
   },
   {
     "slug": "olloni-ss1-preorder-january-2027",
@@ -181,7 +208,9 @@
       "src": "/media/blog/olloni-ss1-companion-robot.webp",
       "alt": "OlloNi SS1 with its purple plush front and animated eyes, alongside OlloBot’s living-room scene",
       "credit": "BotPlanet artwork using OlloBot’s product and press imagery",
-      "creditUrl": "https://ollobot.com/products/ollo-bot"
+      "creditUrl": "https://ollobot.com/products/ollo-bot",
+      "width": 1200,
+      "height": 675
     },
     "sections": [
       {
@@ -226,7 +255,17 @@
         "href": "/robots/companion-robots/moflin/",
         "description": "A quiet, camera-free companion you can hold."
       }
-    ]
+    ],
+    "seoTitle": "OlloNi SS1 Pre-order: Dates and US Buying Details",
+    "seo": {
+      "primary": "OlloNi SS1 pre-order",
+      "supporting": [
+        "OlloNi SS1 deposit",
+        "OlloNi SS1 US availability"
+      ],
+      "intent": "Find deposit dates and what US buyers should confirm, not an evergreen buying verdict.",
+      "basis": "December 2026 editorial mapping against the dated OlloBot announcement and existing companion reviews. No search volume claimed."
+    }
   },
   {
     "slug": "beatbot-aquasense-3-sora-neo-r",
@@ -238,7 +277,9 @@
       "src": "/media/blog/beatbot-aquasense-3-sora-neo-r.webp",
       "alt": "Dark AquaSense 3 and blue Sora Neo R pictured side by side in water",
       "credit": "BotPlanet artwork with product photography from Beatbot’s press announcement",
-      "creditUrl": "https://www.prnewswire.com/news-releases/beatbot-unveils-worlds-first-in-pool-sense-to-act-pool-cleaner-alongside-a-segment-exclusive-dual-pump-cleaner-with-autonomous-surface-return-302942187.html"
+      "creditUrl": "https://www.prnewswire.com/news-releases/beatbot-unveils-worlds-first-in-pool-sense-to-act-pool-cleaner-alongside-a-segment-exclusive-dual-pump-cleaner-with-autonomous-surface-return-302942187.html",
+      "width": 1200,
+      "height": 675
     },
     "sections": [
       {
@@ -291,7 +332,18 @@
         "href": "/best-robots/robotic-pool-cleaners/above-ground-pools/",
         "description": "See when a simpler floor cleaner is enough."
       }
-    ]
+    ],
+    "seoTitle": "Beatbot AquaSense 3 and Sora Neo R: What’s New",
+    "seo": {
+      "primary": "Beatbot AquaSense 3",
+      "supporting": [
+        "Sora Neo R",
+        "Beatbot AquaSense 3 US availability",
+        "Sora Neo R price"
+      ],
+      "intent": "Compare two announced models; the pool buying guides own general shopping terms.",
+      "basis": "December 2026 editorial mapping against Beatbot US previews and existing pool guide topics. No search volume claimed."
+    }
   },
   {
     "slug": "miko-3-role-play",
@@ -303,7 +355,9 @@
       "src": "/media/blog/miko-3-role-play.webp",
       "alt": "Martian Red Miko 3 on an illustrated stage with speech bubbles and stars",
       "credit": "BotPlanet artwork with product photography from Miko",
-      "creditUrl": "https://miko.ai/products/miko-3"
+      "creditUrl": "https://miko.ai/products/miko-3",
+      "width": 1200,
+      "height": 675
     },
     "sections": [
       {
@@ -343,6 +397,16 @@
         "href": "/robots/educational-coding-robots/sphero-indi/",
         "description": "An alternative for children who’d rather build a route than talk to a robot."
       }
-    ]
+    ],
+    "seoTitle": "Miko 3 Role Play: How to Start a Story",
+    "seo": {
+      "primary": "Miko 3 Role Play",
+      "supporting": [
+        "Miko 3 Role Play app",
+        "Miko 3 voice-led stories"
+      ],
+      "intent": "Open and understand one activity without duplicating the Miko 3 review.",
+      "basis": "December 2026 editorial mapping against the manufacturer how-to and the existing Miko 3 review. No search volume claimed."
+    }
   }
 ]

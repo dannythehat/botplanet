@@ -3,6 +3,13 @@
 Read `docs/page-system/BOTPLANET_PAGE_SYSTEM.md` before making or changing any page. It is the one
 source of rules, and `AGENTS.md` points to the same file.
 
+## Blog posts
+
+Follow `docs/blog/BOTPLANET_BLOG_POST_TEMPLATE.md` and start with
+`docs/blog/blog-post.template.json`. Blog posts use the shared news template
+and `apps/web/src/content/blog.json`, not the best-of page workflow.
+Run `npm run blog:check` before publishing.
+
 ## Always
 
 * Make pages as page files (`apps/web/src/content/pages/`), through `npm run page:new`, `page:check`

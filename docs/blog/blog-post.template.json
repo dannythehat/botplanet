@@ -1,0 +1,33 @@
+{
+  "slug": "exact-model-specific-news-angle",
+  "headline": "Exact model and the meaningful change",
+  "seoTitle": "Exact model: the specific question this post answers",
+  "description": "Say what changed, who it affects and what the reader will learn.",
+  "seo": {
+    "primary": "one model-specific search phrase",
+    "supporting": ["a useful related phrase", "a second buyer question"],
+    "intent": "The reader's specific question, separate from the main review or guide.",
+    "basis": "Which results, queries or existing pages were checked, and on what date."
+  },
+  "category": "Companion robots",
+  "published": "YYYY-MM-DD",
+  "image": {
+    "src": "/media/blog/exact-model-specific-news-angle.webp",
+    "alt": "Describe what is actually visible in the cover",
+    "credit": "BotPlanet artwork using verified maker imagery",
+    "width": 1200,
+    "height": 675
+  },
+  "sections": [
+    { "heading": "", "paragraphs": ["Lead with the news and what it means for the reader."] },
+    { "id": "how-it-works", "heading": "How it works", "paragraphs": ["Explain verified features in use."] },
+    { "id": "what-to-check", "heading": "What to check before buying", "paragraphs": ["Availability, price if verified, and the practical trade-off."] }
+  ],
+  "sources": [
+    { "label": "Dated maker announcement or documentation", "href": "https://example.com/replace-with-primary-source" }
+  ],
+  "related": [
+    { "label": "Specific BotPlanet review", "href": "/robots/category/model/", "description": "Why this is a useful next read." },
+    { "label": "Specific BotPlanet buying guide", "href": "/guides/relevant-guide/", "description": "The decision this guide helps make." }
+  ]
+}
