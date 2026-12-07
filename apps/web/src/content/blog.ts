@@ -1,13 +1,17 @@
 import data from './blog.json';
+import type { ReviewMedia } from './review-media';
 
 export interface BlogPost {
   slug: string;
   headline: string;
+  seoTitle?: string;
   description: string;
   category: string;
   published: string;
   image: { src: string; alt: string; credit: string; creditUrl?: string };
-  sections: { heading: string; paragraphs: string[] }[];
+  sections: { id?: string; heading: string; paragraphs: string[] }[];
+  media?: ReviewMedia & { model: string };
+  highlights?: { label: string; value: string }[];
   sources: { label: string; href: string }[];
   related: { label: string; href: string; description: string }[];
 }

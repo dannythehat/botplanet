@@ -134,7 +134,7 @@ export const GET: APIRoute = async ({ locals }) => {
   for (const post of BLOG_POSTS) {
     const path = blogPath(post.slug);
     reviewed.set(path, post.published);
-    images.set(path, [post.image.src]);
+    images.set(path, [post.image.src, ...(post.media?.gallery.map(photo => photo.src) ?? [])]);
   }
   reviewed.set(gameGuide.path, gameGuide.updated);
   images.set(gameGuide.path, [gameGuide.hero.src]);

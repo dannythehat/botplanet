@@ -1,66 +1,173 @@
 [
   {
     "slug": "cozio-dog-companion-robot-kickstarter",
-    "headline": "Cozio wants to play with your dog while you’re out",
-    "description": "The wheeled AI pet robot can follow a dog, start a game and dispense treats, according to its maker. Here’s what the Kickstarter pitch leaves to prove.",
+    "headline": "Cozio robot guide: How it plays with dogs, what it costs, and when it ships",
+    "seoTitle": "Cozio Robot Guide: Features, Price and Kickstarter",
+    "description": "How the Cozio AI pet robot finds dogs, starts games and dispenses treats, plus camera controls, Kickstarter bundles, shipping and alternatives.",
     "category": "Pet robots",
     "published": "2026-12-07",
     "image": {
       "src": "/media/blog/cozio-dog-companion-robot.webp",
-      "alt": "Cozio’s dark wheeled robot with a raised play arm next to a brown dog",
+      "alt": "Cozio’s wheeled companion robot moving a play arm beside a dog",
       "credit": "BotPlanet artwork using Cozio’s product imagery",
       "creditUrl": "https://coziobot.com/"
+    },
+    "highlights": [
+      {
+        "label": "Pets",
+        "value": "Dogs at launch, up to three profiles"
+      },
+      {
+        "label": "Controls",
+        "value": "Scheduled activity or manual app control"
+      },
+      {
+        "label": "Standard play modules",
+        "value": "Fan and laser, per the campaign FAQ"
+      },
+      {
+        "label": "Buying status",
+        "value": "Kickstarter; February 2027 shipping estimate"
+      }
+    ],
+    "media": {
+      "model": "Cozio",
+      "gallery": [
+        {
+          "src": "/media/blog/cozio/play.webp",
+          "alt": "Cozio beside a brown dog with one play arm extended"
+        },
+        {
+          "src": "/media/blog/cozio/treat-dispenser.webp",
+          "alt": "Small treats falling from the dispenser near the base of Cozio"
+        },
+        {
+          "src": "/media/blog/cozio/laser-module.webp",
+          "alt": "Cozio’s laser attachment projects a red pattern onto the floor near a dog"
+        },
+        {
+          "src": "/media/blog/cozio/live-camera.webp",
+          "alt": "Cozio’s live camera view on a phone showing a dog on the floor"
+        },
+        {
+          "src": "/media/blog/cozio/activity-app.webp",
+          "alt": "Cozio maker’s preview of the app’s activity summaries and report screens"
+        }
+      ],
+      "video": {
+        "id": "dTrKYbAQRIU",
+        "title": "Cozio Active Companionship",
+        "channel": "Cozio"
+      }
     },
     "sections": [
       {
         "heading": "",
         "paragraphs": [
-          "Most pet cameras let you see what your dog is doing. Cozio wants to give the dog something to do. The wheeled robot, which launched on Kickstarter on 18 November, is designed to find a dog, start a game and hand out treats without someone steering from a phone. It’s a robot for a real dog, not a robot dog."
+          "Cozio is an AI pet companion robot that goes looking for your dog. The pitch is that it can drive into another room, start an activity and offer a treat without you reaching for your phone. That’s the reason to consider it over a fixed pet camera. It’s also the part that needs the most proof outside the maker’s demonstrations.",
+          "Cozio launched on Kickstarter on 18 November 2026. This is a guide to the campaign and the maker’s published features, not a hands-on review. We couldn’t verify an exact Cozio listing on Amazon US."
         ]
       },
       {
-        "heading": "What Cozio says it can do",
+        "id": "autonomous-play",
+        "heading": "How Cozio finds your dog and starts a game",
         "paragraphs": [
-          "Cozio’s demos show movable play arms. The maker also promises live video and two-way audio for checking in remotely, plus an app summary of activity. The first version is for dogs; cat support is still in development.",
-          "The important test is whether your dog wants to play with it. Cozio recommends staying nearby during the first introduction and letting the dog approach on its own. I’d want to see it handle an ordinary room and a dog that decides to walk away before relying on it for unsupervised play."
+          "There are two ways to use it. In the app, you can drive Cozio yourself or ask it to find the dog, play, patrol or dispense a treat. With AI Planning Mode, you set the hours it can be active and the robot decides when to run those tasks. The useful difference is that checking in and starting an interaction need not be the same thing: you can still look in without steering it all afternoon.",
+          "Cozio says the camera can distinguish up to three dogs in one home. That matters if you want to check one dog’s routine rather than see movement logged for the household as a whole. We haven’t seen independent evidence of how reliably it tells similar-looking dogs apart. This version is designed for dogs. Don’t back it expecting the promised future cat support."
         ]
       },
       {
-        "heading": "Before you back it",
+        "id": "arms-and-treats",
+        "heading": "What the play arms and treat dispenser do",
         "paragraphs": [
-          "Check the room where you’d actually use it. The maker warns against deep-pile rugs and says to keep the robot away from stairs. Its FAQ also says live video isn’t saved, but photos from tasks you authorise may go to the cloud. Check those controls before setting up the camera in a shared room.",
-          "The campaign FAQ targets February 2027 for shipping. That’s the maker’s estimate, not a delivery commitment. If your main goal is to see and talk to your dog, compare an existing pet camera first. If you need someone to exercise or look after your dog, this doesn’t replace them."
+          "The robot has two arms with magnetic fittings. You change the attachments by hand. The creator’s FAQ says the standard box gets a fan and a laser attachment. The campaign shows other options, including a claw-style attachment, a ball module and a projector, but those aren’t all in the standard package. Compare the itemised reward, not the accessory lineup in the promo.",
+          "Treats come out of the robot’s body, not the arm. Cozio recommends pieces no larger than 25 × 14 mm. If your dog only takes large, soft or irregular treats, don’t assume the mechanism will handle them. I’d check dispensing with the treats you actually use before leaving it to run, particularly if your dogs need different food or compete for treats.",
+          "The first introduction should be supervised. Let the dog approach the robot rather than sending it after them. If your dog dislikes moving toys, being followed or light patterns, the fact that Cozio can start a game isn’t a reason to use every attachment."
+        ]
+      },
+      {
+        "id": "house-and-charging",
+        "heading": "Where Cozio can drive and recharge",
+        "paragraphs": [
+          "Check the route between the dock and the places your dog sleeps. A shut door, a stair or a thick rug is enough to turn a room-to-room robot into a one-room camera. Cozio quotes about 0.6–0.8 inches (1.5–2 cm) for door thresholds and warns against deep-pile and shag rugs. The maker says its sensors detect drop-offs, but still instructs owners to keep it away from stairs.",
+          "The campaign says Cozio returns to its dock when the battery runs low. That doesn’t establish an all-day active runtime. Before buying it for a long workday, I’d want to see how much time it spends driving and playing between charges, and whether a moved chair or toy stops it getting back to the dock."
+        ]
+      },
+      {
+        "id": "camera-and-app",
+        "heading": "Cozio’s pet camera, app and privacy",
+        "paragraphs": [
+          "For a quick check-in, open live view, drive to the room you want and talk through two-way audio. The campaign also describes an optional voice imitation made from a recording. That’s different from talking to your dog live, and it’s worth checking how to turn it off or delete the sample if you try it.",
+          "The maker says live video isn’t saved, but photos from tasks you authorise can be stored in the cloud. Those are two separate settings to check. Before putting a moving camera in shared rooms, check who can view it and what it saves. We couldn’t verify which features work without internet or whether any app features will carry a subscription."
+        ]
+      },
+      {
+        "id": "activity-tracking",
+        "heading": "What the dog activity reports can tell you",
+        "paragraphs": [
+          "Cozio says the app can summarise movement and barking, and flag changes in observed eating, drinking and other routines. The useful result would be something you can act on, such as a change in how often a dog gets up during the afternoon. But the robot only knows what its camera and sensors pick up. A missed observation isn’t evidence something didn’t happen.",
+          "The campaign’s own FAQ says its reports and AI consultation aren’t a diagnosis. Treat them as a prompt to look closer, not a substitute for checking on the dog or calling a vet if something is wrong."
+        ]
+      },
+      {
+        "id": "price-and-shipping",
+        "heading": "Cozio Kickstarter price, bundles and shipping",
+        "paragraphs": [
+          "A dated reward check on 26 November recorded a US$549 Launch Special and a US$599 All-in Kit. Those were crowdfunding tiers, not confirmed retail prices or a quote you can count on today. The standard tier listed the robot, fan, laser, dock and power gear. The higher tier added five play attachments. Recheck the campaign reward in your country before paying, including which extras are inside the box and what shipping and tax do to the total.",
+          "Cozio’s FAQ says shipping is expected to start in February 2027 after the campaign and production. That does not mean every backer will receive one in February. If you need a pet camera by a certain date, buy an available model rather than counting on this estimate."
+        ]
+      },
+      {
+        "id": "alternatives",
+        "heading": "Cozio vs Enabot ROLA PetPal and EBO Air 2",
+        "paragraphs": [
+          "Compare ROLA PetPal if you want a rolling pet camera with treats and toys now. Enabot offers a snack feeder and a separate interactive toy module, and says the toy module can run automatic play. Cozio’s extra promise is that the robot will look for your dog and choose when to start a session, using its own schedule and what it detects. That’s a more specific claim than simply having automatic play, and it’s the one I’d wait to see tested.",
+          "Pick EBO Air 2 instead if you mainly want to drive a camera to another room, see the dog and speak to them. And if your dog usually stays in one room, start with a fixed pet camera. There’s little reason to pay for wheels, interchangeable arms and a charging dock to solve a problem a single viewing angle already covers.",
+          "My take: Cozio is most interesting if you want dog-led play without operating the phone each time. I’d wait for shipping units to show how well it finds a dog across real rooms, how long it works between charges and whether the dog still engages after the first week."
         ]
       }
     ],
     "sources": [
       {
-        "label": "Cozio product page and home-use FAQ",
+        "label": "Cozio product page: floor limits, treat size, pets and camera settings",
         "href": "https://coziobot.com/"
       },
       {
-        "label": "Cozio’s Kickstarter campaign",
-        "href": "https://www.kickstarter.com/projects/coziobot/cozio-pet-companion-robot"
-      },
-      {
-        "label": "Campaign FAQ and shipping estimate",
+        "label": "Creator’s Kickstarter FAQ: modes, attachments, reports and shipping",
         "href": "https://www.kickstarter.com/projects/coziobot/cozio-pet-companion-robot/faqs"
       },
       {
-        "label": "Cozio’s campaign demonstration",
-        "href": "https://www.youtube.com/watch?v=cdXLcG1RV88"
+        "label": "Current Kickstarter campaign and reward cards",
+        "href": "https://www.kickstarter.com/projects/coziobot/cozio-pet-companion-robot/rewards"
+      },
+      {
+        "label": "BackerRock’s dated 26 November reward check",
+        "href": "https://backerrock.com/blogs/news/cozio-pet-companion-robot-dog-buying-guide"
+      },
+      {
+        "label": "Enabot’s ROLA PetPal product details",
+        "href": "https://www.enabot.com/pet-robot/rola-petpal"
+      },
+      {
+        "label": "Enabot’s automatic play module",
+        "href": "https://store.enabot.com/products/rola-petpal-interactive-toys"
       }
     ],
     "related": [
       {
+        "label": "Enabot ROLA PetPal review",
+        "href": "/robots/pet-camera-robots/enabot-rola-petpal/",
+        "description": "Compare a rolling pet camera with optional feeding and play modules."
+      },
+      {
         "label": "Enabot EBO Air 2 review",
         "href": "/robots/pet-camera-robots/enabot-ebo-air-2/",
-        "description": "A rolling camera to compare if you mainly want to check in remotely."
+        "description": "A simpler option for live video and two-way audio."
       },
       {
         "label": "Pet camera robot comparisons",
         "href": "/robots/pet-camera-robots/",
-        "description": "See which models focus on video, two-way audio or play."
+        "description": "Compare cameras, treat dispensers and moving monitors already on the market."
       }
     ]
   },

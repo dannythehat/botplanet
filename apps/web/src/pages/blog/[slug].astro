@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import ReviewMediaShowcase from '../../components/ReviewMediaShowcase.astro';
 import { BLOG_PATH, BLOG_POSTS, blogDate, blogPath, type BlogPost } from '../../content/blog';
 import { breadcrumbsFor } from '../../lib/routing';
 import { SITE } from '../../lib/site';
@@ -21,7 +22,7 @@ const article = {
   publisher: { '@id': base + '/#organization' },
 };
 ---
-<Base title={post.headline} description={post.description} path={path} ogImage={post.image.src} ogType="article" breadcrumbs={breadcrumbsFor(path)} schema={[
+<Base title={post.seoTitle ?? post.headline} description={post.description} path={path} ogImage={post.image.src} ogType="article" breadcrumbs={breadcrumbsFor(path)} schema={[
   webPageSchema({ path, name: post.headline, description: post.description }), article,
 ]}>
   <meta slot="head" property="article:published_time" content={post.published} />
@@ -38,8 +39,17 @@ const article = {
       {post.image.credit && <figcaption>{post.image.creditUrl ? <a href={post.image.creditUrl} {...outboundAttrs(post.image.creditUrl)}>{post.image.credit}</a> : post.image.credit}</figcaption>}
     </figure>
     <div class="bp-news-body">
-      {post.sections.map(section => (
-        <section>{section.heading && <h2>{section.heading}</h2>}{section.paragraphs.map(paragraph => <p>{paragraph}</p>)}</section>
+      {post.sections.map((section, index) => (
+        <>
+          <section id={section.id}>{section.heading && <h2>{section.heading}</h2>}{section.paragraphs.map(paragraph => <p>{paragraph}</p>)}</section>
+          {index === 0 && post.highlights?.length && <dl class="bp-news-highlights" aria-label="At a glance">
+            {post.highlights.map(item => <div><dt>{item.label}</dt><dd>{item.value}</dd></div>)}
+          </dl>}
+          {index === 0 && post.sections.some(item => item.id) && <nav class="bp-news-jumps" aria-label="In this article">
+            {post.sections.filter(item => item.id).map(item => <a href={`#${item.id}`}>{item.heading}</a>)}
+          </nav>}
+          {index === 0 && post.media && <ReviewMediaShowcase model={post.media.model} slug={post.slug} media={post.media} />}
+        </>
       ))}
       <aside class="bp-news-related"><h2>Read next on BotPlanet</h2><ul>{post.related.map(link => <li><a href={link.href}>{link.label}</a><p>{link.description}</p></li>)}</ul></aside>
       <section><h2>Sources</h2><ul>{post.sources.map(link => <li><a href={link.href} {...outboundAttrs(link.href)}>{link.label}</a></li>)}</ul></section>

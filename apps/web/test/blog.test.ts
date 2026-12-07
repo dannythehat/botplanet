@@ -27,6 +27,21 @@ describe('robot news publication', () => {
       expect(post.image.src).toMatch(/^\/media\/blog\/[a-z0-9-]+\.webp$/);
       expect(existsSync(new URL('../public' + post.image.src, import.meta.url))).toBe(true);
       expect(post.image.alt.trim()).not.toBe('');
+      if (post.seoTitle) expect(post.seoTitle.length).toBeLessThanOrEqual(60);
+      const ids = post.sections.flatMap(section => section.id ? [section.id] : []);
+      expect(new Set(ids).size).toBe(ids.length);
+      expect(ids.every(id => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id))).toBe(true);
+      if (post.media) {
+        expect(post.media.gallery.length).toBeGreaterThanOrEqual(3);
+        expect(new Set(post.media.gallery.map(p => p.src)).size).toBe(post.media.gallery.length);
+        for (const photo of post.media.gallery) {
+          expect(photo.src).toMatch(/^\/media\/blog\//);
+          expect(existsSync(new URL('../public' + photo.src, import.meta.url))).toBe(true);
+          expect(photo.alt.trim()).not.toBe('');
+        }
+        if (post.media.video) expect(post.media.video.id).toMatch(/^[a-zA-Z0-9_-]{11}$/);
+      }
+
       expect(post.sections.length).toBeGreaterThan(0);
       expect(post.sources.length).toBeGreaterThan(0);
       expect(post.sources.every(l => l.href.startsWith('https://'))).toBe(true);
