@@ -64,11 +64,13 @@ interface Props {
    * them as artwork with the words baked in.
    */
   splitAt?: string[];
+  /** Original page illustration. Other editorials keep their existing hero layout. */
+  heroOverride?: { src: string; alt: string };
   picks: RenderedPick[];
   comparison: ComparisonRow[];
 }
 
-const { article, html, picks, comparison, splitAt = [] } = Astro.props;
+const { article, html, picks, comparison, splitAt = [], heroOverride } = Astro.props;
 const bmCta = botMatchCtaFor(article.categorySlug);
 
 /* Self-path passed so the page cannot link its own URL: the cordless best-of
@@ -110,6 +112,18 @@ const parts: { html: string; slot: number | null }[] = [];
 }
 ---
 
+{heroOverride ? (
+  <div class="bp-ed__art-lead">
+    <header class="bp-ed__head">
+      <span class="eyebrow">{article.eyebrow}</span>
+      <h1 class="bp-ed__h1">{article.title}</h1>
+      <p class="bp-ed__stand">{article.standfirst}</p>
+    </header>
+    <figure class="bp-ed__art">
+      <img src={heroOverride.src} alt={heroOverride.alt} width="1200" height="700" loading="eager" fetchpriority="high" decoding="async" />
+    </figure>
+  </div>
+) : (<>
 <header class:list={["bp-ed__head", article.centered && "is-centered"]}>
   <span class="eyebrow">{article.eyebrow}</span>
   <h1 class="bp-ed__h1">{article.title}</h1>
@@ -139,6 +153,8 @@ const parts: { html: string; slot: number | null }[] = [];
     </picture>
   </figure>
 )}
+
+</>)}
 
 <slot name="after-hero" />
 
@@ -232,6 +248,12 @@ const parts: { html: string; slot: number | null }[] = [];
 <ArticleFooter lastReviewed={article.lastReviewed} />
 
 <style>
+  .bp-ed__art-lead { display:grid; gap:clamp(.65rem,2.4vw,2rem); align-items:center; max-width:1100px; margin:0 auto 2rem; }
+  .bp-ed__art-lead .bp-ed__head { margin:0; }
+  .bp-ed__art { margin:0; min-width:0; }
+  .bp-ed__art img { display:block; width:100%; height:auto; border-radius:.85rem; }
+  @media(min-width:900px) { .bp-ed__art-lead { grid-template-columns:minmax(0,1fr) minmax(0,1fr); } }
+
   .bp-ed__index { margin: 1.5rem 0 0; font-size: 0.94rem; }
   .bp-ed__index a { font-weight: 600; }
 

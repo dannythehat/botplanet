@@ -1,4 +1,100 @@
 {
+  "dolphin-nautilus-cc-plus": {
+    "gallery": [
+      {
+        "src": "https://brand.maytronics.com/m/4d4b463b93867e46/EP_Medium-Dolphin-Nautilus-CC-Plus.webp",
+        "alt": "Blue and black Dolphin Nautilus CC Plus Wi-Fi with its floating cord"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0983/2464/4211/files/MAY-20-1125-8_medium_a560f869-3fc5-400f-acc5-e97540b571e0.jpg?v=1772563820&width=900",
+        "alt": "Dolphin Nautilus CC Plus Wi-Fi on a pool deck"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0983/2464/4211/files/EP-Nautilus-CC-Plus_ENV_UW_Floor_WEB_Large__75767.jpg?v=1772563820&width=900",
+        "alt": "Dolphin Nautilus CC Plus Wi-Fi on the pool floor beneath its floating cord"
+      }
+    ],
+    "video": {
+      "id": "N_2ikEkcAX8",
+      "title": "Nautilus CC Plus with Wi-Fi | Maytronics Dolphin",
+      "channel": "Maytronics North America"
+    }
+  },
+  "betta-se-plus": {
+    "gallery": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0114/1935/3184/files/betta-se-plus-1_8bba7722-a5eb-4868-8caf-a937d038b558.png?v=1746063247&width=900",
+        "alt": "Betta SE Plus from above with the solar panel visible"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0114/1935/3184/files/betta-se-plus-3.png?v=1746063247&width=900",
+        "alt": "Front and side view of the Betta SE Plus intake"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0114/1935/3184/files/basket-1.png?v=1746063247&width=900",
+        "alt": "Removable debris basket from the Betta SE Plus"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0114/1935/3184/files/betta-se-plus-6.png?v=1746063247&width=900",
+        "alt": "Betta SE Plus plugged into its wall adapter"
+      }
+    ],
+    "video": {
+      "id": "0yN0lUXrdjM",
+      "title": "Betta SE Plus Robotic Pool Skimmer Demo Review",
+      "channel": "hollywoodfrodo"
+    }
+  },
+  "miko-3": {
+    "gallery": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0685/0383/0762/files/miko-red_1_88c13e0f-d894-4ab1-a7a9-d85d83f6ddad.png?v=1763631213&width=960",
+        "alt": "Martian Red Miko 3 with blue eyes on its screen"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0685/0383/0762/files/Copy_of_M3-red-side_direct.webp?v=1763631213&width=960",
+        "alt": "Side view of the red Miko 3 and its wheel"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0685/0383/0762/files/M3_Lyf-4.webp?v=1763631213&width=960",
+        "alt": "Child holding a red Miko 3 with its heart eyes lit"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0685/0383/0762/files/M3_Lyf-3.webp?v=1763631213&width=960",
+        "alt": "Red Miko 3 on the floor with two children"
+      }
+    ],
+    "video": {
+      "id": "6TN85QEugyo",
+      "title": "How to Talk to Miko 3 | Miko 3 Quick Start Guide",
+      "channel": "Miko Robot"
+    }
+  },
+  "joy-for-all-companion-pets": {
+    "gallery": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/3004/1474/products/silver-with-white-mitts_1800x1800_e9e40c45-2c04-44d7-aadd-1ac329a2af87.png?v=1719856206&width=960",
+        "alt": "Silver Joy For All Companion Pet Cat with white mitts"
+      },
+      {
+        "src": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6315/6315617cv17d.jpg?maxHeight=640&maxWidth=960",
+        "alt": "Someone holds the silver companion cat against their shoulder"
+      },
+      {
+        "src": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6315/6315617cv21d.jpg?maxHeight=640&maxWidth=960",
+        "alt": "Silver companion cat rolled onto its back with front paws raised"
+      },
+      {
+        "src": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6315/6315617cv22d.jpg?maxHeight=640&maxWidth=960",
+        "alt": "Rear view of the silver cat, showing its tail and fur"
+      }
+    ],
+    "video": {
+      "id": "xHSlqO0F17s",
+      "title": "Joy for All - Cat Demo",
+      "channel": "Ageless Innovation"
+    }
+  },
   "moflin": {
     "gallery": [
       {

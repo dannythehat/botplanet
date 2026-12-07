@@ -27,6 +27,7 @@ import { FOUNDER } from "../../content/team";
 
 const PATH = "/guides/robot-lawn-mower-for-hills/";
 const article = editorialFor(PATH)!;
+const guideHero = { src: "/media/editorial/lawn/hills.svg", alt: "Illustration of a robot mower on a bank marked with rise and horizontal run" };
 const { html, picks, comparison } = await buildEditorialPage(
   article,
   Astro.locals,
@@ -44,7 +45,7 @@ const lead = article.image?.src ?? null;
 /* An ImageObject per picture this page renders: the lead, then each figure
    the injector places. Built from the same list, so nothing is claimed in
    markup that a reader cannot see. */
-const renderedImages = [lead, ...(article.figures ?? []).map((f) => f.src)]
+const renderedImages = (article.figures ?? []).map((f) => f.src)
   .filter((src): src is string => Boolean(src))
   .map((src) => MEDIA_ASSETS.find((a) => a.src === src))
   .filter((a): a is NonNullable<typeof a> => Boolean(a?.width) && Boolean(a?.height));
@@ -57,8 +58,9 @@ const pageSchema = [
     dateModified: article.lastReviewed,
     authorName: FOUNDER.name,
     authorPath: FOUNDER.path,
-    image: lead ?? undefined,
+    image: guideHero.src,
   }),
+  imageObjectSchema({ path: guideHero.src, caption: guideHero.alt, width: 1200, height: 700 }),
   ...renderedImages.map((a) =>
     imageObjectSchema({ path: a.src, caption: a.altText ?? "", width: a.width!, height: a.height! }),
   ),
@@ -75,6 +77,7 @@ const pageSchema = [
 >
   <EditorialArticle
     article={article}
+    heroOverride={guideHero}
     html={html}
     picks={picks}
     comparison={comparison}

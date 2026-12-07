@@ -1,3 +1,4 @@
+import { BLOG_PATH, BLOG_POSTS, blogPath } from "./blog";
 /**
  * Central route registry — the single source of truth for the site's URL
  * structure, navigation, breadcrumbs, sitemap inclusion and redirects.
@@ -132,6 +133,15 @@ export const ROUTES: RouteDef[] = [
     aliases: ["/best/"],
     summary: "Our top picks by use case, with the reasoning and the limitations.",
   },
+  {
+    path: BLOG_PATH, label: "Robot News", section: "blog", parent: "/",
+    status: "live", navSurface: "bar-secondary", footerGroup: "Explore",
+    inSitemap: true, indexable: true,
+  },
+  ...BLOG_POSTS.map((post): RouteDef => ({
+    path: blogPath(post.slug), label: post.headline, section: "blog", parent: BLOG_PATH,
+    status: "live", navSurface: "none", inSitemap: true, indexable: true,
+  })),
   {
     path: "/guides/",
     label: "Buying Advice",
@@ -1414,7 +1424,6 @@ export const LEGACY_REDIRECTS: { from: string; to: string; why: string }[] = [
   { from: "/new-robots/", to: "/robots/", why: "The old new-arrivals list; nothing on this site replaces it, and the index is the nearest honest answer." },
   { from: "/product/", to: "/robots/", why: "Bare product index from the old structure." },
   { from: "/reviews/", to: "/robots/", why: "Bare review index from the old structure." },
-  { from: "/blog/", to: "/guides/", why: "The old blog is the guides section now." },
 
   /* /quiz/, /gifts/ and /shop/ USED TO REDIRECT AND NOW RETURN 410. See
      GONE_PREFIXES below for why. They are deliberately absent from this list. */

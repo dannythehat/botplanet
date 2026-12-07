@@ -124,191 +124,60 @@ export const REVIEWS: Record<string, ReviewContent> = {
     title: "Dolphin Nautilus CC Plus Wi-Fi review",
     seoTitle: "Dolphin Nautilus CC Plus Review — Wi-Fi, and the 40 ft Limit",
     metaDescription:
-      "Our Dolphin Nautilus CC Plus review: what it cleans, what it leaves alone, " +
-      "the 40 ft pool limit, and the US and global SKU difference worth checking.",
+      "Dolphin Nautilus CC Plus Wi-Fi cleans floors and walls, not the waterline. Check the 40 ft limit, top-load filter and differences between the two SKUs.",
     verdict:
-      "A corded floor-and-wall cleaner that does a specific job reliably and does not pretend " +
-      "to do more. It plugs in, runs a two-hour cycle, climbs the walls, and never needs " +
-      "charging. It does not scrub the waterline, whatever the product copy implies.",
-    bestFor:
-      "An in-ground pool up to 40 ft where you want floor and wall cleaning handled on a " +
-      "schedule, with no charging routine to remember.",
-    notIdealFor:
-      "The waterline is your actual complaint, your pool runs longer than 40 ft, or you want " +
-      "a cordless machine.",
+      "A corded floor-and-wall cleaner with a two-hour cycle and weekly scheduling. It does not scrub the waterline.",
+    bestFor: "An in-ground pool up to 40 ft where you want regular floor and wall cleaning without recharging.",
+    notIdealFor: "Pools over 40 ft, anyone who wants cordless, or pools that need the waterline scrubbed.",
     image: {
-      src: "/media/reviews/dolphin-nautilus-cc-plus/hero.webp",
-      alt:
-        "BotPlanet artwork for the Dolphin Nautilus CC Plus Wi-Fi robotic pool cleaner, shown " +
-        "lifting out of dark water beside a phone running the Dolphin app.",
+      src: "/media/review-heroes/dolphin-nautilus-cc-plus.jpg",
+      alt: "The blue and black Dolphin Nautilus CC Plus Wi-Fi against a pool-tile backdrop",
     },
-    figures: [
-      {
-        afterHeading: "What it actually cleans, and how",
-        src: "/media/reviews/dolphin-nautilus-cc-plus/plug-and-play.webp",
-        caption:
-          "Corded, so there is no charge cycle to plan around: the power supply sits by the pool and the robot runs whenever you tell it to.",
-      },
-      {
-        afterHeading: "Filtration and the maintenance reality",
-        src: "/media/reviews/dolphin-nautilus-cc-plus/filter-access.webp",
-        caption:
-          "The baskets lift out through the top, which is the difference between rinsing the filter and dreading it.",
-      },
-      {
-        afterHeading: "The app",
-        src: "/media/reviews/dolphin-nautilus-cc-plus/app-control.webp",
-        caption:
-          "MyDolphin Plus handles scheduling and cycle selection. What it does not do is tell you the filter is full.",
-      },
-    ],
-    /* Six of the twelve sections ship shut. Every one of them answers "why
-       exactly" rather than "should I buy it" — the five that decide the
-       purchase (who it is for, who should not, the waterline finding, what it
-       cleans, filtration) and the verdict stay open, in that order. */
-    folds: [
-      {
-        id: "pool-size-and-the-cable-that-confuses-everyone",
-        teaser: "Why a 56 ft cable does not mean a 56 ft pool.",
-      },
-      {
-        id: "the-app",
-        teaser: "What MyDolphin Plus does, and the one thing it will not tell you.",
-      },
-      {
-        id: "weight-handling-and-getting-it-out",
-        teaser: "What 19 lb dry actually feels like coming out of the water.",
-      },
-      {
-        id: "what-is-in-the-box-and-the-warranty",
-        teaser: "Contents, the 2.5-year cover, and what it does not cover.",
-      },
-      {
-        id: "the-sku-trap",
-        teaser: "US and global models share a name and do not share a spec sheet.",
-      },
-      {
-        id: "what-we-cannot-tell-you",
-        teaser: "The limits of a review written without a pool to run it in.",
-      },
-    ],
-    /* Title and channel came from YouTube's oEmbed endpoint on 3 August 2026,
-       not from memory. The share token was stripped from the URL — it
-       identifies whoever sent the link, not the video. */
     video: {
-      url: "https://youtu.be/9cjD-Oiulag",
-      title: "Dolphin Nautilus CC Plus Automatic Robotic Pool Vacuum Cleaner Review - Is It Worth It?",
-      channel: "Shop with me!",
-      poster: "/media/reviews/dolphin-nautilus-cc-plus/video-poster.webp",
-      note:
-        "An independent owner's review — not ours, and not Maytronics'. We link it because watching the machine lifted out, opened and rinsed shows things a specification sheet cannot. It is one person's experience rather than our testing, and nothing in it has been used as evidence for any claim on this page.",
+      url: "https://youtu.be/N_2ikEkcAX8",
+      title: "Nautilus CC Plus with Wi-Fi | Maytronics Dolphin",
+      channel: "Maytronics North America",
+      source: "seller",
+      note: "Maytronics’ own video shows the Wi-Fi model in use.",
     },
     facts: [
-      { label: "Power", value: "Corded mains" },
       { label: "Cleans", value: "Floor and walls" },
-      { label: "Max pool length", value: "40 ft / 12 m" },
-      { label: "Warranty", value: "2.5 years" },
+      { label: "Pool length", value: "Up to 40 ft" },
+      { label: "Default cycle", value: "2 hours" },
+      { label: "Power", value: "Corded mains" },
     ],
     specGroups: [
       {
-        heading: "Power and reach",
+        heading: "Pool fit and coverage",
         rows: [
-          { label: "Power type", value: "Corded mains power" },
-          {
-            label: "Cable length",
-            value: "56 ft / 17.1 m",
-            note: "Longer than the pool-size guidance on purpose — the cable runs from a poolside supply, down and across.",
-          },
-          { label: "Anti-tangle swivel", value: "Yes" },
-          { label: "Battery", value: null },
+          { label: "Installation", value: "In-ground and above-ground for 99996406-PCI; in-ground only for 99996409-PCI" },
+          { label: "Maximum pool length", value: "40 ft / 12 m" },
+          { label: "Cleaning", value: "Floor and walls; no waterline scrubbing" },
+          { label: "Cycle", value: "2 hours" },
         ],
       },
       {
-        heading: "Pool compatibility",
+        heading: "Filter and handling",
         rows: [
-          {
-            label: "Installation",
-            value: "In-ground",
-            note: "The current US listing states in-ground only. The global SKU also lists above-ground — do not assume it applies to the item you are buying.",
-          },
-          {
-            label: "Maximum pool length",
-            value: "40 ft / 12 m",
-            note: "Some official bundle copy has referenced 50 ft. Use 40 ft unless the exact product page for your SKU says otherwise.",
-          },
-          { label: "Shapes", value: "Rectangular, round, freeform, kidney" },
-          { label: "Surface types", value: null },
+          { label: "Filter access", value: "Top-load; no full-filter indicator" },
+          { label: "Included filter", value: "Fine for 99996406-PCI; Ultra-Fine for 99996409-PCI" },
+          { label: "Dry weight", value: "20.8 lb / 9.45 kg" },
+          { label: "Retrieval", value: "Lift by the handle and allow it to drain" },
         ],
       },
       {
-        heading: "Cleaning",
+        heading: "Controls",
         rows: [
-          { label: "Coverage", value: "Floor and walls" },
-          {
-            label: "Waterline scrubbing",
-            value: "No",
-            note: "Climbing a wall and scrubbing the waterline are different capabilities. This model does the first.",
-          },
-          { label: "Cycle length", value: "120 minutes" },
-          { label: "Additional cycles", value: "None — one default cycle" },
+          { label: "App", value: "MyDolphin Plus via Wi-Fi" },
           { label: "Weekly timer", value: "Yes" },
-          { label: "Delay start", value: null },
-          { label: "Brushes", value: "Two, described as a Combine Brush" },
-          { label: "Actively driven brush", value: "No" },
-          { label: "Suction", value: "4,500 gph / 17 m³ per hour" },
-        ],
-      },
-      {
-        heading: "Filtration",
-        rows: [
-          { label: "Access", value: "Top-load" },
-          {
-            label: "Filter supplied",
-            value: "Ultra-Fine Filter Kit (current US SKU)",
-            note: "The global SKU ships a Fine Filter Kit. Use the wording on the listing you buy from.",
-          },
-          {
-            label: "Full-filter indicator",
-            value: "No",
-            note: "Nothing tells you the filter is clogged. Rinse after every cycle rather than waiting to notice.",
-          },
-          { label: "Filter capacity", value: null },
-        ],
-      },
-      {
-        heading: "Control",
-        rows: [
-          { label: "App", value: "MyDolphin Plus" },
-          { label: "Wi-Fi", value: "Yes" },
-          { label: "Bluetooth", value: null },
-          { label: "Physical remote", value: "Not included, and none listed for this model" },
-          {
-            label: "Navigation",
-            value: null,
-            note: "Maytronics states the cleaner navigates automatically but does not specify the technology on the pages we checked.",
-          },
-        ],
-      },
-      {
-        heading: "Handling",
-        rows: [
-          {
-            label: "Dry weight",
-            value: "20.8 lb / 9.45 kg",
-            note: "The weight you lift is higher — it comes out full of water. A wet weight is not published.",
-          },
-          { label: "Dimensions (H×L×W)", value: "10.4 × 16.8 × 16.4 in / 26.5 × 42.7 × 41.6 cm" },
-          { label: "Retrieval", value: "Lift by handle once the robot reaches an accessible point" },
-          { label: "Waterline parking", value: null },
-          { label: "Retrieval hook", value: null },
+          { label: "Cord swivel", value: "Yes" },
+          { label: "Published warranty", value: "2.5 years for 99996406-PCI; 1 year for 99996409-PCI" },
         ],
       },
     ],
     skuNote:
-      "Specifications describe US SKU 99996409-PCI (UPC 850015249969), from Maytronics' own " +
-      "product pages accessed 3 August 2026. A global SKU, 99996406-PCI, differs on filter kit " +
-      "and installation type. Confirm the SKU on the listing before buying.",
-    lastReviewed: "2026-08-03",
+      "The linked Amazon listing names 99996406-PCI. Maytronics lists both versions separately. Check the exact model and terms before buying.",
+    lastReviewed: "2026-12-07",
   },
 
   "polaris-freedom": {
@@ -529,229 +398,50 @@ export const REVIEWS: Record<string, ReviewContent> = {
     title: "Betta SE Plus solar skimmer review",
     seoTitle: "Betta SE Plus Review — Skims the Surface, Nothing Else",
     metaDescription:
-      "An honest Betta SE Plus review: 30 hours of runtime, a 200 micron basket, " +
-      "and the one thing this solar skimmer will never do — clean your floor.",
+      "See what the Betta SE Plus picks up, how solar and wall charging compare, and when to choose a pool floor cleaner instead.",
     verdict:
-      "Not a pool cleaner — a skimmer, and the difference is the whole review. It floats, runs on " +
-      "sunlight, and takes leaves and pollen off the surface before they sink. It will never touch " +
-      "your floor, your walls or your waterline, and Betta says so plainly.",
-    bestFor:
-      "A pool under trees, especially alongside a floor robot: debris caught on the surface never " +
-      "sinks, never stains and never has to be vacuumed off the bottom later.",
-    notIdealFor:
-      "The floor or the waterline is your actual complaint, your pool is bigger than about " +
-      "40 by 60 ft, or it sits in permanent shade.",
+      "A floating skimmer for leaves and insects, with solar charging and a wall adapter. It does not vacuum the floor or scrub the walls.",
+    bestFor: "Outdoor pools that collect floating leaves, especially if you already have a floor cleaner.",
+    notIdealFor: "Buyers who mainly need the floor vacuumed or the waterline scrubbed.",
     image: {
-      src: "/media/reviews/betta-se-plus/hero.webp",
-      alt:
-        "BotPlanet artwork for the Betta SE Plus solar robotic pool skimmer, shown floating on a " +
-        "sunlit pool among fallen leaves.",
+      src: "/media/review-heroes/betta-se-plus.jpg",
+      alt: "The Betta SE Plus solar skimmer from the front against a blue pool backdrop",
     },
-    figures: [
-      {
-        afterHeading: "What a skimmer actually does, and why it is not a lesser robot",
-        src: "/media/reviews/betta-se-plus/photo-top.webp",
-        caption: "The skimmer from the front: solar panel on top, open intake below it, two propellers underneath. Betta's own product photograph.",
-      },
-      {
-        afterHeading: "Who this is for",
-        src: "/media/reviews/betta-se-plus/motors-sct.webp",
-        caption: "Twin motors Betta describes as salt chlorine tolerant, which is the claim that matters if your pool is a salt pool. Betta's panel; we have not tested it.",
-      },
-      {
-        afterHeading: "Runtime, and the number that sounds like a typo",
-        src: "/media/reviews/betta-se-plus/non-stop-30h.webp",
-        caption: "Betta's panel for the 30 hour figure. It is the maker's claim and we have not measured it.",
-      },
-      {
-        afterHeading: "Filtration, and the one number Betta does publish",
-        src: "/media/reviews/betta-se-plus/basket-photo.webp",
-        caption: "The debris basket lifted out. It is emptied by hand; there is no dock.",
-      },
-      {
-        afterHeading: "Navigation, and what \"ultrasonic radar\" is doing here",
-        src: "/media/reviews/betta-se-plus/radar-uv.webp",
-        caption: "Ultrasonic radar and a UV-resistant body, both in Betta's own wording.",
-      },
-      {
-        afterHeading: "What is in the box, and the warranty",
-        src: "/media/reviews/betta-se-plus/charging-modes.webp",
-        caption: "Solar charging, with a mains adapter option for a run of dull days. Betta's panel.",
-      },
-      {
-        afterHeading: "What we cannot tell you",
-        src: "/media/reviews/betta-se-plus/fall-winter.webp",
-        caption: "Betta's explanation of shorter autumn and winter runs: less sun, not a worn battery. It is plausible and unverified here.",
-      },
-      {
-        afterHeading: "The Betta SE, and why these photographs are blue",
-        src: "/media/reviews/betta-se-plus/se-basket.webp",
-        caption: "The SE's removable basket, emptied by hand. The SE Plus has no dock either.",
-      },
-      {
-        afterHeading: "The Betta SE, and why these photographs are blue",
-        src: "/media/reviews/betta-se-plus/se-radar-uv.webp",
-        caption: "Betta's panel on ultrasonic radar and the UV-resistant body, on the SE.",
-      },
-      {
-        afterHeading: "The Betta SE, and why these photographs are blue",
-        src: "/media/reviews/betta-se-plus/se-motors.webp",
-        caption: "Betta's panel on the twin salt chlorine tolerant motors, on the SE. The SE Plus listing makes the same claim for its own motors.",
-      },
-      {
-        afterHeading: "The Betta SE, and why these photographs are blue",
-        src: "/media/reviews/betta-se-plus/se-exploded.webp",
-        caption: "An exploded view of the SE: the panel lifts away from the basket, and water flows in at the front and out at the back.",
-      },
-      {
-        afterHeading: "The Betta SE, and why these photographs are blue",
-        src: "/media/reviews/betta-se-plus/se-cordless-solar.webp",
-        caption: "Betta's panel on solar power, with the wireless remote. It shows the SE.",
-      },
-      {
-        afterHeading: "The Betta SE, and why these photographs are blue",
-        src: "/media/reviews/betta-se-plus/se-auto-clean.webp",
-        caption: "Betta's panel on automatic surface cleaning. It shows the SE.",
-      },
-      {
-        afterHeading: "The Betta SE, and why these photographs are blue",
-        src: "/media/reviews/betta-se-plus/se-front.webp",
-        caption: "The Betta SE in blue, from the front. This is the SE, not the SE Plus: Betta's own product photograph of the cheaper model.",
-      },
-    ],
-    /* Seller's own footage, hosted on Amazon — the URL carries
-       amzn1.ive.seller.video. Share token stripped. */
     video: {
-      url: "https://www.amazon.com/vdp/01ddc8879b6d4846ba5ea6935348ec77?aci=amzn1.ive.seller.video.01ddc8879b6d4846ba5ea6935348ec77&product=B0CVMQ3XBX",
-      title: "Betta Solar-Powered Smart Robotic Pool Skimmer",
-      channel: "Betta",
-      source: "seller",
-      note:
-        "Betta's own video, hosted on Amazon. Worth two minutes because a floating skimmer is hard to picture from a specification — you can see how it sits and how it turns. It is marketing rather than testing, and nothing on this page is evidenced by it.",
+      url: "https://youtu.be/0yN0lUXrdjM",
+      title: "Betta SE Plus Robotic Pool Skimmer Demo Review",
+      channel: "hollywoodfrodo",
+      source: "independent",
     },
-    folds: [
-      /* Runtime deliberately NOT folded: 30 hours on a charge is one of the two
-         reasons anyone buys this machine, so hiding it behind a door would be
-         collapsing the argument rather than the detail. */
-      {
-        id: "filtration-and-the-one-number-betta-does-publish",
-        teaser: "200 microns — and why coarse is the right answer here.",
-      },
-      {
-        id: "navigation-and-what-ultrasonic-radar-is-doing-here",
-        teaser: "Obstacle detection, a UV-resistant shell, and a 3.5 inch minimum.",
-      },
-      {
-        id: "what-is-in-the-box-and-the-warranty",
-        teaser: "A one-year warranty stated twice — and no docking station.",
-      },
-      {
-        id: "what-we-cannot-tell-you",
-        teaser: "Seven things Betta does not publish, listed rather than glossed.",
-      },
-    ],
     facts: [
-      { label: "Power", value: "Solar + adapter" },
-      { label: "Cleans", value: "Surface only" },
-      { label: "Max pool", value: "40 × 60 ft" },
-      { label: "Runtime", value: "30+ hours" },
+      { label: "Cleans", value: "Floating debris" },
+      { label: "Charging", value: "Solar and included adapter" },
+      { label: "Runtime", value: "30+ hours, per Betta" },
+      { label: "Minimum depth", value: "3.5 in" },
     ],
     specGroups: [
       {
-        heading: "Power and runtime",
+        heading: "Charging and control",
         rows: [
-          { label: "Power type", value: "Cordless, solar with dual charging" },
-          {
-            label: "Runtime",
-            value: "30+ hours continuous",
-            note: "A small motor moving a floating hull, not a heavy machine climbing a wall.",
-          },
-          { label: "Charge — solar", value: "5 to 6 hours in direct sunlight" },
-          {
-            label: "Charge — adapter",
-            value: "3.5 hours",
-            note: "Betta ships a mains adapter because solar alone does not survive a bad week.",
-          },
-          { label: "Battery capacity", value: null },
-          { label: "Docking station", value: "None — the machine charges afloat or on the adapter" },
+          { label: "Adapter charging", value: "About 3.5 hours, per Betta" },
+          { label: "Solar charging", value: "5 to 6 hours in direct sunlight, per Betta" },
+          { label: "Controls", value: "Remote included; no app" },
         ],
       },
       {
-        heading: "Pool compatibility",
+        heading: "Basket and pool fit",
         rows: [
-          { label: "Installation", value: "Above-ground and in-ground" },
-          { label: "Max pool size", value: "40 × 60 ft, approx. 2,400 sq ft" },
-          {
-            label: "Minimum water depth",
-            value: "3.5 in",
-            note: "Relevant for a shallow tanning ledge.",
-          },
-          {
-            label: "Water chemistry",
-            value: "Fresh or salt up to 5,000 ppm",
-            note: "The twin motors are described by Betta as Salt Chlorine Tolerant.",
-          },
-        ],
-      },
-      {
-        heading: "Cleaning",
-        rows: [
-          {
-            label: "Surfaces",
-            value: "Pool surface only",
-            note: "Leaves, dust, pollen, insects and pet hair. Not the floor, not the walls, not the waterline.",
-          },
-          { label: "Modes", value: "Smart auto-cleaning, mode switching by remote" },
-          { label: "Navigation", value: "Ultrasonic radar obstacle detection" },
-          { label: "Shell", value: "UV-resistant coating" },
-          { label: "Suction rate", value: null },
-        ],
-      },
-      {
-        heading: "Filtration",
-        rows: [
-          { label: "Filter", value: "Fine-mesh debris basket with a top handle" },
-          {
-            label: "Micron rating",
-            value: "200 um",
-            note: "Coarse on purpose. This basket catches leaves and insects; a finer mesh would clog under a tree.",
-          },
-          { label: "Basket volume", value: null },
-        ],
-      },
-      {
-        heading: "Control and support",
-        rows: [
-          { label: "Remote", value: "Wireless remote included" },
-          {
-            label: "App",
-            value: null,
-            note: "Betta names a remote and never mentions an app either way, so 'no app' is our inference rather than their statement.",
-          },
-          { label: "Wi-Fi", value: null },
-          {
-            label: "Warranty",
-            value: "1 year",
-            note: "Stated on the product page and again in the manual — two sources agreeing.",
-          },
-        ],
-      },
-      {
-        heading: "Handling",
-        rows: [
-          { label: "Weight", value: null },
-          { label: "Dimensions", value: null },
-          { label: "In the box", value: null, note: "A remote is named; a full contents list is not published." },
+          { label: "Coverage", value: "Water surface only" },
+          { label: "Basket", value: "200-micron mesh; lift out and empty by hand" },
+          { label: "Minimum water depth", value: "3.5 in" },
+          { label: "Saltwater", value: "Up to 5,000 ppm, per Betta" },
+          { label: "Manufacturer warranty", value: "One year" },
         ],
       },
     ],
     skuNote:
-      "Specifications come from Betta's own product page and the Betta SE Plus user manual, " +
-      "accessed 31 July 2026, with the twin-motor, ultrasonic radar, UV-coating and 3.5 inch " +
-      "minimum-depth figures read from the manufacturer's Amazon listing on 4 August 2026. Betta " +
-      "prints no SKU or part number on either the product page or the manual. The Betta SE is a " +
-      "different machine with its own manual — check the listing names the SE Plus.",
-    lastReviewed: "2026-08-04",
+      "Betta SE Plus, not the solar-only SE. Specifications are from Betta's product page and support FAQ.",
+    lastReviewed: "2026-12-07",
   },
 
   "aiper-scuba-v3-ai-vision": {
@@ -3045,108 +2735,63 @@ export const REVIEWS: Record<string, ReviewContent> = {
     lastReviewed: "2026-12-07",
   },
 
-  /* Miko 3. Specifications from miko.ai/products/miko-3, read 8 August 2026,
-     where Miko publishes dimensions, weight, battery and language support in
-     its own FAQ. The subscription tiers below are read from the same page's
-     comparison table rather than summarised from memory — "does miko 3 require
-     a subscription" is Google's first suggestion for its prefix, and the
-     honest answer is longer than yes or no. */
+  // Miko 3, not Miko Mini. Current support and subscription sources in the review.
   "miko-3": {
     slug: "miko-3",
-    figures: [
-      {
-        afterHeading: "What it does out of the box",
-        src: "/media/companion/miko-3/figure-1.webp",
-        caption:
-          "The face is a screen, and the screen is the product. Everything Miko does happens on it.",
-      },
-      {
-        afterHeading: "Buying one, and which color",
-        src: "/media/companion/miko-3/figure-2.webp",
-        caption:
-          "Red and blue are two Amazon listings at the same $299. The color is the only difference between them.",
-      },
-    ],
     image: {
-      src: "/media/companion/miko-3/hero.webp",
-      alt:
-        "A red Miko 3 on a rug with its screen face lit, a child sitting in front of it. The supplied artwork carries Miko's own promotional wording, which is the maker's rather than ours.",
+      src: "/media/review-heroes/miko-3.jpg",
+      alt: "Martian Red Miko 3 with blue eyes on its screen",
     },
     categorySlug: "companion-robots",
-    eyebrow: "Companion robot review",
+    eyebrow: "Learning robot review",
     title: "Miko 3 review",
-    seoTitle: "Miko 3 Review — What You Get Without Miko Max",
+    seoTitle: "Miko 3 Review: What You Get Without Miko Max",
     metaDescription:
-      "A $299 learning robot for ages 5 to 10. What Miko 3 does out of the box, what " +
-      "the Miko Max subscription unlocks, and how it compares with the Mini.",
+      "What the Miko 3 learning robot can do for ages 5 to 10, which games work without Miko Max, and how it compares with Miko Mini.",
     verdict:
-      "The most capable robot a five-year-old can actually talk to, and the one product in this category built around a child rather than adapted for one. It works without paying anything further, but several of the headline apps are limited or locked until you do, and the buying decision is really about that.",
+      "A Wi-Fi learning robot for ages 5 to 10, with spoken questions, games and video calls. Start without Miko Max and pay only if you want a specific premium app.",
     bestFor:
-      "A child roughly five to ten who will talk to it, in a house with reliable Wi-Fi and a parent willing to use the companion app.",
+      "Children who like talking to a robot and choosing games or stories on a screen.",
     notIdealFor:
-      "Under-fives, anyone over about ten, a home without Wi-Fi, or a buyer who wants everything the marketing shows without a recurring charge.",
+      "It needs Wi-Fi. Pick a kit instead if your child mainly wants to build and code a robot.",
     video: {
-      url: "https://youtu.be/V845fMB5jhE",
-      title: "Miko 3: Best Robot For Kids? (FULL REVIEW)",
-      channel: "Eric's Tech World",
-      source: "independent",
-      note:
-        "Independent, not Miko's. It tests the AI conversation and the content platform, which is where this product either earns its subscription or does not.",
+      url: "https://youtu.be/6TN85QEugyo",
+      title: "How to Talk to Miko 3 | Miko 3 Quick Start Guide",
+      channel: "Miko Robot",
+      note: "Miko’s own video shows the voice controls.",
+
+      source: "seller",
     },
     facts: [
-      { label: "Age range", value: "5 to 10" },
-      { label: "Battery", value: "6–7 h play, 4 h charge" },
-      { label: "Languages", value: "8" },
-      { label: "Subscription", value: "Optional — from $8.25/mo" },
+      { label: "Age range", value: "5 to 10 years" },
+      { label: "Active play", value: "About 5 hours, per Miko" },
+      { label: "Connection", value: "Wi-Fi and Miko app" },
+      { label: "Subscription", value: "Optional Miko Max" },
     ],
     specGroups: [
       {
-        heading: "What it is",
+        heading: "Play and setup",
         rows: [
-          { label: "Age range", value: "5 to 10 (Miko's own rating)" },
-          { label: "Moves", value: "Yes — drives on wheels" },
-          { label: "Wake word", value: "“Hey Miko”" },
-          { label: "Languages", value: "8 — English, Spanish (Europe), Spanish (Latin America), Mandarin, Italian, German, French, Arabic" },
-          { label: "Recognition", value: "Face and voice" },
-          { label: "Connection", value: "Wi-Fi required — it does nothing offline" },
+          { label: "Controls", value: "Touchscreen and “Hey Miko” voice controls" },
+          { label: "Movement", value: "Drives on wheels" },
+          { label: "Parent features", value: "Playtime controls and two-way video calls via the Miko app" },
+          { label: "Camera", value: "Physical shutter" },
         ],
       },
       {
-        heading: "Hardware",
+        heading: "Power and content",
         rows: [
-          { label: "Display", value: "Wide-angle high-resolution IPS" },
-          { label: "Camera", value: "Wide-angle HD" },
-          { label: "Microphones", value: "Dual MEMS" },
-          { label: "Sensors", value: "Time-of-flight range, odometric" },
-          { label: "Size", value: "6.3 × 5.5 × 8.67 in" },
-          { label: "Weight", value: "2 lb" },
-          { label: "Colors", value: "Red, Blue" },
-        ],
-      },
-      {
-        heading: "Power",
-        rows: [
-          { label: "Play time", value: "About 6 to 7 hours, depending on use" },
-          { label: "Charge time", value: "About 4 hours with the 15 W adapter" },
-          { label: "Sleep mode", value: "Yes — Miko recommends it to preserve the battery" },
-        ],
-      },
-      {
-        heading: "Subscription and ownership",
-        rows: [
-          { label: "Works without a subscription", value: "Yes — but with several apps limited or locked" },
-          { label: "Miko Max price", value: "From $8.25/month, or $99 a year" },
-          { label: "Locked without Max", value: "iHeart Music, DaVinci Games & Shows, Lingo Kids parental controls" },
-          { label: "Limited without Max", value: "Learning buddy, Story Maker, Disney, Mattel Shows, progress reports, parental controls" },
-          { label: "Free either way", value: "Spell Bee, Dance Master, app locking" },
-          { label: "Certification", value: "kidSAFE+ COPPA" },
-          { label: "Warranty", value: "1 year; 30-day returns" },
+          { label: "Active playtime", value: "About 5 hours, depending on activity" },
+          { label: "Charging", value: "USB-C; Miko recommends a 15 W adaptor or better" },
+          { label: "Included apps", value: "Includes Let's Talk, Tic Tac Toe and Dance Master" },
+          { label: "Miko Max", value: "Optional, adds premium content such as Da Vinci Kids and full Disney Stories" },
+          { label: "Colours", value: "Martian Red and Pixie Blue" },
         ],
       },
     ],
     skuNote:
-      "Specifications and subscription tiers read from miko.ai/products/miko-3 on 8 August 2026. Miko sells the 3 in Red and Blue as separate Amazon listings at the same price; our buy button points at the Red. The Mini and the Max are different machines, not colors.",
-    lastReviewed: "2026-08-08",
+      "Specifications and subscription information checked against Miko's current US product and support pages. Photos show Martian Red.",
+    lastReviewed: "2026-12-07",
   },
 
   /* Vector 2.0. The measured SERPs put ten first-position terms behind this
@@ -3723,7 +3368,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       source: "independent",
     },
     facts: [
-      { label: "AI conversation", value: "After 7 days, per Ropet" },
+      { label: "AI conversation", value: "Unlocks after interaction" },
       { label: "Battery life", value: "2.5–3.5 hours, per Ropet" },
       { label: "Fur", value: "Removable and swappable" },
       { label: "Intended age", value: "18+ per manufacturer" },
@@ -3734,7 +3379,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         rows: [
           { label: "Basic reactions", value: "Responds to touch, voice, faces and gestures" },
           { label: "Offline use", value: "Basic reactions, recognition and personality development, per Ropet" },
-          { label: "Spoken AI chat", value: "After 7 days of care, according to the current maker FAQ" },
+          { label: "Spoken AI chat", value: "Unlocks after interaction; not available on day one" },
           { label: "Internet", value: "Required for app features; some AI features use cloud services" },
           { label: "Camera", value: "Used for recognition and photo-based features" },
         ],
@@ -3749,7 +3394,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       },
     ],
     skuNote:
-      "The maker's current product listing and FAQ describe KAMOMO Pro. Older retailer listings may show a different conversation wait or age recommendation.",
+      "The maker's current product listing and FAQ describe KAMOMO Pro. Follow the maker’s current setup and age guidance.",
     lastReviewed: "2026-12-07",
   },
 
@@ -4636,86 +4281,55 @@ export const REVIEWS: Record<string, ReviewContent> = {
     lastReviewed: "2026-09-27",
   },
 
-  /* JOY FOR ALL, added 8 August 2026. This product was LIVE, PUBLISHED, CARRYING
-     A WORKING BUY BUTTON and recommended as the top pick on the eldercare guide
-     — with no review record at all. The page rendered from the catalogue
-     fallback, which meant a robotic cat with a heading reading "Cleans" and no
-     prose beneath it. Found by auditing image coverage, not by a test, because
-     every test here checks that a review is correct rather than that one
-     exists. */
+  // Joy For All Companion Pet Cat, Silver with White Mitts, not the Companion Pet Pup.
   "joy-for-all-companion-pets": {
     slug: "joy-for-all-companion-pets",
-    /* Wired 11 August 2026. The asset was already in the media registry —
-       it filled the listing card — but this review carried no image field
-       at all, so the page rendered with an empty space at the top. */
     image: {
-      src: "/media/companion/joy-for-all/card.webp",
-      alt:
-        "The Joy For All companion cat in silver with white mitts, lying with its " +
-        "paws forward, beside two inset photographs of older people holding one.",
+      src: "/media/review-heroes/joy-for-all-companion-pets.jpg",
+      alt: "Joy For All Companion Pet Cat in Silver with White Mitts",
     },
     categorySlug: "companion-robots",
     eyebrow: "Companion robot review",
     title: "Joy For All Companion Pet Cat review",
-    seoTitle: "Joy For All Companion Pet Cat Review — Batteries, Not Wi-Fi",
+    seoTitle: "Joy For All Companion Pet Cat Review: Purr and Mute",
     metaDescription:
-      "The Joy For All Companion Pet cat: $159, four C batteries, no app and no " +
-      "account. Why the least technological product here is the one most likely " +
-      "to get used.",
+      "See the Joy For All Companion Pet Cat purr and move. Find out how the mute switch and four C batteries work, and which colour the Amazon link opens.",
     verdict:
-      "The least technological thing on this site and the one most likely to be used every day by the person it was bought for. No app, no account, no dock — four C batteries and a purr you feel through the fur. Designed for one reader and honest about it.",
+      "A soft lap cat that purrs, meows and moves when stroked. It needs four C batteries, not a phone or Wi-Fi. You can mute its sounds while keeping the movement.",
     bestFor:
-      "An older person, especially one living with memory loss, and the relative buying from a distance who will not be there to fix anything.",
+      "Someone who wants a cat to hold and stroke without an app, account or charging dock.",
     notIdealFor:
-      "Anyone who would find a pretend cat patronizing — a real reaction worth asking about first — and anyone expecting conversation or a personality that develops.",
+      "It does not walk, talk or learn new reactions over time.",
     video: {
-      url: "https://youtu.be/TnO9hDWjUYM",
-      title: "Joy for All Companion Pets Review (Tabby Cat): Therapeutic Pet for People Living With Dementia",
-      channel: "Bambu Care",
-      source: "independent",
-      note:
-        "Independent, and framed for the reader this product is actually sold to. It is a dementia-care review rather than a gadget review, which is the right lens — and it is somebody else's assessment, not ours, and not clinical evidence.",
+      url: "https://youtu.be/xHSlqO0F17s",
+      title: "Joy for All - Cat Demo",
+      channel: "Ageless Innovation",
+      note: "Ageless Innovation’s own video shows the cat reacting to touch.",
+      source: "seller",
     },
     facts: [
-      { label: "Power", value: "4 x C batteries, included" },
-      { label: "App", value: "None" },
-      { label: "Weight", value: "1 kg" },
-      { label: "Amazon rating", value: "4.5 from 12,307" },
+      { label: "Power", value: "4 C batteries, included" },
+      { label: "Controls", value: "On, Mute and Off" },
+      { label: "Setup", value: "No app or Wi-Fi" },
+      { label: "Shown here", value: "Silver with White Mitts" },
     ],
     specGroups: [
       {
-        heading: "What it does",
+        heading: "Interaction and setup",
         rows: [
-          { label: "Responds to", value: "Touch and movement" },
-          { label: "Movement", value: "Head and paw" },
-          { label: "Sound", value: "Meows, and a purr you feel rather than hear" },
-          { label: "Learning", value: "None \u2014 it responds the same way every time, deliberately" },
-        ],
-      },
-      {
-        heading: "Physical",
-        rows: [
-          { label: "Dimensions", value: "15.24 x 9.02 x 10.12 in" },
-          { label: "Weight", value: "1 kg" },
-          { label: "Material", value: "Synthetic fur over plastic" },
-          { label: "Batteries", value: "4 x 1.5V C alkaline, included" },
-        ],
-      },
-      {
-        heading: "What it does not have",
-        rows: [
-          { label: "App", value: "None" },
-          { label: "Account or Wi-Fi", value: "None" },
-          { label: "Subscription", value: "None, so nothing can be withdrawn later" },
-          { label: "Charging dock", value: "None \u2014 batteries are the design decision" },
+          { label: "Response", value: "Touch and nearby movement" },
+          { label: "Movement", value: "Head and paw movements; does not walk" },
+          { label: "Sounds", value: "Meows and a vibrating purr you can feel" },
+          { label: "Switch", value: "On, Mute and Off, underneath the belly flap" },
+          { label: "Batteries", value: "Four 1.5 V C alkaline batteries, included" },
+          { label: "Connection", value: "No app, Wi-Fi or subscription" },
         ],
       },
     ],
     skuNote:
-      "Read from the Amazon listing B017JQQ00Q on 8 August 2026, sold by Ageless Innovation LLC at $159. A VARIANT FAMILY: the cat is sold in several colourways and there is a dog as well, so Manufacturer Part Number 'B7594' and Included Components 'Silver Cat' are what pin this to the Silver with White Mitts.",
-    lastReviewed: "2026-08-08",
+      "Manufacturer FAQ and Silver Cat instructions checked in December 2026. The Amazon US button points to Silver with White Mitts (B017JQQ00Q).",
+    lastReviewed: "2026-12-07",
   },
-
 
   /* THE THREE WINBOTS UNMERGED, 8 August 2026, at the owner's direction.
 

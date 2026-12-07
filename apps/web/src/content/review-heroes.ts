@@ -16,6 +16,11 @@ const art = (slug: string, alt: string): ReviewHeroArt => ({
 });
 
 const HEROES: Record<string, ReviewHeroArt> = {
+  "dolphin-nautilus-cc-plus": art("dolphin-nautilus-cc-plus", "The blue and black Dolphin Nautilus CC Plus Wi-Fi against a pool-tile backdrop"),
+  "betta-se-plus": art("betta-se-plus", "The Betta SE Plus solar skimmer from the front against a blue pool backdrop"),
+  "miko-3": art("miko-3", "Martian Red Miko 3 on a lilac backdrop"),
+  "joy-for-all-companion-pets": art("joy-for-all-companion-pets", "Silver Joy For All Companion Pet Cat with white paws on a sage backdrop"),
+
   moflin: art("moflin", "Silver Casio Moflin on a warm cream backdrop"),
   ropet: art("ropet", "White Ropet KAMOMO with blue eyes on a soft lilac backdrop"),
 

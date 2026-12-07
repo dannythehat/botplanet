@@ -38,34 +38,34 @@ export const VOICE_RULES: VoiceRule[] = [
     rule: "When we get something wrong, correct it in public, in the article, with the date.",
     why: "A correction buried in a changelog is a correction nobody reads. Printed in the paragraph where the mistake lived, it is the strongest trust signal on the page — and it costs nothing but pride.",
     example:
-      "We are being blunt about this because our own product copy claimed waterline cleaning for this robot until we checked it against the manufacturer's technical sheet on 3 August 2026. It was wrong, it is corrected, and if you were about to buy on the strength of that line, we would rather lose the sale than have you open the box and find a tide-mark still there.",
+      "We corrected an earlier claim about waterline cleaning on 3 August 2026 after checking Maytronics' specifications.",
   },
   {
     id: "name-the-gap",
     rule: "State what we could not find out. Give it a heading, not a footnote.",
     why: "Padding around an unknown is how every other site handles it. Naming the gap is more useful and takes fewer words, and it tells the reader exactly how much weight to put on the rest.",
     example:
-      "Where a manufacturer does not publish a figure, we say so rather than borrowing one from a review site that borrowed it from another review site.",
+      "We cannot tell you how long it will run without a top-up in your particular pool.",
   },
   {
     id: "so-what",
     rule: "Never leave a fact sitting there. Say what to do about it.",
     why: "A specification is not advice. The sentence after the fact is where the reader is actually served, and it is the sentence most reviews skip.",
     example:
-      "What to do with that information: if the waterline is genuinely your problem, you want a model that states waterline scrubbing explicitly in its own specification. Check that on the product page for the exact SKU you are buying.",
+      "The filter lifts out from the top. Rinse it after use because there is no full-filter alert.",
   },
   {
     id: "plain-over-clever",
     rule: "Short words. Concrete nouns. No adjective doing a fact's job.",
     why: "\"Powerful suction\" is a mood. \"Two passive brushes, not driven\" is a fact a reader can act on. Every adjective that replaces a measurement is a small lie.",
-    example: "Two, described by Maytronics as a Combine Brush. Note that this is a passive brush arrangement rather than an actively driven scrubbing brush.",
+    example: "A 200-micron mesh basket catches the debris. Lift it out.",
   },
   {
     id: "no-fake-balance",
     rule: "Have an opinion. A pro for every con is not fairness, it is cowardice.",
     why: "Symmetrical pros and cons are the house style of every site that has nothing to say. If a machine is worse, say it is worse and say for whom.",
     example:
-      "A corded floor-and-wall cleaner that does a specific job reliably and does not pretend to do more.",
+      "Buy the Nautilus CC Plus Wi-Fi for regular floor and wall cleaning if a cord isn't a problem. Spend elsewhere if waterline scrubbing is the job.",
   },
 ];
 

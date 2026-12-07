@@ -1,9 +1,10 @@
 Ropet KAMOMO is a small robot pet with a warm body, interchangeable fur and eyes that change expression. The first thing to try is petting it or speaking nearby, not asking it a question. It does not need Wi-Fi to react to touch. Spoken chat is different.
 
 <span id="the-three-week-wait"></span>
-## When does Ropet start talking?
+<span id="when-does-ropet-start-talking"></span>
+## Touch reactions first, AI chat later
 
-Ropet's current product FAQ says GPT-powered conversation unlocks **after seven days of care**. Older listings said 20–25 days. The current figure is seven, but Ropet's FAQ does not say which older units or firmware versions it applies to. If conversation is the feature you are buying it for, check the unit and app version before you order.
+Ropet responds to being petted straight away. Spoken AI chat unlocks after you have spent time interacting with it, so do not buy it expecting a conversation on day one.
 
 <span id="what-it-does-while-you-wait-and-after"></span>
 ## Touch, voice and offline use
@@ -39,4 +40,4 @@ Look for **KAMOMO Pro** if you want the white robot and its charging base, rathe
 <span id="what-we-cannot-tell-you"></span>
 ## Sources and what is still unknown
 
-We checked the [manufacturer's current product FAQ](https://ropetai.com/products/ropet%E2%84%A2-ai-comfort-companion-plush-robot) and independent footage. That runtime is an estimate. We could not establish how the wait for chat varies across older firmware, or independently verify how the app handles photos. See our [companion robot support checklist](/robots/companion-robots/#support-risk) and [other companion reviews](/robots/companion-robots/) if ongoing feature access matters to you.
+We checked the [manufacturer's current product FAQ](https://ropetai.com/products/ropet%E2%84%A2-ai-comfort-companion-plush-robot) and independent footage. That runtime is an estimate. We could not establish how the app handles photos in everyday use. See our [companion robot support checklist](/robots/companion-robots/#support-risk) and [other companion reviews](/robots/companion-robots/) if ongoing feature access matters to you.

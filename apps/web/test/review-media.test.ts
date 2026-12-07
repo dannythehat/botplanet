@@ -23,7 +23,10 @@ describe("review media registry", () => {
   });
 
   it("keeps guide-only dog media distinct from the existing Companion Pet Cat review", () => {
-    expect(reviewMediaFor("joy-for-all-companion-pets")).toBeUndefined();
+    const cat = reviewMediaFor("joy-for-all-companion-pets");
+    expect(cat?.gallery[0].alt).toContain("Cat");
+    expect(cat?.video?.id).not.toBe(dogGuideMedia.joy.video?.id);
+    expect(cat?.video?.id).toBe("xHSlqO0F17s");
     expect(Object.keys(dogGuideMedia).sort()).toEqual(["joy", "puppypi"]);
     for (const media of Object.values(dogGuideMedia)) {
       expect(media.gallery).toHaveLength(3);

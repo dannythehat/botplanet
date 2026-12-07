@@ -1,0 +1,70 @@
+[
+  {
+    "slug": "beatbot-aquasense-3-sora-neo-r",
+    "headline": "Beatbot’s AquaSense 3 and Sora Neo R solve different pool problems",
+    "description": "One checks for missed debris. The other floats back to the edge for retrieval. Here’s what Beatbot has confirmed for US buyers.",
+    "category": "Pool robots",
+    "published": "2026-12-07",
+    "image": {
+      "src": "/media/blog/beatbot-aquasense-3-sora-neo-r.webp",
+      "alt": "Dark AquaSense 3 and blue Sora Neo R pictured side by side in water",
+      "credit": "BotPlanet artwork with product photography from Beatbot’s press announcement",
+      "creditUrl": "https://www.prnewswire.com/news-releases/beatbot-unveils-worlds-first-in-pool-sense-to-act-pool-cleaner-alongside-a-segment-exclusive-dual-pump-cleaner-with-autonomous-surface-return-302942187.html"
+    },
+    "sections": [
+      { "heading": "", "paragraphs": [
+        "Beatbot showed two cordless pool cleaners in November: the AquaSense 3, which uses a camera to spot debris, and the Sora Neo R, designed primarily for above-ground pools. The choice comes down to two different frustrations: a leaf the cleaner missed, or a heavy robot that’s awkward to retrieve."
+      ] },
+      { "heading": "AquaSense 3 checks the floor again", "paragraphs": [
+        "Beatbot says the AquaSense 3 maps the floor, targets debris it sees and does a final camera check that can send it back to a missed spot. There’s also a shorter mode for visible debris when you don’t want to run the full floor cycle.",
+        "If you have a sun shelf, measure its depth first. Beatbot says the AquaSense 3 can clean compatible ledges in about seven inches of water. It does not skim floating leaves off the surface."
+      ] },
+      { "heading": "Sora Neo R floats back for pickup", "paragraphs": [
+        "Beatbot is aiming this model at above-ground pools and simple, flat-bottom in-ground pools. The company says it rises when the cycle ends or the battery runs low, then parks at the edge for retrieval. If you have to lift a cleaner over a raised wall, that’s the feature worth watching.",
+        "Both US previews were marked coming soon when we checked. Beatbot lists a $599 suggested US price for the Sora Neo R but gives no US price or shipping date on the AquaSense 3 preview. The cleaning and retrieval features above are Beatbot’s claims, not our test results."
+      ] }
+    ],
+    "sources": [
+      { "label": "Beatbot’s 18 November announcement", "href": "https://www.prnewswire.com/news-releases/beatbot-unveils-worlds-first-in-pool-sense-to-act-pool-cleaner-alongside-a-segment-exclusive-dual-pump-cleaner-with-autonomous-surface-return-302942187.html" },
+      { "label": "AquaSense 3 US preview", "href": "https://beatbot.com/pages/aquasense-3" },
+      { "label": "Sora Neo R US preview", "href": "https://beatbot.com/pages/sora-neo-r" },
+      { "label": "Beatbot’s AquaSense 3 explainer", "href": "https://beatbot.com/blogs/buying-guide/beatbot-aquasense-3-robotic-pool-cleaner" }
+    ],
+    "related": [
+      { "label": "Best robotic pool cleaners", "href": "/best-robots/robotic-pool-cleaners/", "description": "Compare options you can buy now." },
+      { "label": "Above-ground pool cleaners", "href": "/best-robots/robotic-pool-cleaners/above-ground-pools/", "description": "See when a simpler floor cleaner is enough." }
+    ]
+  },
+  {
+    "slug": "miko-3-role-play",
+    "headline": "How to try Miko 3’s short Role Play stories",
+    "description": "Miko’s December help guide shows how to start a voice-led story. Here’s what children do in a session and what to check before you buy.",
+    "category": "Companion robots",
+    "published": "2026-12-07",
+    "image": {
+      "src": "/media/blog/miko-3-role-play.webp",
+      "alt": "Martian Red Miko 3 on an illustrated stage with speech bubbles and stars",
+      "credit": "BotPlanet artwork with product photography from Miko",
+      "creditUrl": "https://miko.ai/products/miko-3"
+    },
+    "sections": [
+      { "heading": "", "paragraphs": [
+        "Miko published a help guide for Role Play on the Miko 3 on 4 December. It describes short, voice-led stories where children talk to a character and figure out what to do next. That’s the date of the instructions, not a confirmed release date for the feature."
+      ] },
+      { "heading": "What a session looks like", "paragraphs": [
+        "Miko says the stories take two to four minutes. An ice-cream-shop chef or an ocean explorer is pitched at the younger end. Older children can try running a pizza shop or solving a detective scenario. The child answers aloud as the scene unfolds, rather than watching a story play on the screen."
+      ] },
+      { "heading": "How to open Role Play", "paragraphs": [
+        "Ask Miko 3 to open Role Play, or find it under Apps on the robot. Pick a story the child already likes and try a round together. A quick conversation will tell you more about whether they enjoy it than the number of activities in the catalogue.",
+        "If you’re buying Miko 3 specifically for Role Play, check that it’s available on the unit and plan you’re considering. Miko’s guide explains how to open it but doesn’t say whether it requires Miko Max."
+      ] }
+    ],
+    "sources": [
+      { "label": "Miko’s Role Play guide, 4 December", "href": "https://help.miko.ai/hc/en-us/articles/35430538969373-How-to-Use-Role-Play-on-Miko-3" }
+    ],
+    "related": [
+      { "label": "Miko 3 review", "href": "/robots/companion-robots/miko-3/", "description": "See which activities are included without Miko Max." },
+      { "label": "Sphero indi review", "href": "/robots/educational-coding-robots/sphero-indi/", "description": "An alternative for children who’d rather build a route than talk to a robot." }
+    ]
+  }
+]

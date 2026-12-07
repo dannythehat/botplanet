@@ -672,9 +672,7 @@ export const EDITORIAL: Record<string, EditorialContent> = {
     metaDescription:
       "A wire free robot lawn mower is three navigation technologies sold under one label, and " +
       "tree cover decides between them. When a cable is still better.",
-    standfirst:
-      "Wire-free is worth paying for when your lawn is going to change, and worth skipping when it is not. " +
-      "The three systems sold under that label behave differently under trees, which is the thing that actually decides it.",
+    standfirst: "Choose by tree cover, lawn edges and where the mower needs to travel. RTK, cameras and LiDAR solve different problems.",
     image: {
       src: "/media/editorial/wire-free-mowers.webp",
       alt:
@@ -688,39 +686,30 @@ export const EDITORIAL: Record<string, EditorialContent> = {
       {
         q: "Is there a robot lawn mower without boundary wire?",
         a:
-          "Several, and they use one of three systems. RTK satellite pairs a receiver on the mower with a fixed antenna on the house " +
-          "and holds a line to a few centimetres. Camera-based machines read the edge of the grass visually. LiDAR builds a laser map " +
-          "of solid objects around it. Satellite systems need a clear view of the sky; the other two do not.",
+          "A wire-free mower can use RTK positioning, cameras, LiDAR or a combination. Some RTK kits use an antenna at home; others use a network service.",
       },
       {
         q: "Do wire-free robot mowers work under trees?",
         a:
-          "Camera and LiDAR systems do. Satellite systems, which is most of what is sold, lose accuracy under a canopy and will " +
-          "usually stop and report an error rather than mow blind. If mature trees cover much of the lawn, a boundary wire is more " +
-          "dependable than an RTK machine costing several times as much.",
+          "Cameras and LiDAR do not rely on overhead satellite reception. Check the exact model’s instructions for shade, lighting and mapping. Tree cover can interrupt GNSS reception on RTK models.",
       },
       {
         q: "How accurate is RTK on a robot mower?",
         a:
-          "A few centimetres with a clear sky, which is close enough to mow to a border without a physical edge. Manufacturers publish " +
-          "that figure and not the one that matters more: what happens when the fix degrades. Expect a machine that halts rather than " +
-          "one that wanders, and expect to fetch it.",
+          "RTK can improve positioning to centimetre scale with good reception. Check how the model behaves when reception drops, and keep the setbacks required in the manual.",
       },
       {
         q: "Is wire-free worth the extra money?",
         a:
-          "If you rearrange your garden, or it splits into separate zones, yes — moving a boundary becomes a line you drag on a phone " +
-          "instead of an afternoon with a pegging tool. For a small rectangle you have no plans to change, no. The cut is identical " +
-          "either way, because navigation decides where the machine goes rather than what it does to the grass.",
+          "It can be worth it if your borders change or you have several mowing zones. A fixed, simple lawn can be a better fit for a wired mower.",
       },
       {
         q: "Can I add wire-free navigation to a wired mower?",
         a:
-          "No. The navigation system is designed into the machine, and no manufacturer sells an upgrade. Buying a wired mower is a " +
-          "decision about the next several years of that lawn, which is why the tree question is worth settling before you order.",
+          "Check the exact model. You cannot assume that a wired mower can be converted by changing an app setting.",
       },
     ],
-    lastReviewed: "2026-08-06",
+    lastReviewed: "2026-12-07",
   },
 
   /* ------------------------------------------------------------------
@@ -809,9 +798,7 @@ export const EDITORIAL: Record<string, EditorialContent> = {
     metaDescription:
       "The best robot lawn mower for hills is decided by gradient, the one constraint you cannot " +
       "work around. How to measure yours, and when the answer is none.",
-    standfirst:
-      "Measure the gradient before you shop for anything else. Area you can compromise on and navigation you can choose, " +
-      "but a machine that cannot hold your bank will never learn to.",
+    standfirst: "Measure the steepest spot and the edge separately. A mower can be rated to climb a bank but not turn safely at its boundary.",
     image: {
       src: "/media/editorial/mowers-for-hills.webp",
       alt:
@@ -825,40 +812,30 @@ export const EDITORIAL: Record<string, EditorialContent> = {
       {
         q: "What slope can a robot lawn mower handle?",
         a:
-          "Ratings run from modest gradients at the budget end to around 45 per cent on machines built for it, and the figure is " +
-          "always measured on dry grass. Wet grass carries roughly two-thirds of the traction, so buy at least ten percentage points " +
-          "of headroom above the steepest metre of your lawn rather than above its average.",
+          "It depends on the mower and where the slope is. Some all-wheel-drive models quote up to 80% in the mowing area, with separate installation limits at the edge.",
       },
       {
         q: "How do I measure the slope of my lawn?",
         a:
-          "Run a straight plank up the bank, put a spirit level on it, and measure the drop at one end against the plank's length. " +
-          "Rise divided by run, times a hundred, gives you per cent. A phone inclinometer laid on the same plank does it faster. " +
-          "Check which unit a manufacturer quotes, because 35 degrees and 35 per cent are different hills.",
+          "Hold a straight board horizontally against the slope. Divide the vertical drop at the low end by the board’s horizontal length, then multiply by 100. Measure both the mowing area and its boundary.",
       },
       {
         q: "Do robot lawn mowers work on hills at all?",
         a:
-          "On a bank you can walk across comfortably, yes. Above roughly 50 per cent on any part of the lawn, nothing in this " +
-          "category is a safe bet and a strimmer on a pole is the honest tool. A terraced garden with retaining walls between levels " +
-          "is a multi-zone problem before it is a gradient one.",
+          "Yes, where the model is rated for the measured slope and the surface conditions. Steps, retaining walls and drop-offs are separate problems, not just gradients.",
       },
       {
         q: "What makes a robot mower climb better?",
         a:
-          "Wheel tread and diameter, weight over the driven wheels, and whether all four wheels drive. The first is visible in a " +
-          "photograph, which makes it the easiest thing to check before you buy. Light machines with smooth tyres slip regardless of " +
-          "what the specification claims.",
+          "All-wheel drive and suitable tyres can help with traction. Use the manufacturer’s inside-area and boundary ratings instead of deciding from wheel appearance alone.",
       },
       {
         q: "Why does my robot mower scalp the lawn on the slope?",
         a:
-          "The deck rides differently going downhill and a low cutting height takes the crown off the bank. Setting the height about " +
-          "ten millimeters above what you use on the flat fixes most of it. Bald patches where the wheels sit are a different problem " +
-          "— that is slip, and it means the machine is at or past its gradient limit.",
+          "Check whether the deck is catching on a crest or the wheels are slipping. Leave steep or wet areas out of the mowing plan if they are beyond the model’s installation limits.",
       },
     ],
-    lastReviewed: "2026-08-06",
+    lastReviewed: "2026-12-07",
   },
 
   /* ------------------------------------------------------------------
@@ -1142,9 +1119,7 @@ export const EDITORIAL: Record<string, EditorialContent> = {
     metaDescription:
       "The best robot lawn mower for each job, ranked on the two numbers that rule " +
       "machines out: how much grass you have, and how steep the worst bit is.",
-    standfirst:
-      "Two measurements settle this category and neither is a feature: the square footage of your lawn, and the gradient of its worst slope. " +
-      "Get those and the six machines below shorten to about two.",
+    standfirst: "Measure how much grass you mow and how steep it gets. Then compare six options for level lawns, banks, awkward shapes and tree cover.",
     /* Its own hero since 11 August. It borrowed the lawn hub's until then,
        which meant the hub and the shortlist opened on the same picture. The
        slope is deliberate: this page rules machines out on area and gradient,
@@ -1162,50 +1137,38 @@ export const EDITORIAL: Record<string, EditorialContent> = {
       {
         productSlug: "worx-landroid-vision-wr320",
         award: "Best overall",
-        why:
-          "Half an acre of rated area at a price the rest of this list does not approach — the next cheapest machine rated for the same ground costs nearly two and a half times as much. Camera navigation with no antenna to mount and no wire to bury, which removes the installation day that puts most people off this category.",
-        wrongFor:
-          "Any slope past 30%, which is outside its rating — and anyone who wants a published runtime figure before spending that much outdoors, because WORX does not print one.",
+        why: "Rated for up to half an acre and does not need a buried perimeter wire. Check the model suffix: the WR320.1 Vision Cloud adds cloud RTK.",
+        wrongFor: "Slopes above 30%, or buyers who need a published runtime before choosing.",
       },
       {
         productSlug: "mammotion-luba-3-awd-1500h",
         award: "Best for a steep lawn",
-        why:
-          "Eighty per cent — 38.6 degrees — on all four driven wheels, navigating by LiDAR and cameras rather than satellites. Steep gardens are usually wooded gardens, and that pairing is what keeps working under a canopy. Two sizes, 0.37 and 0.75 of an acre.",
-        wrongFor:
-          "A flat lawn, where the all-wheel drive is dead weight you are financing and the WORX covers more ground for a fraction of the outlay.",
+        why: "Four-wheel drive and an 80% published mowing-area slope rating. Compare 1500H and 3000H capacity before ordering.",
+        wrongFor: "Mostly level lawns where you do not need all-wheel drive.",
       },
       {
         productSlug: "dreame-a3-awd-1000",
         award: "Best steep lawn under a quarter acre",
-        why:
-          "The same eighty per cent climb as the Mammotion for several hundred dollars less, on the same LiDAR-first navigation. If your slope is severe and your lawn is small, this is the cheaper of the only two machines that qualify.",
-        wrongFor:
-          "More than 10,764 sq ft, which is its ceiling — and any flat lawn, where the Segway covers a quarter acre for less.",
+        why: "Four-wheel drive and an 80% published slope rating for lawns up to 1,000 m² (10,764 sq ft).",
+        wrongFor: "More than about a quarter acre, or a steep edge beyond the maker’s installation limits.",
       },
       {
         productSlug: "husqvarna-automower-410iq",
         award: "Best for an awkwardly shaped lawn",
-        why:
-          "The only maker here that publishes its rated area twice — half an acre in a sensible shape, a quarter in an irregular one — which is the most honest specification in the category. Four years of warranty, against silence from most of this list.",
-        wrongFor:
-          "A bank of any seriousness: 45% inside the area and 15% at the boundary, against 80% for the two all-wheel-drive machines. And any budget the WORX would satisfy.",
+        why: "Separate ratings for simple and complex lawns make it easier to size for a layout with tight passages or several areas.",
+        wrongFor: "Over 45% inside the mowing area or over 15% at the boundary.",
       },
       {
         productSlug: "segway-navimow-i110n",
         award: "Best open quarter acre",
-        why:
-          "Network RTK with no antenna to mount and no subscription — Segway carries the cellular data cost, which nobody else here does. VisionFence handles obstacles on top of the positioning.",
-        wrongFor:
-          "A lawn under mature trees, where satellite positioning fails outright and no setting recovers it. Also anyone who cuts below two inches.",
+        why: "Network RTK removes the need to install an antenna at home. Good satellite reception is still important across the lawn.",
+        wrongFor: "A heavily shaded yard with weak reception, or turf you want to cut below two inches.",
       },
       {
         productSlug: "eufy-e15",
         award: "Best small lawn under trees",
-        why:
-          "Pure vision navigation: no boundary wire, no antenna, no satellites, so a canopy is not a problem and there is nothing to install. eufy publishes the cutting height range, the slope limit and the noise figure, which several makers here do not.",
-        wrongFor:
-          "More than 8,611 sq ft or any slope past 18 degrees — the tightest pair of limits in this list — and a lawn you like cut above three inches.",
+        why: "Camera navigation rather than satellite positioning makes it an option under trees where the lawn edge is clearly visible.",
+        wrongFor: "More than 800 m² (about 8,611 sq ft), or slopes past 18°.",
       },
     ],
     comparisonSlugs: [
@@ -1220,35 +1183,35 @@ export const EDITORIAL: Record<string, EditorialContent> = {
       {
         q: "What is the best robot lawn mower?",
         a:
-          "For a flat lawn up to half an acre, the WORX Landroid Vision WR320 — nothing else here is rated for that much ground at anywhere near the price. It is also the best robotic lawn mower here for anyone who wants nothing to install. For a steep lawn it is the Mammotion LUBA 3 AWD, or the Dreame A3 AWD 1000 if the lawn is under a quarter acre. Area and slope decide it before any feature does.",
+          "For mostly level lawns up to half an acre, start with the WORX Landroid Vision WR320. For a steep lawn, compare the Dreame A3 AWD 1000 and the larger Mammotion LUBA 3 AWD sizes against your measured area and slope.",
       },
       {
         q: "What size robot lawn mower do I need?",
         a:
-          "Measure your lawn in square feet and buy a machine rated above it. A rated area is a ceiling rather than a target: a mower rated for less ground than you have does not cut more slowly, it never finishes. Half an acre is 21,780 sq ft and a quarter is 10,890, and every machine here publishes its own figure.",
+          "Measure the grass, not your whole plot. Half an acre is 21,780 square feet and a quarter is 10,890. Keep some room below the rated maximum if the lawn is divided or irregular.",
       },
       {
         q: "Do robot lawn mowers work on slopes?",
         a:
-          "Up to their published gradient and not past it. The two all-wheel-drive machines here claim eighty per cent — about 38.6 degrees — and the rest sit between eighteen degrees and forty-five per cent. Go and look at the steepest part of your lawn: if a wheelbarrow feels unwise you are above thirty per cent, and most of this list is already out.",
+          "Some do. Compare your steepest section with the mowing-area rating, and your perimeter with the separate boundary limit in the manual.",
       },
       {
         q: "Do I still need a boundary wire?",
         a:
-          "Not for any machine on this list. Three navigate by satellite positioning, two by camera and one by LiDAR, and none needs a cable buried around the perimeter. What that trades away is different per machine: satellite positioning fails under trees, and camera navigation depends on being able to see.",
+          "It depends on the model and lawn. This shortlist includes wire-free options. Some use satellite positioning, some cameras, and some add LiDAR or offer a wired fallback.",
       },
       {
         q: "Will a robot mower cut right up to the edge?",
         a:
-          "No, and no maker publishes how close in inches. A round or square deck cannot reach against a wall, a fence or a border, so a margin is left everywhere the lawn meets something solid. Plan on a strimmer a few times a season whichever machine you buy.",
+          "Most leave a strip against walls, posts and raised borders. A flush path may give the machine room to mow closer. Plan to trim where it cannot reach.",
       },
       {
         q: "Where can I read the full robot lawn mower reviews?",
         a:
-          "Every mower ranked here has its own review with the manufacturer's published figures, what we could not establish, and who should not buy it. The comparison table puts them side by side on the specifications that actually differ.",
+          "Each pick links to its full model review. The comparison table puts the six options side by side.",
       },
     ],
-    lastReviewed: "2026-08-11",
+    lastReviewed: "2026-12-07",
   },
 
   /* ------------------------------------------------------------------

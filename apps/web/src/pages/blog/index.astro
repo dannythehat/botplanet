@@ -1,0 +1,38 @@
+---
+export const prerender = true;
+import Base from '../../layouts/Base.astro';
+import { BLOG_PATH, BLOG_POSTS, blogPath, blogDate } from '../../content/blog';
+import { breadcrumbsFor } from '../../lib/routing';
+import { itemListSchema, webPageSchema } from '../../lib/seo';
+import '../../styles/blog.css';
+const title = 'AI Robot News';
+const description = 'New robots, software updates and the changes that matter if you’re buying one.';
+---
+<Base title={title} description={description} path={BLOG_PATH} ogImage={BLOG_POSTS[0]?.image.src} breadcrumbs={breadcrumbsFor(BLOG_PATH)} schema={[
+  webPageSchema({ path: BLOG_PATH, name: title, description, type: 'CollectionPage' }),
+  itemListSchema(BLOG_POSTS.map(post => ({ name: post.headline, path: blogPath(post.slug) })), title),
+]}>
+  <div class="bp-news">
+    <header class="bp-news-intro">
+      <p class="bp-news-kicker">BotPlanet / News</p>
+      <h1>{title}</h1>
+      <p>{description}</p>
+    </header>
+    <section class="bp-news-grid" aria-label="Latest stories">
+      {BLOG_POSTS.map((post, index) => (
+        <article class:list={['bp-news-card', { 'bp-news-lead': index === 0 }]}>
+          <a class="bp-news-card-link" href={blogPath(post.slug)}>
+            <img src={post.image.src} alt={post.image.alt} width="1200" height="675"
+              loading={index === 0 ? 'eager' : 'lazy'} fetchpriority={index === 0 ? 'high' : undefined} decoding="async" />
+            <div class="bp-news-card-copy">
+              <p class="bp-news-meta"><span>{post.category}</span> <time datetime={post.published}>{blogDate(post.published)}</time></p>
+              <h2>{post.headline}</h2><p>{post.description}</p>
+              <span class="bp-news-read" aria-hidden="true">Read the story →</span>
+            </div>
+          </a>
+        </article>
+      ))}
+    </section>
+    <p class="bp-news-tail">Shopping now? <a href="/guides/">Browse the robot buying guides.</a></p>
+  </div>
+</Base>

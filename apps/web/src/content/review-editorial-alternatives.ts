@@ -17,6 +17,23 @@ const emo = (reason: string): EditorialAlternative => ({
 });
 
 const ALTERNATIVES: Record<string, readonly EditorialAlternative[]> = {
+  "dolphin-nautilus-cc-plus": [
+    { name: "WYBOT C1", href: "/robots/robotic-pool-cleaners/wybot-c1/", reason: "for cordless floor, wall and waterline cleaning." },
+    { name: "Bublue Bubot 800P", href: "/robots/robotic-pool-cleaners/bublue-bubot-800p/", reason: "if you want a corded cleaner that includes the waterline." },
+  ],
+  "betta-se-plus": [
+    { name: "Dolphin Nautilus CC Plus Wi-Fi", href: "/robots/robotic-pool-cleaners/dolphin-nautilus-cc-plus/", reason: "for corded floor and wall cleaning." },
+    { name: "Aiper EcoSurfer S2", href: "/robots/robotic-pool-cleaners/aiper-ecosurfer-s2/", reason: "to compare another solar skimmer with app controls." },
+  ],
+  "miko-3": [
+    { name: "Sphero indi", href: "/robots/educational-coding-robots/sphero-indi/", reason: "for screen-free coding with colour cards." },
+    { name: "Makeblock mBot", href: "/robots/educational-coding-robots/makeblock-mbot/", reason: "if they’d rather build and code a robot." },
+  ],
+  "joy-for-all-companion-pets": [
+    { name: "Casio Moflin", href: "/robots/companion-robots/moflin/", reason: "for a smaller plush companion that changes how it responds over time." },
+    eilik("for a touch-responsive desk character with an animated face."),
+  ],
+
   moflin: [
     loona("if you want a robot pet that moves around the room."),
     { name: "Ropet KAMOMO", href: "/robots/companion-robots/ropet/", reason: "for animated eyes and optional spoken replies." },

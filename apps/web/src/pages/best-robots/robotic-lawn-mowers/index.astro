@@ -24,6 +24,7 @@
  * award.
  */
 import Base from "../../../layouts/Base.astro";
+import RobotActionVideo from "../../../components/RobotActionVideo.astro";
 import EditorialArticle from "../../../components/EditorialArticle.astro";
 import { editorialFor } from "../../../content/editorial";
 import { buildEditorialPage } from "../../../lib/editorial-page";
@@ -34,6 +35,7 @@ import { FOUNDER } from "../../../content/team";
 
 const PATH = "/best-robots/robotic-lawn-mowers/";
 const article = editorialFor(PATH)!;
+const guideHero = { src: "/media/editorial/lawn/shortlist.svg", alt: "Illustration of a robot mower crossing a measured lawn in parallel rows" };
 const { html, picks, comparison } = await buildEditorialPage(
   article,
   Astro.locals,
@@ -51,7 +53,7 @@ const lead = article.image?.src ?? null;
 /* An ImageObject per picture this page renders: the lead, then each figure
    the injector places. Built from the same list, so nothing is claimed in
    markup that a reader cannot see. */
-const renderedImages = [lead, ...(article.figures ?? []).map((f) => f.src)]
+const renderedImages = (article.figures ?? []).map((f) => f.src)
   .filter((src): src is string => Boolean(src))
   .map((src) => MEDIA_ASSETS.find((a) => a.src === src))
   .filter((a): a is NonNullable<typeof a> => Boolean(a?.width) && Boolean(a?.height));
@@ -64,8 +66,9 @@ const pageSchema = [
     dateModified: article.lastReviewed,
     authorName: FOUNDER.name,
     authorPath: FOUNDER.path,
-    image: lead ?? undefined,
+    image: guideHero.src,
   }),
+  imageObjectSchema({ path: guideHero.src, caption: guideHero.alt, width: 1200, height: 700 }),
   ...renderedImages.map((a) =>
     imageObjectSchema({ path: a.src, caption: a.altText ?? "", width: a.width!, height: a.height! }),
   ),
@@ -81,5 +84,17 @@ const pageSchema = [
   breadcrumbs={crumbs}
   schema={pageSchema}
 >
-  <EditorialArticle article={article} html={html} picks={picks} comparison={comparison} />
+  <EditorialArticle article={article} html={html} picks={picks} comparison={comparison} heroOverride={guideHero}>
+    <section slot="after-comparison" class="lawn-guide-video" aria-labelledby="e15-demo">
+      <h2 id="e15-demo">See the eufy E15 mow</h2>
+      <p>WeLoveTech’s footage shows the E15 mapping and cutting. The narration is in German.</p>
+      <RobotActionVideo model="eufy E15" video={{ id: "tnann1MKdzo", title: "Video review showing the eufy E15 mapping and mowing" }} />
+    </section>
+  </EditorialArticle>
 </Base>
+
+<style>
+  .lawn-guide-video { margin: 2rem auto; max-width: 46rem; padding: 1rem; border: 1px solid var(--border, #ffffff35); border-radius: .75rem; }
+  .lawn-guide-video h2 { margin: 0 0 .4rem; }
+  .lawn-guide-video p { margin: 0 0 .5rem; }
+</style>
