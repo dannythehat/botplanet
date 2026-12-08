@@ -123,7 +123,7 @@ const { html: body } = foldSections(linked, review.folds, import.meta.env.DEV);
 
 /* Answers the rule-outs from the catalogue. Commission and price cannot
    reach findAlternatives — see the note at the top of lib/alternatives.ts. */
-const lead = offers.find((o) => o.redirectKey) ?? null;
+const lead = loonaDirect ? null : (offers.find((o) => o.redirectKey) ?? null);
 // Keep the purchase route tied to the exact reviewed variant, even if a different
 // merchant becomes the leading offer. No guess or generic search CTA here.
 const quickPurchase = review.slug === "contixo-r3" ? {
@@ -330,7 +330,7 @@ const alternatives =
 {/* Fixed to the viewport, not the article flow — it has to survive every
     scroll position, which is the one thing nothing above it does. Renders
     nothing when there is no lead offer, same guard as the strips above. */}
-{!loonaDirect && lead?.redirectKey && (
+{lead?.redirectKey && (
   <StickyBuyBar productName={productName} retailerName={lead.retailerName} redirectKey={lead.redirectKey} />
 )}
 
