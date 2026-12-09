@@ -2,11 +2,7 @@ Eilik is a 230-gram desk robot with an OLED face, four servos and a great deal
 of character, sold for $139.99. It has no microphone conversation, no cloud
 account and no subscription.
 
-It also runs for about ninety minutes and carries a ninety-day warranty.
-
-Both of those numbers come from Energize Lab's own specification table, neither
-appears in the marketing, and together they are most of what separates a happy
-owner from a disappointed one.
+Eilik runs for about 90 minutes per charge. Energize Lab’s US store lists the standard blue and pink models at the same price and includes a 180-day limited warranty when you buy direct.
 
 ## The battery is the thing to know
 
@@ -23,14 +19,9 @@ companion that is simply present all day is imagining a different product.
 
 The port is USB-C and the input is 5 V 1 A, so it charges from anything.
 
-## The warranty is 90 days
+## Warranty when you buy direct
 
-Casio gives a year on the Moflin. Miko gives a year on the Miko 3. Energize Lab
-gives ninety days.
-
-At $139.99 that is a smaller exposure than it would be at $429, and it is still
-the shortest cover in the category. Anyone buying this as a Christmas present
-in November should know that the warranty runs out in February.
+Energize Lab lists a 180-day limited warranty from delivery for eligible hardware defects. The terms are on its [blue Eilik listing](https://store.energizelab.com/products/eilik).
 
 ## What it actually does
 
@@ -75,12 +66,7 @@ are four different things.
 
 ## Colors
 
-Energize Lab's own store sells Blue and Pink. Amazon carries more, and gold,
-silver, yellow, orange and green all get searched by name.
-
-Nothing about the machine changes with the color. There are also outfit sets
-from $9.90 if dressing it up is part of the appeal, which for a large part of
-this product's audience it plainly is.
+Blue and pink are the same standard robot. Pick the color you prefer; neither includes the AI Station.
 
 ## Who this is for
 
@@ -93,30 +79,10 @@ appearance. It suits an office desk. It suits anyone who has looked at a $429
 Moflin and wanted to spend a third of that to find out whether they like the
 idea at all.
 
-## Who should look elsewhere
+## When EMO or Loona is a better fit
 
-**Anyone who wants to talk to it.** The base robot does not converse. That is
-the AI Station at $99 more, and it should be priced in from the start rather
-than discovered later.
-
-**Anyone who wants it running all day.** Ninety minutes.
-
-**Anyone who wants a pet rather than a toy.** Eilik is expressive and it is not
-warm. For something to look after, Moflin is the honest alternative at three
-times the price.
-
-**Anyone who needs long warranty cover.** Ninety days is ninety days.
+Choose [Living.AI EMO](/robots/companion-robots/living-ai-emo/) if you want to use voice commands, or [Loona](/robots/companion-robots/loona/) if you want a robot pet that moves around the room. Standard Eilik reacts to touch but does not converse or roam.
 
 ## What we cannot tell you
 
-**How long the servos last.** Four moving parts on a $139.99 robot handled
-daily by design, and no maker publishes a cycle count.
-
-**Whether the app keeps being updated.** Energize Lab promises regular updates
-through its cross-platform software and has delivered them so far. Nothing
-guarantees that continues, and unlike Vector there is no subscription revenue
-funding it, which cuts both ways.
-
-**How the Amazon colors differ from the store's.** Energize Lab lists Blue and
-Pink; Amazon carries more, and we have not verified each one against the
-maker's catalogue.
+Energize Lab quotes about 90 minutes of use, but does not break that down by activity. Treat it as a rough guide, not a promise of 90 minutes of continuous games.

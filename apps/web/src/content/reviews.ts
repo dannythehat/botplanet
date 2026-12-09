@@ -2933,7 +2933,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
     title: "Eilik robot review",
     seoTitle: "Eilik Robot Review — The 1.5-Hour Battery Nobody Mentions",
     metaDescription:
-      "The Eilik robot: $139.99, real character, a 90-day warranty and 90 minutes " +
+      "The Eilik robot: $139.99, real character, a 180-day limited warranty and 90 minutes " +
       "of battery. What Eilik does, what the DQ adds, and whether two is better.",
     verdict:
       "The most personality per dollar in this category and the shortest battery life in it. Eilik is a desk toy that reacts to being touched and to another Eilik, with no subscription and no cloud account, and it runs for about ninety minutes between charges.",
@@ -2951,7 +2951,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
     },
     facts: [
       { label: "Battery", value: "1.5 h use, 1 h charge" },
-      { label: "Warranty", value: "90 days" },
+      { label: "Warranty", value: "180 days when bought direct" },
       { label: "Subscription", value: "None" },
       { label: "Weight", value: "230 g" },
     ],
@@ -2981,7 +2981,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
         heading: "Ownership",
         rows: [
           { label: "Subscription", value: "None — updates are free through the app" },
-          { label: "Warranty", value: "90 days" },
+          { label: "Warranty", value: "180 days when bought direct" },
           { label: "Account required", value: "No" },
           { label: "Maker", value: "Shenzhen Zhuneng Technology Co., Ltd. (Energize Lab)" },
         ],
@@ -2999,8 +2999,8 @@ export const REVIEWS: Record<string, ReviewContent> = {
       },
     ],
     skuNote:
-      "Hardware figures from store.energizelab.com/products/eilik and range pricing from the same store, both read 8 August 2026. Our buy button points at the base Eilik on Amazon (B0C2C9LJNQ) at $139.99, matching the maker's own price. The DQ has its own Amazon listing and is not sold here.",
-    lastReviewed: "2026-08-08",
+      "The buying links go to the standard blue and pink Eilik in Energize Lab’s US store. The DQ is a separate edition, and the AI Station is an optional add-on.",
+    lastReviewed: "2026-12-08",
   },
 
   /* Loona. KEYi's own site is JavaScript-rendered and could not be

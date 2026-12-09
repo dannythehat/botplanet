@@ -74,6 +74,7 @@ const heroArt = reviewHeroFor(review.slug);
 const sameVideo = Boolean(reviewMedia?.video && review.video?.url.endsWith(`/${reviewMedia.video.id}`));
 const isMoflin = review.slug === "moflin";
 const loonaDirect = review.slug === "loona";
+const eilikDirect = review.slug === "eilik";
 const dogPhotoHero = review.categorySlug === "robot-dogs" &&
   review.eyebrow === "Researched · not hands-on tested";
 
@@ -120,7 +121,7 @@ const { html: body } = foldSections(linked, review.folds, import.meta.env.DEV);
 
 /* Answers the rule-outs from the catalogue. Commission and price cannot
    reach findAlternatives — see the note at the top of lib/alternatives.ts. */
-const lead = loonaDirect ? null : (offers.find((o) => o.redirectKey) ?? null);
+const lead = loonaDirect || eilikDirect ? null : (offers.find((o) => o.redirectKey) ?? null);
 // Keep the purchase route tied to the exact reviewed variant, even if a different
 // merchant becomes the leading offer. No guess or generic search CTA here.
 const quickPurchase = review.slug === "contixo-r3" ? {
@@ -162,6 +163,20 @@ const alternatives =
 {/* Before the long read, not after it: the reader who only wants the answer
     gets it here, and the reader who wants the reasoning scrolls on. */}
 {loonaDirect && <p><a href="#buy">Compare new and refurbished Loona</a></p>}
+{eilikDirect && (
+  <section class="bp-buy" id="buy" aria-labelledby="buy-heading">
+    <div class="bp-buy__plate">
+      <p class="bp-buy__eyebrow">Where to buy</p>
+      <h2 id="buy-heading">Standard Eilik</h2>
+      <p>Energize Lab lists both colors at <strong>$139.99</strong> in its US store, with a 180-day limited warranty. These are the standard touch-responsive robots, without the separate AI Station.</p>
+      <div class="eilik-offers">
+        <a class="bp-buy__cta" href="https://store.energizelab.com/products/eilik" target="_blank" rel="noopener">See blue Eilik at Energize Lab</a>
+        <a class="bp-buy__cta" href="https://store.energizelab.com/products/eilik-pink" target="_blank" rel="noopener">See pink Eilik at Energize Lab</a>
+      </div>
+      <p>US price checked 8 December 2026.</p>
+    </div>
+  </section>
+)}
 {snapshot && (
   <BotMatchSnapshot snapshot={snapshot} productName={productName} categorySlug={review.categorySlug} />
 )}
@@ -280,7 +295,7 @@ const alternatives =
       <p>US prices checked 7 December 2026. Confirm price and delivery with KEYi.</p>
     </div>
   </section>
-) : <BuyBox productName={productName} offers={offers} image={review.image ?? null} alternative={alternative} />}
+) : (!eilikDirect && <BuyBox productName={productName} offers={offers} image={review.image ?? null} alternative={alternative} />)}
 
 
 <SpecTable
@@ -518,4 +533,9 @@ const alternatives =
   .loona-offers h3 { margin-top: 0; }
   .loona-offers .bp-buy__cta { max-width: 100%; }
   @media (min-width: 760px) { .loona-offers { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>
+
+<style>
+  .eilik-offers { display: flex; flex-wrap: wrap; gap: .75rem; }
+  .eilik-offers .bp-buy__cta { max-width: 100%; }
 </style>

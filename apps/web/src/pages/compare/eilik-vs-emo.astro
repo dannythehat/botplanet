@@ -11,13 +11,6 @@
  * to resolve "eilik-vs-emo" as a category slug and return a 404. Astro gives a
  * static path precedence over a dynamic one, so this file is the answer.
  *
- * THE VERDICT IS NOT A COIN TOSS AND IT IS NOT A SALE. One of these two has a
- * buy button on this site and the other does not, and the page says why in the
- * first screen rather than burying it: the EMO listings on Amazon US are a
- * different brand's, so we route nobody to them. That is the single most useful
- * thing a reader arriving on this question can be told, and it happens to be
- * the thing an affiliate page would be most tempted to leave out.
- *
  * FAQ SCHEMA COMES FROM THE QUESTIONS THIS PAGE VISIBLY ANSWERS. The three
  * below are rendered on the page in the same words. Nothing is emitted that a
  * reader cannot read.
@@ -34,7 +27,7 @@ import "../../styles/prose.css";
 
 const PATH = "/compare/eilik-vs-emo/";
 const crumbs = breadcrumbsFor(PATH);
-const LAST_REVIEWED = "2026-08-09";
+const LAST_REVIEWED = "2026-12-08";
 
 const HERO = "/media/companion/emo-vs-eilik/hero.webp";
 const heroAsset = MEDIA_ASSETS.find((a) => a.src === HERO);
@@ -45,18 +38,12 @@ const FAQ = [
   {
     q: "Which is better, Eilik or EMO?",
     a:
-      "Eilik, for most people, and the reason is availability rather than personality. Both are " +
-      "expressive desk robots at a similar price. Eilik can be bought from a listing whose own " +
-      "fields say Energize Lab. The EMO listings on Amazon US say EMOPET, not Living.AI, so the " +
-      "safer route to a genuine EMO is Living.AI's own store — which is slower and costs more.",
+      "Choose standard Eilik for touch reactions and animations without voice commands. Choose Living.AI EMO if you want a robot that walks around your desk and responds to voice. Buy each from its maker to avoid similarly named listings.",
   },
   {
     q: "Is the EMO on Amazon a real Living.AI EMO?",
     a:
-      "We could not establish that it is. The listing we were asked to check gives its brand and " +
-      "its manufacturer as EMOPET, sells at $419 against Living.AI's own $369 for the same " +
-      "configuration, and Living.AI staff say on their own forum that their store is the only " +
-      "place they can vouch for. We carry no buy button for EMO on that evidence.",
+      "We could not verify the EMOPET listing we checked on Amazon US as a genuine Living.AI EMO. Check the maker’s own store for the Living.AI model and current price.",
   },
   {
     q: "Do either of them need a subscription?",
@@ -72,7 +59,7 @@ const pageSchema = [
     path: PATH,
     name: TITLE,
     description:
-      "Two expressive desk robots at a similar price. Which one to buy, which one to skip, and why only one of them has a buy button here.",
+      "Compare touch-responsive Eilik with voice-controlled Living.AI EMO, and find the standard Eilik at its maker’s US store.",
   }),
   articleSchema({
     headline: TITLE,
@@ -101,7 +88,7 @@ const pageSchema = [
 
 <Base
   title="Eilik vs EMO — Which Desk Robot Is Better? | BotPlanet"
-  description="Eilik vs EMO on price, personality and whether you can buy a genuine one. Only one of the two has a buy button here, and this page says why."
+  description="Eilik vs EMO on touch, voice commands, movement and where to buy the genuine desk robots."
   breadcrumbs={crumbs}
   schema={pageSchema}
   ogImage={HERO}
@@ -112,10 +99,7 @@ const pageSchema = [
     <span class="eyebrow">Head to head</span>
     <h1 class="bp-vs-head__h1">{TITLE}</h1>
     <p class="bp-vs-head__stand">
-      Two small robots that sit on a desk and react to you, within about eighty dollars of each
-      other. The specification difference is real but it is not what decides this. What decides it
-      is that one of them can be bought with confidence from a mainstream retailer and the other
-      cannot.
+      Eilik reacts to touch. EMO walks around your desk and responds to voice. That’s the difference I’d buy on.
     </p>
     {heroAsset && (
       <figure class="bp-vs-head__hero">
@@ -137,45 +121,32 @@ const pageSchema = [
   <article class="bp-prose">
     <h2 id="the-answer">The short answer</h2>
     <p>
-      <strong>Buy the Eilik.</strong> Not because it is the better robot on paper — that is closer
-      than either side's marketing suggests — but because you can order one and be reasonably sure
-      what arrives. Eilik sells on Amazon US under a listing whose own brand field reads Energize
-      Lab, which is the company that makes it.
+      <strong>Choose Eilik</strong> for touch reactions and animations without a login or subscription. Energize Lab lists the standard robot at <strong>$139.99</strong> in blue or pink. You don’t need the separate AI Station for touch play.
     </p>
+    <ul>
+      <li><a href="https://store.energizelab.com/products/eilik" target="_blank" rel="noopener">See blue Eilik at Energize Lab</a></li>
+      <li><a href="https://store.energizelab.com/products/eilik-pink" target="_blank" rel="noopener">See pink Eilik at Energize Lab</a></li>
+    </ul>
     <p>
-      EMO is the more capable machine and the harder one to buy safely. Searching for it on Amazon
-      US returns EMOPET and a run of similarly named desk robots. On 9 August 2026 we checked the
-      specific listing readers keep sending us. Its brand field and its manufacturer field both read
-      EMOPET. It asks $419 for what its own model number calls EMO GO HOME, where Living.AI's own
-      store sells that configuration for $369 — fifty dollars above the maker, which is the wrong
-      direction for an authorised reseller. And Living.AI's staff, posting on Living.AI's own forum,
-      describe their store as the only legitimate place to buy one.
-    </p>
-    <p>
-      So: <strong>we carry a buy button for Eilik and none for EMO.</strong> If you want an EMO, buy
-      it from living.ai directly and check the box says Living.AI before you accept it.
+      <strong>Choose EMO</strong> if you want voice commands and a robot that walks around the desk. Check our <a href="/robots/companion-robots/living-ai-emo/">Living.AI EMO review</a> for the differences between the standard and GO HOME versions.
     </p>
 
     <h2 id="what-they-actually-do">What each one actually does</h2>
     <p>
-      <strong>Eilik</strong> is a pair of robots pretending to be one product. A single unit is
-      expressive enough on a desk, but the thing it is built around is two of them reacting to each
-      other — they bicker, they high-five, and that is genuinely the pitch. It has arms, which
-      nothing else at this price does. Energize Lab sells it in several colourways and alongside a
-      DQ variant, an AI Station, a Panxer and an Eiliko, which is worth knowing before you search:
-      the range is wider than the product.
+      <strong>Eilik</strong> stays in one spot. Touch it and it responds with expressions and
+      gestures. It works on its own; put two side by side and they can react to each other.
+      Standard Eilik does not respond to voice without the separately sold AI Station.
     </p>
     <p>
-      <strong>EMO</strong> walks. It has legs, it moves around a desk under its own power, it
-      recognizes faces and it responds to voice. It is the more advanced machine by a clear margin,
-      and it is also roughly three times the price of an Eilik once you have a genuine one.
+      <strong>EMO</strong> walks around a desk, recognises faces and responds to voice.
+      Pick it if those features matter more to you than touch interactions.
     </p>
 
     <h2 id="who-should-buy-neither">Who should buy neither</h2>
     <p>
-      If you are buying this for a child under about eight, buy neither. Both are desk objects with
-      small parts and neither is built for handling by small hands; a Miko 3 or a Loona is designed
-      for that job and survives it.
+      If you want stories and learning games for a child, see the
+      <a href="/robots/companion-robots/miko-3/">Miko 3 review</a>. If you want a robot pet that
+      follows you around the room, take a look at <a href="/robots/companion-robots/loona/">Loona</a>.
     </p>
     <p>
       If you want a robot that does something — vacuums, watches the house, mows — buy neither.
