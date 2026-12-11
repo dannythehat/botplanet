@@ -1,47 +1,8 @@
-EMO is the robot every other desk companion gets measured against. Google
-itself does the measuring: ask about Eilik and it offers "Which is better,
-Eilik or Emo?"; ask about Loona and it offers "Which robot is better, Emo or
-Loona?"
-
-It is also the one you cannot buy from Amazon in the United States, and
-searching for it there is actively risky.
+Living.AI EMO is a small robot that walks around your desk, reacts to voice commands and recognises familiar faces. The standard model works best if you don’t mind putting it back on the charger yourself. GO HOME is for people who want it to do that on its own.
 
 ## Searching Amazon for EMO returns copies
 
-We searched twice on 8 August 2026, with two different queries. Neither pass
-returned a Living.AI product.
-
-What came back was EMOPET and a run of similarly named unbranded desk robots —
-listings built around the word "emo" because that is what people type. The
-brand token **Living.AI** did not appear in the top results of either search.
-
-That is the single most useful thing this page can tell you, so it is the first
-thing on it. **We carry no buy button for EMO**, because the only thing we
-could send you to is something else wearing its name.
-
-On 9 August 2026 we checked one specific listing rather than a search, because
-a reader sent it to us: `amazon.com/dp/B0DG8JPL6J`. It fails on three separate
-counts, and any one of them would have been enough.
-
-**Its own fields name a different brand.** The details table gives the brand as
-EMOPET and the manufacturer as EMOPET. The storefront above the buy box reads
-"Visit the EMOPET Store". Living.AI is not written anywhere on the page.
-
-**It costs more than the maker charges.** The listing asks $419.00. Living.AI's
-own store sells the EMO Go Home, which is what this listing's model number
-says it is, for $369.00. A legitimate reseller does not usually sit fifty
-dollars above the manufacturer.
-
-**The maker will not vouch for Amazon at all.** Living.AI staff, posting on
-Living.AI's own forum, describe the official store as the only legitimate place
-to buy EMO, and say plainly that they cannot confirm Living.AI is the seller
-behind an Amazon listing.
-
-A second listing, B0DDT2MT9K, carries almost the same EMOPET title. This is a
-brand running several of these, not one stray reseller.
-
-If you want the genuine article, Living.AI sells it directly at living.ai. Order
-from there, and check the box says Living.AI before you accept it.
+In August 2026, two Amazon US searches did not turn up a Living.AI listing. The listings we checked used **EMOPET** as the brand and manufacturer, not **Living.AI**. A similar name or photo isn’t enough to identify the robot. To buy the model covered here, use the [two Living.AI listings above](#buy).
 
 ## What the real EMO actually is
 
@@ -71,45 +32,14 @@ takes over-the-air updates.
 Living.AI's own prices, read the same day: the Home Station is $99.00, a Corgi
 outfit is $19.00, and the EMO Smart Light is $15.00.
 
-The Home Station is the one that matters, it is the equivalent of Eilik's AI
-Station in the sense that it extends what the robot does rather than dressing
-it up.
+The Home Station is the accessory that adds self-docking. It comes with GO HOME.
 
-## What to buy instead, if you want one this week
+## Is GO HOME worth it?
 
-These three alternatives suit different uses. Check the linked reviews for the model and buying options.
+Standard EMO doesn’t dock. You put it back on the charger yourself, which makes sense if the skateboard charger is always within reach. GO HOME does that for you. Leave a clear spot on the desk so EMO can approach the Home Station.
 
-**Eilik** reacts to touch and to another Eilik without a subscription. Pick it if you like the idea
-of an expressive robot at your desk but do not need voice conversations or
-a robot that walks around.
+Living.AI quotes about two weeks to dispatch. We could not establish a delivery date for a specific US address.
 
-**Loona** follows people, responds to gestures and runs games. It makes more
-sense if you want a robot pet that moves around a room instead of staying
-on a desk.
+## Alternatives to EMO
 
-**Moflin** is a soft companion you hold. It is the option to consider if
-you want something to cuddle rather than a robot that walks or talks.
-
-## Who should hold out for the real thing
-
-Anyone who wants specifically this robot, the biped, the headphones, the
-skateboard, and is content to order direct and wait. Nothing else walks on two
-legs at this size, and the imitations are not close on the hardware even when
-they are close on the photograph.
-
-## Who should not
-
-Choose Eilik if touch reactions are all you want. It stays in one spot on the
-desk. Choose Loona if you want a robot pet that follows you around the room
-rather than a companion that stays at your workstation.
-
-## What we cannot tell you
-
-**What EMO costs today.** We hold no verified offer for it, so we quote no
-price. Living.AI's own site is the only honest source and prices there move.
-
-**How the copies compare.** We have not bought one and will not review a
-product we have only seen in a search result.
-
-**Whether it will reach Amazon US.** It has not as of 8 August 2026. If that
-changes this page gets a buy button and this section gets deleted.
+[Eilik](/robots/companion-robots/eilik/) stays put and responds to touch. [Loona](/robots/companion-robots/loona/) makes more sense if you want a robot pet that moves around a room. [Moflin](/robots/companion-robots/moflin/) is a soft companion you can hold.

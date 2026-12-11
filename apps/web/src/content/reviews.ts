@@ -3266,10 +3266,10 @@ export const REVIEWS: Record<string, ReviewContent> = {
           "The charging base, the ball, the mat and the rest, laid out together.",
       },
       {
-        afterHeading: "Who should hold out for the real thing",
+        afterHeading: "Is GO HOME worth it?",
         src: "/media/companion/emo/card.webp",
         caption:
-          "What owning one looks like. Buy it from Living.AI directly — the Amazon listings under this name are a different brand.",
+          "Living.AI EMO with its headphones and skateboard charger.",
       },
     ],
     image: {
@@ -3286,7 +3286,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       "returns copies. What the real Living.AI EMO does, and what to buy instead " +
       "right now.",
     verdict:
-      "The desktop robot everything else in this category gets compared against, and the hardest one to actually buy. Living.AI sells EMO directly and does not list it on Amazon in the US, so searching for it there returns imitations rather than the product.",
+      "EMO walks around your desk, responds to voice commands and recognises faces. Living.AI sells two versions. The key difference is whether you put it on the charger or it docks itself.",
     bestFor:
       "Someone who wants a walking desk robot that responds to voice commands, plays games and recognises faces.",
     notIdealFor:
@@ -3297,25 +3297,14 @@ export const REVIEWS: Record<string, ReviewContent> = {
       channel: "The Nice City",
       source: "independent",
       note:
-        "A year of ownership, independent and unaffiliated. This page exists because EMO is the term everybody searches and nobody here can sell it — so the most useful thing we can give you is somebody who has lived with one for twelve months rather than twelve minutes.",
+        "An independent owner shows what living with EMO is like after a year.",
     },
     facts: [
-      { label: "On Amazon US", value: "No — copies only" },
       { label: "Sold by", value: "Living.AI, direct" },
       { label: "Sees", value: "HD camera, face recognition" },
       { label: "Hears", value: "4-microphone array" },
     ],
     specGroups: [
-      {
-        heading: "Buying it — read this first",
-        rows: [
-          { label: "Amazon US listing", value: "None found, 8 August 2026, across two searches" },
-          { label: "What Amazon returns instead", value: "EMOPET and similar unbranded desk robots" },
-          { label: "Brand token to look for", value: "Living.AI — absent from every top result we read" },
-          { label: "Official channel", value: "living.ai, direct" },
-          { label: "BotPlanet buy button", value: "None — we do not send buyers to a copy" },
-        ],
-      },
       {
         heading: "What the real EMO does",
         rows: [
@@ -3324,7 +3313,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
           { label: "Vision", value: "HD camera with face recognition, remembers family members" },
           { label: "Hearing", value: "4-microphone array with sound source location" },
           { label: "Processing", value: "Neural network processor with on-board AI models" },
-          { label: "Charging", value: "Its skateboard is a wireless charger, and charges a phone too" },
+          { label: "Charging", value: "Standard EMO uses the skateboard charger. GO HOME docks at the Home Station." },
           { label: "Updates", value: "Over the air" },
         ],
       },
@@ -3338,7 +3327,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       },
     ],
     skuNote:
-      "Capability and accessory pricing read from living.ai on 8 August 2026. No price is quoted for EMO itself because we hold no verified offer for it — Living.AI sells direct and there is no Amazon US listing to check against. Amazon was searched twice on the same day; both passes returned imitations.",
+      "Accessory prices were checked on 8 August 2026. Standard EMO and GO HOME listings were checked on 11 December 2026.",
     lastReviewed: "2026-08-08",
   },
 
