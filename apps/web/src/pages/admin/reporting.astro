@@ -35,8 +35,15 @@ const clickRows = await db
     sourcePage: schema.clickEvents.sourcePage,
     pageType: schema.clickEvents.pageType,
     deviceClass: schema.clickEvents.deviceClass,
+    visitor: schema.clickEvents.trafficSource,
   })
   .from(schema.clickEvents);
+
+const visitors = { person: 0, unconfirmed: 0, bot: 0, unchecked: 0 };
+for (const r of clickRows) {
+  const k = r.visitor;
+  visitors[k === "person" || k === "unconfirmed" || k === "bot" ? k : "unchecked"] += 1;
+}
 
 const quality = summariseClickQuality(
   clickRows.map((r) => ({
@@ -144,6 +151,14 @@ const checkedAt = new Date().toISOString().replace("T", " ").slice(0, 16) + " UT
         <div class="muted" style="font-size:12px;">{s.provider}</div>
       </div>
     ))}
+  </div>
+
+  <h2>Who is clicking</h2>
+  <div class="grid">
+    <div class="card"><div class="muted">Likely people</div><div style="font-size:24px;font-weight:800;color:var(--ok)">{visitors.person}</div></div>
+    <div class="card"><div class="muted">Unconfirmed</div><div style="font-size:24px;font-weight:800;color:var(--warn)">{visitors.unconfirmed}</div></div>
+    <div class="card"><div class="muted">Bots</div><div style="font-size:24px;font-weight:800;color:var(--bad)">{visitors.bot}</div></div>
+    <div class="card"><div class="muted">Not checked (older clicks)</div><div style="font-size:24px;font-weight:800;">{visitors.unchecked}</div></div>
   </div>
 
   <h2>Affiliate click reporting (first-party)</h2>

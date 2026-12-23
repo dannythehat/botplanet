@@ -154,3 +154,41 @@ export function summariseClickQuality(rows: ClickContext[]): {
   for (const r of rows) out[clickCompleteness(r)] += 1;
   return out;
 }
+
+/**
+ * Who most likely made a click.
+ *  - `person`: a browser navigating from one of our own pages.
+ *  - `unconfirmed`: looks like a browser, but we cannot tie it to a page here.
+ *  - `bot`: a crawler, script, prefetch or datacentre request.
+ * An estimate, not proof. It only labels the record; the redirect is unchanged.
+ */
+export type VisitorKind = "person" | "unconfirmed" | "bot";
+
+export interface VisitorSignals {
+  method?: string | null;
+  userAgent?: string | null;
+  acceptLanguage?: string | null;
+  secFetchMode?: string | null;
+  purpose?: string | null;
+  /** Network owner as Cloudflare reports it. Read, never stored. */
+  asOrganization?: string | null;
+  sourcePage?: string | null;
+}
+
+const BOT_UA =
+  /bot\b|bot\/|crawl|spider|slurp|headless|lighthouse|curl|wget|python|httpclient|okhttp|go-http|node-fetch|axios|facebookexternalhit|preview|scrapy|phantom|puppeteer|playwright/i;
+
+const DATACENTRE =
+  /amazon|aws|google cloud|microsoft|azure|digitalocean|hetzner|ovh|linode|vultr|choopa|contabo|leaseweb|alibaba|tencent|oracle|scaleway|m247|datacamp|hosting|data ?cent(er|re)/i;
+
+export function visitorKind(s: VisitorSignals): VisitorKind {
+  if (s.method?.toUpperCase() === "HEAD") return "bot";
+  if (blank(s.userAgent) || BOT_UA.test(s.userAgent as string)) return "bot";
+  if (/prefetch|prerender|preview/i.test(s.purpose ?? "")) return "bot";
+  if (DATACENTRE.test(s.asOrganization ?? "")) return "bot";
+  if (blank(s.acceptLanguage)) return "bot";
+  /* The homepage carries no buy links, and /go/ is never a page. */
+  const page = s.sourcePage ?? "";
+  const fromOurPage = page !== "" && page !== "/" && !page.startsWith("/go/");
+  return s.secFetchMode === "navigate" && fromOurPage ? "person" : "unconfirmed";
+}

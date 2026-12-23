@@ -5,6 +5,7 @@ import {
   isSafeAffiliateDestination,
   pageTypeFromPath,
   resolveSourcePath,
+  visitorKind,
   type DestinationKind,
 } from "@botplanet/shared";
 import { getDb, schema } from "../../lib/db";
@@ -219,6 +220,15 @@ export const GET: APIRoute = async ({ params, locals, request }) => {
     sourcePage,
     pageType: pageTypeFromPath(sourcePage),
     deviceClass: deviceClassFromUserAgent(request.headers.get("user-agent")),
+    trafficSource: visitorKind({
+      method: request.method,
+      userAgent: request.headers.get("user-agent"),
+      acceptLanguage: request.headers.get("accept-language"),
+      secFetchMode: request.headers.get("sec-fetch-mode"),
+      purpose: request.headers.get("sec-purpose") ?? request.headers.get("purpose"),
+      asOrganization: (locals as App.Locals).runtime?.cf?.asOrganization as string | undefined,
+      sourcePage,
+    }),
   };
 
   // Logging must never cost the visitor their click. If the write fails the
