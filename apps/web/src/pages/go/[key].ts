@@ -53,6 +53,13 @@ const RENAMED_KEYS: Record<string, string> = {
   "pool-dolphin-premier-leslies": "pool-bublue-bubot800p-leslies",
 };
 
+/* A GET form rather than a link: crawlers follow links, not forms. */
+const continuePage = (key: string) =>
+  new Response(
+    `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Continue to the shop | BotPlanet</title></head><body style="font-family:system-ui,sans-serif;background:#05070b;color:#fff;text-align:center;padding:15vh 24px"><p>One tap to continue to the shop.</p><form method="get" action="/go/${encodeURIComponent(key)}"><input type="hidden" name="go" value="1"><button type="submit" style="font-size:1.1rem;font-weight:700;padding:14px 28px;border-radius:10px;border:0">Continue</button></form></body></html>`,
+    { status: 200, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", "x-robots-tag": "noindex, nofollow" } },
+  );
+
 export const GET: APIRoute = async ({ params, locals, request }) => {
   const db = getDb(locals);
   const key = params.key!;
@@ -205,6 +212,18 @@ export const GET: APIRoute = async ({ params, locals, request }) => {
 
   /* ---- Attribution event: anonymous, no query strings, never personal. ---- */
   const sourcePage = resolveSourcePath(request.headers.get("referer"), ATTRIBUTION_HOSTS);
+  /* A request that looks automated is not sent on to the retailer. A real
+     shopper caught by mistake (a VPN, say) gets one button and carries on. */
+  const confirmed = new URL(request.url).searchParams.get("go") === "1";
+  const detected = visitorKind({
+    method: request.method,
+    userAgent: request.headers.get("user-agent"),
+    acceptLanguage: request.headers.get("accept-language"),
+    secFetchMode: request.headers.get("sec-fetch-mode"),
+    purpose: request.headers.get("sec-purpose") ?? request.headers.get("purpose"),
+    asOrganization: (locals as App.Locals).runtime?.cf?.asOrganization as string | undefined,
+    sourcePage,
+  });
   const clickRow = {
     id: crypto.randomUUID(),
     marketId: offer.marketId,
@@ -220,15 +239,7 @@ export const GET: APIRoute = async ({ params, locals, request }) => {
     sourcePage,
     pageType: pageTypeFromPath(sourcePage),
     deviceClass: deviceClassFromUserAgent(request.headers.get("user-agent")),
-    trafficSource: visitorKind({
-      method: request.method,
-      userAgent: request.headers.get("user-agent"),
-      acceptLanguage: request.headers.get("accept-language"),
-      secFetchMode: request.headers.get("sec-fetch-mode"),
-      purpose: request.headers.get("sec-purpose") ?? request.headers.get("purpose"),
-      asOrganization: (locals as App.Locals).runtime?.cf?.asOrganization as string | undefined,
-      sourcePage,
-    }),
+    trafficSource: confirmed && detected === "bot" ? "unconfirmed" : detected,
   };
 
   // Logging must never cost the visitor their click. If the write fails the
@@ -239,6 +250,8 @@ export const GET: APIRoute = async ({ params, locals, request }) => {
   } catch {
     // Intentionally swallowed — see above. Worker logs capture the failure.
   }
+
+  if (detected === "bot" && !confirmed) return continuePage(key);
 
   return new Response(null, {
     status: 302,
