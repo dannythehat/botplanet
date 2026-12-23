@@ -3280,11 +3280,10 @@ export const REVIEWS: Record<string, ReviewContent> = {
     categorySlug: "companion-robots",
     eyebrow: "Companion robot review",
     title: "Living.AI EMO robot review",
-    seoTitle: "EMO Robot Review — And Why Amazon Sells Fakes",
+    seoTitle: "EMO Robot Review: Price, Amazon Fakes, Where to Buy",
     metaDescription:
-      "The EMO robot is not sold on Amazon in the US, and searching for it " +
-      "returns copies. What the real Living.AI EMO does, and what to buy instead " +
-      "right now.",
+      "What the real EMO robot costs, how GO HOME differs, where to buy it and " +
+      "why Amazon look-alikes are not the same robot. Read before you order.",
     verdict:
       "EMO walks around your desk, responds to voice commands and recognises faces. Living.AI sells two versions. The key difference is whether you put it on the charger or it docks itself.",
     bestFor:
@@ -3758,7 +3757,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
     categorySlug: "educational-coding-robots",
     eyebrow: "Coding robot review",
     title: "Sphero BOLT review",
-    seoTitle: "Sphero BOLT Review: LED Matrix, Coding and Battery",
+    seoTitle: "Sphero BOLT Review: Coding, BOLT vs Mini and BOLT+",
     metaDescription:
       "Original Sphero BOLT review: how its LED matrix, sensors, coding options and battery compare with the Sphero Mini and BOLT+.",
     verdict:
