@@ -4168,7 +4168,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
     categorySlug: "educational-coding-robots",
     eyebrow: "Coding robot review",
     title: "Botley the Coding Robot (2.0) review",
-    seoTitle: "Botley 2.0 Review: Screen-Free Coding With a Remote",
+    seoTitle: "Botley the Coding Robot 2.0 Review: Screen-Free",
     metaDescription:
       "Botley 2.0 review: programme up to 150 steps with a handheld remote. See how it compares with the original Botley and other screen-free robots.",
     verdict:

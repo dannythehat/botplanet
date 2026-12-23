@@ -98,7 +98,7 @@ export const ROBOT_DOG_REVIEWS = {
     },
     eyebrow: "Researched · not hands-on tested",
     title: "Petoi Bittle X V2 review (pre-assembled)",
-    seoTitle: "Petoi Bittle X V2 Review: Pre-Assembled | BotPlanet",
+    seoTitle: "Petoi Bittle Robot Dog Review: X V2 Pre-Assembled",
     metaDescription:
       "Petoi Bittle X V2 review: a pre-assembled open-source robot dog you program yourself. Price, rating, who it suits and who should skip it.",
     verdict:

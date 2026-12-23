@@ -5,8 +5,8 @@ export const ROBOT_SUBHUBS = [
     "slug": "desktop-robots",
     "parent": "companion-robots",
     "name": "Desktop Robots",
-    "title": "Desktop Robots & AI Desk Companions",
-    "description": "Explore interactive AI desk robots, expressive desktop companions and robot pets. Compare charging, interaction and support before choosing a robot for your desk.",
+    "title": "Desk Robots & AI Desktop Companions",
+    "description": "Compare AI desk robots and desktop companions: how they move, react and charge, and what support to check before you pick one for your desk.",
     "intro": "A desktop robot is a small interactive machine intended to share your workspace. Some respond to voice, others to touch or movement. The best choice depends on how you want to interact, how much space you have and whether you want a charging station.",
     "checks": [
       [
