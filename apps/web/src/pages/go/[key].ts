@@ -251,7 +251,9 @@ export const GET: APIRoute = async ({ params, locals, request }) => {
     // Intentionally swallowed — see above. Worker logs capture the failure.
   }
 
-  if (detected === "bot" && !confirmed) return continuePage(key);
+  /* No page of ours behind the click is also held: a shopper pressing a buy
+     button sends one, a script calling the link directly does not. */
+  if ((detected === "bot" || !sourcePage) && !confirmed) return continuePage(key);
 
   return new Response(null, {
     status: 302,
