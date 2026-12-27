@@ -1298,7 +1298,7 @@ const ROBOT_DOG_SLUGS = new Set([
   "mechdog-standard",
 ]);
 
-const CATEGORY_OF: Record<string, string> = Object.fromEntries(
+export const CATEGORY_OF: Record<string, string> = Object.fromEntries(
   Object.keys(PRODUCT_ID).map((slug) => [
     slug,
     WINDOW_SLUGS.has(slug)

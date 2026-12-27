@@ -23,6 +23,7 @@ import { FOUNDER } from "../content/team";
 import { getDb, schema } from "../lib/db";
 import { redirectKeysByProduct } from "../lib/catalogue-redirects";
 import { productPath } from "../content/routes";
+import { CATEGORY_OF } from "../content/products";
 import { and, eq, inArray } from "drizzle-orm";
 import { AFFILIATE_REL, affiliateTrack } from "../lib/outbound";
 
@@ -131,7 +132,7 @@ const pageSchema = [
         <div class="grid grid--products bo-rel" style={`--rel-cols: ${floorRows.length % 3 === 0 ? 3 : 2}`}>
           {floorRows.map((p, i) => (
             <ProductCard
-              href={productPath(p.slug, "robotic-pool-cleaners")}
+              href={productPath(p.slug, CATEGORY_OF[p.slug])}
               name={p.name}
               classification={titleCase(p.productClass)}
               meta={[titleCase(p.powerType), ...(p.environments as string[]).slice(0, 2).map(titleCase)]}
