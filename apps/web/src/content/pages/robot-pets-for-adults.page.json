@@ -1,0 +1,164 @@
+{
+  "page_type": "best-of",
+  "path": "/guides/robot-pets-for-adults/",
+  "category": "companion-robots",
+  "eyebrow": "Buying guide · Robot pets",
+  "title": "The best robot pets for adults",
+  "seo_title": "Best Robot Pets for Adults: Three Worth Buying",
+  "meta_description": "Three robot pets for adults on Amazon: a soft pet to hold, a purring cat and a desk robot. What each does, what it needs and who should skip it.",
+  "standfirst": "Pick Moflin for a quiet pet to hold, the Joy For All cat for no setup at all, or Vector 2.0 for a robot that drives around your desk. Here is how to choose.",
+  "keywords": {
+    "primary": "robot pets for adults",
+    "secondary": [
+      "robot cat",
+      "desk robot"
+    ]
+  },
+  "index": true,
+  "dates": {
+    "published": "2026-12-27",
+    "reviewed": "2026-12-27"
+  },
+  "hero": {
+    "desktop": "/media/editorial/robot-pets-for-adults.webp",
+    "mobile": null,
+    "alt": "Three robot pets side by side: the fluffy silver Casio Moflin, the grey and white Joy For All cat and the black Anki Vector with green eyes.",
+    "focal": "50% 50%",
+    "headline": "Robot Pets",
+    "source": "BotPlanet panorama made from the product pictures on each review"
+  },
+  "prose": "robot-pets-for-adults",
+  "layout": {
+    "contents_first": true,
+    "quick_buy": true,
+    "comparison_table": false,
+    "centered": true
+  },
+  "picks": [
+    {
+      "product": "moflin",
+      "award": "Best to hold",
+      "why": "A light, soft pet that tilts its head, wiggles and makes small sounds when you stroke it or speak nearby. Casio says its responses change the more you interact with it.",
+      "not_for": "Anyone who wants it to walk or talk back.",
+      "pros": [
+        "About 260 g, light enough to hold comfortably",
+        "Charges by resting in its bed",
+        "No paid subscription listed by Casio"
+      ],
+      "cons": [
+        "Does not walk or talk",
+        "About five hours of typical use per charge, Casio says"
+      ]
+    },
+    {
+      "product": "joy-for-all-companion-pets",
+      "award": "Best with no setup",
+      "why": "A lap cat that purrs, meows and moves when stroked. It runs on four C batteries, which come in the box, and needs no app, Wi-Fi or charging dock.",
+      "not_for": "Anyone who wants a pet that learns or moves around.",
+      "pros": [
+        "No app, Wi-Fi or subscription",
+        "Mute setting keeps the movement and purr",
+        "Batteries included"
+      ],
+      "cons": [
+        "Does not walk, talk or learn",
+        "Battery replacements are up to you"
+      ]
+    },
+    {
+      "product": "vector-2",
+      "award": "Best desk robot",
+      "why": "A palm-sized robot that drives around a desk, recognises faces, answers questions and returns to its own charger. It has the most going on of the three.",
+      "not_for": "Anyone who wants to pay once. Cloud features need a subscription.",
+      "pros": [
+        "Moves around on its own",
+        "Recognises faces and voice",
+        "Returns to its charger"
+      ],
+      "cons": [
+        "Cloud features need a paid subscription",
+        "Joins 2.4 GHz Wi-Fi only"
+      ]
+    }
+  ],
+  "comparison": [
+    "moflin",
+    "joy-for-all-companion-pets",
+    "vector-2"
+  ],
+  "glance": {
+    "before_heading_id": "check-the-running-costs",
+    "columns": [
+      "Moves around",
+      "Power",
+      "Needs an app or Wi-Fi",
+      "Subscription"
+    ],
+    "rows": {
+      "moflin": [
+        "No",
+        "Charging bed",
+        "MofLife app, which needs internet",
+        "None listed"
+      ],
+      "joy-for-all-companion-pets": [
+        "No",
+        "Four C batteries",
+        "No",
+        "No"
+      ],
+      "vector-2": [
+        "Yes, on a desk",
+        "Returns to charger",
+        "2.4 GHz Wi-Fi",
+        "Needed for cloud features"
+      ]
+    },
+    "note": "These details come from each maker and Amazon listing. Check them again before you buy."
+  },
+  "buy_strip": {
+    "heading": "Where to buy the three",
+    "intro": "Each button goes to Amazon. Check the title names the model and colour you want before you add it to your basket.",
+    "disclosure": "We earn a commission on qualifying Amazon purchases made through these links, at no extra cost to you. It does not decide the order or the awards above."
+  },
+  "related": {
+    "heading": "Other robot pets to compare",
+    "intro": "These are worth a look if you would rather have a dog. One is a toy you control and one is a kit for people who like to tinker.",
+    "products": [
+      "ruko-18011",
+      "petoi-bittle-x-v2"
+    ],
+    "links": [
+      {
+        "href": "/robots/companion-robots/",
+        "label": "Every companion robot we cover"
+      },
+      {
+        "href": "/guides/robotic-pets-for-elderly/",
+        "label": "Robotic pets for older adults"
+      },
+      {
+        "href": "/compare/eilik-vs-emo/",
+        "label": "Eilik or EMO?"
+      },
+      {
+        "href": "/botmatch/companion-robots/",
+        "label": "BotMatch: find your robot pet"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Are robot pets for adults or just children?",
+      "a": "Plenty of adults buy them for company on a desk or a lap. All three here are picked with an adult owner in mind."
+    },
+    {
+      "q": "Which robot pet needs no subscription?",
+      "a": "The Joy For All cat needs none, and Casio does not list a paid US subscription for Moflin. Vector needs one for its cloud features."
+    },
+    {
+      "q": "Can any of these replace a real pet?",
+      "a": "No. They react to touch or voice, and none of them is alive. They suit people who want a little company without feeding, walking or vet visits."
+    }
+  ]
+}

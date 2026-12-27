@@ -33,6 +33,8 @@ This review and its Amazon US button feature **Silver with White Mitts**. Orange
 
 Choose this cat for **purring, soft fur and simple controls**. If the recipient wants a robot that can chat, learn new tricks or move around on its own, see our other [companion robot reviews](/robots/companion-robots/) and check what each one depends on for [ongoing online support](/robots/companion-robots/#support-risk).
 
+Buying for yourself? See our picks of [robot pets for adults](/guides/robot-pets-for-adults/).
+
 <span id="what-we-cannot-tell-you"></span>
 ## Sources
 

@@ -505,9 +505,13 @@ export const KEYWORD_REGISTER: PageKeywords[] = [
          still covers eldercare as one of its three audiences — it just stops
          chasing the term. Moved to cededTo below. */
       { term: "robot friend", volume: 1000, difficulty: 0, mustAppear: true },
-      { term: "robot pets for adults", volume: 480, difficulty: 10, mustAppear: false },
     ],
     cededTo: [
+      {
+        term: "robot pets for adults",
+        path: "/guides/robot-pets-for-adults/",
+        why: "A buying question with its own page since 27 December 2026.",
+      },
       {
         term: "robotic pet for elderly",
         path: "/guides/robotic-pets-for-elderly/",
@@ -1296,6 +1300,22 @@ export const KEYWORD_REGISTER: PageKeywords[] = [
         term: "dolphin nautilus cc plus review",
         path: "/robots/robotic-pool-cleaners/dolphin-nautilus-cc-plus/",
         why: "The Nautilus is named on this page as the corded comparison. Naming a rival is not targeting its term.",
+      },
+    ],
+    researchedOn: RUN,
+  },
+  {
+    path: "/guides/robot-pets-for-adults/",
+    primary: { term: "robot pets for adults", volume: 480, difficulty: 10, mustAppear: true },
+    secondary: [
+      { term: "robot cat", volume: 0, difficulty: 0, mustAppear: false },
+      { term: "desk robot", volume: 0, difficulty: 0, mustAppear: true },
+    ],
+    cededTo: [
+      {
+        term: "companion robot",
+        path: "/robots/companion-robots/",
+        why: "Category head term, owned by the hub.",
       },
     ],
     researchedOn: RUN,

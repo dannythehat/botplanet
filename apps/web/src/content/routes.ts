@@ -878,6 +878,20 @@ export const ROUTES: RouteDef[] = [
     summary: "The seven cordless machines ranked, and the honest case for buying corded instead.",
   },
   {
+    path: "/guides/robot-pets-for-adults/",
+    label: "Best robot pets for adults",
+    breadcrumbLabel: "Robot pets for adults",
+    section: "guides",
+    parent: "/guides/",
+    status: "live",
+    navSurface: "none",
+    footerGroup: null,
+    inSitemap: true,
+    indexable: true,
+    category: "companion-robots",
+    summary: "A soft pet to hold, a purring cat and a desk robot, and how to choose between them.",
+  },
+  {
     /* A child of the pool best-of: a skimmer is a different product class from a
        cleaner and the parent is where that distinction is drawn. Built 1 October
        2026 from the owner's four best-selling solar skimmers on Amazon US. */

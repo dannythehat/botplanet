@@ -104,6 +104,8 @@ has no subscription at all.
 
 **A 5 GHz-only household**, until you have checked the router.
 
+If the subscription puts you off, our guide to [robot pets for adults](/guides/robot-pets-for-adults/) sets Vector beside two simpler choices.
+
 ## What we cannot tell you
 
 **Exactly what stops working without the subscription.** Anki does not publish

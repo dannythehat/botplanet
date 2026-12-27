@@ -45,6 +45,8 @@ Sony aibo is a walking robot dog. Moflin stays put and is designed to be held. I
 
 The Amazon US button here points to **Silver**. Casio also lists Gold and Pink in its US range. The full kit should include the Moflin Bed, AC adaptor and startup guide. The bed is the charger, so it is worth checking that it is included, especially on a used listing.
 
+Still choosing? We compare Moflin with two others in our guide to [robot pets for adults](/guides/robot-pets-for-adults/).
+
 <span id="what-we-cannot-tell-you"></span>
 ## Sources and what is still unknown
 

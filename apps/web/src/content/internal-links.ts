@@ -485,6 +485,12 @@ export const CATEGORY_ANCHORS: Record<string, InternalAnchor[]> = {
      to watch their dog has arrived in the wrong place, and the fastest honest
      fix is a link rather than a paragraph explaining the SERP evidence. */
   "companion-robots": [
+    {
+      anchor: "robot pets for adults",
+      href: "/guides/robot-pets-for-adults/",
+      why: "Older companion pages reach the buying page for someone choosing for themselves.",
+      status: "live",
+    },
     { anchor: "OlloNi SS1 pre-order coverage", href: "/blog/olloni-ss1-preorder-january-2027/", why: "An upcoming alternative to the rolling robot pet.", status: "live" },
     /* ADDED 1 OCTOBER 2026 — the robot dog guide shipped on 27 September linked
        from the guides index and nothing else. Moflin, Loona and the seniors
@@ -1259,6 +1265,17 @@ export interface RetrofittedInbound {
    the commit that ships it. A page with no entry is a page nothing older links
    to, which is the failure this table exists to make visible. */
 export const RETROFITTED_INBOUND: RetrofittedInbound[] = [
+  {
+    page: "/guides/robot-pets-for-adults/",
+    shipped: "2026-12-27",
+    categorySlug: "companion-robots",
+    anchor: "robot pets for adults",
+    from: [
+      { prose: "moflin", shipped: "2026-08-08", why: "A reader unsure about Moflin can compare it with the other two." },
+      { prose: "joy-for-all-companion-pets", shipped: "2026-08-08", why: "Points a reader buying for themselves to the comparison." },
+      { prose: "vector-2", shipped: "2026-08-08", why: "Someone put off by the subscription sees the alternatives together." },
+    ],
+  },
   {
     page: "/blog/olloni-ss1-preorder-january-2027/",
     shipped: "2026-12-07",

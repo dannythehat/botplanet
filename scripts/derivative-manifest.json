@@ -8799,6 +8799,76 @@
     ]
   },
   {
+    "source": "/media/companion/joy-for-all/silver-cat-product.webp",
+    "sourceWidth": 1200,
+    "sourceHeight": 900,
+    "derivatives": [
+      {
+        "id": "media-companion-joy-for-all-silver-cat-product-webp-360",
+        "src": "/media/companion/joy-for-all/silver-cat-product-360w.webp",
+        "width": 360,
+        "height": 270,
+        "bytes": 4430,
+        "checksum": "sha256:39d5613235b1581d9975f9a3b503639aa51b8d71725e3d78c109797be3795a2a"
+      },
+      {
+        "id": "media-companion-joy-for-all-silver-cat-product-webp-640",
+        "src": "/media/companion/joy-for-all/silver-cat-product-640w.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 12426,
+        "checksum": "sha256:0a810edea15eeda2a135fafc2a832311882b16bfe6e34ce3a35bd3c099f140e6"
+      },
+      {
+        "id": "media-companion-joy-for-all-silver-cat-product-webp-960",
+        "src": "/media/companion/joy-for-all/silver-cat-product-960w.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 27370,
+        "checksum": "sha256:cc898fd7cd7b2768d01715fdbce7c16873721c38df3659620ea00562d707c2e9"
+      }
+    ]
+  },
+  {
+    "source": "/media/editorial/robot-pets-for-adults.webp",
+    "sourceWidth": 1672,
+    "sourceHeight": 941,
+    "derivatives": [
+      {
+        "id": "media-editorial-robot-pets-for-adults-webp-360",
+        "src": "/media/editorial/robot-pets-for-adults-360w.webp",
+        "width": 360,
+        "height": 203,
+        "bytes": 7400,
+        "checksum": "sha256:379a7336fbf781ffbfda2350c5000d4e1d622c456e77228406eecb40456352dd"
+      },
+      {
+        "id": "media-editorial-robot-pets-for-adults-webp-640",
+        "src": "/media/editorial/robot-pets-for-adults-640w.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 19960,
+        "checksum": "sha256:4efe3f80ec7369ad54331121c91922194336c7743748aaf47a6cdd1fc113791a"
+      },
+      {
+        "id": "media-editorial-robot-pets-for-adults-webp-960",
+        "src": "/media/editorial/robot-pets-for-adults-960w.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 43254,
+        "checksum": "sha256:54c086a9e400fc1634a7f84c7a7ff5de4c0b448e2b13169d3c8fdf4eec389c4d"
+      },
+      {
+        "id": "media-editorial-robot-pets-for-adults-webp-1440",
+        "src": "/media/editorial/robot-pets-for-adults-1440w.webp",
+        "width": 1440,
+        "height": 810,
+        "bytes": 73334,
+        "checksum": "sha256:313013b4ee030bebaaf73b01a3a6d88a57f7c1fb2e467cb722ce4253ece5b99e"
+      }
+    ]
+  },
+  {
     "source": "/media/petcam/ebo-air-2/hero.webp",
     "sourceWidth": 1254,
     "sourceHeight": 1254,

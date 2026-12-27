@@ -359,6 +359,8 @@ const SOURCES = [
   "/media/companion/ropet/figure-1.webp",
   "/media/companion/ropet/figure-2.webp",
   "/media/companion/joy-for-all/card.webp",
+  "/media/companion/joy-for-all/silver-cat-product.webp",
+  "/media/editorial/robot-pets-for-adults.webp",
   "/media/petcam/ebo-air-2/hero.webp",
   "/media/petcam/ebo-air-2/figure-1.webp",
   "/media/petcam/ebo-air-2/figure-2.webp",

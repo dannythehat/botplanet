@@ -2062,8 +2062,28 @@ const POOL_ROUND_TWO: PagePlan[] = [
     research: "local run · 2026-08-06 · $0.1795",
     evidence: "~11,600/mo combined across six phrasings, and 'solar powered pool skimmer' is the same 6,600 as 'solar pool skimmer' at KD 0 instead of 9 — the easy-phrasing trick the vacuum category also turned on.",
   },
+  {
+    path: "/guides/robot-pets-for-adults/",
+    category: "companion-robots",
+    type: "best-of",
+    status: "built",
+    intent: "Choose a robot pet for an adult from the ones that can be bought on Amazon.",
+    primary: { term: "robot pets for adults", volume: 480, difficulty: 10 },
+    secondary: [
+      { term: "robot cat", volume: 0, difficulty: 0 },
+      { term: "desk robot", volume: 0, difficulty: 0 },
+    ],
+    ceded: [
+      { term: "companion robot", toPath: "/robots/companion-robots/", why: "Category head term, owned by the hub." },
+    ],
+    products: ["moflin", "joy-for-all-companion-pets", "vector-2"],
+    linksOut: ["/robots/companion-robots/", "/guides/robotic-pets-for-elderly/", "/botmatch/companion-robots/"],
+    images: [{ slot: "hero", shows: "Moflin, the Joy For All cat and Vector side by side", supplied: true }],
+    schema: ["Article", "ItemList", "FAQPage", "BreadcrumbList"],
+    research: "keyword register · 2026-08",
+    evidence: "480/mo at KD 10, previously only a secondary on the hub with no page of its own.",
+  },
 ];
-
 const ROBOT_DOG_RESEARCH = "DataForSEO Merchant API · 2026-12-01 · 09:16–09:17 Europe/Kiev";
 
 const ROBOT_DOG_REVIEWS_PLANS: PagePlan[] = [
