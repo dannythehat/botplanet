@@ -4695,22 +4695,21 @@ export const REVIEWS: Record<string, ReviewContent> = {
     categorySlug: "robot-vacuums",
     eyebrow: "Robot vacuum review",
     title: "eufy X10 Pro Omni review",
-    seoTitle: "eufy X10 Pro Omni Review — 12mm of Lift for $450",
+    seoTitle: "eufy X10 Pro Omni Review: Mop Lift and Self-Emptying Dock",
     metaDescription:
-      "The eufy X10 Pro Omni vacuums, mops, lifts the pads 12mm and empties " +
-      "itself for $449.99. What the lift clears, and why 8,000 Pa is the wrong " +
-      "comparison.",
+      "Is the eufy X10 Pro Omni right for your floors? What the 12mm mop lift " +
+      "does, what the dock handles for you, and who should pick something else.",
     verdict:
-      "The machine most people asking about robot vacuums should look at first. It vacuums, it mops, the pads lift 12mm onto carpet, it empties itself into the tower and it looks at the floor with a camera. At $449.99 with 39,206 ratings at 4.6 stars behind it, nothing else in the category offers that combination of capability, price and evidence.",
+      "A vacuum and mop for homes with hard floors and ordinary carpet. The spinning pads lift 12mm on rugs, and the dock empties the bin, then washes and dries the mop for you.",
     bestFor:
       "Hard floor and ordinary carpet, one machine to do both, and no interest in emptying a bin.",
     notIdealFor:
       "Deep or shag pile throughout — 12mm does not clear it, and no machine at this price does.",
     facts: [
-      { label: "Price", value: "$449.99, read 10 August 2026" },
-      { label: "Rating", value: "4.6 from 39,206 ratings" },
+      { label: "Cleans", value: "Vacuums and mops" },
       { label: "Mop lift", value: "12mm" },
       { label: "Dock", value: "Self-emptying, mop washing and drying" },
+      { label: "Suction", value: "8,000 Pa" },
     ],
     specGroups: [
       {
@@ -4732,20 +4731,10 @@ export const REVIEWS: Record<string, ReviewContent> = {
           { label: "Deep or shag pile", value: null },
         ],
       },
-      {
-        heading: "Not published",
-        rows: [
-          { label: "Runtime", value: null },
-          { label: "Bin capacity", value: null },
-          { label: "Water tank", value: null },
-          { label: "Noise", value: null },
-          { label: "Dimensions", value: null },
-        ],
-      },
     ],
     skuNote:
       "eufy X10 Pro Omni, ASIN B0CPFBBHP4, $449.99 read on 10 August 2026. B0DG5G9HQM is the same machine in white at the same price sharing one review pool, so any link needs th=1&psc=1.",
-    lastReviewed: "2026-08-10",
+    lastReviewed: "2026-12-28",
   },
 
   "eufy-omni-s1-pro": {

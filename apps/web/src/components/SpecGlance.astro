@@ -26,11 +26,8 @@
    The SKU line names exactly which variant the figures describe,
    because the US and global SKUs of several machines here disagree.
 
-   A FIELD THE MAKER DOES NOT PUBLISH IS COUNTED, NOT FAKED. The
-   line under the box says how many of the category's fields are
-   missing and sends the reader to the full table, where each one
-   is named and marked "not disclosed". Silence is reported rather
-   than smoothed over.
+   A field with no figure is left out. Nothing about the gap is
+   printed for the shopper.
    ============================================================ */
 import { buildGlance } from "../lib/spec-glance";
 import type { SpecGroup } from "./SpecTable.astro";
@@ -46,7 +43,7 @@ interface Props {
   fullTableId?: string;
 }
 
-const { categorySlug, groups, skuNote, lastReviewed, fullTableId = "specifications" } = Astro.props;
+const { categorySlug, groups, lastReviewed, fullTableId = "specifications" } = Astro.props;
 const glance = buildGlance(categorySlug, groups);
 
 const reviewed = new Date(`${lastReviewed}T00:00:00Z`).toLocaleDateString("en-GB", {
@@ -74,16 +71,8 @@ const reviewed = new Date(`${lastReviewed}T00:00:00Z`).toLocaleDateString("en-GB
     </dl>
 
     <p class="bp-glance__foot">
-      {glance.missing > 0 && (
-        <>
-          <strong>{glance.missing} of {glance.total}</strong>
-          {glance.missing === 1 ? " field here is not published by the maker." : " fields here are not published by the maker."}{" "}
-        </>
-      )}
-      <a href={`#${fullTableId}`}>The full specification</a> names every figure, including the ones
-      nobody discloses.
-      {skuNote && <span class="bp-glance__sku">Figures describe {skuNote}.</span>}
-      <span class="bp-glance__date">Checked {reviewed}. No price here — prices carry their own check date in the buy box.</span>
+      <a href={`#${fullTableId}`}>See the full specification</a>.
+      <span class="bp-glance__date">Checked {reviewed}.</span>
     </p>
   </section>
 )}
@@ -152,7 +141,6 @@ const reviewed = new Date(`${lastReviewed}T00:00:00Z`).toLocaleDateString("en-GB
     color: var(--text-secondary);
   }
 
-  .bp-glance__sku,
   .bp-glance__date {
     display: block;
     margin-top: 0.25rem;

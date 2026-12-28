@@ -96,8 +96,9 @@ const picks = [
     ],
     sourceHref: "https://keyirobot.com/en-us/products/petbot",
     sourceLabel: "KEYi Loona product page",
-    buyHref: "https://keyirobot.com/en-us/products/petbot",
-    buyLabel: "See Loona at KEYi",
+    buyHref: "/go/comp-anki-vector2-amazon",
+    buyLabel: "See Vector 2.0 on Amazon",
+    note: "Loona is currently unavailable on Amazon. Vector 2.0 is a smaller desktop companion robot, not a robot dog.",
     internalHref: "/robots/companion-robots/loona/",
     internalLabel: "Read our full Loona review",
   },
@@ -174,9 +175,9 @@ const picks = [
     ],
     sourceHref: "https://www.hiwonder.com/products/puppypi",
     sourceLabel: "Hiwonder PuppyPi product page",
-    buyHref: undefined,
-    buyLabel: "",
-    note: "We have not confirmed a current Amazon US product link for PuppyPi.",
+    buyHref: "/go/dog-mechdog-standard-amazon",
+    buyLabel: "See MechDog on Amazon",
+    note: "PuppyPi is currently unavailable on Amazon. MechDog is a simpler programmable robot dog from the same maker.",
     internalHref: "/robots/educational-coding-robots/",
     internalLabel: "Explore coding robots",
   },
@@ -201,8 +202,9 @@ const picks = [
     ],
     sourceHref: "https://joyforall.com/",
     sourceLabel: "Joy for All manufacturer site",
-    buyHref: "/robots/companion-robots/joy-for-all-companion-pets/",
-    buyLabel: "Read our Joy for All review",
+    buyHref: "/go/comp-joyforall-cat-amazon",
+    buyLabel: "See the Joy for All cat on Amazon",
+    note: "This button is for the Joy for All cat, not the dog.",
     internalHref: "/guides/robotic-pets-for-elderly/",
     internalLabel: "See our guide to robotic pets for older adults",
   },
@@ -210,6 +212,15 @@ const picks = [
 
 const kidsPick = picks[0];
 const budgetDog = "/go/dog-contixo-r3-pink-amazon";
+// Table buttons, in the same order as the rows below.
+const tableBuy: ({ href: string; label: string; unavailable?: boolean })[] = [
+  { href: picks[0].buyHref!, label: "Ruko on Amazon" },
+  { href: picks[1].buyHref!, label: "Try Vector 2.0", unavailable: true },
+  { href: "/go/dog-mechdog-standard-amazon", label: "MechDog on Amazon" },
+  { href: "/go/dog-bittle-x-v2-lite-amazon", label: "Bittle on Amazon" },
+  { href: picks[4].buyHref!, label: "Try MechDog", unavailable: true },
+  { href: picks[5].buyHref!, label: "Cat version on Amazon" },
+];
 const comparison = [
   ["Ruko 18011", "$69.99 official", "Kids / easy gift", "Remote + gesture", "Toy-level sequences", "Low"],
   ["Loona", "$399.90+ official", "AI companion", "Voice + recognition", "Not coding-first", "Medium"],
@@ -253,7 +264,7 @@ const schema = [
     description: DESCRIPTION,
     path: PATH,
     datePublished: "2026-09-27",
-    dateModified: "2026-09-27",
+    dateModified: "2026-12-28",
     authorName: FOUNDER.name,
     authorPath: FOUNDER.path,
     image: IMAGE.hero,
@@ -332,9 +343,9 @@ const schema = [
       <h2 id="dog-compare-title">Robot dog comparison</h2>
       <div class="board-table" role="region" aria-label="Robot dog comparison table" tabindex="0">
         <table>
-          <thead><tr><th scope="col">Robot</th><th scope="col">Price reference</th><th scope="col">Best for</th><th scope="col">Controls</th><th scope="col">Programming</th><th scope="col">Setup</th></tr></thead>
+          <thead><tr><th scope="col">Robot</th><th scope="col">Price reference</th><th scope="col">Best for</th><th scope="col">Controls</th><th scope="col">Programming</th><th scope="col">Setup</th><th scope="col">Amazon (paid links)</th></tr></thead>
           <tbody>{comparison.map(([model, price, buyer, controls, coding, setup], i) => (
-            <tr><th scope="row"><a href={`#${picks[i].id}`}>{model}</a></th><td>{price}</td><td><span class="board-pill">{buyer}</span></td><td>{controls}</td><td>{coding}</td><td>{setup}</td></tr>
+            <tr><th scope="row"><a href={`#${picks[i].id}`}>{model}</a></th><td data-label="Price reference">{price}</td><td data-label="Best for"><span class="board-pill">{buyer}</span></td><td data-label="Controls">{controls}</td><td data-label="Programming">{coding}</td><td data-label="Setup">{setup}</td><td class="dog-table__shop" data-label="Amazon (paid link)">{tableBuy[i].unavailable && <span class="dog-table__gone">Currently unavailable on Amazon</span>}<a class="board-button dog-table__buy" href={tableBuy[i].href} {...outboundAttrs(tableBuy[i].href, { placement: "guide-table", product: picks[i].id, merchant: "amazon" })}>{tableBuy[i].label}</a></td></tr>
           ))}</tbody>
         </table>
       </div>
@@ -507,7 +518,21 @@ const schema = [
 
   }
   @media (max-width: 370px) { .board-pill { font-size: .74rem; padding: .27rem .32rem; } td,th { padding: .7rem .44rem; } }
-  .board-table table { min-width: 39rem; }
+  .board-table table { min-width: 52rem; }
+  .dog-table__buy { margin-top: 0; min-height: 40px; padding: .45rem .7rem; font-size: .82rem; white-space: nowrap; }
+  .dog-table__gone { display: block; margin-bottom: .3rem; color: var(--guide-muted); font-size: .76rem; }
+  @media (max-width: 640px) {
+    .board-table table { min-width: 0; display: block; }
+    .board-table thead { display: none; }
+    .board-table tbody, .board-table tr, .board-table th[scope="row"] { display: block; }
+    .board-table th[scope="row"] { font-size: 1.05rem; padding-bottom: .3rem; }
+    .board-table tr { padding-bottom: .8rem; }
+    .board-table td { display: grid; grid-template-columns: 7.5rem 1fr; gap: .6rem; align-items: center; padding: .28rem .8rem; }
+    .board-table td::before { content: attr(data-label); color: var(--guide-muted); font-size: .76rem; }
+    .board-table td.dog-table__shop { display: block; padding-top: .55rem; }
+    .board-table td.dog-table__shop::before { display: block; margin-bottom: .3rem; }
+    .dog-table__buy { display: flex; justify-content: center; }
+  }
   .board-table th[scope="row"] { font-weight: 650; }
   .board-note { color: var(--guide-muted); margin: .65rem 0 0; font-size: .86rem; }
   .dog-quick-section { margin-top: 1.65rem; }

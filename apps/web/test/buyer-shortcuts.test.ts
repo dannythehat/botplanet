@@ -10,7 +10,8 @@ describe("targeted BotPlanet purchase shortcuts", () => {
     const guide = read("pages/guides/robot-dog-toys.astro");
     expect(unavailableAmazonProducts.has("prod-loona")).toBe(true);
     expect(guide).not.toContain("/go/comp-loona-amazon");
-    expect(guide).toContain("See Loona at KEYi");
+    expect(guide).toContain("Loona is currently unavailable on Amazon.");
+    expect(guide).not.toContain("See Loona at KEYi");
     expect(destinationFor("prod-ruko-18011", "ret-amazon")?.retailerProductId).toBe("B0FLXCXPHD");
     expect(destinationFor("prod-contixo-r3", "ret-amazon")?.retailerProductId).toBe("B08JJG6K85");
     expect(guide).toContain("/go/" + REDIRECT_KEYS["prod-contixo-r3"]);

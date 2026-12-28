@@ -1,90 +1,39 @@
-Four hundred and fifty dollars, 39,206 ratings, 4.6 stars. That combination
-does not come up often in this category, and it is the reason the X10 Pro Omni
-is the machine most people asking about robot vacuums should look at first.
-
-It vacuums. It mops. The pads lift 12mm when it drives onto carpet, it empties
-itself into the tower, and it looks at the floor with a camera rather than
-finding your cable by driving into it.
+The eufy X10 Pro Omni is a robot that vacuums and mops in one go. Its two mop pads spin, lift 12mm when it reaches carpet, and the dock takes care of emptying, washing and drying. If your home is mostly hard floor with a few ordinary rugs, this is the one we would look at first.
 
 ## Who should not buy this one
 
-If your floors are deep or shag pile from wall to wall, none of this matters
-and you should stop here. Twelve millimeters of lift is enough for a fitted
-carpet and a thin rug. It is not enough for a deep pile, and no robot vacuum
-in this price bracket is, which is a fact about the category rather than about
-eufy.
+Skip it if you have deep or shag pile from wall to wall. A 12mm lift is meant for fitted carpet and thin rugs, not long fibres that swallow your fingers.
 
-If you want the machine to work three floors on its own, it will not. Nothing
-here climbs stairs. It maps more than one story, so you carry it up and it
-knows where it is, but you are the lift.
-
-And if you have already been looking at eufy's newer C28, note that eufy's own
-listing for that machine describes itself as "Upgraded from X10 Pro". The
-company has moved on. At $499.99 the C28 is fifty dollars more with a roller
-mop instead of dual pads, and it is a genuine alternative rather than a
-successor that makes this one obsolete.
+It also will not climb stairs. It can keep maps for more than one floor, but you are the one who carries it up there.
 
 ## What the 12 millimeters actually buys
 
-A vacuum-mop with fixed pads in a house with carpet is a machine that drags a
-wet cloth across your rug on a schedule. That is the single most common
-disappointment in this category and it is entirely predictable from the
-specification, which is why the BotMatch questionnaire asks about floors before
-it asks about anything else.
+Pads that stay down will drag a wet cloth across your rug every time the robot crosses it. Lifting them avoids that on low rugs and ordinary carpet, so you can mop the kitchen and vacuum the living room in the same run.
 
-Twelve millimeters is roughly the height of two stacked coins. It clears an
-ordinary fitted carpet and it clears a thin rug. What to do with that: if the
-rugs in your house are the kind you can slide a finger under and no more, this
-works. If you can lose a finger in them, it does not, and the honest answer is
-a vacuum-only machine plus a separate mop.
+Try this first. Slide a finger under your rug. A thin, flat rug is the easy case. A thick, soft one is where you should set a no-mop zone in the app or choose a vacuum without a mop.
 
-## The suction number, and why it is the wrong number
+## What the dock does for you
 
-Eight thousand Pascals. The DEEBOT T90 PRO Omni in the same price band claims
-30,000, and the Shark Matrix Plus at $279.99 does not publish a figure at all.
+The tower empties the robot's bin, so you deal with dust far less often. It also washes the mop pads and dries them, which is the job most people are glad to hand over. eufy says the dock can go up to 60 days between emptying, though pets and a busy house will shorten that.
 
-Nearly four times the suction for the same money would be a real argument if
-suction above a modest threshold decided anything. It does not. What decides
-whether a robot vacuum picks up dog hair is the brush design and whether the
-hair wraps round it; what decides whether it cleans your house is whether it
-gets stuck. Both are in the specification and neither is a Pascal figure.
+## Cables, toys and clutter
 
-This is why the BotMatch scoring for this category models capabilities and
-price and does not model suction at all. A number that every listing leads
-with and that separates nothing is a number a comparison site should refuse to
-rank on.
-
-## Two ASINs, one machine
-
-B0CPFBBHP4 and B0DG5G9HQM are the same X10 Pro Omni in two colors, at the
-same price, sharing one review pool of 39,206. It is a variation family, so a
-link that does not force a variant lands you on whichever child Amazon feels
-like serving.
-
-That matters less here than it does elsewhere in this category, both children
-are the same machine at the same money, but the habit is worth keeping,
-because two listings down the shelf the same trick separates a $499 vacuum
-from a $799 vacuum-and-mop.
+The X10 Pro Omni has AI obstacle avoidance and laser navigation. That helps it steer round furniture and many everyday objects. Pick up loose cables and small toys before a run anyway, especially for the first few cleans while it learns your rooms.
 
 ## What we could not find out
 
-eufy publishes a suction figure, a lift height and a capability list. It does
-not publish, on the listing we read, a runtime, a dust bag capacity, a bin
-volume, a noise figure or a set of dimensions. Those are recorded as not
-disclosed rather than borrowed from a review site that borrowed them from
-another review site.
+We could not find a runtime or a noise level for it, and we have not tested it ourselves. Ask before you buy. That matters if your home is large, or if someone sleeps while it cleans, because a long, loud run at the wrong time of day is the sort of thing that gets a robot switched off for good.
 
-The price and the rating here were read from the ASIN's own page on 10 August
-2026. Amazon's search row for the same product reported 4.3 rather than 4.6 on
-the same day; the listing read is the one printed, and both carry that date.
+## Black or white
+
+Amazon sells this robot in black and in white. Check that the colour showing is the one you want before you add it to your basket, and check the price on the day because it moves.
+
+## If this is not the right one
+
+The [ECOVACS DEEBOT T90 PRO Omni](/robots/robot-vacuums/ecovacs-deebot-t90-pro-omni/) is worth a look if a higher suction figure matters to you, as ECOVACS claims 30,000 Pa against 8,000 Pa here. The [Shark Matrix Plus](/robots/robot-vacuums/shark-matrix-plus-ur2650ws/) is another vacuum and mop to compare. If you do not want mopping at all, read about the [Shark PowerDetect AV2820S](/robots/robot-vacuums/shark-powerdetect-av2820s/). You can also see them side by side on our [robot vacuum page](/robots/robot-vacuums/).
+
+eufy also sells a newer C28 with a roller mop instead of two spinning pads. Compare the two mop designs before you decide.
 
 ## Who should buy one
 
-Somebody with hard floors and ordinary carpet who wants one machine to do both
-and does not want to think about the bin. At $449.99 with a review pool that
-size, this is the safest four hundred and fifty dollars in the category.
-
-Anyone with a house full of deep pile should buy a vacuum-only robot and mop
-by hand. Anyone whose real problem is that the floor is covered in things
-should read the obstacle avoidance section of a machine twice this price
-before deciding this one is enough.
+Someone with hard floors and ordinary carpet who wants one machine for both jobs and would rather not think about the bin or the mop pads. Homes full of deep pile should look elsewhere.
