@@ -3042,10 +3042,9 @@ export const REVIEWS: Record<string, ReviewContent> = {
     categorySlug: "companion-robots",
     eyebrow: "Companion robot review",
     title: "Loona robot review",
-    seoTitle: "Loona Robot Review: Battery Life, Features and Where to Buy",
+    seoTitle: "Loona Robot Review (Petbot): Battery, Price & Where to Buy",
     metaDescription:
-      "The Loona robot is the most capable robot pet you can buy, and it charges " +
-      "longer than it plays. Compare new and refurbished US options, features and warranty.",
+      "Compare the KEYi Loona Petbot’s battery life, charging, games and home camera, plus new and refurbished US buying options and warranties.",
     verdict:
       "The most capable machine in this category and the hardest to justify on paper. Loona sees, recognizes faces and gestures, follows you, talks back, plays fetch and doubles as a home camera — with regular breaks at the dock to recharge.",
     bestFor:
@@ -3280,10 +3279,9 @@ export const REVIEWS: Record<string, ReviewContent> = {
     categorySlug: "companion-robots",
     eyebrow: "Companion robot review",
     title: "Living.AI EMO robot review",
-    seoTitle: "EMO Robot Review: Price, Amazon Fakes, Where to Buy",
+    seoTitle: "EMO Robot Review: Price, GO HOME & Where to Buy",
     metaDescription:
-      "What the real EMO robot costs, how GO HOME differs, where to buy it and " +
-      "why Amazon look-alikes are not the same robot. Read before you order.",
+      "Compare Living.AI EMO and EMO GO HOME: price, features, charging and where to buy the genuine robot rather than an Amazon look-alike.",
     verdict:
       "EMO walks around your desk, responds to voice commands and recognises faces. Living.AI sells two versions. The key difference is whether you put it on the charger or it docks itself.",
     bestFor:
@@ -6374,9 +6372,9 @@ export const REVIEWS: Record<string, ReviewContent> = {
     categorySlug: "robotic-lawn-mowers",
     eyebrow: "Robotic lawn mower review",
     title: "WORX Landroid Vision WR320 review",
-    seoTitle: "WORX Landroid Vision WR320 — 1/2 Acre, No Perimeter Wire",
+    seoTitle: "WORX Landroid Vision WR320 Review: 1/2-Acre Robot Mower",
     metaDescription:
-      "WORX Landroid Vision WR320, camera-navigated, rated for 1/2 acre and 30% slopes. No perimeter wire, no on-site antenna. Runtime, battery, warranty unpublished.",
+      "Compare the WORX Landroid Vision WR320’s camera navigation, half-acre coverage and 30% slope rating. See who this perimeter-wire-free mower suits.",
     verdict:
       "Half an acre for $1,022.54, navigated by camera rather than satellite, which is the right technology for a garden with trees and the reason this is comfortably the best value in the catalogue for a flat lawn. What WORX does not publish is anything about the battery — no capacity, no runtime, no charge time — on a machine rated for a lot of ground, and at thirty per cent it is not a slope mower.",
     bestFor:
