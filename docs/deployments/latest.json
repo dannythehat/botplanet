@@ -1,9 +1,9 @@
 {
   "worker": "botplanet-web",
   "productionUrl": "https://botplanet.io",
-  "deployedCommit": "5a8da40651fa39d9c08403d5f2cc799cf80000cb",
-  "deploymentId": "1638b017-e2be-4c86-b9b5-cd246f06e72d",
-  "deployedAt": "2026-12-29T05:23:37.151786+00:00",
+  "deployedCommit": "fd4acb4db9dcc3498a6aa9694574555e2e6f867b",
+  "deploymentId": "ef49c169-d606-4b98-931e-eed4e68a83f0",
+  "deployedAt": "2026-12-29T05:34:38.140053+00:00",
   "homepageStatus": 200,
   "amazonRedirectStatus": 302,
   "amazonRedirectLocation": "https://link.amazon/B0jajrIkA",
