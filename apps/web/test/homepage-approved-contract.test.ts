@@ -69,7 +69,7 @@ describe("the approved homepage stays approved", () => {
       '<a class="btn btn--accent btn--lg" href="/botmatch/">Find your robot</a>',
     );
     expect(HOME_COPY).toContain(
-      '<a class="btn btn--primary btn--lg" href="#robot-worlds">Explore robot categories</a>',
+      '<a class="btn btn--lg hero__browse" href="#robot-worlds">Explore robot categories</a>',
     );
     expect(HOME_COPY).not.toMatch(
       /Find My Pool Cleaner|Explore robotic pool cleaners|9 categories are live|9 robot worlds/i,

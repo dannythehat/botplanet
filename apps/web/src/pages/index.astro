@@ -118,12 +118,11 @@ const TILE_ART: Record<string, { src: string; focal?: string; alt: string }> = {
 const categories = liveCategories()
   .slice()
   .sort((a, b) => a.order - b.order)
-  .map((c, i) => ({
+  .map((c) => ({
     name: c.name,
     description: c.short,
     jtbd: c.jtbd,
     href: categoryRoutes(c.slug).hub,
-    code: String(i + 1).padStart(2, "0"),
     art: TILE_ART[c.slug] ?? null,
   }));
 
@@ -184,7 +183,7 @@ const homeSchema = [
             stays for anyone who would rather browse. */}
         <div class="hero__actions">
           <a class="btn btn--accent btn--lg" href="/botmatch/">Find your robot</a>
-          <a class="btn btn--primary btn--lg" href="#robot-worlds">Explore robot categories</a>
+          <a class="btn btn--lg hero__browse" href="#robot-worlds">Explore robot categories</a>
         </div>
       </div>
 
@@ -262,10 +261,9 @@ const homeSchema = [
                 <span class="worlds__img worlds__img--none" aria-hidden="true"></span>
               )}
               <span class="worlds__text">
-                <span class="worlds__code" aria-hidden="true">{c.code}</span>
                 <h3 class="worlds__name">{c.name}</h3>
                 <p class="worlds__body">{c.description}</p>
-                <span class="worlds__jtbd">{c.jtbd}</span>
+                <span class="worlds__jtbd">{c.jtbd}<span aria-hidden="true">→</span></span>
               </span>
             </a>
           </li>
@@ -430,12 +428,6 @@ const homeSchema = [
   .hero__copy { max-width: 62rem; }
   @media (min-width: 1100px) {
     .hero__grid { grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr); gap: clamp(32px, 4vw, 56px); align-items: center; justify-items: stretch; text-align: left; }
-    .hero__art { order: 0; }
-    /* Three lines, not five: the column is narrower than a full-width hero
-       and a headline that stacks into a ladder stops reading as a sentence. */
-    .hero__copy h1 { font-size: clamp(32px, 2.7vw, 43px); }
-    .hero__lede { margin-left: 0; margin-right: 0; font-size: 17px; }
-    .hero__actions { justify-content: flex-start; }
   }
   .hero__art {
     order: -1;
@@ -465,9 +457,21 @@ const homeSchema = [
   /* Smaller than a text-only hero would need: the picture above it is doing
      the shouting, and a headline that fills the screen buries the buttons. */
   .hero__copy h1 { font-size: clamp(34px, 4.4vw, 58px); line-height: 1.04; letter-spacing: -.04em; }
-  h1 span { color: #9ba2ac; }
+  h1 span { color: #b7bec7; }
   .hero__lede { max-width: 700px; margin: 20px auto 0; color: var(--text-secondary); font-size: clamp(18px,2vw,22px); line-height: 1.55; }
-  .hero__actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px; margin-top: 26px; }
+  .hero__actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; margin-top: 24px; }
+  /* The finder is the primary action; browsing remains an obvious, full-size
+     alternative without two competing filled buttons. */
+  .hero__browse { --btn-fg: #e5e9ef; background: rgba(255,255,255,.035); border-color: rgba(220,226,235,.42); }
+  .hero__browse:hover { background: rgba(255,255,255,.1); border-color: #b7bec7; }
+  /* Keep these overrides after the base typography: otherwise the desktop
+     layout inherits the larger stacked-hero font sizes and centred actions. */
+  @media (min-width: 1100px) {
+    .hero { padding-bottom: clamp(42px, 4vw, 60px); }
+    .hero__copy h1 { margin-inline: 0; font-size: clamp(36px, 3.2vw, 48px); line-height: 1.08; }
+    .hero__lede { margin: 16px 0 0; font-size: clamp(17px, 1.3vw, 18px); }
+    .hero__actions { justify-content: flex-start; }
+  }
   /* ---------- BotMatch ---------- */
   /* Its own band rather than a button. The tool was previously asked for twice
      in the first screen and explained nowhere, which is the wrong way round:
@@ -573,12 +577,13 @@ const homeSchema = [
      the grid's rhythm without pretending to be a photograph of anything. */
   .worlds__img--none { background: linear-gradient(158deg, #191d23 0%, #0d1015 58%, #101419 100%); }
   .worlds__text { display: flex; flex-direction: column; flex: 1; padding: 16px 18px 18px; }
-  .worlds__code { font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: .16em; color: var(--text-tertiary); }
-  .worlds__name { margin: 10px 0 0; font-family: var(--font-display); font-size: 19px; letter-spacing: -.02em; line-height: 1.25; color: #f1f3f6; }
+  .worlds__name { margin: 0; font-family: var(--font-display); font-size: 19px; letter-spacing: -.02em; line-height: 1.25; color: #f1f3f6; }
   .worlds__body { margin: 9px 0 0; font-size: 14px; line-height: 1.55; color: var(--text-secondary); }
   /* Pushed to the bottom so the job-to-be-done lines up across a row whose
      descriptions run to different lengths. */
-  .worlds__jtbd { margin-top: auto; padding-top: 14px; font-size: 13px; color: var(--text-tertiary); }
+  .worlds__jtbd { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 14px; font-size: 14px; font-weight: 600; color: #c9cfd7; }
+  .worlds__jtbd span { font-size: 18px; line-height: 1; flex-shrink: 0; }
+  .worlds__card:hover .worlds__jtbd, .worlds__card:focus-visible .worlds__jtbd { color: #fff; }
   @media (max-width: 900px) { .worlds__grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
   @media (max-width: 520px) { .worlds__grid { grid-template-columns: 1fr; } }
   .section-intro { max-width: 820px; margin-bottom: 46px; }.section-intro--compact { margin-bottom: 30px; }
@@ -633,6 +638,16 @@ const homeSchema = [
   .system-grid span { color: #747b85; font: 700 12px/1 var(--font-mono); }.system-grid h3 { margin: 34px 0 12px; }.system-grid p { color: var(--text-secondary); line-height: 1.55; }
   .close { padding: clamp(70px,10vw,140px) 0; }.close__inner { text-align: center; }.close img { width: min(520px,82vw); height: auto; }.close p { margin: 20px auto 30px; color: var(--text-secondary); font-size: 20px; }
   @media(max-width:960px){.system-grid{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:620px){.hero{min-height:auto;padding:48px 0 70px}.hero__grid{gap:26px}h1{font-size:40px}.system-grid{grid-template-columns:1fr}.section-intro h2,.system h2{font-size:40px}}
+  @media (max-width: 620px) {
+    .hero { min-height: auto; padding: 22px 0 38px; }
+    .hero__grid { gap: 20px; }
+    .hero__copy h1 { font-size: clamp(30px, 8.5vw, 39px); line-height: 1.08; }
+    .hero__lede { margin-top: 14px; font-size: 16px; line-height: 1.5; }
+    .hero__actions { gap: 10px; margin-top: 20px; }
+    .hero__actions .btn { flex: 1 1 auto; white-space: normal; line-height: 1.2; }
+    .worlds > .wrap { padding: 18px; }
+    .system-grid { grid-template-columns: 1fr; }
+    .section-intro h2, .system h2 { font-size: 40px; }
+  }
 
 </style>
