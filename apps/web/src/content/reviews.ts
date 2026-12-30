@@ -621,11 +621,10 @@ export const REVIEWS: Record<string, ReviewContent> = {
     categorySlug: "robotic-pool-cleaners",
     eyebrow: "Robotic pool cleaner review",
     title: "Dolphin Proteus DX4 Plus review",
-    seoTitle: "Dolphin Proteus DX4 Plus Review — The 33 ft Catch",
+    seoTitle: "Dolphin Proteus DX4 Plus Review: 33 ft, Not the DX4",
     metaDescription:
-      "Our Dolphin Proteus DX4 Plus review: the 33 ft limit that catches people " +
-      "out, the sibling rated for 50 ft, and why we are careful about the " +
-      "waterline claim.",
+      "The Dolphin Proteus DX4 Plus is rated for pools up to 33 ft. The plain DX4 " +
+      "is rated for 50 ft. Check which one you need before you buy.",
     verdict:
       "A corded Maytronics machine that climbs walls, does the sun ledges and — per Maytronics' own " +
       "listing copy — the waterline too. Rated for pools up to 33 ft, which is shorter than people " +

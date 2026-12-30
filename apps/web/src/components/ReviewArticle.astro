@@ -131,6 +131,12 @@ const quickPurchase = review.slug === "contixo-r3" ? {
   key: "code-sphero-bolt-amazon", label: "See the original BOLT on Amazon", line: "Original BOLT with the 8 × 8 LED matrix, not BOLT+.",
 } : review.slug === "eufy-x10-pro-omni" ? {
   key: "vac-eufy-x10proomni-amazon", label: "See the eufy X10 Pro Omni on Amazon", line: "Vacuum, mop and self-emptying dock.",
+} : review.slug === "worx-landroid-vision-wr320" ? {
+  key: "lawn-worx-wr320-amazon", label: "See the WORX WR320 on Amazon", line: "Camera guided mower rated for up to half an acre.",
+} : review.slug === "ecovacs-winbot-w1-pro" ? {
+  key: "win-ecovacs-w1pro-amazon", label: "See the WINBOT W1 PRO on Amazon", line: "The entry model with three cleaning modes.",
+} : review.slug === "ecovacs-winbot-mini" ? {
+  key: "win-ecovacs-mini-amazon", label: "See the WINBOT Mini on Amazon", line: "The small one, for small panes.",
 } : null;
 const quickOffer = offers.find((offer) => offer.redirectKey === quickPurchase?.key) ?? null;
 

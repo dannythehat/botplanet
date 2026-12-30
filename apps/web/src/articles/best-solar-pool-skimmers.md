@@ -45,6 +45,8 @@ Four things decide most skimmer purchases, and the headline runtime is the least
 
 Here are the four side by side on the things that differ, with Amazon's own star rating beside each so you can see how many people have bought and rated them.
 
+The charging, basket and sensor details in the table come from each maker's own material. For the Betta SE Plus you can read them yourself on Betta's [product page](https://bettabot.com/products/betta-se-plus) and [support FAQ](https://bettabot.com/pages/faq), which also give a minimum water depth of 3.5 inches. For the other three they come from each Amazon listing.
+
 ## Saltwater pools and app control
 
 Two things buyers often overlook with a solar pool skimmer are saltwater compatibility and how much control you get from your phone.

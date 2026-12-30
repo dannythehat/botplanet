@@ -104,32 +104,32 @@
   "glance": {
     "before_heading_id": "saltwater-pools-and-app-control",
     "columns": [
-      "Basket or mesh",
+      "Basket or mesh", "Charging and battery",
       "Sensing",
       "App",
       "Evidence"
     ],
     "rows": {
       "betta-se-plus": [
-        "200 micron mesh",
+        "200 micron mesh", "3.5 h adapter, 5 to 6 h sun",
         "Ultrasonic radar",
         "No",
         "Manufacturer page and manual"
       ],
       "aiper-ecosurfer-s2": [
-        "150 micron mesh",
+        "150 micron mesh", "35 h battery claim",
         "Two dToF sensors",
         "Yes",
         "Amazon listing"
       ],
       "beatbot-iskim": [
-        "9 litre basket",
+        "9 litre basket", "24 W panel, 10,000 mAh",
         "Dual ultrasonic",
         "Yes",
         "Amazon listing"
       ],
       "brinbo-sk01": [
-        "Large basket",
+        "Large basket", "2.5 h on adapter",
         "Ultrasonic",
         "Yes",
         "Amazon listing"
