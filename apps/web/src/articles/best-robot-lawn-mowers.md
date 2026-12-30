@@ -11,7 +11,7 @@ The [WORX Landroid Vision WR320](/robots/robotic-lawn-mowers/worx-landroid-visio
 ## When something else is the right answer
 
 - **Steep and under about a quarter acre:** the [Dreame A3 AWD 1000](/robots/robotic-lawn-mowers/dreame-a3-awd-1000/) is rated for 1,000 m² (10,764 sq ft) and an 80% slope in the mowing area. Measure the edge separately.
-- **Steep with more grass:** compare the [Mammotion LUBA 3 AWD](/robots/robotic-lawn-mowers/mammotion-luba-3-awd-1500h/) sizes. The 1500H is not the larger 3000H, even though both belong to the same range.
+- **Steep with more grass:** compare the [Mammotion LUBA 3 AWD 1500H](/robots/robotic-lawn-mowers/mammotion-luba-3-awd-1500h/) sizes. The 1500H is not the larger 3000H, even though both belong to the same range.
 - **An irregular lawn:** the [Husqvarna Automower 410iQ](/robots/robotic-lawn-mowers/husqvarna-automower-410iq/) has a lower area rating for complex layouts and a separate, lower limit at the boundary. Use those numbers if they describe your yard.
 - **An open lawn around a quarter acre:** the [Segway Navimow i110N](/robots/robotic-lawn-mowers/segway-navimow-i110n/) uses network RTK without an antenna in the yard. Check satellite reception in the sections that need mowing, not just at the dock.
 - **A small lawn with trees:** the camera-led [eufy E15](/robots/robotic-lawn-mowers/eufy-e15/) does not need satellite positioning. Check the original E15’s 800 m² (about 8,611 sq ft) limit rather than borrowing a number from the E18 or E15 Gen 2.

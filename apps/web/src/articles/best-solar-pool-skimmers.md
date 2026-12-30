@@ -1,6 +1,6 @@
 ## What a solar powered pool skimmer is for
 
-A solar powered pool skimmer is a small floating robot that sits on the water, runs from a solar panel and a battery, and collects whatever lands on the surface: leaves, pollen, insects, hair, small twigs. It does nothing for the floor, the walls or the waterline.
+A solar pool skimmer, also called a robotic pool skimmer or solar pool cleaner, is a small floating robot that sits on the water, runs from a solar panel and a battery, and collects whatever lands on the surface: leaves, pollen, insects, hair, small twigs. It does nothing for the floor, the walls or the waterline.
 
 That is the whole point. A floor robot deals with leaves after they have sunk, stained and started to break down. A skimmer takes them off first, before they ever reach the bottom.
 

@@ -27,7 +27,7 @@ Read the maker’s instructions for ponds, drops, shared driveways and public pa
 
 - **Mostly open sky:** the [Segway Navimow i110N](/robots/robotic-lawn-mowers/segway-navimow-i110n/) uses network RTK with no antenna to mount at home.
 - **Smaller lawn with tree cover:** the [eufy E15](/robots/robotic-lawn-mowers/eufy-e15/) uses cameras instead of satellite positioning.
-- **Trees and a bank:** compare the [Dreame A3 AWD 1000](/robots/robotic-lawn-mowers/dreame-a3-awd-1000/) and [Mammotion LUBA 3 AWD](/robots/robotic-lawn-mowers/mammotion-luba-3-awd-1500h/) if their area and slope ratings fit. The Mammotion 1500H and 3000H do not have identical navigation specs.
+- **Trees and a bank:** compare the [Dreame A3 AWD 1000](/robots/robotic-lawn-mowers/dreame-a3-awd-1000/) and [Mammotion LUBA 3 AWD 1500H](/robots/robotic-lawn-mowers/mammotion-luba-3-awd-1500h/) if their area and slope ratings fit. The Mammotion 1500H and 3000H do not have identical navigation specs.
 
 The [Husqvarna Automower 410iQ](/robots/robotic-lawn-mowers/husqvarna-automower-410iq/) is another satellite option. Check its installation guide if a section needs a wired boundary. The [WORX Landroid Vision WR320](/robots/robotic-lawn-mowers/worx-landroid-vision-wr320/) and WR320.1 Vision Cloud are not interchangeable: the latter adds cloud RTK.
 

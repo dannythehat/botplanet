@@ -3279,9 +3279,9 @@ export const REVIEWS: Record<string, ReviewContent> = {
     categorySlug: "companion-robots",
     eyebrow: "Companion robot review",
     title: "Living.AI EMO robot review",
-    seoTitle: "EMO Robot Review: Price, GO HOME & Where to Buy",
+    seoTitle: "EMO Robot Price: $279, or $369 for GO HOME",
     metaDescription:
-      "Compare Living.AI EMO and EMO GO HOME: price, features, charging and where to buy the genuine robot rather than an Amazon look-alike.",
+      "Living.AI lists EMO at $279 and EMO GO HOME at $369. Compare charging and features, and see why an Amazon search for EMO can show look-alikes.",
     verdict:
       "EMO walks around your desk, responds to voice commands and recognises faces. Living.AI sells two versions. The key difference is whether you put it on the charger or it docks itself.",
     bestFor:
@@ -3324,7 +3324,7 @@ export const REVIEWS: Record<string, ReviewContent> = {
       },
     ],
     skuNote:
-      "Accessory prices were checked on 8 August 2026. Standard EMO and GO HOME listings were checked on 11 December 2026.",
+      "Accessory prices were checked on 8 August 2026. Standard EMO and GO HOME listings were checked on 29 December 2026.",
     lastReviewed: "2026-08-08",
   },
 

@@ -129,6 +129,8 @@ const quickPurchase = review.slug === "contixo-r3" ? {
   key: "dog-contixo-r3-pink-amazon", label: "See the pink R3 on Amazon", line: "Pink R3 with the handheld remote.",
 } : review.slug === "sphero-bolt" ? {
   key: "code-sphero-bolt-amazon", label: "See the original BOLT on Amazon", line: "Original BOLT with the 8 × 8 LED matrix, not BOLT+.",
+} : review.slug === "eufy-x10-pro-omni" ? {
+  key: "vac-eufy-x10proomni-amazon", label: "See the eufy X10 Pro Omni on Amazon", line: "Vacuum, mop and self-emptying dock.",
 } : null;
 const quickOffer = offers.find((offer) => offer.redirectKey === quickPurchase?.key) ?? null;
 
@@ -163,6 +165,7 @@ const alternatives =
 
 {/* Before the long read, not after it: the reader who only wants the answer
     gets it here, and the reader who wants the reasoning scrolls on. */}
+{emoDirect && <p><a href="#buy">EMO costs $279, or $369 for GO HOME. See where to buy</a></p>}
 {loonaDirect && <p><a href="#buy">Compare new and refurbished Loona</a></p>}
 {eilikDirect && (
   <section class="bp-buy" id="buy" aria-labelledby="buy-heading">
@@ -195,7 +198,7 @@ const alternatives =
           <a class="bp-buy__cta" href="https://living.ai/product/emo-go-home/" target="_blank" rel="noopener">See EMO GO HOME</a>
         </div>
       </div>
-      <p>Prices checked 11 December 2026. Living.AI estimates dispatch in about two weeks. Check delivery at checkout.</p>
+      <p>Prices checked 29 December 2026. Living.AI estimates dispatch in about two weeks. Check delivery at checkout.</p>
       <h3>Rather order from Amazon?</h3>
       <p>Anki Vector 2.0 is a different desk robot that answers voice commands. Its Amazon listing says a ChatGPT subscription is required.</p>
       <a class="bp-buy__cta" href="/go/comp-anki-vector2-amazon" target="_blank" rel="sponsored nofollow noopener" data-placement="buy-box-alternative" data-product="vector-2" data-merchant="amazon">See Vector 2.0 on Amazon</a>

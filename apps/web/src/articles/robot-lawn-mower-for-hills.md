@@ -27,7 +27,7 @@ A mower cannot drive up steps between terraces. Depending on the model, you may 
 ## Two mowers to compare for steep ground
 
 - **[Dreame A3 AWD 1000](/robots/robotic-lawn-mowers/dreame-a3-awd-1000/):** rated for up to 1,000 m² and an 80% slope within the mowing area.
-- **[Mammotion LUBA 3 AWD](/robots/robotic-lawn-mowers/mammotion-luba-3-awd-1500h/):** also rated for 80% in the mowing area. Compare the 1500H and 3000H if you need more room.
+- **[Mammotion LUBA 3 AWD 1500H](/robots/robotic-lawn-mowers/mammotion-luba-3-awd-1500h/):** also rated for 80% in the mowing area. Compare the 1500H and 3000H if you need more room.
 
 Those are manufacturer ratings, not a head-to-head wet-grass test. See our [review methodology](/review-methodology/) for how we use them.
 
